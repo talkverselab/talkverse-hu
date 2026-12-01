@@ -1,0 +1,120 @@
+<title>헝가리어 절벽구간 분석</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* 배치: 한 단 읽기 문서 — 결론 표 → 그래프 세 장 → 회화 → 낱말 목록(접어 둠) */
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#1b2230;--muted:#5d6878;--line:#dfe3ea;--accent:#2f6fc0;--cut:#b4472e;--soft:#eaf1fa;
+ --f-body:"Inter",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--f-num:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161d;--surface:#1a202a;--ink:#e8ecf2;--muted:#9aa5b5;--line:#2c3542;--accent:#7fb2ee;--cut:#e98a6f;--soft:#1f2b3b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161d;--surface:#1a202a;--ink:#e8ecf2;--muted:#9aa5b5;--line:#2c3542;--accent:#7fb2ee;--cut:#e98a6f;--soft:#1f2b3b;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+h1{font-size:26px;line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:18px;margin:0 0 4px;text-wrap:balance}
+p{margin:0;max-width:68ch}
+.lead{color:var(--muted)}
+.eyebrow{font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:600}
+section{display:flex;flex-direction:column;gap:12px;min-width:0}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 9px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;color:var(--muted);font-weight:600;vertical-align:bottom;white-space:normal;min-width:64px}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+td.lv{font-weight:700}
+.num{font-family:var(--f-num);font-size:13px}
+.note{font-size:13px;color:var(--muted)}
+.ends{display:flex;flex-wrap:wrap;gap:8px}
+.ends div{background:var(--soft);border-radius:8px;padding:8px 12px;min-width:92px}
+.ends b{display:block;font-family:var(--f-num);font-size:20px}
+.ends span{font-size:12px;color:var(--muted)}
+figure{margin:0;display:flex;flex-direction:column;gap:6px}
+figcaption{font-weight:600}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--f-body);fill:var(--muted);font-size:11px}
+.tip{font-size:12.5px;color:var(--muted);min-height:1.6em;font-variant-numeric:tabular-nums}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+summary{cursor:pointer;font-weight:600}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+summary span{font-weight:400;color:var(--muted);font-size:13px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 16px;margin-top:10px;font-size:13.5px}
+.words div{display:flex;gap:8px;align-items:baseline;min-width:0;border-bottom:1px solid var(--line);padding:3px 0}
+.words i{font-style:normal;font-family:var(--f-num);font-size:11.5px;color:var(--muted);width:38px;flex:none;text-align:right}
+.words b{flex:none}
+.words em{font-style:normal;color:var(--muted);overflow-wrap:anywhere;min-width:0}
+.words .no b{color:var(--muted);font-weight:500}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<div class="wrap">
+<header>
+ <div class="eyebrow">TALKVERSE · 헝가리어 · 2026-12-01</div>
+ <h1>헝가리어 절벽구간 분석</h1>
+ <p class="lead" id="lead"></p>
+</header>
+<section>
+ <h2>끊은 자리</h2>
+ <div class="ends" id="ends"></div>
+ <p class="note">헝가리어는 낱말에 접미사가 줄줄이 붙어, 기본형 하나와 접미사·어미 하나를 각각 「낱말 1개」로 셉니다(예: barátommal = barát + 소유 1단 + -val/-vel). 순위표에는 그래서 -t, -ban/-ben 같은 접미사가 낱말과 함께 올라 있습니다.</p>
+</section>
+<section>
+ <h2>합친 안</h2>
+ <div class="box scroll"><table id="tbl"></table></div>
+ <p class="note">아는 낱말·통째로 읽히는 줄은 그 구간까지 다 안다고 할 때 지금 회화 150편(턴 <span id="nturn"></span>줄)에서 재었습니다. 줄 = 한 턴, 이름·지명은 빼고 셉니다.</p>
+</section>
+<section>
+ <h2>그래프</h2>
+ <p class="note">가로 = 빈도 순위, 세로 = 누적 비율. 붉은 세로선이 끊는 자리입니다. 그래프 위에 올리면 그 순위의 값이 나옵니다.</p>
+ <div id="charts" style="display:flex;flex-direction:column;gap:14px"></div>
+</section>
+<section>
+ <h2>지금 회화가 구간 낱말을 담은 비율</h2>
+ <div class="box scroll"><table id="held"></table></div>
+ <p class="note" id="heldnote"></p>
+</section>
+<section>
+ <h2>구간별 낱말 목록</h2>
+ <p class="note">순위 · 낱말 · 독음 · 뜻. 흐린 낱말은 지금 회화에 한 번도 나오지 않는 것입니다. 뜻이 빈 것은 앱 단어표(1,500위)에 아직 없는 낱말입니다.</p>
+ <div id="lists" style="display:flex;flex-direction:column;gap:8px"></div>
+</section>
+</div>
+<script>
+const D=/*DATA*/;
+const N=['L0A','L0B','L1','L2','L3','L4'],$=id=>document.getElementById(id),f=n=>n.toLocaleString('ko-KR');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('lead').textContent=`형태소 토큰 ${f(D.total)}개, ${f(D.types)}종의 빈도표를 12-01 확정 방식으로 끊었습니다. 분석만 한 것이고 앱의 구간·단원·기록은 그대로입니다.`;
+$('ends').innerHTML=D.levels.map(l=>`<div><span>${l.level} 끝</span><b>${f(l.to)}</b><span>누적 ${l.cum}%</span></div>`).join('');
+$('nturn').textContent=f(D.turns);
+$('tbl').innerHTML='<tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫 %p</th><th>전체 누적 %</th><th>낱말 100개당 %p</th><th>회화에서 아는 낱말 %</th><th>통째로 읽히는 줄 %</th></tr>'+
+ D.levels.map(l=>`<tr><td class="lv">${l.level}</td><td class="num">${f(l.from)}–${f(l.to)}</td><td class="num">${f(l.words)}</td><td class="num">${l.share.toFixed(2)}</td><td class="num">${l.cum.toFixed(1)}</td><td class="num">${l.per100.toFixed(2)}</td><td class="num">${l.known.toFixed(1)}</td><td class="num">${l.lines.toFixed(1)}</td></tr>`).join('')+
+ `<tr><td class="lv">L4 밖</td><td class="num">${f(D.ends[5]+1)}–</td><td class="num">${f(D.types-D.ends[5])}</td><td class="num">${(100-D.levels[5].cum).toFixed(2)}</td><td class="num">100.0</td><td class="num">–</td><td class="num">100.0</td><td class="num">100.0</td></tr>`;
+const regs=Object.keys(D.by_region),rn={R1:'초보(1단계)',R2:'중급(2단계)',R3:'고급(3단계)'};
+$('held').innerHTML='<tr><th>구간</th><th>낱말 수</th><th>회화에 나오는 낱말 %</th>'+regs.map(r=>`<th>${rn[r]||r} 회화에서 아는 낱말 %</th>`).join('')+'</tr>'+
+ D.levels.map((l,i)=>`<tr><td class="lv">${l.level}</td><td class="num">${f(l.words)}</td><td class="num">${l.held.toFixed(1)}</td>`+regs.map(r=>`<td class="num">${D.by_region[r].known[i].toFixed(1)}</td>`).join('')+'</tr>').join('');
+$('heldnote').textContent=`가운데 열은 그 구간 낱말 가운데 회화 150편에 한 번이라도 나오는 것의 비율입니다. 오른쪽 열들은 단계별 회화에서 그 구간까지 알면 아는 낱말 비율(누적)입니다. L4 까지 다 알아도 회화 토큰의 ${D.out_known}%는 L4 밖 낱말입니다.`;
+// 그래프 — 한 계열 누적선 + 끊는 자리
+function chart(title,pts,cuts,off){
+ const W=860,H=300,L=44,R=14,T=14,B=30,n=pts.length,x=i=>L+(W-L-R)*i/(n-1),y=v=>T+(H-T-B)*(1-v/100);
+ let g='';for(const v of [0,20,40,60,80,100])g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${v}%</text>`;
+ for(let t=0;t<n;t+=500)g+=`<text x="${x(Math.max(t-1,0))}" y="${H-10}" text-anchor="middle">${f(off+(t||1))}위</text>`;
+ let last=-99;
+ const c=cuts.filter(k=>k.i<n).map(k=>{const X=x(k.i-1),ty=(X-last<34)?T+22:T+10;last=X;return `<line x1="${X}" x2="${X}" y1="${T}" y2="${H-B}" stroke="var(--cut)" stroke-width="1.5" stroke-dasharray="4 3"/><text x="${X+3}" y="${ty}" style="fill:var(--cut);font-weight:600">${k.n}</text>`}).join('');
+ const d=pts.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+ const fig=document.createElement('figure');fig.className='box';
+ fig.innerHTML=`<figcaption>${title}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}">${g}${c}<path d="${d}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/><line class="ch" y1="${T}" y2="${H-B}" stroke="var(--muted)" stroke-width="1" hidden/><circle class="dot" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2" hidden/></svg><div class="tip">&nbsp;</div>`;
+ const svg=fig.querySelector('svg'),ch=fig.querySelector('.ch'),dot=fig.querySelector('.dot'),tip=fig.querySelector('.tip');
+ const mv=e=>{const r=svg.getBoundingClientRect(),px=((e.touches?e.touches[0].clientX:e.clientX)-r.left)/r.width*W;let i=Math.round((px-L)/(W-L-R)*(n-1));i=Math.max(0,Math.min(n-1,i));
+  ch.removeAttribute('hidden');dot.removeAttribute('hidden');ch.setAttribute('x1',x(i));ch.setAttribute('x2',x(i));dot.setAttribute('cx',x(i));dot.setAttribute('cy',y(pts[i]));
+  const w=D.words[off+i];tip.textContent=`${f(off+i+1)}위${w?' '+w[1]:''} · 누적 ${pts[i].toFixed(1)}%`};
+ svg.addEventListener('mousemove',mv);svg.addEventListener('touchmove',mv,{passive:true});
+ svg.addEventListener('mouseleave',()=>{ch.setAttribute('hidden','');dot.setAttribute('hidden','');tip.innerHTML='&nbsp;'});
+ $('charts').appendChild(fig);
+}
+const E=D.ends;
+chart('① L0 포함 — 전체를 100%로',D.curves.all,E.map((e,i)=>({i:e,n:N[i]})),0);
+chart('② L0 제외 — L0 뒤 나머지를 100%로 (55% 직전 = L1 끝)',D.curves.noL0,E.slice(2).map((e,i)=>({i:e-E[1],n:N[i+2]})),E[1]);
+chart('③ L0·L1 제외 — 그 뒤 나머지를 100%로 (60·70·80% 직전 = L2·L3·L4 끝)',D.curves.noL01,E.slice(3).map((e,i)=>({i:e-E[2],n:N[i+3]})),E[2]);
+// 낱말 목록
+$('lists').innerHTML=D.levels.map((l,k)=>{const ws=D.words.filter(w=>w[4]===k);
+ return `<details><summary>${l.level} <span>${f(l.from)}–${f(l.to)}위 · ${f(l.words)}개 · 회화에 나오는 것 ${l.held.toFixed(0)}%</span></summary><div class="words">`+
+  ws.map(w=>`<div class="${w[5]?'':'no'}"><i>${w[0]}</i><b>${esc(w[1])}</b><em>${esc([w[2],w[3]].filter(Boolean).join(' · '))}</em></div>`).join('')+'</div></details>'}).join('');
+</script>
