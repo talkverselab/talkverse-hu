@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../services/usage.dart';
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
@@ -215,6 +216,8 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    // 열람 기록 — 잠긴 편은 openDialogue 에서 막힌다. 맞춤 회화(목록에 없는 편)는 세지 않는다.
+    if (DialogueService.instance.byId(d.id) != null) Usage.dialogue(d.id);
   }
 
   @override

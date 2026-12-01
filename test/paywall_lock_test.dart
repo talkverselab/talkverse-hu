@@ -53,17 +53,23 @@ void main() {
     expect(CurriculumService.locked(CurriculumService.dialogueFree(r2), premium: true), isFalse);
   });
 
-  test('언어감각: 1급 열림 · 2급 잠김(freeSenseLevels 1)', () {
+  test('언어감각: S5 까지 열림 · S6 잠김(freeSenseLevels 5, 전 언어 통일 2026-11-29)', () {
     final d = {
       'levels': [
-        {'id': 'L1', 'lessons': [{'id': 'L1-1', 'sentences': ['a']}]},
-        {'id': 'L2', 'lessons': [{'id': 'L2-1', 'sentences': ['b']}]},
+        for (var i = 1; i <= 6; i++)
+          {
+            'id': 'L$i',
+            'lessons': [
+              {'id': 'L$i-1', 'sentences': ['a']}
+            ]
+          },
       ]
     };
-    expect(svc.freeSenseLevels, 1);
+    expect(svc.freeSenseLevels, 5);
     expect(SenseCourse.lockedAt(d, 0), isFalse);
-    expect(SenseCourse.lockedAt(d, 1), isTrue);
+    expect(SenseCourse.lockedAt(d, 4), isFalse);
+    expect(SenseCourse.lockedAt(d, 5), isTrue);
     Purchase.owned.value = {'all_life': 0};
-    expect(SenseCourse.lockedAt(d, 1), isFalse);
+    expect(SenseCourse.lockedAt(d, 5), isFalse);
   });
 }

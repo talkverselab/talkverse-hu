@@ -51,8 +51,8 @@ void main() {
     await wait(t, 2500);
     await shot(t, '04_suffix_map');
 
-    await t.scrollUntilVisible(find.text('R1~R5').first, 200, scrollable: find.byType(Scrollable).first);
-    await t.tap(find.text('R1~R5').first);
+    await t.scrollUntilVisible(find.text('L0A~L3').first, 200, scrollable: find.byType(Scrollable).first);
+    await t.tap(find.text('L0A~L3').first);
     await wait(t, 3000);
     await shot(t, '05_cliff_words');
 

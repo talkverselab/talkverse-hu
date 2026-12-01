@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../core/cliff.dart';
+import '../services/usage.dart';
 
 import '../core/l10n.dart';
 import '../core/pane.dart';
@@ -139,7 +141,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           if (!_loading && _st.level != null && !_levelPick)
             TextButton(
               onPressed: () => setState(() => _levelPick = true),
-              child: Text(_svc.stageMode ? tr(_svc.levelTitle(_st.level!)) : '${_st.level} ${tr(_svc.levelTitle(_st.level!))}', style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
+              child: Text(_svc.stageMode ? tr(_svc.levelTitle(_st.level!)) : '${levelLabel(_st.level!)} ${tr(_svc.levelTitle(_st.level!))}', style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
             ),
         ],
       ),
@@ -449,6 +451,12 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _stop = false;
 
   Dialogue get d => widget.dialogue;
+
+  @override
+  void initState() {
+    super.initState();
+    Usage.dialogue(d.id); // 열람 기록 — 잠긴 단계는 앞에서 막힌다
+  }
 
   @override
   void dispose() {

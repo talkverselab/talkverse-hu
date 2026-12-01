@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../core/cliff.dart';
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
@@ -92,7 +93,7 @@ Future<void> showLexSheet(BuildContext context, LexEntry e, {String? suffix, Voi
             const SizedBox(height: 10),
             Text(e.ko, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.4)),
             const SizedBox(height: 8),
-            Text([if (e.pos.isNotEmpty) e.pos, if (e.level.isNotEmpty) trf('절벽 {0} · {1}위', [e.level, e.rank])].join(' · '),
+            Text([if (e.pos.isNotEmpty) e.pos, if (e.level.isNotEmpty) trf('절벽 {0} · {1}위', [cliffLabel(e.level), e.rank])].join(' · '),
                 style: const TextStyle(fontSize: 12, color: AppColors.muted)),
             if (onSuffix != null) ...[
               const SizedBox(height: 8),

@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import '../services/usage.dart';
 
 import '../core/theme.dart';
 import '../data/entitlement.dart';
@@ -110,10 +111,10 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                           trailing: _locked(i) ? const Icon(Icons.lock_outline, color: AppColors.tintaLight, semanticLabel: '잠김') : IconButton(
                             tooltip: tr('테스트'),
                             icon: const Icon(Icons.quiz, color: AppColors.rojo),
-                            onPressed: () => Navigator.push(
-                              context,
-                              MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)),
-                            ),
+                            onPressed: () {
+                              Usage.grammar(l.number);
+                              Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)));
+                            },
                           ),
                           onTap: () async {
                             // 앞 freeSteps 스텝(기본 2)만 무료 — 잠겼으면 결제 화면(PAYWALL_SPEC 11-23)
@@ -123,6 +124,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                               setState(() {});
                             }
                             if (!context.mounted) return;
+                            Usage.grammar(l.number); // 열람 기록 — 잠금 확인 뒤
                             await Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)));
                           },
                         ),

@@ -347,7 +347,7 @@ class CurriculumService {
 
   void _applyContent(Map<String, dynamic>? m) {
     freeSteps = (m?['freeSteps'] as num?)?.toInt() ?? 2;
-    freeSenseLevels = (m?['freeSenseLevels'] as num?)?.toInt() ?? 1;
+    freeSenseLevels = (m?['freeSenseLevels'] as num?)?.toInt() ?? 5;
     final st = m?['stages'];
     if (st is! List || st.isEmpty) {
       _stages = null;
@@ -410,9 +410,9 @@ class CurriculumService {
     return DialogueService.instance.list(region: d.region);
   }
 
-  // ── 이용권 잠금(PAYWALL_SPEC 11-23): 값은 커리큘럼 JSON(서버) — 없으면 기본(1단계·문법 2스텝·언어감각 1급 무료) ──
+  // ── 이용권 잠금(PAYWALL_SPEC 11-23): 값은 커리큘럼 JSON(서버) — 없으면 기본(1단계·문법 2스텝·언어감각 S5 까지 무료) ──
   int freeSteps = 2;
-  int freeSenseLevels = 1;
+  int freeSenseLevels = 5; // S5 까지 무료(전 언어 통일 2026-11-29)
 
   /// 이 단계가 무료인가 — JSON 의 free, 없으면 첫 단계만. 옛 동작(R)이면 R0·R1 무료.
   bool stageFree(String? lv) {

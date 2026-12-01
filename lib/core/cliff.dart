@@ -15,3 +15,23 @@ class Cliff {
     return 'R5';
   }
 }
+
+/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 2026-12-01 — 「L0 자주 쓰는 문장」 과정이 앞 두 구간을 덮어 둘을 L0A·L0B 로).
+/// 내부 키·단어장 lv·편 id·경로는 R1~R5 그대로. 그 밖의 값(C·EXT)은 그대로 돌려준다.
+const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+String cliffLabel(String region) {
+  final m = RegExp(r'^R([1-5])$').firstMatch(region);
+  return m == null ? region : kCliffNames[int.parse(m.group(1)!) - 1];
+}
+
+/// 회화 단계 키 R1~R4 → 화면 L1~L4(번호 그대로, 네 단계까지).
+String levelLabel(String key) {
+  final m = RegExp(r'^R([1-4])$').firstMatch(key);
+  return m == null ? key : 'L${m.group(1)}';
+}
+
+/// 언어감각 급 id L1~L10 → 화면 S1~S10(S = 세션). 내부 id·열람 기록 id 는 `L<n>` 그대로.
+String senseLabel(String id) {
+  final m = RegExp(r'^L(\d+)$').firstMatch(id);
+  return m == null ? id : 'S${m.group(1)}';
+}

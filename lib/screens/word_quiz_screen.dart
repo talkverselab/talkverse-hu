@@ -62,7 +62,7 @@ class WordQuizHomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final stages = [(tr('핵심'), 'R1'), (tr('중급까지'), 'R1~R2'), (tr('전체'), 'R1~R3')];
+    final stages = [(tr('핵심'), cliffLabel('R1')), (tr('중급까지'), '${cliffLabel('R1')}~${cliffLabel('R2')}'), (tr('전체'), '${cliffLabel('R1')}~${cliffLabel('R3')}')];
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(tr('단어 퀴즈'))),

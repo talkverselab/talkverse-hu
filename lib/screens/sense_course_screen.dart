@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import '../core/cliff.dart';
+import '../services/usage.dart';
 import '../services/script_sync.dart';
 import 'package:video_player/video_player.dart';
 
@@ -53,7 +55,7 @@ class SenseCourse {
     await p.setStringList(_kDoneKey, s.toList());
   }
 
-  /// 이용권 잠금(PAYWALL_SPEC 11-23): 앞 freeSenseLevels 급(기본 1급)만 무료 — 값은 커리큘럼 JSON(서버).
+  /// 이용권 잠금(PAYWALL_SPEC 11-23): 앞 freeSenseLevels 급(기본 5급 = S5 까지, 전 언어 통일 2026-11-29)만 무료 — 값은 커리큘럼 JSON(서버).
   static bool lockedAt(Map<String, dynamic> d, int index) {
     final all = flat(d);
     if (index < 0 || index >= all.length) return false;
@@ -131,7 +133,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
+        child: Text('${senseLabel('${lv['id']}')}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -214,7 +216,10 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      final all = SenseCourse.flat(d);
+      setState(() => _all = all);
+      if (widget.index < all.length) Usage.sense('${all[widget.index].$2['id']}'); // 열람 기록
     });
   }
 
@@ -256,7 +261,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel('${lv['id']}')} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(

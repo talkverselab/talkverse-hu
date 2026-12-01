@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'services/usage.dart';
 
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
@@ -44,6 +45,7 @@ Future<void> embedInit({bool standalone = false}) async {
   await AchievementService.instance.load();
   // Talkverse ID(선택) — 저장된 로그인을 띄우고 뒤에서 토큰 갱신(기다리지 않음). 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다.
   Account.load();
+  Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   Purchase.ownStream = standalone;
   // 가격표 = ~/talkverse/PRICING.md(사용자 확정 2026-11-09) — 앱 할인가(30%)·앱 정가.
   Purchase.configure('hu', const [

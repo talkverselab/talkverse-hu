@@ -33,11 +33,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     const e = Cliff.ends;
     return {
       'ALL': _Region(tr('전체'), AppColors.sumi),
-      'R1': _Region('R1 · 1-${e[0]}', AppColors.beni),
-      'R2': _Region('R2 · ${e[0] + 1}-${e[1]}', AppColors.beniLight),
-      'R3': _Region('R3 · ${e[1] + 1}-${e[2]}', AppColors.kinDeep),
-      'R4': _Region('R4 · ${e[2] + 1}-${e[3]}', AppColors.matcha),
-      'R5': _Region('R5 · ${e[3] + 1}-${Cliff.cap}', AppColors.muted),
+      'R1': _Region('${cliffLabel('R1')} · 1-${e[0]}', AppColors.beni),
+      'R2': _Region('${cliffLabel('R2')} · ${e[0] + 1}-${e[1]}', AppColors.beniLight),
+      'R3': _Region('${cliffLabel('R3')} · ${e[1] + 1}-${e[2]}', AppColors.kinDeep),
+      'R4': _Region('${cliffLabel('R4')} · ${e[2] + 1}-${e[3]}', AppColors.matcha),
+      'R5': _Region('${cliffLabel('R5')} · ${e[3] + 1}-${Cliff.cap}', AppColors.muted),
       'C': _Region(tr('회화'), AppColors.ai),
     };
   }
@@ -206,7 +206,7 @@ class _UnitBlock extends StatelessWidget {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
               decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(2)),
-              child: Text(conv ? tr('회화') : first.region, style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
+              child: Text(conv ? tr('회화') : cliffLabel(first.region), style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
             ),
           ]),
         ),
