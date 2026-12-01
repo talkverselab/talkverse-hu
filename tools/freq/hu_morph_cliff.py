@@ -132,5 +132,101 @@ def main(src, out):
     print(res['top60'])
 
 
-if __name__ == '__main__':
+
+
+# ── 원형 기준 정리(2026-12-01 「반드시 원형으로 묶어 센다」) ─────────────────────────────
+# ① 사전에 없는 낱말은 명령형·겹자음 규칙과 l→I(글자 인식 오류)로 기본형을 한 번 더 찾고, 그래도 없으면 셈에서 뺀다(이름·외국어·오타).
+# ② 동사 어미 묶음(V:)·명사 꼬리(N:)는 여러 기본형에 두루 붙는 것만 접미사로 세고(서로 다른 기본형 MIN_STEMS 개 이상),
+#    나머지는 잘못 쪼개진 것으로 보아 기본형에 합친다(따로 세지 않는다).
+MIN_STEMS = 30
+_IMP = sorted(['j', 'jál', 'jél', 'd', 'jad', 'jed', 'jon', 'jen', 'jön', 'junk', 'jünk', 'jatok', 'jetek', 'játok', 'jétek', 'janak', 'jenek',
+               'ják', 'jék', 'ja', 'je', 'juk', 'jük', 'jam', 'jem', 'jak', 'jek', 'játok'], key=len, reverse=True)
+_SIB = sorted(['', 'a', 'e', 'ák', 'ék', 'unk', 'ünk', 'atok', 'etek', 'anak', 'enek', 'am', 'em', 'ál', 'él', 'ad', 'ed', 'uk', 'ük', 'átok', 'étek', 'on', 'en', 'ak', 'ek'], key=len, reverse=True)
+
+
+# 사전에 빠진 흔한 입말(이름·외국어 아님)
+KEEP2 = {'mintha', 'nyugi', 'hello', 'odakint', 'odabent', 'idekint', 'idebent', 'odafent', 'odalent', 'bocs', 'köszi', 'légyszi', 'szióka', 'hé', 'hű', 'ó', 'ja'}
+
+
+def known(w):
+    return w in KEEP or w in KEEP2 or simplemma.is_known(w, lang='hu')
+
+
+@lru_cache(maxsize=None)
+def recover(w):
+    """사전에 없는 꼴 → 기본형(못 찾으면 None)."""
+    cands = []
+    for e in _IMP:
+        if w.endswith(e) and len(w) - len(e) >= 2:
+            cands.append(w[:-len(e)])
+    for e in _SIB:
+        for dbl, one in (('ss', 't'), ('ss', 's'), ('zz', 'z'), ('ssz', 'sz'), ('ddj', 'd'), ('ggy', 'gy'), ('lj', 'l'), ('nj', 'n')):
+            if w.endswith(dbl + e) and len(w) - len(dbl + e) >= 1:
+                cands.append(w[:len(w) - len(dbl + e)] + one)
+        if e and w.endswith('sd') is False:
+            pass
+    if w.endswith('sd'):
+        cands.append(w[:-2] + 't')
+    if w.endswith('dd'):
+        cands.append(w[:-2])
+    for st in cands:
+        for form in (st, st + 'ik'):
+            if simplemma.is_known(form, lang='hu'):
+                lm = lem(form)
+                if is_verb(lm):
+                    return lm
+    if w.startswith('l') and len(w) > 2 and known('i' + w[1:]):
+        return 'i' + w[1:] if ('i' + w[1:]) in KEEP else lem('i' + w[1:])
+    return None
+
+
+@lru_cache(maxsize=None)
+def split2(w):
+    """원형 기준 쪼개기: (기본형, 접미사…) 또는 () = 셈에서 뺌."""
+    t = split(w)
+    lm = t[0]
+    if not known(lm):
+        r = recover(w)
+        return (r,) if r else ()
+    return t
+
+
+def count(src):
+    cnt = collections.Counter(); stems = collections.defaultdict(set)
+    words = dropped = 0; drop = collections.Counter()
+    for line in open(src, encoding='utf-8'):
+        ws = WORD.findall(line)
+        for i, w in enumerate(ws):
+            if i > 0 and w[0].isupper():
+                continue
+            words += 1
+            t = split2(w.lower())
+            if not t:
+                dropped += 1; drop[w.lower()] += 1
+                continue
+            for x in t:
+                if x:
+                    cnt[x] += 1
+                    if x[:2] in ('V:', 'N:'):
+                        stems[x].add(t[0])
+    keep = {x for x, s in stems.items() if len(s) >= MIN_STEMS}
+    merged = sum(n for x, n in cnt.items() if x[:2] in ('V:', 'N:') and x not in keep)
+    cnt = collections.Counter({x: n for x, n in cnt.items() if x[:2] not in ('V:', 'N:') or x in keep})
+    return cnt, keep, {'words': words, 'dropped_words': dropped, 'dropped_types': len(drop), 'merged_tail_tokens': merged,
+                       'kept_endings': len(keep), 'top_dropped': drop.most_common(40)}
+
+
+def main2(src, out):
+    import csv
+    cnt, keep, info = count(src)
+    with open(out + '_freq.csv', 'w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f); w.writerow(['word', 'freq']); w.writerows(cnt.most_common())
+    info['types'] = len(cnt); info['tokens'] = sum(cnt.values())
+    json.dump({**info, 'keep': sorted(keep)}, open(out + '_info.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    print(json.dumps(info, ensure_ascii=False))
+
+
+if __name__ == '__main__' and len(sys.argv) > 3 and sys.argv[3] == '--lemma':
+    main2(sys.argv[1], sys.argv[2])
+elif __name__ == '__main__':
     main(sys.argv[1], sys.argv[2])

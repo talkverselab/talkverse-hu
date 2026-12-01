@@ -6,9 +6,10 @@
 분석만 한다 — 앱의 구간·단원·기록 키는 건드리지 않는다."""
 import csv, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from hu_morph_cliff import split, WORD  # noqa: E402
+from hu_morph_cliff import split2 as split, WORD  # noqa: E402
 
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+KEEPSET = set()
 NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
 
 
@@ -27,6 +28,8 @@ def main(out):
     a, b = ends(f, 0, [55, 60]); (l1,) = ends(f, b, [55]); l2, l3, l4 = ends(f, l1, [60, 70, 80])
     E = [a, b, l1, l2, l3, l4]
     rank = {w: i + 1 for i, w in enumerate(words)}
+    global KEEPSET
+    info = json.load(open(f'{R}/data/freq/hu_morph_info.json', encoding='utf-8')); KEEPSET = set(info['keep'])
     zone = lambda r: next((k for k, e in enumerate(E) if r <= e), 6)
     # 회화: 편·턴별 형태소 토큰
     turns = []
@@ -38,7 +41,8 @@ def main(out):
             for i, w in enumerate(ws):
                 if i > 0 and w[0].isupper():
                     continue  # 이름·지명 추정(빈도표와 같은 규칙)
-                toks += [x for x in split(w.lower()) if x]
+                tk = [x for x in split(w.lower()) if x and (x[:2] not in ('V:', 'N:') or x in KEEPSET)]
+                toks += tk or ['?' + w.lower()]  # 사전에 없는 낱말 = 모르는 낱말 1개
             if toks:
                 turns.append((d['region'], [rank.get(x, 10 ** 9) for x in toks]))
     nt = sum(len(t) for _, t in turns)
@@ -64,12 +68,15 @@ def main(out):
             s += f[i]
             pts.append(round(s / base * 100, 2))
         return pts
-    lab = {int(r['rank']): r for r in csv.DictReader(open(sys.argv[2], encoding='utf-8'))} if len(sys.argv) > 2 else {}
+    old = [r['word'] for r in csv.DictReader(open(f'{R}/data/freq/hu_morph_freq_v1.csv', encoding='utf-8'))][:1500]
+    tab = list(csv.DictReader(open(sys.argv[2], encoding='utf-8')))[:1500] if len(sys.argv) > 2 else []
+    lab = {o: t for o, t in zip(old, tab)}  # 옛 순위로 맞춘 단어표(독음·뜻)
     lst = []
     for i in range(E[-1]):
-        w = words[i]; m = lab.get(i + 1) or {}
+        w = words[i]; m = lab.get(w) or {}
         lst.append([i + 1, m.get('word') or w, m.get('reading', ''), m.get('ko', ''), zone(i + 1), int((i + 1) in seen)])
     json.dump({'ends': E, 'total': tot, 'types': len(f), 'levels': levels, 'by_region': by, 'turns': len(turns), 'tokens': nt,
+               'dropped_pct': round(info['dropped_words'] / info['words'] * 100, 1), 'dropped_types': info['dropped_types'], 'merged_tokens': info['merged_tail_tokens'], 'kept_endings': info['kept_endings'],
                'out_known': round(sum(r > E[-1] for _, t in turns for r in t) / nt * 100, 1),
                'curves': {'all': curve(0, 2000), 'noL0': curve(b, 2000), 'noL01': curve(l1, 2000)}, 'words': lst},
               open(out, 'w', encoding='utf-8'), ensure_ascii=False)

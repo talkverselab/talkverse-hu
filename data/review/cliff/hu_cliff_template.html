@@ -54,6 +54,8 @@ summary span{font-weight:400;color:var(--muted);font-size:13px}
 <section>
  <h2>끊은 자리</h2>
  <div class="ends" id="ends"></div>
+ <p class="note" id="clean"></p>
+ <p class="note">지금 앱의 경계는 105 · 146 · 306 · 813위입니다(정리 전 표에서 전체 누적 55·60·70·80%에 닿는 순위). 아래 값은 분석이고 앱은 그대로입니다.</p>
  <p class="note">헝가리어는 낱말에 접미사가 줄줄이 붙어, 기본형 하나와 접미사·어미 하나를 각각 「낱말 1개」로 셉니다(예: barátommal = barát + 소유 1단 + -val/-vel). 순위표에는 그래서 -t, -ban/-ben 같은 접미사가 낱말과 함께 올라 있습니다.</p>
 </section>
 <section>
@@ -73,7 +75,7 @@ summary span{font-weight:400;color:var(--muted);font-size:13px}
 </section>
 <section>
  <h2>구간별 낱말 목록</h2>
- <p class="note">순위 · 낱말 · 독음 · 뜻. 흐린 낱말은 지금 회화에 한 번도 나오지 않는 것입니다. 뜻이 빈 것은 앱 단어표(1,500위)에 아직 없는 낱말입니다.</p>
+ <p class="note">순위 · 낱말 · 독음 · 뜻. 흐린 낱말은 지금 회화에 한 번도 나오지 않는 것입니다. 뜻이 빈 것은 앱 단어표(1,500위)에 아직 없는 낱말입니다. 「동사 어미」「꼬리」로 적힌 것은 여러 기본형에 붙는 접미사 묶음입니다.</p>
  <div id="lists" style="display:flex;flex-direction:column;gap:8px"></div>
 </section>
 </div>
@@ -81,7 +83,8 @@ summary span{font-weight:400;color:var(--muted);font-size:13px}
 const D=/*DATA*/;
 const N=['L0A','L0B','L1','L2','L3','L4'],$=id=>document.getElementById(id),f=n=>n.toLocaleString('ko-KR');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-$('lead').textContent=`형태소 토큰 ${f(D.total)}개, ${f(D.types)}종의 빈도표를 12-01 확정 방식으로 끊었습니다. 분석만 한 것이고 앱의 구간·단원·기록은 그대로입니다.`;
+$('lead').textContent=`원형(레마) 기준 빈도표 — 토큰 ${f(D.total)}개, ${f(D.types)}종 — 를 12-01 확정 방식으로 끊었습니다. 분석만 한 것이고 앱의 구간·단원·기록은 그대로입니다.`;
+$('clean').textContent=`원형 기준 정리: 모든 꼴을 기본형으로 묶었습니다. 형태소 사전에 없는 낱말(사람 이름·외국어·오타·따로 떨어진 접미사 조각)은 셈에서 뺐습니다 — 낱말 등장 횟수의 ${D.dropped_pct}%, ${f(D.dropped_types)}종. 동사 어미·명사 꼬리는 서로 다른 기본형 30개 이상에 붙는 ${f(D.kept_endings)}종만 접미사로 세고, 나머지 ${f(D.merged_tokens)}토큰은 잘못 쪼개진 것으로 보아 기본형에 합쳤습니다. 정리 전에는 99,781종이었고 끝 순위가 104·145·1,027·5,435·8,412·14,875였습니다.`;
 $('ends').innerHTML=D.levels.map(l=>`<div><span>${l.level} 끝</span><b>${f(l.to)}</b><span>누적 ${l.cum}%</span></div>`).join('');
 $('nturn').textContent=f(D.turns);
 $('tbl').innerHTML='<tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫 %p</th><th>전체 누적 %</th><th>낱말 100개당 %p</th><th>회화에서 아는 낱말 %</th><th>통째로 읽히는 줄 %</th></tr>'+
