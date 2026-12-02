@@ -74,6 +74,12 @@ for l in LV:
     ws = [w for i, w in enumerate(WORDS[:E3]) if lv_of(i + 1) == l]; learn = [w for w in ws if status(w) == '학습']
     if l != 'L0': cum |= seen[OLD[l]]
     WS[l] = dict(total=len(ws), learn=len(learn), ex=len(ws) - len(learn), upto=sum(w in cum for w in learn), any=sum(w in anyseen for w in learn))
+# 새 회화(Gemini 가 쓴 초안 — 앱에는 아직 안 들어감)와 사용자 리뷰 진행(리뷰 페이지의 db 를 받아 둔 reviews.json: {편 id: {verdict, note}})
+REVIEW_URL = 'https://claude.ai/artifact/JN5MoYz1yiGPmkxpxVXQdG'
+NEWD = {l: sorted(os.path.basename(f)[:-3] for f in glob.glob(f'{R}/data/review/gem_new/{l.lower()}_*_[0-9][0-9].md')) for l in ('L1', 'L2')}
+try: RV = json.load(open(f'{R}/data/review/gem_new/reviews.json', encoding='utf-8'))
+except Exception: RV = {}
+rv = lambda l, *v: sum(1 for i in NEWD[l] if (RV.get(i) or {}).get('verdict') in (v or ('ok', 'fix', 'redo')))
 GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8턴)', 20),
         'L2': ('친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(12턴)', 30), 'L3': ('일상 회화 가능', '주제별 묶음(턴 수 제한 없음)', None)}   # 소수언어 12-02 확정
 PCT = 95
@@ -83,7 +89,7 @@ meter = lambda a, b, c: f'<div class="mt"><span class="{c}" style="width:{min(a 
 def drow(l):
     g = GOAL[l]
     if l == 'L0': return f'<tr><th><span class="dot c0"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {NS}개</td><td class="m">—</td><td class="tx">기기 음성(TTS) · 앱 게시</td></tr>'
-    n = neps[OLD[l]]; goal = meter(0, g[2], col[l]) if g[2] else '—'
+    n = neps[OLD[l]]; goal = (meter(len(NEWD[l]), g[2], col[l]) + '<span class="sub">초안 · 리뷰 전에는 앱에 안 넣음</span>') if g[2] else '—'
     return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{n}편<span class="sub">옛 {n} · 새 0</span></td><td class="m">{goal}</td><td class="tx">기기 음성(TTS)</td></tr>'
 
 
@@ -173,11 +179,14 @@ for d0 in range(0, len(flat), 20):
 domk = [k for k in ('여행', '생활', '연애', '친구·문화', '일·공부') if k in dom]
 drows = ''.join(f'<tr><th>{k}</th>' + ''.join(f'<td>{dom[k].get(r, 0)}</td>' for r in ('R1', 'R2', 'R3')) + f'<td>{sum(dom[k].values())}</td></tr>' for k in domk)
 leg = lambda *ks: '<div class="leg">' + ''.join(f'<span><span class="dot {c}"></span>{n}</span>' for n, c in ks) + '</div>'
+now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 STYLE = open(f'{R}/data/review/cliff/hu_style.html', encoding='utf-8').read()
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 c0 = sum(F[:B]) / PT * 100; c1 = sum(F[:E1]) / PT * 100
-page = f'''<title>헝가리어 절벽구간과 진행률</title>
-{STYLE}<main>
+page = f'''<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>헝가리어 절벽구간과 진행률</title>
+{STYLE}<style>a{{color:var(--c5)}}</style></head><body><main>
 <header><h1>헝가리어 절벽구간과 진행률</h1>
 <p class="mut">{now} 기준입니다. 헝가리어는 소수언어라 L3 까지입니다. 모집단은 상위 {POP:,}개이고, 구간은 L0 1~{B}위 · L1 ~{E1} · L2 ~{E2} · L3 ~{E3:,}위입니다. 회화는 150편, 「자주 쓰는 문장」은 {NS}개입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
@@ -185,6 +194,9 @@ page = f'''<title>헝가리어 절벽구간과 진행률</title>
 <p class="mut" style="margin-top:10px">소수언어 회화 계획(12-02 확정): 새로 쓰는 회화는 L1 20편 × 8턴, L2 30편 × 12턴입니다. 지금 있는 150편은 장면을 먼저 정하고 쓴 것이라 절벽구간으로 분류하니 모두 L3 가 됐습니다(옛 초보 {oldn.get("R1", 0)} · 중급 {oldn.get("R2", 0)} · 고급 {oldn.get("R3", 0)}편). L1·L2 에 남길 기준은 그 레벨까지 낱말을 90% 이상 알고 레벨 밖 낱말이 4종 이하인 편인데, 가장 쉬운 편도 L1 낱말로는 90%에 못 미칩니다(가장 높은 편 89.6%, 가운데 편 72.5%, 레벨 밖 낱말이 가운데 편 기준 15종). 그래서 L1·L2 는 모두 새로 씁니다. 앱 화면은 아직 옛 단계 그대로이고, 새 회화 쓰기는 시작하지 않았습니다. 헝가리어는 녹음이 없어 기기 음성으로 읽습니다.</p>
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>L3 주제(임시)</th><th>옛 초보에서</th><th>옛 중급에서</th><th>옛 고급에서</th><th>합</th></tr></thead><tbody>{drows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">주제 다섯은 임시입니다(다른 언어 L4 의 묶음을 빌림 — 이름과 개수는 정해지지 않음).</p></section>
+<section><h2>새 회화 리뷰 진행</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th>목표</th><th style="text-align:left">Gemini 가 쓴 초안</th><th style="text-align:left">리뷰한 편</th><th>통과</th><th>고쳐서 통과</th><th>다시 쓰기</th></tr></thead><tbody>{"".join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{GOAL[l][2]}편</td><td class="m">{meter(len(NEWD[l]), GOAL[l][2], col[l])}</td><td class="m">{meter(rv(l), max(len(NEWD[l]), 1), col[l])}</td><td>{rv(l, "ok")}</td><td>{rv(l, "fix")}</td><td>{rv(l, "redo")}</td></tr>' for l in ("L1", "L2"))}</tbody></table></div>
+<p class="mut" style="margin-top:10px">리뷰는 <a href="{REVIEW_URL}">헝가리어 새 회화 리뷰</a> 페이지에서 편마다 판정(통과 · 고쳐서 통과 · 다시 쓰기)과 메모로 남깁니다. 이 표는 {now} 에 그 페이지에 저장된 내용을 읽은 값입니다. 새 회화는 Gemini 가 한 편씩 쓰고(낱말 목록은 권장, 자연스러움이 먼저), 학습자 이름은 John(여성 학습자는 Stella)입니다.</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{"".join(wrow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은, 예를 들어 L1 줄이면 L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 한 번이라도 본 낱말 수입니다. 지금은 L1·L2 회화가 없어 L1·L2 줄은 「자주 쓰는 문장」에서 만난 낱말뿐이고, 새 회화 50편으로 채웁니다. 헝가리어는 격·소유 접미사와 동사 어미도 낱말 하나로 셉니다. 목표 95% 는 다른 언어의 기준을 그대로 적은 것이고, 소수언어에도 둘지는 정해지지 않았습니다. 제외는 비속어만 자동으로 잡은 것입니다.</p></section>
@@ -210,6 +222,6 @@ page = f'''<title>헝가리어 절벽구간과 진행률</title>
 <section><h2>L0 자주 쓰는 문장 — {NS}문장</h2>
 <p class="mut">앱에 들어간 문장입니다(하루 20문장). Claude 가 쓰고 한 번 훑어 고쳤고 원어민 검수는 거치지 않았습니다. 문장 그림은 아직 없습니다.</p>
 <div style="margin-top:14px">{sents}</div></section>
-</main>'''
+</main></body></html>'''
 open(f'{R}/data/review/cliff/hu_cliff.html', 'w', encoding='utf-8').write(page)
 print(POP, E5, {l: (WS[l]['learn'], WS[l]['ex'], WS[l]['upto'], WS[l]['any']) for l in LV}, len(page))

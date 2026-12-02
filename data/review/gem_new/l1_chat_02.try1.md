@@ -2,13 +2,13 @@
 Gemini의 응답
 
 === l1_chat_02
-title: 갑자기 연락한 이유
-scene: 심심해서 말을 걸었는데, 사실은 아주 중요한 이유가 있었던 상황
-A | Szia Bence! Mit csinálsz most? Én nagyon unatkozom. | 안녕 벤체! 지금 뭐 해? 나 진짜 심심해. | Mit csinálsz most? = 지금 뭐 해?
-B | Szia! Semmi különös, csak nézek egy filmet. Miért? | 안녕! 별거 없어, 그냥 영화 보는 중이야. 왜? | Semmi különös = 별거 없어
-A | Csak úgy, gondoltam írok neked. Te is egyedül vagy? | 그냥, 너한테 연락하려고 했지. 너도 혼자 있어? | gondoltam írok neked = 너한테 써야지 하고 생각했어
-B | Igen, de várj... miért kérdezed ezt így? | 응, 근데 잠깐... 왜 이렇게 물어봐? | miért kérdezed ezt így? = 왜 이렇게 물어봐?
-A | Hát, mert kicsit félek. Van egy kis baj. | 음, 내가 좀 무서워서. 작은 문제가 생겼어. | Van egy kis baj = 작은 문제가 있어
-B | Ne már! Mi történt? Mondd el gyorsan! | 설마! 무슨 일 생겼어? 빨리 말해 봐! | Mi történt? = 무슨 일 생겼어?
-A | Nem tudom, hol van a telefonod... várj, ez az én telefonom! | 모르겠어, 네 폰이 어디 있는지... 잠깐, 이거 내 폰이잖아! | hol van = 어디에 있어
-B | Haha, tényleg! Szóval nem baj, csak viccelsz? 😅 | 하하, 진짜네! 그러니까 문제없는 거고, 그냥 장난치는 거야? | csak viccelsz = 그냥 장난치는 거야
+title: 심심해서 톡 했는데 반전이?!
+scene: 심심한 준이 벤스에게 지금 뭐 하냐고 말을 걸었는데 뜻밖의 대답이 돌아온다.
+A | Szia Bence! Mit csinálsz most? | 안녕 벤스! 지금 뭐 해? | mit csinálsz = 뭐 해
+B | Szia Jun! Semmi különös, csak nézek egy filmet. | 안녕 준! 별거 없어, 그냥 영화 봐. | semmi különös = 별거 없어
+A | Én nagyon unatkozom itt. | 나 여기 완전 심심해. | nagyon = 아주, 완전
+B | Miért? Nincs munkád ma? | 왜? 오늘 일 없어? | miért = 왜
+A | De van, csak már kész! Te mit csinálsz még? | 아니 있긴 한데, 벌써 끝났어! 너 또 뭐 해? | már kész = 벌써 끝났어
+B | Hát igazából nem filmet nézek... | 아 사실 영화 보는 게 아니라... | igazából = 사실은
+A | Hogyhogy? Mit csinálsz akkor? | 어째서? 그럼 뭐 해? | akkor = 그럼
+B | Egy szép lányt várok, de még nem jött! 😅 | 예쁜 여자 기다리는 중인데, 아직 안 왔어! 😅 | még nem = 아직 안

@@ -1,0 +1,23 @@
+당신은 부다페스트에서 나고 자란 20대 헝가리어 원어민 작가입니다. 한국인 학습자용 **헝가리어 대화 한 편**을 써 주세요.
+
+[레벨 L2 — 친구를 만들 수 있는 교두보]
+- 형식: 연애·썸 위주의 긴 채팅 또는 마주 보고 하는 대화. 정확히 **12턴**.
+- 화자: A = 한국인 학습자 **John**(존), B = Dávid(헝가리 사람). 썸·연인 사이 반말(te). 한 턴은 1~2문장. 편마다 설레는 한 줄(마음을 들키는 말·여운).
+- A 의 이름은 John 으로 정해 씁니다(사용자 12-02 「글로벌 이름인 John으로 해」). {name} 같은 자리표시는 쓰지 마세요. 이름은 자연스러운 곳에서만 부르면 됩니다.
+- 헝가리 20대가 실제로 쓰는 자연스러운 구어. 교과서 문장·번역투 금지. 앞뒤가 맞는 대화. 이모지는 1~2개까지.
+- 12세 이용가: 술·욕·성적인 말·데이트 앱 없음(「언어교류 앱」이라고 함). 연애는 썸·설렘·다정한 말까지.
+- 작은 반전이나 웃음 한 번(현실에서 있을 법한 것).
+- 장면: 답이 없어서 걱정했어
+
+[낱말 — 자연스러움이 먼저]
+- 가장 중요한 것은 **자연스러움**입니다. 헝가리 사람이 정말 그렇게 말하는 문장이어야 합니다(사용자 12-02 「낱말 폭을 벗어나는 건 괜찮아, 자연스러움이 더 중요해」).
+- 아래 **권장 낱말**(기본형)과 그 활용·접미사 꼴을 되도록 많이 쓰되, 자연스러운 말에 필요하면 목록 밖 낱말을 써도 됩니다. 억지로 목록에 맞추느라 어색해지면 안 됩니다. 다만 어려운 낱말·드문 낱말은 피하세요.
+- 권장 낱말: a az nem van hogy ez és egy mi tud én is de meg ő te csak kell ha lesz mond jó igen vagy akar maga el itt ki már még ne ami fog most megy jön minden lát úgy miért valami akkor mint sem szeret aki ember néz tesz nincs jól csinál igaz semmi ők nagyon beszél hisz mert lehet gondol szó rend olyan be így sok fel ért le vár nekem ott oké vele ad úr dolog köszön kér hagy szerint hát mindig idő nagy majd talán több biztos hol vég nap történik kis más talál valaki áll hall ó amikor vissza segít éle elég ilyen hé kicsi hív ide ma tényleg sajnál milyen marad hoz egész rossz kap gyerünk figyel év lány érez ön apa tart mindenki baj volt új túl tűnik nos persze hely t keres két senki anya nő miatt barát dolgoz után pedig ahogy szép annyi ismer vesz szól szia aztán sohasem ti gyerek ezért na ugye próbál találkozik kezd él este név jár munka pénz e perc kérem fél teljes egyik szem éppen pár első át ér visz hit való szükség elmegy együtt ennyi másik soha komoly elmond világ ír rész mintha bármi hogyan fej út család ház újra fi mennyi használ gyors három enged férfi emlékszik oda kész fiú innen előtt srác megvan kor ja megye kerül nélkül néhány közel ügy szív aggódik amíg mind hova inkább rajta megtalál saját tessék hét köz érdekel alatt kapcsolat örül egyetlen helyzet remél nehéz megtesz elnézés kéz óra pont reggel ok tehet küld halál egyed fene feleség fontos mielőtt kérdez segítség egymás város számít tovább pontos haver jut honnan remek micsoda tetszik kérdés holnap gond mutat fickó végez ment képes össze hallgat apám hadd száj mégis szabad haza egyszerű oh eszik tehát követ jelent pillanat ellen vigyáz boldog fér ahol igazi ül többi nyit megint vezet megpróbál alszik bél késő először bír hanem fizet megért azonnal ajtó játszik utolsó kedves éves hónap mivel ég állít drága sincs indul szerez éj veszik hazudik összes kocsi kösz helló tiszta távol eset fő legalább belől következik szoba éjszak kör ész s föld folyik iszik dönt tegnap hajó csapat hülye nagyszerű király öt lép tett működik erős ugyan kép probléma választ néha megnéz ugyanaz mellett szükségem tölt bár között válik készül otthon egyáltalán telefon régi arc száll fogad ötlet természetes hír olvas rendőrség megmond láb nyom felejt szerel jele vér tökéletes sikerül kettő erő test ügynök rég négy eltűnik óta kapitány meglát bocsánat húz áldozat valaha érik míg anyám szerencse élet hiba öreg majdnem előbb aha asszony i igazság mód egésze lehetőség szíves elnök rájön dollár esik mész megment vett beteg gyönyörű megkap terv nyer helyes múlt zár jel gyilkos múlva könyv bárki tanul úgyhogy történet kemény enyém tartozik oldal amint képzel valószínűleg ily mehet könnyű zavar fiatal felhív áll. iskola nyomoz dr. akár megtud köszi miután bíz hiányzik imád hangzik utál testvér játék késik okoz hat hosszú vicces mindjárt csi melyik szokik fut furcsa kereszt tűz béke orvos kölyök esély gép visszatér ruha eljön siet ilyesmi eddig háború víz jövő örök őrül mesél sor elfelejt
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이, 표로 만들지 말고 줄글로]
+=== l2_love_05
+title: <한국어 제목, 짧고 재미있게>
+scene: <한국어 한 줄 장면 설명>
+A | <헝가리어> | <자연스러운 한국어 번역(반말)> | <그 줄의 핵심 표현 = 한국어 뜻>
+B | ...
+(정확히 12줄. A·B 둘 다 5줄 이상.)
