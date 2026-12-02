@@ -12,7 +12,7 @@ for blk in re.split(r'^=== ', open(sys.argv[1], encoding='utf-8').read(), flags=
     lines = blk.strip().split('\n'); eid = lines[0].strip(); turns = [l.split('|') for l in lines if re.match(r'^[AB] \|', l)]
     tk = []
     for t in turns:
-        for i, w in enumerate(WORD.findall(re.sub(r'\{[^}]*\}|\b(Jun|Anna|Bence|Réka|Máté|Dávid|Zsófi)\w*', ' ', t[1]))):   # 이름은 세지 않는다
+        for i, w in enumerate(WORD.findall(re.sub(r'\{[^}]*\}|\b(John|Jun|Anna|Bence|Réka|Máté|Dávid|Zsófi)\w*', ' ', t[1]))):   # 이름은 세지 않는다
             if i > 0 and w[0].isupper(): continue
             x = [y for y in split2(w.lower()) if y and (y[:2] not in ('V:', 'N:') or y in KEEP)]
             tk += x or ['?' + w.lower()]
