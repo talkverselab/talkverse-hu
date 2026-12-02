@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>헝가리어 새 회화 리뷰</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* 배치: 위에 진행 요약, 아래로 편 카드(대사 왼쪽 · 뜻 오른쪽) + 편마다 판정·메모 */
+:root{--bg:#f6f8f7;--card:#fff;--fg:#17211e;--mut:#5d6b66;--line:#dbe3df;--a:#2f6fb5;--b:#1f8a6b;--warn:#b4472e;--soft:#eaf1f8;
+--kr:"Noto Sans KR",system-ui,sans-serif;--hu:"Inter","Noto Sans KR",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--a:#6aa5e6;--b:#4fc3a0;--warn:#e98a6f;--soft:#1f2b3b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--a:#6aa5e6;--b:#4fc3a0;--warn:#e98a6f;--soft:#1f2b3b;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--kr);font-size:15px;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px;display:flex;flex-direction:column;gap:18px}
+h1{font-size:25px;font-weight:900;margin:0;text-wrap:balance}h2{font-size:17px;margin:0}
+p{margin:0}.mut{color:var(--mut);font-size:13.5px}
+.sum{display:flex;flex-wrap:wrap;gap:8px}.sum div{background:var(--soft);border-radius:8px;padding:7px 12px;font-size:13px}.sum b{font-size:18px;margin-right:4px;font-variant-numeric:tabular-nums}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button,.v button,.save{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:99px;padding:5px 13px;cursor:pointer}
+.tabs button[aria-pressed=true],.v button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.ep{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.hd{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}.hd .id{font-size:12px;color:var(--mut);font-family:ui-monospace,monospace}
+.pill{font-size:12px;border-radius:99px;padding:1px 9px;border:1px solid var(--line);color:var(--mut)}.pill.no{border-color:var(--warn);color:var(--warn)}.pill.ok{border-color:var(--b);color:var(--b)}
+.t{display:grid;grid-template-columns:22px minmax(0,1.15fr) minmax(0,1fr);gap:2px 10px;padding:6px 0;border-top:1px solid var(--line)}
+.t .s{font-weight:800;font-size:13px}.t .sA{color:var(--a)}.t .sB{color:var(--b)}
+.t .hu{font-family:var(--hu);font-weight:600;font-size:16px;overflow-wrap:anywhere}.t .rd{display:block;font-family:var(--kr);font-weight:400;font-size:12px;color:var(--mut)}
+.t .ko{overflow-wrap:anywhere}.t .nt{display:block;font-size:12px;color:var(--mut)}
+.v{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+textarea{font:inherit;width:100%;box-sizing:border-box;min-height:54px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--fg);resize:vertical}
+.st{font-size:12px;color:var(--mut)}.save{background:var(--a);color:#fff;border-color:var(--a)}
+@media(max-width:560px){.t{grid-template-columns:20px minmax(0,1fr)}.t .ko{grid-column:2}}
+</style></head><body><main>
+<header><h1>헝가리어 새 회화 리뷰</h1>
+<p class="mut">12-02 14:43 기준. Gemini 가 한 편씩 쓴 초안입니다(L1 = 채팅 8턴, L2 = 연애 위주 12턴). 앱에는 아직 넣지 않았습니다. 편마다 판정을 고르고 메모를 적으면 저장되고, 그 내용을 보고 고칩니다.</p></header>
+<div class="sum" id="sum"></div>
+<div class="tabs" id="tabs" role="group" aria-label="보기"></div>
+<p class="st" id="dbst">저장소에 연결하는 중…</p>
+<div id="list" style="display:flex;flex-direction:column;gap:14px"></div>
+</main>
+<script>
+const E=[{"id":"l1_chat_01","lv":"L1","title":"서울에서 온 헝가리 고수?","scene":"언어교류 앱에서 처음 만난 두 사람이 이름과 출신지를 밝히며 반말로 인사를 나눈다.","ok":true,"pct":96,"out":["haha","neved","érik"],"turns":[["A","Szia! Én itt vagyok, de nem értek mindent.","씨어! 엔 이트 버죡, 데 넴 에르텍 민덴트.","안녕! 나 여기 왔는데, 다 이해하진 못하겠어.","nem értek = 나는 이해 못 해"],["B","Szia Anna vagyok. Te honnan jössz?","씨어 언너 버죡. 테 혼넌 요쓰?","안녕, 나는 안나야. 너는 어디서 왔어?","honnan jössz = 어디서 왔어"],["A","Én egy kis városból jövök, nagyon szép.","엔 에지 키시 바로슈볼 요뵉, 너죤 쎄프.","나는 작은 도시에서 왔는데, 엄청 예뻐.","egy kis városból = 작은 도시에서"],["B","Ó, én meg a nagy városban élek.","오, 엔 멕 어 너지 바로슈번 엘렉.","오, 나는 큰 도시에 살아.","nagy városban = 큰 도시에"],["A","Mi a neved? Én nem mondom meg.","미 어 네베드? 엔 넴 몬돔 멕.","네 이름이 뭐야? 나는 안 말해 줄 거야.","Mi a neved? = 네 이름이 뭐야?"],["B","Hát jó, de akkor én sem mondom meg a nevem!","하트 요, 데 어꼬르 엔 셈 몬돔 멕 어 네벰!","뭐 좋아, 그럼 나도 내 이름 안 말해!","én sem mondom meg = 나도 안 말해 줄 거야"],["A","Oké, igaz! Én csak próbálom, mert nagyon jó ember vagy.","오케, 이거즈! 엔 척 프로발롬, 메르트 너죤 요 엠베르 버지.","맞아, 인정! 네가 진짜 좋은 사람이라 그냥 해 봤어.","nagyon jó ember vagy = 너 진짜 좋은 사람이야"],["B","Haha, te tényleg nagyon jó vagy, de most már mondd meg!","허허, 테 테닐렉 너죤 요 버지, 데 모슈트 마르 몬드 멕!","하하, 너 진짜 웃긴다, 근데 이젠 말해 봐!","most már = 이제는, 이젠"]]},{"id":"l1_chat_02","lv":"L1","title":"심심해서 톡 했는데 반전이","scene":"언어교류 앱에서 심심해진 A가 Bence에게 지금 뭐 하냐고 말을 걸었다가 뜻밖의 상황을 마주한다.","ok":false,"pct":83,"out":["haha","unatkozom","V:óban","asztal","bolt","hűt","macskád","macskám","majdnem","telefon","ül"],"turns":[["A","Szia Bence! Mit csinálsz most? Nagyon unatkozom.","씨어 벤체! 미트 치날쓰 모슈트? 너죤 우너트코좀.","안녕 벤체! 지금 뭐 해? 나 완전 심심해.","mit csinálsz = 뭐 해"],["B","Szia! Épp most jövök haza. Miért, nincs semmi dolgod?","씨어! 에프 모슈트 요뵉 허저. 미에르트, 닌치 셈미 돌고드?","안녕! 방금 집에 오는 길이야. 왜, 할 일 없어?","jövök haza = 집에 가다/오다"],["A","Nincs, csak ülök itt. Te mit csinálsz ott?","닌치, 척 윌뢱 이트. 테 미트 치날쓰 오트?","없어, 그냥 여기 앉아 있어. 너 거기서 뭐 해?","csak ülök = 그냥 앉아 있다"],["B","Megyek a boltba, mert nincs semmi a hűtőben. 😅","메젝 어 볼트버, 메르트 닌치 셈미 어 휘퇴벤. 😅","마트에 가는 중이야, 냉장고에 아무것도 없어서. 😅","nincs semmi = 아무것도 없다"],["A","Haha, én is ezt akartam. Ne menj még el!","허허, 엔 이시 에즈트 어커르텀. 네 멘이 멕 엘!","하하, 나도 그거 하려고 했어. 아직 가지 마!","ne menj még el = 아직 가지 마"],["B","Miért ne? Már majdnem ott vagyok.","미에르트 네? 마르 머이드넴 오트 버죡.","왜 안 가? 나 벌써 거의 다 왔어.","majdnem ott vagyok = 거의 다 왔어"],["A","Mert a macskám most tette le a telefonját az asztalra.","메르트 어 머치캄 모슈트 테떼 레 어 텔레폰야트 어즈 어쓰털러.","내 고양이가 방금 자기 핸드폰을 탁자에 내려놨거든.","tette le = 내려놓았다"],["B","😂 Tessék? A macskád ír most nekem?","😂 테쎅? 어 머치카드 이르 모슈트 네켐?","😂 뭐라고? 네 고양이가 지금 나한테 문자해?","ír nekem = 나한테 쓰다/보내다"]]},{"id":"l1_chat_03","lv":"L1","title":"오늘 저녁 시간 돼?","scene":"언어교류 앱으로 만난 Réka와 오늘 저녁 약속을 잡으려다 의외의 상황이 벌어지는 대화","ok":true,"pct":96,"out":["kávé","kávézik"],"turns":[["A","Szia Réka! Van időd ma este?","씨어 레커! 번 이되드 머 에슈테?","안녕 Réka! 오늘 저녁에 시간 돼?","van időd = 시간 돼?"],["B","Szia! Persze, miért? Találkozunk?","씨어! 페르쎄, 미에르트? 털랄코준크?","안녕! 당연하지, 왜? 우리 만나?","találkozunk = 우리 만날까?"],["A","Igen, nagyon jó lenne! Hol találkozunk?","이겐, 너죤 요 렌네! 홀 털랄코준크?","응, 너무 좋을 것 같아! 어디서 만날까?","nagyon jó lenne = 너무 좋을 것 같아"],["B","A városban, a kis kávézó előtt jó?","어 바로슈번, 어 키시 카베조 엘뢰트 요?","시내에 있는 작은 카페 앞 어때?","jó? = 어때? / 괜찮아?"],["A","Oké, ott leszek! Hánykor?","오케, 오트 레쎅! 하니코르?","오케이, 거기 있을게! 몇 시에?","ott leszek = 거기 있을게"],["B","Hé órakor. Várj, ma este mégis dolgozom! 😅","헤 오러코르. 바르이, 머 에슈테 메기시 돌고좀! 😅","7시에. 잠깐, 오늘 저녁에 나 역시 일하네! 😅","mégis = 역시 / 그래도"],["A","Tényleg? Hát jó, akkor holnap?","테닐렉? 하트 요, 어꼬르 홀너프?","진짜? 아 그래, 그럼 내일?","akkor holnap? = 그럼 내일?"],["B","Sajnálom, holnap is. De ma kérlek, gyere be kávéra!","셔이날롬, 홀너프 이시. 데 머 케를렉, 제레 베 카베러!","미안해, 내일도 그래. 근데 오늘 제발, 커피 마시러 들어와!","gyere be = 들어와"]]},{"id":"l1_chat_04","lv":"L1","title":"나 벌써 왔어, 어디야?","scene":"약속 장소에 먼저 도착한 친구가 위치를 묻고 답하는 대화","ok":true,"pct":96,"out":["kelt","otthon"],"turns":[["B","Hol vagy? Én már itt vagyok!","홀 버지? 엔 마르 이트 버죡!","어디야? 나 이미 여기 있어!","már itt vagyok = 나 이미 여기 있어"],["A","Már ott vagy?! Én még otthon vagyok.","마르 오트 버지?! 엔 멕 오트혼 버죡.","벌써 거기 갔어?! 나 아직 집에 있어.","még otthon vagyok = 나 아직 집에 있어"],["B","Ne! Miért nem jössz ide?","네! 미에르트 넴 요쓰 이데?","안 돼! 왜 이리로 안 와?","miért nem jössz = 왜 안 와"],["A","Mert most keltem fel!","메르트 모슈트 켈템 펠!","왜냐면 방금 일어났거든!","most = 지금 / 방금"],["B","Tessék?! Azt mondtad, úton vagy!","테쎅?! 어즈트 몬드터드, 우톤 버지!","뭐라고?! 길 위라고 했잖아!","úton vagy = 가는 중이야 / 길 위에 있어"],["A","Nem mondtam! Azt mondtam, úton leszek!","넴 몬드텀! 어즈트 몬드텀, 우톤 레쎅!","안 했어! 갈 거라고 했어!","leszek = ~가 될 거야"],["B","Jó, de én már itt várok...","요, 데 엔 마르 이트 바록...","좋아, 근데 난 이미 여기서 기다려...","itt várok = 여기서 기다려"],["A","Oké, most már tényleg megyek!","오케, 모슈트 마르 테닐렉 메젝!","알겠어, 이제 진짜 갈게!","most már = 이제"]]}];
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let R={},db=null,view='all';
+const VS=[['ok','통과'],['fix','고쳐서 통과'],['redo','다시 쓰기']];
+function sum(){const n=l=>E.filter(e=>e.lv===l).length,d=Object.values(R).filter(r=>r&&r.verdict).length;
+ $('sum').innerHTML=`<div><b>${n('L1')}</b>/ 20편 L1</div><div><b>${n('L2')}</b>/ 30편 L2</div><div><b>${E.filter(e=>e.ok).length}</b>낱말 기준 통과</div><div><b>${d}</b>리뷰한 편</div>`}
+function tabs(){const T=[['all','전체'],['L1','L1'],['L2','L2'],['todo','리뷰 안 한 편'],['no','낱말 기준 미달']];
+ $('tabs').innerHTML=T.map(([k,n])=>`<button data-k="${k}" aria-pressed="${view===k}">${n}</button>`).join('')}
+function show(e){const r=R[e.id]||{};return view==='all'||view===e.lv||(view==='todo'&&!r.verdict)||(view==='no'&&!e.ok)}
+function render(){sum();tabs();const L=E.filter(show);
+ $('list').innerHTML=L.length?L.map(e=>{const r=R[e.id]||{};return `<section class="ep" data-id="${e.id}">
+ <div class="hd"><h2>${esc(e.title||e.id)}</h2><span class="id">${e.id}</span><span class="pill">${e.lv}</span>
+ <span class="pill ${e.ok?'ok':'no'}">낱말 ${e.pct}% · 레벨 밖 ${e.out.length}종${e.ok?'':' · 미달'}</span></div>
+ <p class="mut">${esc(e.scene)}${e.out.length?' · 레벨 밖: '+esc(e.out.join(', ')):''}</p>
+ <div>${e.turns.map(t=>`<div class="t"><span class="s s${t[0]}">${t[0]}</span><span class="hu" lang="hu">${esc(t[1])}<span class="rd">${esc(t[2])}</span></span><span class="ko">${esc(t[3])}<span class="nt">${esc(t[4])}</span></span></div>`).join('')}</div>
+ <div class="v" role="group" aria-label="판정">${VS.map(([k,n])=>`<button data-v="${k}" aria-pressed="${r.verdict===k}">${n}</button>`).join('')}<span class="st" data-st></span></div>
+ <textarea id="note-${e.id}" placeholder="메모 — 어색한 줄, 바꿀 말, 턴 번호 등">${esc(r.note||'')}</textarea>
+ <div><button class="save" data-save>메모 저장</button></div></section>`}).join(''):'<p class="mut">이 보기에 해당하는 편이 없습니다.</p>'}
+async function save(id,patch,el){R[id]={...(R[id]||{}),...patch,at:new Date().toISOString()};const st=el.closest('.ep').querySelector('[data-st]');
+ if(!db){st.textContent='저장소에 연결되지 않아 저장하지 못했습니다(로그인한 상태로 다시 열어 주세요).';return}
+ st.textContent='저장 중…';try{await db.doc('reviews/'+id).set(R[id]);st.textContent='저장됨';sum()}catch(x){st.textContent='저장하지 못했습니다. 다시 눌러 주세요.'}}
+document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
+ if(b.dataset.k){view=b.dataset.k;render();return}
+ const ep=b.closest('.ep');if(!ep)return;const id=ep.dataset.id;
+ if(b.dataset.v){const cur=(R[id]||{}).verdict;const v=cur===b.dataset.v?'':b.dataset.v;ep.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v));save(id,{verdict:v,note:ep.querySelector('textarea').value},b)}
+ if('save' in b.dataset)save(id,{note:ep.querySelector('textarea').value},b)});
+render();
+(async()=>{try{db=await claude.use('db')}catch(x){}
+ if(!db){$('dbst').textContent='저장소에 연결되지 않았습니다 — 읽기만 됩니다.';return}
+ const t=setTimeout(()=>{$('dbst').textContent='저장된 리뷰를 불러오지 못했습니다. 새로 적는 것은 저장됩니다.'},10000);
+ try{const s=await db.collection('reviews').get();(s.docs||s).forEach(d=>{R[d.id]=typeof d.data==='function'?d.data():d.data});clearTimeout(t);$('dbst').textContent='리뷰는 누르는 즉시 저장됩니다.';render()}
+ catch(x){clearTimeout(t);$('dbst').textContent='저장된 리뷰를 불러오지 못했습니다. 새로 적는 것은 저장됩니다.'}})();
+</script></body></html>
