@@ -47,7 +47,7 @@ textarea{font:inherit;width:100%;box-sizing:border-box;min-height:54px;border:1p
 @media(max-width:560px){.t{grid-template-columns:20px minmax(0,1fr)}.t .ko{grid-column:2}}
 </style></head><body><main>
 <header><h1>헝가리어 새 회화 리뷰</h1>
-<p class="mut">__NOW__ 기준. Gemini 가 한 편씩 쓴 초안입니다(L1 = 채팅 8턴, L2 = 연애 위주 12턴). 앱에는 아직 넣지 않았습니다. 편마다 판정을 고르고 메모를 적으면 저장되고, 그 내용을 보고 고칩니다.</p></header>
+<p class="mut">__NOW__ 기준. Gemini 가 한 편씩 쓴 초안입니다(L1 = 채팅 8턴, L2 = 연애 위주 12턴). 앱에는 아직 넣지 않았습니다. 낱말은 레벨 폭을 벗어나도 되고 자연스러움을 먼저 봅니다(낱말 비율은 참고 값). 편마다 판정을 고르고 메모를 적으면 저장되고, 그 내용을 보고 고칩니다.</p></header>
 <div class="sum" id="sum"></div>
 <div class="tabs" id="tabs" role="group" aria-label="보기"></div>
 <p class="st" id="dbst">저장소에 연결하는 중…</p>
@@ -59,14 +59,14 @@ const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>(
 let R={},db=null,view='all';
 const VS=[['ok','통과'],['fix','고쳐서 통과'],['redo','다시 쓰기']];
 function sum(){const n=l=>E.filter(e=>e.lv===l).length,d=Object.values(R).filter(r=>r&&r.verdict).length;
- $('sum').innerHTML=`<div><b>${n('L1')}</b>/ 20편 L1</div><div><b>${n('L2')}</b>/ 30편 L2</div><div><b>${E.filter(e=>e.ok).length}</b>낱말 기준 통과</div><div><b>${d}</b>리뷰한 편</div>`}
-function tabs(){const T=[['all','전체'],['L1','L1'],['L2','L2'],['todo','리뷰 안 한 편'],['no','낱말 기준 미달']];
+ $('sum').innerHTML=`<div><b>${n('L1')}</b>/ 20편 L1</div><div><b>${n('L2')}</b>/ 30편 L2</div><div><b>${Math.round(E.reduce((s,e)=>s+e.pct,0)/Math.max(E.length,1))}%</b>레벨 낱말 평균</div><div><b>${d}</b>리뷰한 편</div>`}
+function tabs(){const T=[['all','전체'],['L1','L1'],['L2','L2'],['todo','리뷰 안 한 편'],['no','형식 안 맞음']];
  $('tabs').innerHTML=T.map(([k,n])=>`<button data-k="${k}" aria-pressed="${view===k}">${n}</button>`).join('')}
 function show(e){const r=R[e.id]||{};return view==='all'||view===e.lv||(view==='todo'&&!r.verdict)||(view==='no'&&!e.ok)}
 function render(){sum();tabs();const L=E.filter(show);
  $('list').innerHTML=L.length?L.map(e=>{const r=R[e.id]||{};return `<section class="ep" data-id="${e.id}">
  <div class="hd"><h2>${esc(e.title||e.id)}</h2><span class="id">${e.id}</span><span class="pill">${e.lv}</span>
- <span class="pill ${e.ok?'ok':'no'}">낱말 ${e.pct}% · 레벨 밖 ${e.out.length}종${e.ok?'':' · 미달'}</span></div>
+ <span class="pill ${e.ok?'':'no'}">낱말 ${e.pct}% · 레벨 밖 ${e.out.length}종${e.ok?'':' · 형식 안 맞음'}</span></div>
  <p class="mut">${esc(e.scene)}${e.out.length?' · 레벨 밖: '+esc(e.out.join(', ')):''}</p>
  <div>${e.turns.map(t=>`<div class="t"><span class="s s${t[0]}">${t[0]}</span><span class="hu" lang="hu">${esc(t[1])}<span class="rd">${esc(t[2])}</span></span><span class="ko">${esc(t[3])}<span class="nt">${esc(t[4])}</span></span></div>`).join('')}</div>
  <div class="v" role="group" aria-label="판정">${VS.map(([k,n])=>`<button data-v="${k}" aria-pressed="${r.verdict===k}">${n}</button>`).join('')}<span class="st" data-st></span></div>
