@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """「헝가리어 절벽구간과 진행률」 페이지 — 베트남어 페이지와 같은 틀(구획 차례·표의 칸·그래프 모양, 본보기 ~/talkverse/vi/tools/review/progress_vi.py).
   <venv>/bin/python tools/freq/progress_hu.py [모집단=3000] <단어표.csv>   → data/review/cliff/hu_cliff.html
-구간은 사용자 확정 전이라 「고를 안」 표를 함께 둔다. 페이지의 숫자는 인자로 준 모집단 안으로 낸다(임시).
+모집단은 상위 3,000개(사용자 12-02 hu 창 「모집단은 바꾸지 말고」). 「고를 안」 표는 견줄 값으로 남긴다.
 회화·문장의 낱말 나누기는 빈도표를 만든 도구(hu_morph_cliff.split2)와 같다. 소수언어라 레벨은 L3 까지."""
 import csv, datetime, glob, html, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(H)); sys.path.insert(0, H)
@@ -55,17 +55,19 @@ def toks(s):
 
 # 회화(옛 단계 R1·R2·R3)와 L0 문장이 담은 낱말
 DOM = {'travel': '여행', 'survival': '여행', 'life': '생활', 'love': '연애', 'friends': '친구·문화', 'culture': '친구·문화', 'work': '일·공부', 'study': '일·공부'}
-seen = {r: set() for r in ('R1', 'R2', 'R3')}; neps = {r: 0 for r in seen}; dom = {}; alltok = []
+CL = {r['id']: r for r in csv.DictReader(open(f'{R}/data/review/cliff_classify_hu.csv', encoding='utf-8-sig'))}   # tools/freq/cliff_classify_hu.py 를 먼저 돌릴 것
+seen = {r: set() for r in ('L1', 'L2', 'L3')}; neps = {r: 0 for r in seen}; dom = {}; alltok = []; oldn = {}
 for p in glob.glob(f'{R}/assets/data/dialogues/R[0-4]/*/*.json'):
-    d = json.load(open(p, encoding='utf-8')); neps[d['region']] += 1
-    k = DOM.get(d['island'], d['island']); dom.setdefault(k, {}).setdefault(d['region'], 0); dom[k][d['region']] += 1
+    d = json.load(open(p, encoding='utf-8')); c = CL[d['id']]['cliff']; neps[c] += 1; oldn[d['region']] = oldn.get(d['region'], 0) + 1
+    k = DOM.get(d['island'], d['island'])
+    if c == 'L3': dom.setdefault(k, {}).setdefault(d['region'], 0); dom[k][d['region']] += 1
     for t in d['turns']:
-        tk = toks(t['hu']); seen[d['region']] |= set(tk); alltok += tk
+        tk = toks(t['hu']); seen[c] |= set(tk); alltok += tk
 L0S = json.load(open(f'{R}/data/l0/hu_l0_sentences.json', encoding='utf-8')); l0seen = set(); NS = 0
 for st in L0S['sets']:
     for x in st['sentences']: l0seen |= set(toks(x['hu'])); NS += 1
-anyseen = l0seen | seen['R1'] | seen['R2'] | seen['R3']
-OLD = {'L1': 'R1', 'L2': 'R2', 'L3': 'R3'}; OLDN = {'L1': '옛 초보', 'L2': '옛 중급', 'L3': '옛 고급'}
+anyseen = l0seen | seen['L1'] | seen['L2'] | seen['L3']
+OLD = {'L1': 'L1', 'L2': 'L2', 'L3': 'L3'}
 status = lambda w: '비속어로 제외' if w in BAD else '학습'
 WS = {}; cum = set(l0seen)
 for l in LV:
@@ -82,18 +84,18 @@ def drow(l):
     g = GOAL[l]
     if l == 'L0': return f'<tr><th><span class="dot c0"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {NS}개</td><td class="m">—</td><td class="tx">기기 음성(TTS) · 앱 게시</td></tr>'
     n = neps[OLD[l]]; goal = meter(0, g[2], col[l]) if g[2] else '—'
-    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{n}편<span class="sub">{OLDN[l]} {n} · 새 0 · 분류 전</span></td><td class="m">{goal}</td><td class="tx">기기 음성(TTS)</td></tr>'
+    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{n}편<span class="sub">옛 {n} · 새 0</span></td><td class="m">{goal}</td><td class="tx">기기 음성(TTS)</td></tr>'
 
 
 def wrow(l):
     w = WS[l]; goal = round(w['learn'] * PCT / 100); left = max(goal - w['upto'], 0)
     now = f'문장 {NS}개' if l == 'L0' else f'{neps[OLD[l]]}편'
-    plan = now if l == 'L0' else (f'{GOAL[l][2]}편 + 남길 옛 편<span class="sub">새 {GOAL[l][2]} · 옛 회화는 분류 뒤</span>' if GOAL[l][2] else '옛 회화 거의 전부<span class="sub">주제별 · 분류 뒤</span>')
+    plan = now if l == 'L0' else (f'{neps[l] + GOAL[l][2]}편<span class="sub">옛 {neps[l]} + 새 {GOAL[l][2]}</span>' if GOAL[l][2] else f'{neps[l]}편<span class="sub">그대로 · 주제별</span>')
     return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{now}</td><td>{plan}</td><td>{w["learn"]:,}</td><td>{w["ex"]}</td><td>{goal:,}</td>'
             f'<td class="m">{meter(w["upto"], goal, col[l])}</td><td>{left:,}</td><td class="m">{meter(w["any"], w["learn"], col[l])}</td></tr>')
 
 
-XM = 3000
+XM = 1500   # 그래프 가로축은 1,500위까지, 그래프마다 남은 레벨을 모두 보인다(사용자 12-02 hu 창)
 
 
 def chart(x0, cs, cols, lab):
@@ -103,17 +105,18 @@ def chart(x0, cs, cols, lab):
     X = lambda rk: l + (rk - x0) / (XM - x0) * pw; Y = lambda p: t + ph - p / 100 * ph
     o = f'<svg viewBox="0 0 {Wd} {Hh}" role="img" aria-label="{lab}">'
     for p in (0, 20, 40, 60, 80, 100): o += f'<line x1="{l}" x2="{Wd - r}" y1="{Y(p):.1f}" y2="{Y(p):.1f}" class="g"/><text x="{l - 6}" y="{Y(p) + 4:.1f}" class="ax" text-anchor="end">{p}%</text>'
-    prev = x0; lastx = -99
+    prev = x0; lastx = -99; tier = 0
     for i, c in enumerate(cs + [XM]):
         pts = [(X(prev), Y(0))] + [(X(k), Y(c_[k - x0 - 1] if k > x0 else 0)) for k in range(prev, c + 1, 2)] + [(X(c), Y(c_[c - x0 - 1])), (X(c), Y(0))]
         o += f'<polygon points="{" ".join(f"{a:.1f},{q:.1f}" for a, q in pts)}" fill="var(--{cols[i]})" opacity=".8"/>'
         if i < len(cs):
-            yy = Y(c_[c - x0 - 1]); dy = 40 if X(c) - lastx < 70 else 26; lastx = X(c)
+            yy = Y(c_[c - x0 - 1]); tier = (tier + 1) % 3 if X(c) - lastx < 80 else 0; dy = 26 + 14 * tier; lastx = X(c)
+            if yy - dy < t + 10: dy = -(16 + 14 * tier)   # 위가 막히면 선 아래쪽에 적는다
             anchor = 'start' if X(c) < l + 60 else 'middle'
-            o += f'<line x1="{X(c):.1f}" x2="{X(c):.1f}" y1="{yy - dy + 4:.1f}" y2="{Y(0):.1f}" class="cut"/><text x="{X(c):.1f}" y="{yy - dy:.1f}" class="ax" text-anchor="{anchor}">{c:,}위 · {c_[c - x0 - 1]:.0f}%</text>'
+            o += f'<line x1="{X(c):.1f}" x2="{X(c):.1f}" y1="{yy - max(dy, 0) + 4:.1f}" y2="{Y(0):.1f}" class="cut"/><text x="{X(c):.1f}" y="{yy - dy:.1f}" class="ax" text-anchor="{anchor}">{c:,}위 · {c_[c - x0 - 1]:.0f}%</text>'
         prev = c
     o += f'<polyline points="{" ".join(f"{X(k):.1f},{Y(c_[k - x0 - 1]):.1f}" for k in range(x0 + 1, XM + 1, 3))}" fill="none" stroke="var(--fg)" stroke-width="1.6"/>'
-    for xt in (x0 + 1, 1000, 2000, XM):
+    for xt in (x0 + 1, 500, 1000, XM):
         if xt > x0 and (xt == x0 + 1 or xt - x0 > 150): o += f'<text x="{X(xt):.1f}" y="{Hh - 12}" class="ax" text-anchor="middle">{xt:,}위</text>'
     return o + '</svg>'
 
@@ -176,28 +179,28 @@ c0 = sum(F[:B]) / PT * 100; c1 = sum(F[:E1]) / PT * 100
 page = f'''<title>헝가리어 절벽구간과 진행률</title>
 {STYLE}<main>
 <header><h1>헝가리어 절벽구간과 진행률</h1>
-<p class="mut">{now} 기준입니다. 헝가리어는 소수언어라 L3 까지입니다. 구간은 아직 확정 전이어서, 이 페이지의 숫자는 「고를 안」 가운데 모집단 상위 {POP:,}개 안(L0 1~{B}위 · L1 ~{E1} · L2 ~{E2} · L3 ~{E3:,}위)으로 낸 임시 값입니다. 회화는 150편, 「자주 쓰는 문장」은 {NS}개입니다.</p></header>
+<p class="mut">{now} 기준입니다. 헝가리어는 소수언어라 L3 까지입니다. 모집단은 상위 {POP:,}개이고, 구간은 L0 1~{B}위 · L1 ~{E1} · L2 ~{E2} · L3 ~{E3:,}위입니다. 회화는 150편, 「자주 쓰는 문장」은 {NS}개입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{"".join(drow(l) for l in LV)}</tbody></table></div>
-<p class="mut" style="margin-top:10px">소수언어 회화 계획(12-02 확정): 새로 쓰는 회화는 L1 20편 × 8턴, L2 30편 × 12턴입니다. 지금 있는 150편은 장면을 먼저 정하고 쓴 것이라 거의 다 L3 로 옮겨 주제별로 묶고, L1·L2 에는 쓸 만한 편만 남깁니다. 「지금 있는 것」은 아직 옛 단계(초보·중급·고급) 그대로이고, 구간이 정해지면 분류합니다. 새 회화 쓰기는 시작하지 않았습니다. 헝가리어는 녹음이 없어 기기 음성으로 읽습니다.</p>
-<div class="tw" style="margin-top:14px"><table><thead><tr><th>L3 주제(임시)</th><th>옛 초보</th><th>옛 중급</th><th>옛 고급</th><th>합</th></tr></thead><tbody>{drows}</tbody></table></div>
+<p class="mut" style="margin-top:10px">소수언어 회화 계획(12-02 확정): 새로 쓰는 회화는 L1 20편 × 8턴, L2 30편 × 12턴입니다. 지금 있는 150편은 장면을 먼저 정하고 쓴 것이라 절벽구간으로 분류하니 모두 L3 가 됐습니다(옛 초보 {oldn.get("R1", 0)} · 중급 {oldn.get("R2", 0)} · 고급 {oldn.get("R3", 0)}편). L1·L2 에 남길 기준은 그 레벨까지 낱말을 90% 이상 알고 레벨 밖 낱말이 4종 이하인 편인데, 가장 쉬운 편도 L1 낱말로는 90%에 못 미칩니다(가장 높은 편 89.6%, 가운데 편 72.5%, 레벨 밖 낱말이 가운데 편 기준 15종). 그래서 L1·L2 는 모두 새로 씁니다. 앱 화면은 아직 옛 단계 그대로이고, 새 회화 쓰기는 시작하지 않았습니다. 헝가리어는 녹음이 없어 기기 음성으로 읽습니다.</p>
+<div class="tw" style="margin-top:14px"><table><thead><tr><th>L3 주제(임시)</th><th>옛 초보에서</th><th>옛 중급에서</th><th>옛 고급에서</th><th>합</th></tr></thead><tbody>{drows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">주제 다섯은 임시입니다(다른 언어 L4 의 묶음을 빌림 — 이름과 개수는 정해지지 않음).</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{"".join(wrow(l) for l in LV)}</tbody></table></div>
-<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은, 예를 들어 L1 줄이면 L0 문장과 지금의 초보 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 한 번이라도 본 낱말 수입니다(지금은 옛 단계로 셈: 초보 = L1, 중급 = L2, 고급 = L3). 헝가리어는 격·소유 접미사와 동사 어미도 낱말 하나로 셉니다. 목표 95% 는 다른 언어의 기준을 그대로 적은 것이고, 소수언어에도 둘지는 정해지지 않았습니다. 제외는 비속어만 자동으로 잡은 것입니다.</p></section>
+<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은, 예를 들어 L1 줄이면 L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 한 번이라도 본 낱말 수입니다. 지금은 L1·L2 회화가 없어 L1·L2 줄은 「자주 쓰는 문장」에서 만난 낱말뿐이고, 새 회화 50편으로 채웁니다. 헝가리어는 격·소유 접미사와 동사 어미도 낱말 하나로 셉니다. 목표 95% 는 다른 언어의 기준을 그대로 적은 것이고, 소수언어에도 둘지는 정해지지 않았습니다. 제외는 비속어만 자동으로 잡은 것입니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3</h2>
 {bars}
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 150편에서 아는 낱말(누적)</th></tr></thead><tbody>{zrows}</tbody></table></div>
-<h2 style="margin-top:22px">고를 안 — 구간 확정 전</h2>
+<h2 style="margin-top:22px">모집단별 견줌</h2>
 <div class="tw"><table><thead><tr><th>모집단</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>학습 낱말 수</th><th>L3 까지가 덮는 몫(전체 말뭉치)</th><th>모집단이 덮는 몫</th></tr></thead><tbody>{opt}</tbody></table></div>
-<p class="mut" style="margin-top:10px">모집단 = 이름·사전 밖 말을 뺀 원형 빈도표의 상위 N개(100%로 놓는 표 길이). 셋 가운데 하나를 고르거나 다른 길이를 정하면 이 페이지를 그 값으로 다시 냅니다. 견줄 값: 카자흐어 모집단 2,000 · L3 끝 915, 몽골어 5,000 · 2,130, 미얀마어 L3 끝 909. 「자주 쓰는 문장」은 1~116위를 기준으로 써서 세 안의 L0 를 모두 덮습니다.</p>
+<p class="mut" style="margin-top:10px">모집단 = 이름·사전 밖 말을 뺀 원형 빈도표의 상위 N개(100%로 놓는 표 길이). 이 페이지는 상위 3,000개로 냈습니다. 견줄 값: 카자흐어 모집단 2,000 · L3 끝 915, 몽골어 5,000 · 2,130, 미얀마어 L3 끝 909. 「자주 쓰는 문장」은 1~116위를 기준으로 써서 세 안의 L0 를 모두 덮습니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>
 <p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{E3:,}위이고, 그 뒤는 학습범위 밖입니다.</p>
 <p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 모집단의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. 소수언어라 L4 는 없습니다. 세는 단위는 원형(기본형)이고, 사전에 없는 낱말(이름·외국어·오타)은 셈에서 뺐습니다 — 낱말 등장의 {info["dropped_words"] / info["words"] * 100:.1f}%.</p></section>
-<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{chart(0, [A, B], ['c0', 'c1', 'c4'], 'L0 포함')}{leg(('L0A', 'c0'), ('L0B', 'c1'), ('그 뒤', 'c4'))}</div>
-<p class="mut" style="margin-top:8px">세로는 모집단에서 차지하는 누적 몫입니다. 낱말 {B}개가 {c0:.0f}%를 덮습니다.</p></section>
-<section><h2>그래프 2 — L0 제외, {B + 1}위부터 남은 낱말로</h2><div class="fig">{chart(B, [E1], ['c2', 'c4'], 'L0 제외')}{leg(('L1', 'c2'), ('그 뒤', 'c4'))}</div>
+<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{chart(0, [A, B, E1, E2, E3], ['c0', 'c1', 'c2', 'c3', 'c5', 'c4'], 'L0 포함')}{leg(('L0A', 'c0'), ('L0B', 'c1'), ('L1', 'c2'), ('L2', 'c3'), ('L3', 'c5'), ('학습범위 밖', 'c4'))}</div>
+<p class="mut" style="margin-top:8px">세로는 모집단에서 차지하는 누적 몫입니다. 낱말 {B}개가 {c0:.0f}%를 덮습니다. 그래프는 모두 1,500위까지 그렸고, 그래프마다 남은 레벨을 다 표시했습니다.</p></section>
+<section><h2>그래프 2 — L0 제외, {B + 1}위부터 남은 낱말로</h2><div class="fig">{chart(B, [E1, E2, E3], ['c2', 'c3', 'c5', 'c4'], 'L0 제외')}{leg(('L1', 'c2'), ('L2', 'c3'), ('L3', 'c5'), ('학습범위 밖', 'c4'))}</div>
 <p class="mut" style="margin-top:8px">L0가 덮는 {c0:.0f}%를 빼고 남은 {100 - c0:.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {E1}위가 L1의 끝입니다.</p></section>
 <section><h2>그래프 3 — L0 · L1 제외, {E1 + 1}위부터 남은 낱말로</h2><div class="fig">{chart(E1, [E2, E3], ['c3', 'c5', 'c4'], 'L0·L1 제외')}{leg(('L2', 'c3'), ('L3', 'c5'), ('학습범위 밖', 'c4'))}</div>
 <p class="mut" style="margin-top:8px">L0 · L1이 덮는 {c1:.0f}%를 빼고 남은 {100 - c1:.0f}%를 100%로 놓았습니다. 30%와 60%에서 끊어 L2 · L3가 됩니다.</p></section>
