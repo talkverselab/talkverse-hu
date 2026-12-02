@@ -36,7 +36,8 @@ def run(c):
         if model and c.ev("!!" + BOX): break
     else:
         return 'BLOCKED' if 'google.com/sorry' in (c.ev('location.href') or '') else 'NOINPUT'
-    if 'Lite' in model or '자동' in model: return 'BADMODEL ' + model  # 「자동 모드」면 보내지 않음(uk 11-23 — 심층 분석이어야)
+    # 12-02: 무료 계정은 「심층 분석」을 누르면 결제 안내가 뜬다 — 모델을 고르지 않고 GEMINI_AUTO=1 이면 자동 모드 그대로 보낸다(NOTICES 12-02)
+    if 'Lite' in model or ('자동' in model and os.environ.get('GEMINI_AUTO') != '1'): return 'BADMODEL ' + model  # 「자동 모드」면 보내지 않음(uk 11-23 — 심층 분석이어야)
     # 로그인 판정(uk 11-23): 계정 단추가 있고 「로그인」 단추가 0개일 때만 — 로그아웃에서도 입력창·모드 단추는 뜬다
     if c.ev(SIGNIN) or not c.ev(ACCOUNT): return 'LOGGEDOUT'
     c.ev(BOX + ".focus()")
@@ -64,7 +65,8 @@ def run(c):
         last = cur
     if not last:
         return 'TIMEOUT %s q %s r %s' % (c.ev('location.pathname'), c.ev("document.querySelectorAll('user-query').length"), c.ev("document.querySelectorAll('model-response').length"))
-    if sum(m in last for m in '①②③④⑤') < 5:  # 검수 항목이 없는 답은 저장하지 않는다
+    need = os.environ.get('GEMINI_NEED')  # 답에 꼭 있어야 할 글자(회화 작성이면 '=== '). 없으면 검수 답으로 보고 ①~⑤ 를 찾는다
+    if (need not in last) if need else (sum(m in last for m in '①②③④⑤') < 5):  # 기대한 모양이 아닌 답은 저장하지 않는다
         return 'REFUSED ' + last.strip()[:60].replace('\n', ' ')
     open(dst, 'w', encoding='utf-8').write(f'<!-- Gemini 모델: {model} -->\n' + last.strip() + '\n')
     return 'OK ' + dst
