@@ -14,16 +14,16 @@ def _gem_tabs(port):
     return {t['id'] for t in ts if t.get('type') == 'page' and 'gemini.google.com' in t.get('url', '')}
 
 
-# 시작할 때 이미 열려 있던 Gemini 탭은 남의 작업으로 보지 않는다(11-23: 9226 은 로그인을 지키려고 Gemini 창 하나를 켜 둔 채로 둔다)
+# 시작할 때 이미 열려 있던 Gemini 탭은 남의 작업으로 보지 않는다(로그인을 지키려고 Gemini 창 하나를 켜 둔 채로 두는 경우)
 try:
-    _KEEP = _gem_tabs(os.environ.get('GEMINI_CDP_PORT', '9226'))
+    _KEEP = _gem_tabs(os.environ.get('GEMINI_CDP_PORT') or sys.exit('GEMINI_CDP_PORT 를 정할 것 — hu 전용 포트·프로필만(M4 9226 은 베트남어 세션 전용, 쓰지 말 것)'))
 except Exception:
     _KEEP = set()
 
 
 def wait_free():
-    # 9226 은 베트남어 세션과 같이 쓴다(2026-11-10 vi 합의) — 다른 세션의 Gemini 탭이 열려 있으면 닫힐 때까지 기다린다
-    port = os.environ.get('GEMINI_CDP_PORT', '9226')
+    # 다른 세션의 Gemini 탭이 열려 있으면 닫힐 때까지 기다린다(12-02: 크롬은 세션마다 자기 것만 — 9226 은 베트남어 전용)
+    port = os.environ.get('GEMINI_CDP_PORT') or sys.exit('GEMINI_CDP_PORT 를 정할 것 — hu 전용 포트·프로필만(M4 9226 은 베트남어 세션 전용, 쓰지 말 것)')
     for _ in range(120):
         try:
             ts = json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json/list', timeout=5))
