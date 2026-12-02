@@ -243,7 +243,7 @@ Vagy igen, vagy nem.|되든 안 되든 둘 중 하나야.
 Te vagy az?|너야?
 Én vagyok az.|나야.
 Ki vagy te?|넌 누구야?
-Koreai vagyok.|저는 한국 사람이에요.
+Külföldi vagyok.|저는 외국인이에요.
 Nem vagyok magyar.|저는 헝가리 사람이 아니에요.
 Éhes vagyok.|배고파.
 Fáradt vagyok.|피곤해.
@@ -259,7 +259,7 @@ De igen!|아니, 맞아!
 De miért?|근데 왜?
 De jó!|와, 좋다!
 Szeretnék, de nem tudok.|하고 싶은데 못 해.
-Koreából jöttem.|한국에서 왔어요.
+Most jövök a boltból.|지금 가게에서 오는 길이야.
 Budapestre megyek.|부다페스트에 가요.
 Megyek a boltba.|가게에 가.
 Gyere be a házba!|집 안으로 들어와!

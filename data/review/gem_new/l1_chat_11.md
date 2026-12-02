@@ -11,4 +11,4 @@ B | Ne aggódj, ott van a sárga kulcstartód is, megvan minden. | 걱정 마, �
 A | Hogy csináltad ezt? Mi csak kávéztunk meg beszélgettünk! | 이걸 어떻게 그렇게 했어? 우린 그냥 커피 마시고 얘기만 했잖아! | meg beszélgettünk = 얘기까지 나눴다
 B | Egy székre tettük, aztán felkaptam a sajátomat... meg a tiedet is. | 의자 하나에 같이 뒀잖아, 그러고 나서 내 거 챙기면서... 네 것도 같이 집었네. | felkaptam = 휙 집어 들었다
 A | Jó, legalább jó helyen van. Holnap találkozunk és visszakérem? | 좋아, 적어도 안전한 곳에 있네. 내일 만나서 돌려받을까? | visszakérem = 돌려받다
-B | Persze, de előbb megnézem, mit rejt egy igazi koreai táska. 😉 | 물론이지, 근데 그전에 진짜 한국 가방에 뭐가 들었는지 먼저 구경 좀 할게. 😉 | megnézem = 구경하다, 살펴보다
+B | Persze, de előbb megnézem, mit rejt a táskád. 😉 | 물론이지, 근데 그전에 네 가방에 뭐가 들었는지 먼저 구경 좀 할게. 😉 | megnézem = 구경하다, 살펴보다

@@ -10,5 +10,5 @@ A | Teljesen, még a tanár is bólintott. | 완전 잘 됐어, 선생님도 고
 B | Na ugye, mondtam én! | 그럴 줄 알았어, 내가 말했잖아! | na ugye = 그럴 줄 알았어
 A | A te érdemed, komolyan. | 진짜 네 덕분이야. | a te érdemed = 네 덕분이야
 B | Ne már, te tanultad meg, én csak hallgattam. | 에이, 네가 외운 거지, 난 그냥 들어만 줬잖아. | ne már = 에이, 이러지 마
-A | Akkor jövő héten meghívlak egy igazi koreai vacsorára! | 그럼 다음 주에 진짜 한국 저녁 사줄게! | meghívlak = 내가 너 초대할게 / 사줄게
+A | Akkor jövő héten meghívlak egy jó vacsorára! | 그럼 다음 주에 맛있는 저녁 사줄게! | meghívlak = 내가 너 초대할게 / 사줄게
 B | Deal, csak ne legyen túl csípős, mert még mindig fáj a nyelvemen a múltkoritól! 😅 | 좋아, 근데 너무 맵진 않게 해줘, 저번 것 때문에 아직도 혀가 얼얼해! | túl csípős = 너무 매운
