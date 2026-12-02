@@ -43,6 +43,19 @@ summary span{font-weight:400;color:var(--muted);font-size:13px}
 .words b{flex:none}
 .words em{font-style:normal;color:var(--muted);overflow-wrap:anywhere;min-width:0}
 .words .no b{color:var(--muted);font-weight:500}
+.days{display:flex;flex-direction:column;gap:8px}
+.sent{display:grid;grid-template-columns:34px minmax(0,1.1fr) minmax(0,1fr);gap:2px 12px;padding:6px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.sent:last-child{border-bottom:0}
+.sent i{font-style:normal;font-family:var(--f-num);font-size:11.5px;color:var(--muted)}
+.sent b{font-size:15.5px;overflow-wrap:anywhere}
+.sent small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.sent span{color:var(--ink);overflow-wrap:anywhere}
+.sent em{font-style:normal;font-size:11.5px;color:var(--muted);display:block}
+.draft{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;border:1px solid var(--cut);color:var(--cut);border-radius:4px;padding:1px 6px;vertical-align:middle}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{font-size:12.5px;background:var(--soft);border-radius:5px;padding:2px 7px;font-variant-numeric:tabular-nums}
+.chips span.zero{background:none;border:1px dashed var(--cut);color:var(--cut)}
+@media(max-width:560px){.sent{grid-template-columns:30px minmax(0,1fr)}.sent span{grid-column:2}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
 <div class="wrap">
@@ -51,6 +64,14 @@ summary span{font-weight:400;color:var(--muted);font-size:13px}
  <h1>헝가리어 절벽구간과 진행률</h1>
  <p class="lead" id="lead"></p>
 </header>
+<section>
+ <h2>L0 자주 쓰는 문장 <span class="draft">초안</span></h2>
+ <p id="l0lead"></p>
+ <div class="ends" id="l0nums"></div>
+ <p class="note">쓴 원칙: 헝가리어 화자가 정말 많이 쓰는 문장, 길이 제한 없음, L0 낱말이 여러 문장에 겹쳐 나와도 됨. 접미사·어미는 따로 나열하지 않고 그 형태가 든 흔한 문장으로 덮었습니다. Claude 초안이고 원어민 검수(Gemini·Grok) 전입니다 — 음성·앱에는 아직 넣지 않았습니다.</p>
+ <details><summary>L0 낱말 116개가 문장에 나온 횟수 <span>붉은 점선 = 아직 한 번도 안 나옴</span></summary><div class="chips" id="l0uses" style="margin-top:10px"></div></details>
+ <div class="days" id="l0days"></div>
+</section>
 <section>
  <h2>끊은 자리</h2>
  <div class="ends" id="ends"></div>
@@ -107,6 +128,16 @@ const E=D.ends;
 chart('① L0 포함 — 전체를 100%로',D.curves.all,E.map((e,i)=>({i:e,n:N[i]})),0);
 chart('② L0 제외 — L0 뒤 나머지를 100%로 (55% 직전 = L1 끝)',D.curves.noL0,E.slice(2).map((e,i)=>({i:e-E[1],n:N[i+2]})),E[1]);
 chart('③ L0·L1 제외 — 그 뒤 나머지를 100%로 (60·70·80% 직전 = L2·L3·L4 끝)',D.curves.noL01,E.slice(3).map((e,i)=>({i:e-E[2],n:N[i+3]})),E[2]);
+// L0 문장
+(function(){const L=D.l0;if(!L)return;const all=L.sets.flatMap((s,k)=>s.sentences.map(x=>({...x,k})));
+ const pct=(L.covered/L.l0_words*100).toFixed(1);
+ $('l0lead').textContent=`문장 ${all.length}개 — 하루 20문장이면 ${Math.ceil(all.length/20)}일. L0 낱말 ${L.l0_words}개 가운데 ${L.covered}개가 문장에 한 번 이상 나옵니다(${pct}%, 목표 95%).`;
+ $('l0nums').innerHTML=L.sets.map(s=>`<div><span>${esc(s.title.split(' — ')[1]||s.title)}</span><b>${s.sentences.length}</b><span>문장</span></div>`).join('')+`<div><span>L0 낱말 커버</span><b>${L.covered}/${L.l0_words}</b><span>${pct}%</span></div>`;
+ const nm=w=>w.startsWith('V:')?'-'+w.slice(2)+'(동사 어미)':w.startsWith('N:')?'-'+w.slice(2)+'(꼬리)':w;
+ $('l0uses').innerHTML=Object.entries(L.uses).map(([w,n])=>`<span class="${n?'':'zero'}">${esc(nm(w))} ${n}</span>`).join('');
+ let h='';for(let i=0;i<all.length;i+=20){const part=all.slice(i,i+20);
+  h+=`<details${i?'':' open'}><summary>${i/20+1}일차 <span>${i+1}–${i+part.length}번</span></summary><div>`+part.map((x,j)=>`<div class="sent"><i>${i+j+1}</i><b>${esc(x.hu)}<small>${esc(x.rd)}</small></b><span>${esc(x.ko)}${x.hi.length?`<em>L0 밖: ${esc(x.hi.map(nm).join(' · '))}</em>`:''}</span></div>`).join('')+'</div></details>'}
+ $('l0days').innerHTML=h})();
 // 낱말 목록
 $('lists').innerHTML=D.levels.map((l,k)=>{const ws=D.words.filter(w=>w[4]===k);
  return `<details><summary>${l.level} <span>${f(l.from)}–${f(l.to)}위 · ${f(l.words)}개 · 회화에 나오는 것 ${l.held.toFixed(0)}%</span></summary><div class="words">`+
