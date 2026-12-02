@@ -45,4 +45,9 @@ out = {'_meta': '헝가리어 L0 「자주 쓰는 문장」 Claude 초안(2026-1
                 {'id': 'l0b', 'title': '자주 쓰는 문장 2 — 조금 높은 낱말이 든 것', 'sentences': sets[1]},
                 {'id': 'l0c', 'title': '보충 — 앞에 안 나온 L0 낱말(접미사·어미)을 채움', 'sentences': sets[2]}]}
 json.dump(out, open(f'{R}/data/l0/hu_l0_sentences.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+# 앱 자산: 문장 번호(id)·헝가리어·독음·뜻만. id 는 원고 줄 순서라 문장을 빼거나 끼우면 뒤 번호가 밀린다 — 게시 뒤에는 끝에만 더할 것.
+app = {'_meta': '헝가리어 L0 「자주 쓰는 문장」(2026-12-02 게시 — Claude 작성, 원어민 검수 전). tools/freq/l0_build_hu.py 가 만든다(손으로 고치지 말 것).',
+       'sets': [{'id': s['id'], 'title': s['title'], 'sentences': [{k: x[k] for k in ('id', 'hu', 'rd', 'ko')} for x in s['sentences']]} for s in out['sets']]}
+os.makedirs(f'{R}/assets/data/sentences', exist_ok=True)
+json.dump(app, open(f'{R}/assets/data/sentences/hu_l0_sentences.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(sets[0]), len(sets[1]), len(sets[2]), '커버', L0_END - len(miss), '/', L0_END, '없음', miss)

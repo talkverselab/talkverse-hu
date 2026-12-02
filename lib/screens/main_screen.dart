@@ -15,6 +15,7 @@ import 'chunk_search_screen.dart';
 import 'dialogue_screen.dart';
 import 'episode_screen.dart';
 import 'grammar_lesson_screen.dart';
+import 'l0_course_screen.dart';
 import 'profile_screen.dart';
 import 'sentence_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
@@ -396,6 +397,8 @@ class _MenuGrid extends StatelessWidget {
     // 묶음 순서 = 일본어앱 배우기(2026-11-07): 기초 → 문법 → 회화 → 단어 → 참고. 에피소드는 「학습」 탭.
     final sections = <(String, List<_MenuItem>)>[
       (tr('정규과정'), [
+        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: 'Mondatok', badge: 'L0', color: AppColors.matcha, // 토크버스 커리큘럼 L0(2026-12-02, 베트남어앱 과정을 옮김) — 무료
+          builder: (_) => const L0CourseScreen()),
         _MenuItem(label: tr('언어감각 익히기'), sub: 'Nyelvérzék', badge: 'L', color: AppColors.ai, // 일본어앱 정규과정(빌드 96~112, 2026-11-18 전달)
           builder: (_) => const SenseCourseScreen()),
       ]),
