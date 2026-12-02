@@ -1,4 +1,4 @@
-<title>헝가리어 절벽구간 분석</title>
+<title>헝가리어 절벽구간과 진행률</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* 배치: 한 단 읽기 문서 — 결론 표 → 그래프 세 장 → 회화 → 낱말 목록(접어 둠) */
@@ -48,7 +48,7 @@ summary span{font-weight:400;color:var(--muted);font-size:13px}
 <div class="wrap">
 <header>
  <div class="eyebrow">TALKVERSE · 헝가리어 · 2026-12-01</div>
- <h1>헝가리어 절벽구간 분석</h1>
+ <h1>헝가리어 절벽구간과 진행률</h1>
  <p class="lead" id="lead"></p>
 </header>
 <section>
@@ -59,19 +59,15 @@ summary span{font-weight:400;color:var(--muted);font-size:13px}
  <p class="note">헝가리어는 낱말에 접미사가 줄줄이 붙어, 기본형 하나와 접미사·어미 하나를 각각 「낱말 1개」로 셉니다(예: barátommal = barát + 소유 1단 + -val/-vel). 순위표에는 그래서 -t, -ban/-ben 같은 접미사가 낱말과 함께 올라 있습니다.</p>
 </section>
 <section>
- <h2>합친 안</h2>
+ <h2>절벽구간 표</h2>
  <div class="box scroll"><table id="tbl"></table></div>
- <p class="note">아는 낱말·통째로 읽히는 줄은 그 구간까지 다 안다고 할 때 지금 회화 150편(턴 <span id="nturn"></span>줄)에서 재었습니다. 줄 = 한 턴, 이름·지명은 빼고 셉니다.</p>
+ <p class="note">끊는 법: ① 전체 누적 55%·60% 직전 = L0A·L0B 끝 ② L0 를 뺀 나머지의 55% 직전 = L1 끝 ③ L0·L1 을 뺀 나머지의 60·70·80% 직전 = L2·L3·L4 끝.</p>
+ <p class="note">레벨의 뜻·회화 목표와 레벨별 낱말 목표는 소수언어 방식이 정해진 뒤 이 페이지 위쪽에 채웁니다.</p>
 </section>
 <section>
  <h2>그래프</h2>
  <p class="note">가로 = 빈도 순위, 세로 = 누적 비율. 붉은 세로선이 끊는 자리입니다. 그래프 위에 올리면 그 순위의 값이 나옵니다.</p>
  <div id="charts" style="display:flex;flex-direction:column;gap:14px"></div>
-</section>
-<section>
- <h2>지금 회화가 구간 낱말을 담은 비율</h2>
- <div class="box scroll"><table id="held"></table></div>
- <p class="note" id="heldnote"></p>
 </section>
 <section>
  <h2>구간별 낱말 목록</h2>
@@ -86,14 +82,9 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 $('lead').textContent=`원형(레마) 기준 빈도표 — 토큰 ${f(D.total)}개, ${f(D.types)}종 — 를 12-01 확정 방식으로 끊었습니다. 분석만 한 것이고 앱의 구간·단원·기록은 그대로입니다.`;
 $('clean').textContent=`원형 기준 정리: 모든 꼴을 기본형으로 묶었습니다. 형태소 사전에 없는 낱말(사람 이름·외국어·오타·따로 떨어진 접미사 조각)은 셈에서 뺐습니다 — 낱말 등장 횟수의 ${D.dropped_pct}%, ${f(D.dropped_types)}종. 동사 어미·명사 꼬리는 서로 다른 기본형 30개 이상에 붙는 ${f(D.kept_endings)}종만 접미사로 세고, 나머지 ${f(D.merged_tokens)}토큰은 잘못 쪼개진 것으로 보아 기본형에 합쳤습니다. 정리 전에는 99,781종이었고 끝 순위가 104·145·1,027·5,435·8,412·14,875였습니다.`;
 $('ends').innerHTML=D.levels.map(l=>`<div><span>${l.level} 끝</span><b>${f(l.to)}</b><span>누적 ${l.cum}%</span></div>`).join('');
-$('nturn').textContent=f(D.turns);
-$('tbl').innerHTML='<tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫 %p</th><th>전체 누적 %</th><th>낱말 100개당 %p</th><th>회화에서 아는 낱말 %</th><th>통째로 읽히는 줄 %</th></tr>'+
- D.levels.map(l=>`<tr><td class="lv">${l.level}</td><td class="num">${f(l.from)}–${f(l.to)}</td><td class="num">${f(l.words)}</td><td class="num">${l.share.toFixed(2)}</td><td class="num">${l.cum.toFixed(1)}</td><td class="num">${l.per100.toFixed(2)}</td><td class="num">${l.known.toFixed(1)}</td><td class="num">${l.lines.toFixed(1)}</td></tr>`).join('')+
- `<tr><td class="lv">L4 밖</td><td class="num">${f(D.ends[5]+1)}–</td><td class="num">${f(D.types-D.ends[5])}</td><td class="num">${(100-D.levels[5].cum).toFixed(2)}</td><td class="num">100.0</td><td class="num">–</td><td class="num">100.0</td><td class="num">100.0</td></tr>`;
-const regs=Object.keys(D.by_region),rn={R1:'초보(1단계)',R2:'중급(2단계)',R3:'고급(3단계)'};
-$('held').innerHTML='<tr><th>구간</th><th>낱말 수</th><th>회화에 나오는 낱말 %</th>'+regs.map(r=>`<th>${rn[r]||r} 회화에서 아는 낱말 %</th>`).join('')+'</tr>'+
- D.levels.map((l,i)=>`<tr><td class="lv">${l.level}</td><td class="num">${f(l.words)}</td><td class="num">${l.held.toFixed(1)}</td>`+regs.map(r=>`<td class="num">${D.by_region[r].known[i].toFixed(1)}</td>`).join('')+'</tr>').join('');
-$('heldnote').textContent=`가운데 열은 그 구간 낱말 가운데 회화 150편에 한 번이라도 나오는 것의 비율입니다. 오른쪽 열들은 단계별 회화에서 그 구간까지 알면 아는 낱말 비율(누적)입니다. L4 까지 다 알아도 회화 토큰의 ${D.out_known}%는 L4 밖 낱말입니다.`;
+$('tbl').innerHTML='<tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫 %p</th><th>전체 누적 %</th><th>낱말 100개당 %p</th></tr>'+
+ D.levels.map(l=>`<tr><td class="lv">${l.level}</td><td class="num">${f(l.from)}–${f(l.to)}</td><td class="num">${f(l.words)}</td><td class="num">${l.share.toFixed(2)}</td><td class="num">${l.cum.toFixed(1)}</td><td class="num">${l.per100.toFixed(2)}</td></tr>`).join('')+
+ `<tr><td class="lv">L4 밖</td><td class="num">${f(D.ends[5]+1)}–</td><td class="num">${f(D.types-D.ends[5])}</td><td class="num">${(100-D.levels[5].cum).toFixed(2)}</td><td class="num">100.0</td><td class="num">–</td></tr>`;
 // 그래프 — 한 계열 누적선 + 끊는 자리
 function chart(title,pts,cuts,off){
  const W=860,H=300,L=44,R=14,T=14,B=30,n=pts.length,x=i=>L+(W-L-R)*i/(n-1),y=v=>T+(H-T-B)*(1-v/100);
