@@ -18,5 +18,5 @@ for blk in re.split(r'^=== ', open(sys.argv[1], encoding='utf-8').read(), flags=
             tk += x or ['?' + w.lower()]
     rk = [rank.get(x, 10 ** 9) for x in tk]; out = sorted({x for x, r in zip(tk, rk) if r > END})
     pct = sum(r <= END for r in rk) / len(rk) * 100
-    ok = len(turns) == TURNS and pct >= 90 and len(out) <= 4 and all(len(t) >= 4 for t in turns)
+    ok = len(turns) == TURNS and pct >= 90 and len(out) <= 4 and all(len(t) >= 4 for t in turns) and '{' not in blk   # {name} 자리표시 금지(사용자 12-02)
     print(f"{'통과' if ok else '미달'} {eid} 턴 {len(turns)} · {pct:.0f}% · 밖 {len(out)}종 {out}")
