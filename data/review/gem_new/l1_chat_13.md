@@ -11,4 +11,4 @@ B | Jaj, ne már! Akkor ma csak én ülnék egyedül a kávézóban? | 아, 이�
 A | Ne haragudj, tényleg rossz érzés, de nem akarok rohani. | 화내지 마, 진짜 기분이 안 좋네, 그렇다고 허겁지겁 뛰어가고 싶진 않아. | rossz érzés = 안 좋은 느낌
 B | Persze, értem! Inkább legyünk holnap, ha jó neked. | 당연하지, 이해해! 네가 괜찮으면 차라리 내일 만나자. | Inkább ... = 차라리 ~하자
 A | Holnap tökéletes! Akkor én hívom meg a kávét, oké? ☕ | 내일 완전 좋아! 그럼 내가 커피 쏠게, 오케이? ☕ | meghív valakit valamire = ~에게 한턱내다
-B | Megvan! Akkor holnap találkozunk, szia! | 콜! 그럼 내일 만나자, 안녕! | találkozunk = 우리 만나자
+B | Rendben! Akkor holnap találkozunk, szia! | 콜! 그럼 내일 만나자, 안녕! | találkozunk = 우리 만나자

@@ -2,13 +2,13 @@
 Gemini의 응답
 
 === l1_chat_06
-title: 아침 인사와 반전
-scene: 아침에 일어나 John이 Zsófi에게 인사하며 시작하는 메신저 대화
-A | Szia Zsófi! Jól aludtál? 😊 | 안녕 조피! 잘 잤어? | jól aludtál = 잘 잤어
-B | Szia John! Persze, nagyon jó volt. És te? | 안녕 존! 물론이지, 아주 좋았어. 너는? | nagyon jó volt = 아주 좋았어
-A | Én is, de most még elég korán van. | 나도, 근데 지금은 아직 꽤 일러. | elég korán van = 꽤 일러
-B | Milyen korán van? Nézd meg az időt! | 몇 시인데? 시간을 봐 봐! | nézd meg = 봐 봐
-A | Nyolc óra. Várj... tényleg nyolc óra? | 여덟 시. 잠깐... 진짜 여덟 시야? | tényleg = 진짜
-B | Hát igen, nem aludtál el? | 뭐 그렇지, 늦잠 잔 거 아니야? | nem aludtál el = 늦잠 잔 거 아니야
-A | De, ma nem kell dolgoznom! 😅 | 응, 오늘은 내가 일할 필요 없어! | nem kell = 할 필요 없어
-B | Haha, akkor jó reggelt újra! | 하하, 그럼 다시 좋은 아침! | jó reggelt = 좋은 아침
+title: 알람은 배신자, 아침은 늦어
+scene: 아침에 일어난 존이 조피에게 인사를 건네지만, 둘 다 시간 감각을 살짝 착각한 채 하루를 시작하는 메신저 대화
+A | Szia Zsófi! Jól aludtál? 😊 | 안녕 조피! 잘 잤어? 😊 | Jól aludtál? = 잘 잤어?
+B | Szia John! Hát... most keltem fel, de még alig látok. | 안녕 존! 음... 방금 일어났는데, 아직 앞이 잘 안 보여. | most keltem fel = 방금 일어났어
+A | Én is most ébredtem, de már nyolc óra van. | 나도 방금 깼는데, 벌써 여덟 시야. | már nyolc óra van = 벌써 여덟 시야
+B | Nyolc?! Ne viccelj, reggel hét van, csak rosszul nézted! | 여덟 시?! 농담하지 마, 아침 일곱 시야, 네가 잘못 봤어! | Ne viccelj = 농담하지 마
+A | Tényleg? Akkor még van egy órám, tök jó! | 진짜야? 그럼 나 한 시간 더 남았네, 완전 좋다! | van egy órám = 한 시간 (여유가) 있어
+B | Na jó, én meg visszafekszem egy kicsit, mert még korán van. | 좋아, 나도 조금만 다시 누울게, 아직 이르니까. | visszafekszem = 다시 누워
+A | Szólj majd, ha fent vagy, mert ma sokat akarok gyakorolni! | 일어나면 말해 줘, 오늘 많이 연습하고 싶거든! | Szólj majd = 나중에 말해 줘
+B | Oké, ígérem, de előbb egy kávé kell, különben semmi sem megy! | 알겠어, 약속할게, 근데 먼저 커피가 필요해, 안 그러면 아무것도 안 돼! | semmi sem megy = 아무것도 안 돼

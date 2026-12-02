@@ -5,6 +5,8 @@ import glob, html, json, os, re, subprocess, sys, datetime
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); G = f'{R}/data/review/gem_new'; sys.path.insert(0, f'{R}/tools')
 import rd_hu  # noqa: E402
 eps = []
+try: NOTES = json.load(open(f'{G}/claude_notes.json', encoding='utf-8'))
+except Exception: NOTES = {}
 for f in sorted(glob.glob(f'{G}/l[12]_*_[0-9][0-9].md')):
     t = open(f, encoding='utf-8').read(); eid = os.path.basename(f)[:-3]; lv = eid[:2].upper()
     chk = subprocess.run([sys.executable, '-I', f'{R}/tools/freq/new_dialogue_check_hu.py', f, lv], capture_output=True, text=True).stdout.strip().split('\n')[0]
@@ -12,7 +14,7 @@ for f in sorted(glob.glob(f'{G}/l[12]_*_[0-9][0-9].md')):
     turns = [[x.strip() for x in l.split('|')] for l in t.split('\n') if re.match(r'^[AB] \|', l)]
     m = re.search(r'· (\d+)% · 밖 (\d+)종 (\[.*\])', chk)
     eps.append({'id': eid, 'lv': lv, 'title': g('title'), 'scene': g('scene'), 'ok': chk.startswith('통과'), 'pct': int(m[1]) if m else 0,
-                'out': [w.lstrip('?') for w in eval(m[3])] if m else [], 'turns': [[x[0], x[1], rd_hu.rd(x[1]), x[2] if len(x) > 2 else '', x[3] if len(x) > 3 else ''] for x in turns]})
+                'out': [w.lstrip('?') for w in eval(m[3])] if m else [], 'cn': NOTES.get(eid, ''), 'turns': [[x[0], x[1], rd_hu.rd(x[1]), x[2] if len(x) > 2 else '', x[3] if len(x) > 3 else ''] for x in turns]})
 now = datetime.datetime.now().strftime('%m-%d %H:%M')
 data = json.dumps(eps, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 page = '''<!DOCTYPE html>
@@ -68,6 +70,7 @@ function render(){sum();tabs();const L=E.filter(show);
  <div class="hd"><h2>${esc(e.title||e.id)}</h2><span class="id">${e.id}</span><span class="pill">${e.lv}</span>
  <span class="pill ${e.ok?'':'no'}">낱말 ${e.pct}% · 레벨 밖 ${e.out.length}종${e.ok?'':' · 형식 안 맞음'}</span></div>
  <p class="mut">${esc(e.scene)}${e.out.length?' · 레벨 밖: '+esc(e.out.join(', ')):''}</p>
+ ${e.cn?`<p class="mut" style="color:var(--warn)">Claude 검토: ${esc(e.cn)}</p>`:''}
  <div>${e.turns.map(t=>`<div class="t"><span class="s s${t[0]}">${t[0]}</span><span class="hu" lang="hu">${esc(t[1])}<span class="rd">${esc(t[2])}</span></span><span class="ko">${esc(t[3])}<span class="nt">${esc(t[4])}</span></span></div>`).join('')}</div>
  <div class="v" role="group" aria-label="판정">${VS.map(([k,n])=>`<button data-v="${k}" aria-pressed="${r.verdict===k}">${n}</button>`).join('')}<span class="st" data-st></span></div>
  <textarea id="note-${e.id}" placeholder="메모 — 어색한 줄, 바꿀 말, 턴 번호 등">${esc(r.note||'')}</textarea>
