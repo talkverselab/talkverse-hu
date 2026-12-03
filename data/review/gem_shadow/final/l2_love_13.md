@@ -5,7 +5,7 @@ A | Anna! Végre. Minden rendben? | 안나! 드디어. 너 괜찮은 거야? | v
 B | Persze, igen. Miért kérdezed? | 그럼, 당연하지. 왜 물어? | miért kérdezed = 왜 물어
 A | Egész nap nem válaszoltál semmire. | 하루 종일 아무 답도 없었잖아. | egész nap nem válaszoltál = 하루 종일 답이 없었어
 B | Bocs, tényleg. Otthon hagytam a mobilomat. | 미안, 진짜네. 휴대폰을 집에 두고 왔어. | otthon hagytam = 집에 두고 왔어
-A | Értem. Hát, oké. | 그렇구나. 음, 알겠어. | hát, oké = 음, 알겠어
+A | Értem. Hát, rendben. | 그렇구나. 음, 알겠어. | hát, rendben = 음, 알겠어
 B | Haragszol rám? | 나한테 화났어? | haragszol rám = 나한테 화났어
 A | Nem haragszom, csak aggódtam érted. | 화난 거 아니야, 그냥 네 걱정을 했어. | aggódtam érted = 네 걱정을 했어
 B | Tényleg aggódtál? De csak egy nap volt. | 정말 걱정했어? 겨우 하루였는데. | csak egy nap volt = 하루뿐이었어
@@ -23,4 +23,4 @@ key: szólj előre | 미리 말해 줘 | 다음엔 먼저 알려 달라고 할 �
 dict: Egész nap nem válaszoltál semmire.
 dict: Nem haragszom, csak aggódtam érted.
 dict: Semmi baj, csak legközelebb szólj előre!
-src: G C C C G B C G C C C G
+src: G C C C C B C G C C C G

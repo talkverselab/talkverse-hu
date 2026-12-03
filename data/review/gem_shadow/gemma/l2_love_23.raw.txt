@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Mi a terved szombat este?", "Micsoda folyik szombat este?"],
+  "2": ["Csavogok a többiekkel. Jössz is?", "Találkozom a srácokkal. Jössz velem?"],
+  "3": ["Én? A ti társaságodba?", "Én? A barátaid közé?"],
+  "4": ["Hát igen, már nagyon érdeklődnek irántad.", "Igen, már régóta kíváncsiak rád."],
+  "5": ["Hát, mi lesz, ha nem fogom érteni őket?", "Azthiszem, nem fogok érteni semmit, mi akkor?"],
+  "6": ["Hát kérdezd meg, ha nem értesz valamit. Nem ettenek meg.", "Kérdezed őket, सिंपल. Nem harapnak."],
+  "7": ["A magyarok egyszerűen túl gyorsan beszélnek.", "Túl gyorsan beszéltek a magyarok."],
+  "8": ["Kérném őket, hogy vegyék lassabbul.", "Szólok nekik, hogy beszéljenek lassabban."],
+  "9": ["És mit meséltél rólam nekik?", "És mit mondtál rólam?"],
+  "10": ["Csak pozitív dolgokat. Lehet, hogy kicsit sokat is.", "Csak jókat mondtam. Talán már túl sokat is."],
+  "11": ["Akkor most már nagyon izgulok.", "Most már tényleg kezdjek izgulni."],
+  "12": ["Nyugodj meg! Ha én bízom benned, ők is szeretni fognak.", "Ne izgulj! Ha én szeretlek, ők is lesznek benne rám."],
+}
+```

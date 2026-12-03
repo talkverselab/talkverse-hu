@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: Zsófi가 말이 없어 John이 이유를 묻고, 알고 보니 사소한 일이 서운했다.
+
+1. A: Zsófi, mi újság, valami baj van?  (조피, 어떻게 지내, 무슨 일 있어?)
+2. B: Nincs semmi.  (아무것도 아니야.)
+3. A: Biztos? Ma olyan csendes vagy.  (정말? 오늘 너무 조용한데.)
+4. B: Már mondtam, hogy nincs semmi.  (벌써 말했잖아, 아무것도 아니라고.)
+5. A: Mindig ezt mondod, ha valami baj van.  (뭔가 문제 있을 때 넌 언제나 그렇게 말하잖아.)
+6. B: Oké. De tegnap nem kérdezted meg, milyen volt a vizsgám.  (좋아. 근데 어제 내 시험 어땠는지 안 물어봤잖아.)
+7. A: Jaj, a vizsgád! Teljesen elfelejtettem.  (아, 네 시험! 완전히 잊어버렸어.)
+8. B: Na, látod. Pedig már egy hete csak erről beszélek.  (거봐. 벌써 일주일째 그 얘기만 했는데.)
+9. A: Tényleg igazad van. Nagyon sajnálom.  (정말 네 말이 맞아. 진짜 미안해.)
+10. B: Nem nagy baj. Csak kicsit rosszul esett.  (큰일은 아니야. 그냥 조금 서운했어.)
+11. A: Dehogynem nagy baj! Na, meséld, milyen volt!  (큰일이지 왜 아니야! 자, 얘기해 봐, 어땠어!)
+12. B: Ötöst kaptam! Na, látod, most már mosolygok.  (최고 점수 받았어! 봐, 이제 나 웃잖아.)
+
+핵심 표현:
+key: valami baj van | 무슨 일 있어 | 상대의 기분이 안 좋아 보일 때 쓴다.
+key: olyan csendes vagy | 되게 조용하네 | 평소와 다르게 말이 없을 때 쓴다.
+key: nincs semmi | 아무 일 없어 | 괜찮다고 넘길 때 쓴다.
+key: teljesen elfelejtettem | 완전히 잊어버렸어 | 까맣게 잊었다고 할 때 쓴다.
+key: nagyon sajnálom | 정말 미안해 | 진심으로 사과할 때 쓴다.
+key: rosszul esett | 서운했어 | 상대 행동에 마음이 상했을 때 쓴다.
+key: milyen volt | 어땠어 | 지난 일이 어땠는지 물을 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_15
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

@@ -11,7 +11,7 @@ A | Jaj, a vizsgád! Teljesen elfelejtettem. | 아, 네 시험! 완전히 잊어
 B | Na, látod. Pedig már egy hete csak erről beszélek. | 거봐. 벌써 일주일째 그 얘기만 했는데. | egy hete = 일주일째
 A | Tényleg igazad van. Nagyon sajnálom. | 정말 네 말이 맞아. 진짜 미안해. | igazad van = 네 말이 맞아
 B | Nem nagy baj. Csak kicsit rosszul esett. | 큰일은 아니야. 그냥 조금 서운했어. | rosszul esett = 서운했어
-A | Dehogynem nagy baj! Na, meséld, milyen volt! | 큰일이지 왜 아니야! 자, 얘기해 봐, 어땠어! | milyen volt = 어땠어
+A | Dehogynem nagy baj! Na, meséld el, milyen volt! | 큰일이지 왜 아니야! 자, 얘기해 봐, 어땠어! | milyen volt = 어땠어
 B | Ötöst kaptam! Na, látod, most már mosolygok. | 최고 점수 받았어! 봐, 이제 나 웃잖아. | ötöst kaptam = 최고 점수 받았어
 key: valami baj van | 무슨 일 있어 | 상대의 기분이 안 좋아 보일 때 쓴다.
 key: olyan csendes vagy | 되게 조용하네 | 평소와 다르게 말이 없을 때 쓴다.

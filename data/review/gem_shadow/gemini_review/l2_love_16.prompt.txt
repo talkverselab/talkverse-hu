@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: 다툰 다음 날 John이 먼저 사과하고, Anna도 자기 잘못을 말한다.
+
+1. A: Anna, ráérsz egy percre?  (안나, 잠깐 시간 돼?)
+2. B: Igen, csak mondd.  (응. 말해.)
+3. A: Bocsánatot szeretnék kérni azért, ahogy tegnap viselkedtem.  (어제 내가 한 행동, 사과하고 싶어.)
+4. B: Hallgatlak.  (듣고 있어.)
+5. A: Nem kellett volna kiabálnom, hülye voltam.  (소리 지르는 게 아니었어. 내가 바보였어.)
+6. B: Hát, nem voltál éppen nagyon kedves.  (음, 그다지 다정하진 않았지.)
+7. A: Tudom. Egész éjjel ezen gondolkodtam, ez járt a fejemben.  (알아. 밤새 이 생각만 했어, 머릿속에서 떠나질 않더라.)
+8. B: Én is. Sőt, én sem voltam jobb.  (나도. 오히려 나도 나을 게 없었어.)
+9. A: Te? Te csak az igazat mondtad.  (네가? 넌 맞는 말만 했잖아.)
+10. B: De nagyon csúnyán fogalmaztam. Ezt sajnálom.  (근데 말을 너무 못되게 했어. 그건 미안해.)
+11. A: Szóval most már mind a ketten bocsánatot kértünk.  (그러니까 이제 우리 둘 다 사과했네.)
+12. B: Igen. Na, ölelj meg már végre!  (응. 자, 이제 좀 안아 줘!)
+
+핵심 표현:
+key: ráérsz egy percre | 잠깐 시간 돼 | 얘기할 틈을 청할 때 쓴다.
+key: bocsánatot szeretnék kérni | 사과하고 싶어 | 정식으로 사과를 꺼낼 때 쓴다.
+key: hallgatlak | 듣고 있어 | 상대 말을 들을 준비가 됐을 때 쓴다.
+key: nem kellett volna | ~하는 게 아니었어 | 한 일을 후회할 때 쓴다.
+key: ezen gondolkodtam | 그 생각을 했어 | 계속 마음에 걸렸다고 할 때 쓴다.
+key: én sem voltam jobb | 나도 나을 게 없었어 | 나도 잘못했다고 인정할 때 쓴다.
+key: ezt sajnálom | 그건 미안해 | 어떤 한 가지를 짚어 사과할 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_16
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

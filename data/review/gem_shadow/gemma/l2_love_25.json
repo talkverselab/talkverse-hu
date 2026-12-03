@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Emlékszel az első napra, amikor találkoztunk?",
+  "Persze. Esett az eső, és te eltévedtél.",
+  "Nem tévedtem el. Csak nem találtam az utcát.",
+  "Az ugyanaz, John.",
+  "És te szóltál hozzám először.",
+  "Én? Te kérdezted meg, merre van a metró!",
+  "Csak azután, hogy rám mosolyogtál.",
+  "Mindenkire mosolygok. Ez nem számít.",
+  "Dehogynem számít. Azért mertem megszólalni.",
+  "Szóval a mosolyom miatt vagyunk most együtt?",
+  "Pontosan. Szóval te kezdted.",
+  "Jó, legyen. Akkor ez volt a világ legjobb mosolya."
+ ],
+ "var": {
+  "1": [
+   "Emlékszel még az első napra, amikor összefutottunk?",
+   "Megvan még a képed az első napról, amikor találkoztunk?"
+  ],
+  "2": [
+   "Már hogyne. Esett az eső, meg te teljesen eltévedtél.",
+   "Persze. Esett az eső, és te nem tudtad, merre mentél."
+  ],
+  "3": [
+   "Nem tévedtem el. Csak nem találtam az utcát.",
+   "Nem voltam elveszve, csak nem láttam az utcát."
+  ],
+  "4": [
+   "Ugyanaz az eredmény, John.",
+   "Ez ugyanaz, John."
+  ],
+  "5": [
+   "És te beszéltél hozzám először.",
+   "És te voltál az, aki először megszólított."
+  ],
+  "6": [
+   "Én? Te kérdezted, hogy merre van a metró!",
+   "Én? Te kérdeztél tőlem, hogy hol van a metró!"
+  ],
+  "7": [
+   "Csak azért, mert rám mosolyogtál.",
+   "Csak azután történt, hogy rám mosolygottál."
+  ],
+  "8": [
+   "Mindenkire mosolygok, ez nem számít.",
+   "Én mindenkire mosolygok, szóval ez nem számít."
+  ],
+  "9": [
+   "De hogyne számítna? Azért mertem megszólalni.",
+   "Dehogynem számít? Csak ezért mertem megszólalni."
+  ],
+  "10": [
+   "Szóval csak a mosolyom miatt vagyunk most együtt?",
+   "Tehát csak azért vagyunk együtt, mert mosolyogtam?"
+  ],
+  "11": [
+   "Pontosan. Szóval te kezdted.",
+   "Éppen így. Szóval te voltál az első."
+  ],
+  "12": [
+   "Jól van, legyen. Akkor ez volt a világ legjobb mosolya.",
+   "Rendben, legyen. Akkor ez volt a világ legjobb mosolya."
+  ]
+ }
+}

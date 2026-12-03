@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Hogy mondtad? A szüleid meg akarnak ismerni?", "Mit szóltál? Szeretnék megismerni a szüleid?"],
+  "2": ["Igen, vasárnap ebédre hívnak minket.", "Hát igen, vasárnap ebédre várnak."],
+  "3": ["Vasárnap? De ez már csak három nap múlva van!", "Vasárnap? Ez már három nap múlva lesz!"],
+  "4": ["Csillapítsd az idegeidet. Anya már kérdezte, mit eszel szívesen.", "Nyugodj. Anya már kérdezte, mit szeretsz enni."],
+  "5": ["De hogy köszönjek? Mondjam csak, hogy szia?", "Hogy köszönjek nekik? Esemplyen egy szia elég?"],
+  "6": ["Ne, istenre ne! Mondd inkább, hogy jó napot kívánok.", "Ne, hogy szia! Mondd inkább: jó napot kívánok."],
+  "7": ["Jó napot kívánok. Így jó volt?", "Jó napot kívánok. Jól mondtam ezt?"],
+  "8": ["Tökéletes. Az apának pedig fogj kezet!", "Szuper. Apának pedig nyújtsd a kezed!"],
+  "9": ["És tegeződjek vagy magázkodjak velük?", "És tegeznem kell, vagy inkább magáznom őket?"],
+  "10": ["Magázd őket, amíg nem kérnek, hogy tegeződj. De úgyis fogják.", "Magázd, amíg nem mondják, hogy tegeződj. De úgyis lesz."],
+  "11": ["Ez nagyon fontos. Le kell jegyeznem.", "Fontos ez egész dolog, leírni kell."],
+  "12": ["Ne aggódj, már most szeretnek, mert miattad mosolyogok.", "Ne félj, már most imádnak, mert miattad mosolyogok."]
+}
+```

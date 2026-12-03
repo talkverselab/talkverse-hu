@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Min gondolkodsz? Olyan csendes vagy.",
+  "Elmondjak neked egy titkot?",
+  "Persze! Soha nem mondom el senkinek.",
+  "De tényleg ne! Ígérd meg!",
+  "Megígérem. Na, mi az?",
+  "Félek a sötétben. Még most is égve hagyom a lámpát.",
+  "Komolyan? Ez nagyon aranyos.",
+  "Nem aranyos, hanem ciki! Felnőtt vagyok.",
+  "Akkor én is mondok egyet, hogy ne legyen ciki.",
+  "Na, halljuk!",
+  "Én még mindig a plüssmacimmal alszom.",
+  "Jó, akkor egyformán cikik vagyunk. Ez megnyugtat."
+ ],
+ "var": {
+  "1": [
+   "Miről gondolkodsz? Nagyon csendes lettél.",
+   "Mi zajlik benned? Olyan csendes vagy."
+  ],
+  "2": [
+   "Tudhatok egy titkot?",
+   "Mondjak neked egy titkot?"
+  ],
+  "3": [
+   "Már hogyis! Senkinek nem fogom elmondani.",
+   "Persze, egy szó sem szivárog tovább."
+  ],
+  "4": [
+   "De tényleg ne! Ígérd meg!",
+   "Ne mondd el senkinek, kérlek! Ígérd meg!"
+  ],
+  "5": [
+   "Megígérem. Na, mi a titok?",
+   "Oké, megígérem. Hát, mi az?"
+  ],
+  "6": [
+   "Félek a sötéttől. Most is azért ég a lámpa.",
+   "Sötétben félek. Még most is bekapcsoltan hagyom a lámpát."
+  ],
+  "7": [
+   "Tényleg? Ez nagyon édes.",
+   "Komolyan? De aranyos."
+  ],
+  "8": [
+   "Nem édes, hanem ciki! Már felnőtt vagyok.",
+   "De nem aranyos, hanem őríülten ciki! Felnőtt vagyok már."
+  ],
+  "9": [
+   "Akkor én is mondok egyet, hogy ne legyél egyedül.",
+   "Szó consecutively, én is mondok egyet, hogy ne legyen ciki."
+  ],
+  "10": [
+   "Na, szólj!",
+   "Hát, csak mondd már!"
+  ],
+  "11": [
+   "Én még mindig plüssmacis vagyok álmommal.",
+   "Én még mindig a plüssmacimmal alszik."
+  ],
+  "12": [
+   "Jó, akkor mindketten cikik vagyunk. Ez megnyugtat.",
+   "Na japán, akkor egyformán cikik vagyunk. Megnyugtatottalak."
+  ]
+ }
+}

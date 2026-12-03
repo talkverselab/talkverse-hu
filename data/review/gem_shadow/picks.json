@@ -934,7 +934,7 @@
   "7": [
    "Nekem sincs. Még öt perc? Maradjunk még!",
    "még öt perc = 오 분만 더",
-   "나도 없어. 오 분만 더? 조금만 더 있자!"
+   "나도 그래. 오 분만 더? 조금만 더 있자!"
   ],
   "8": [
    2
@@ -1029,8 +1029,8 @@
    "미안, 진짜네. 휴대폰을 집에 두고 왔어."
   ],
   "5": [
-   2,
-   "hát, oké = 음, 알겠어",
+   "Értem. Hát, rendben.",
+   "hát, rendben = 음, 알겠어",
    "그렇구나. 음, 알겠어."
   ],
   "6": [
@@ -1116,7 +1116,7 @@
    "큰일은 아니야. 그냥 조금 서운했어."
   ],
   "11": [
-   "Dehogynem nagy baj! Na, meséld, milyen volt!",
+   "Dehogynem nagy baj! Na, meséld el, milyen volt!",
    "milyen volt = 어땠어",
    "큰일이지 왜 아니야! 자, 얘기해 봐, 어땠어!"
   ],
@@ -1177,6 +1177,224 @@
    "Igen. Na, ölelj meg már végre!",
    "ölelj meg = 안아 줘",
    "응. 자, 이제 좀 안아 줘!"
+  ]
+ },
+ "l2_love_17": {
+  "1": [
+   "Szia! Bocsánat, megint késtem egy kicsit."
+  ],
+  "2": [
+   "Kicsit? John, ez már a harmadik alkalom ezen a héten.",
+   "a harmadik alkalom = 세 번째"
+  ],
+  "3": [
+   "Tisztában vagyok vele, de most tényleg nem én tehetek róla.",
+   "nem én tehetek róla = 내 탓이 아니야",
+   "나도 잘 알아, 근데 이번엔 진짜 내 탓이 아니야."
+  ],
+  "4": [
+   "Na, halljuk! Most mi történt?",
+   "na, halljuk = 어디 들어 보자",
+   "어디 들어 보자! 이번엔 무슨 일이었어?"
+  ],
+  "5": [
+   "Nem találtam a kulcsomat, pedig biztos voltam benne, hogy a helyén van.",
+   "nem találtam = 못 찾았어",
+   "열쇠를 못 찾았어, 제자리에 있다고 확신했는데."
+  ],
+  "6": [
+   1,
+   "legutóbb = 지난번에",
+   "지난번엔 돈을 못 찾았잖아."
+  ],
+  "7": [
+   "Az más volt. Az végül a kabátomban volt.",
+   "az más volt = 그건 달랐어",
+   "그건 달랐어. 그건 결국 외투 안에 있었어."
+  ],
+  "8": [
+   "Nem az a baj, hogy késel, hanem az, hogy nem szólsz.",
+   "nem az a baj, hogy = 문제는 ~이 아니야",
+   "문제는 늦는 게 아니라 말을 안 한다는 거야."
+  ],
+  "9": [
+   "Ebben teljesen igazad van. Írnom kellett volna.",
+   "írnom kellett volna = 문자를 보냈어야 했어",
+   "그건 전적으로 네 말이 맞아. 문자를 보냈어야 했어."
+  ],
+  "10": [
+   1,
+   "ennyit kérek = 그것만 부탁해",
+   "짧은 문자 하나면 돼. 너한테 그것만 부탁해."
+  ],
+  "11": [
+   1,
+   "legközelebb szólok = 다음엔 말할게",
+   "약속할게. 다음엔 말하거나 제시간에 올게."
+  ],
+  "12": [
+   2,
+   "örülök, hogy itt vagy = 네가 와서 기뻐",
+   "둘 다 하는 게 제일 좋겠어. 그래도 네가 와서 기뻐."
+  ]
+ },
+ "l2_love_18": {
+  "1": [
+   0
+  ],
+  "2": [
+   "Hát te honnan tudod?",
+   "honnan tudod = 어떻게 알아",
+   "아니, 네가 어떻게 알아?"
+  ],
+  "3": [
+   1,
+   "mondtad egyszer = 한 번 말했잖아"
+  ],
+  "4": [
+   1
+  ],
+  "5": [
+   "Felírtam magamnak. Nem akartam elfelejteni.",
+   "nem akartam elfelejteni = 잊고 싶지 않았어",
+   "적어 놨어. 잊고 싶지 않았거든."
+  ],
+  "6": [
+   1
+  ],
+  "7": [
+   "Hoztam neked valamit, csak egy apróság.",
+   "hoztam neked valamit = 너 주려고 뭘 가져왔어",
+   "너 주려고 뭘 가져왔어, 그냥 작은 거야."
+  ],
+  "8": [
+   1
+  ],
+  "9": [
+   0
+  ],
+  "10": [
+   2,
+   "éppen ezt = 딱 이걸",
+   "책이네! 딱 이걸 사고 싶었는데."
+  ],
+  "11": [
+   2,
+   "valamikor = 언젠가",
+   "알아, 그것도 언젠가 말했잖아."
+  ],
+  "12": [
+   1,
+   "figyelsz rám = 내 말에 귀 기울여",
+   "넌 정말 내 말에 귀 기울이는구나. 이게 최고의 선물이야."
+  ]
+ },
+ "l2_love_19": {
+  "1": [
+   0
+  ],
+  "2": [
+   0
+  ],
+  "3": [
+   "Mi történt? Meséld el!",
+   "meséld el = 얘기해 줘"
+  ],
+  "4": [
+   "A főnököm ismét mindent rám hagyott.",
+   "mindent rám hagyott = 다 나한테 떠넘겼어"
+  ],
+  "5": [
+   2
+  ],
+  "6": [
+   0
+  ],
+  "7": [
+   "Igazad van. Bocs. Csak hallgatlak.",
+   "csak hallgatlak = 그냥 들을게"
+  ],
+  "8": [
+   2,
+   "nyolcig = 여덟 시까지",
+   "고마워. 저녁 여덟 시까지 회사에 있었어."
+  ],
+  "9": [
+   "Nyolcig? Az brutális. Nagyon fáradt lehetsz.",
+   "fáradt lehetsz = 피곤하겠다",
+   "여덟 시까지? 너무하네. 정말 피곤하겠다."
+  ],
+  "10": [
+   "Az vagyok. Ráadásul még nem is ettem.",
+   "még nem is ettem = 아직 먹지도 못했어",
+   "맞아. 게다가 아직 밥도 못 먹었어."
+  ],
+  "11": [
+   2,
+   "viszek neked vacsorát = 저녁 가져갈게",
+   "이건 조언이 아니야, 그냥 저녁 가져갈게."
+  ],
+  "12": [
+   2
+  ]
+ },
+ "l2_love_20": {
+  "1": [
+   "Réka, milyen furcsa a hangod. Beteg vagy?",
+   "beteg vagy = 아파"
+  ],
+  "2": [
+   2,
+   "fáj a torkom = 목이 아파",
+   "음, 조금. 목이 아프고 열도 있어."
+  ],
+  "3": [
+   "Átugrom hozzád. Mit vigyek?",
+   "mit vigyek = 뭘 가져갈까",
+   "잠깐 들를게. 뭘 가져갈까?"
+  ],
+  "4": [
+   1,
+   "ne gyere = 오지 마",
+   "오지 마, 옮을 수도 있어."
+  ],
+  "5": [
+   1,
+   "nem érdekel = 상관없어",
+   "상관없어. 집에 차 있어?"
+  ],
+  "6": [
+   "Nincs. De komolyan, nem kell jönnöd.",
+   "nem kell jönnöd = 올 필요 없어",
+   "없어. 근데 진짜, 올 필요 없어."
+  ],
+  "7": [
+   2,
+   "akkor nem megyek = 그럼 안 갈게",
+   "알겠어. 그럼 안 갈게."
+  ],
+  "8": [
+   1,
+   "oké = 알겠어",
+   "아. 알겠어."
+  ],
+  "9": [
+   2,
+   "csalódott = 실망한",
+   "근데 지금 실망했지, 그렇지?"
+  ],
+  "10": [
+   "Nem. Na jó, de. Egy picit.",
+   "na jó = 그래, 사실은"
+  ],
+  "11": [
+   2,
+   "húsz perc múlva = 이십 분 뒤에",
+   "이십 분 뒤에 도착해, 차랑 수프 가져갈게."
+  ],
+  "12": [
+   "Hozz citromot is, és siess, kérlek!",
+   "siess, kérlek = 서둘러 줘"
   ]
  }
 }

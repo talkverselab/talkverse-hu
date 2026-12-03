@@ -7,7 +7,7 @@ A | Igaz, már tényleg kellene menned. | 맞아, 이제 정말 가야지. | men
 B | Akkor miért nem engeded el a kezem? | 그럼 왜 내 손을 안 놓아? | nem engeded el = 안 놓아
 A | Te sem engeded el az enyémet. | 너도 내 손 안 놓잖아. | te sem = 너도 안
 B | Igaz. De nincs kedvem hazamenni. | 맞아. 집에 가기 싫어. | nincs kedvem = ~하기 싫어
-A | Nekem sincs. Még öt perc? Maradjunk még! | 나도 없어. 오 분만 더? 조금만 더 있자! | még öt perc = 오 분만 더
+A | Nekem sincs. Még öt perc? Maradjunk még! | 나도 그래. 오 분만 더? 조금만 더 있자! | még öt perc = 오 분만 더
 B | Szerintem öt perc múlva is ezt fogod mondani. | 오 분 뒤에도 너 그 말 할 거잖아. | ezt fogod mondani = 넌 그 말을 할 거야
 A | Valószínűleg. Honnan tudod ezt? | 아마도. 어떻게 알아? | honnan tudod = 어떻게 알아
 B | Mert én is ugyanezt mondanám. | 나라도 똑같이 말할 테니까. | ugyanezt = 똑같은 것

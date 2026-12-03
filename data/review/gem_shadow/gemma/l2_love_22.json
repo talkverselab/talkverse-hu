@@ -1,0 +1,65 @@
+{
+ "base": [
+  "Anna, neked mi az álmod?",
+  "Hú, ez nagy kérdés. Nem fogsz nevetni?",
+  "Nem fogok. Tényleg érdekel.",
+  "Szeretnék egyszer egy kis pékséget nyitni.",
+  "Pékséget? De hiszen te bankban dolgozol!",
+  "Tudom. Ezért mondtam, hogy ne nevess.",
+  "Nem nevetek. Csak meglepődtem. Tudsz sütni?",
+  "Minden vasárnap sütök. Még gyerek voltam, amikor a nagymamám tanított.",
+  "És miért nem csinálod?",
+  "Mert félek. Mi lesz, ha nem sikerül?",
+  "És mi lesz, ha sikerül? Én leszek az első vendéged.",
+  "Akkor neked mindig jár egy ingyen kifli."
+ ],
+ "var": {
+  "1": [
+   "Anna, mi a nagy álmod?",
+   "Anna, mire álmodsz eigentlich?"
+  ],
+  "2": [
+   "Hú, ez komoly kérdés. Nem fogsz rajtam nevetni?",
+   "Hát, ez elég mély kérdés. Nem nevetsz el később?"
+  ],
+  "3": [
+   "Nem nevelek. Komolyan érdekel."
+  ],
+  "4": [
+   "Szeretnék egyszer egy pici pékséget nyitni.",
+   "Azt szeretném, hogy legyen egyszer egy kis pékségem."
+  ],
+  "5": [
+   "Pékséget? De te przecsen bankban dolgozol!",
+   "Pékséget? De hiszen te banki alkalmazott vagy!"
+  ],
+  "6": [
+   "Tudom. Ezért mondtam, hogy ne nevess.",
+   "Én is tudom. Ezért mondtam, hogy ne nevess rajtam."
+  ],
+  "7": [
+   "Nem nevetek. Csak meglepette a dolog. Tudsz sütni?",
+   "Nem nevetek, csak teljesen megleptem. Értesz a sütéshez?"
+  ],
+  "8": [
+   "Minden vasárnap sütök valamit. Még gyerekkor tanította meg a nagymamám.",
+   "Vasárnapokon mindig sütök. Még kicsi voltam, amikor a nagymamám tanított."
+  ],
+  "9": [
+   "És miért nem vágysz bele?",
+   "És miért nem csinálod egyszerűen?"
+  ],
+  "10": [
+   "Mert félek. Mi lesz, ha nem jönne foci?",
+   "Mert aggódom. Mi lesz, ha nem sikerülne?"
+  ],
+  "11": [
+   "És mi lesz, ha sikerül? Én leszek az első vendéged!",
+   "De mi lesz, ha működik? Én leszek az első látogatód!"
+  ],
+  "12": [
+   "Akkor neked mindig jár egy ingyen kifli.",
+   "Akkor neked mindig jár egy kifli házilag."
+  ]
+ }
+}
