@@ -1,6 +1,16 @@
 {
 "files": {
+"dialogues/R1/chat/l1_chat_01.json": "bf350eb8fc18",
+"dialogues/R1/chat/l1_chat_02.json": "4f8c34ecabf8",
+"dialogues/R1/chat/l1_chat_03.json": "45f36d7c3d2e",
+"dialogues/R1/chat/l1_chat_04.json": "63ec7e460796",
+"dialogues/R1/chat/l1_chat_05.json": "4d003b2d10ab",
+"dialogues/R1/chat/l1_chat_06.json": "86130044c523",
+"dialogues/R1/chat/l1_chat_07.json": "59e9fa0a9bac",
+"dialogues/R1/chat/l1_chat_08.json": "2bcd71538d87",
+"dialogues/R1/chat/l1_chat_09.json": "d0ec7a8b9fea",
 "dialogues/R1/chat/l1_chat_10.json": "313f7e925398",
+"dialogues/R1/chat/l1_chat_11.json": "1573a5a4ce03",
 "dialogues/R1/chat/l1_chat_12.json": "a72e9b77b7a7",
 "dialogues/R1/chat/l1_chat_13.json": "0ea5e17775f3",
 "dialogues/R1/chat/l1_chat_14.json": "25d02c977831",
@@ -114,6 +124,7 @@
 "dialogues/R2/love/l2_love_11.json": "34b96fbd99db",
 "dialogues/R2/love/l2_love_12.json": "047764a57685",
 "dialogues/R2/love/l2_love_13.json": "47c9273c8541",
+"dialogues/R2/love/l2_love_14.json": "a55d4a537f89",
 "dialogues/R2/love/l2_love_15.json": "0b8a19c57f84",
 "dialogues/R2/love/l2_love_16.json": "18bc21c5b7fe",
 "dialogues/R2/love/l2_love_17.json": "daf8ddb73c6a",
@@ -215,5 +226,5 @@
 "i18n/zh-Hant.json": "547b75bc67bf",
 "sentences/hu_l0_sentences.json": "bec91b1a1a15"
 },
-"rev": 16
+"rev": 17
 }
