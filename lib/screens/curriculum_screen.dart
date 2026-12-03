@@ -288,6 +288,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     if (_picking || c == null) return _picker();
     // 잠긴 편(편 파일에 free 가 없고 이용권도 없음)은 정규과정에서도 빼고 고른다 — 무료 단계로 들어와 전편이 열리지 않게(12-03).
     final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where((d) => !CurriculumService.locked(CurriculumService.dialogueFree(d))).toList();
+    // 시험 열림 = 코스에 든 편 가운데 지금 열 수 있는 편을 모두 연습했을 때(잠긴 편이 섞인 옛 코스도 막히지 않게).
+    final ready = ds.isNotEmpty && ds.every((d) => c.practiced.contains(d.id));
     final lv = _st.level!;
     return [
       Row(children: [
@@ -318,9 +320,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
-          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          onPressed: ready ? _exam : null,
           icon: const Icon(Icons.flag, size: 18),
-          label: Text(c.allPracticed ? tr('코스 시험 보기 (80% 이상 통과)').replaceAll('80', '${_svc.passFor(lv)}') : tr('모든 편을 연습하면 시험이 열려요')),
+          label: Text(ready ? tr('코스 시험 보기 (80% 이상 통과)').replaceAll('80', '${_svc.passFor(lv)}') : tr('모든 편을 연습하면 시험이 열려요')),
         ),
       ),
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[

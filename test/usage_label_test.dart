@@ -24,7 +24,12 @@ void main() {
     expect(pages.keys.where((k) => !'$k'.contains('/')).length, 150);
     expect(pages['sense/L5-1'], 'free');
     expect(pages['sense/L6-1'], 'pro');
-    expect(pages['r1_love_c1'], 'free');
-    expect(pages.entries.firstWhere((e) => '${e.key}'.startsWith('r2_')).value, 'pro');
+    // 회화 무료 = 편 파일의 free(12-03): L1 절반(37) · L2·L3 다섯 편씩
+    int free(String pre) => pages.entries.where((e) => '${e.key}'.startsWith(pre) && e.value == 'free').length;
+    expect(free('r1_'), 37);
+    expect(free('r2_'), 5);
+    expect(free('r3_'), 5);
+    expect(pages['r1_love_a1'], 'free');
+    expect(pages['r1_love_c1'], 'pro');
   });
 }

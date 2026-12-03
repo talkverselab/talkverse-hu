@@ -392,11 +392,19 @@ class CurriculumService {
 
   String levelDesc(String lv) => stageMode ? '${_stages!.where((x) => '${x['n']}' == lv).firstOrNull?['desc'] ?? ''}' : '';
 
+  /// 단계의 편 — 이용권이 없으면 열 수 있는 편만(코스 고르기·추천·연습·시험·편 수 모두 이 목록, 12-03 전 언어 통일).
+  /// 이용권을 사면 전편이 들어온다. 열 수 있는 편이 하나도 없는 단계는 전편을 그대로 보여 준다(단계 자체가 잠겨 있다).
   List<Dialogue> levelList([String? level]) {
     final lv = level ?? state.level;
-    if (!stageMode) return DialogueService.instance.list(region: lv);
-    final s = _stages!.where((x) => '${x['n']}' == lv).firstOrNull;
-    return [for (final id in (s?['dialogueIds'] as List? ?? const [])) ?DialogueService.instance.byId('$id')];
+    final List<Dialogue> all;
+    if (!stageMode) {
+      all = DialogueService.instance.list(region: lv);
+    } else {
+      final s = _stages!.where((x) => '${x['n']}' == lv).firstOrNull;
+      all = [for (final id in (s?['dialogueIds'] as List? ?? const [])) ?DialogueService.instance.byId('$id')];
+    }
+    final open = [for (final d in all) if (!locked(dialogueFree(d))) d];
+    return open.isEmpty ? all : open;
   }
 
   int count(String lv) => levelList(lv).length;
