@@ -116,8 +116,8 @@ B | Jó, legyen. Akkor ez volt a világ legjobb mosolya. | 좋아, 그렇다 치
 key: emlékszel | 기억나 | 지난 일을 기억하는지 물을 때 쓴다.
 key: az ugyanaz | 그게 그거야 | 둘이 다르지 않다고 할 때 쓴다.
 key: merre van | 어느 쪽이야 | 가는 방향을 물을 때 쓴다.
-key: ez nem számít | 그건 안 쳐 | 그건 해당되지 않는다고 할 때 쓴다.
-key: dehogynem | 치고말고 | 상대의 부정을 강하게 뒤집을 때 쓴다.
+key: ez nem számít | 그건 상관없어 | 그건 해당되지 않는다고 할 때 쓴다.
+key: dehogynem | 왜 아니야, 당연하지 | 상대의 부정을 강하게 뒤집을 때 쓴다.
 key: te kezdted | 네가 시작했어 | 먼저 한 쪽이 상대라고 할 때 쓴다.
 key: jó, legyen | 좋아, 그렇다 치자 | 져 주며 받아들일 때 쓴다.
 dict: Emlékszel az első napra, amikor találkoztunk?
@@ -239,7 +239,7 @@ B | Az enyém is. Látod, mennyi közös van bennünk. | 내 것도. 봐, 우리
 A | Na jó, aludj. Jó éjszakát! | 그래, 자. 잘 자! | jó éjszakát = 잘 자
 B | Jó éjt. De még ne tedd le a telefont. | 잘 자. 근데 아직 휴대폰 내려놓지는 마. | még ne tedd le = 아직 내려놓지 마
 key: alszol már | 벌써 자 | 밤늦게 상대가 자는지 물을 때 쓴다.
-key: miért vagy fent | 왜 안 자 | 늦게까지 깨어 있는 이유를 물을 때 쓴다.
+key: miért vagy fent | 왜 깨어 있어 | 늦게까지 깨어 있는 이유를 물을 때 쓴다.
 key: unatkozom nélküled | 네가 없으니 심심해 | 상대가 없어 허전할 때 쓴다.
 key: pont ezért | 바로 그래서 | 그것이 바로 이유라고 할 때 쓴다.
 key: mit csinálsz most | 지금 뭐 해 | 지금 하는 일을 물을 때 쓴다.

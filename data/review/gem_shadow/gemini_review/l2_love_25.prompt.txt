@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: 처음 만난 날을 떠올리는데 둘의 기억이 달라서 누가 먼저 말을 걸었는지 다툰다.
+
+1. A: Emlékszel még az első napra, amikor összefutottunk?  (우리가 마주쳤던 첫날 아직 기억나?)
+2. B: Persze. Esett az eső, és te teljesen eltévedtél.  (그럼. 비가 왔고 넌 완전히 길을 잃었지.)
+3. A: Nem tévedtem el. Csak nem találtam az utcát.  (길 잃은 거 아니야. 그냥 그 길을 못 찾은 거지.)
+4. B: Az ugyanaz, John.  (그게 그거야, 존.)
+5. A: És te voltál az, aki először megszólított.  (그리고 먼저 말을 건 건 너였어.)
+6. B: Én? Te kérdezted, hogy merre van a metró!  (내가? 네가 지하철이 어느 쪽이냐고 물었잖아!)
+7. A: Csak azért, mert rám mosolyogtál.  (그건 네가 나한테 웃어 줬으니까 그랬지.)
+8. B: Én mindenkire mosolygok, szóval ez nem számít.  (난 누구한테나 웃어, 그러니까 그건 안 쳐.)
+9. A: Dehogynem számít! Csak ezért mertem megszólalni.  (왜 안 쳐! 그래서 용기 내서 말을 걸었는데.)
+10. B: Szóval csak a mosolyom miatt vagyunk most együtt?  (그러니까 겨우 내 미소 때문에 우리가 지금 사귀는 거야?)
+11. A: Pontosan. Szóval te kezdted.  (바로 그거야. 그러니까 네가 시작한 거야.)
+12. B: Jó, legyen. Akkor ez volt a világ legjobb mosolya.  (좋아, 그렇다 치자. 그럼 그게 세상에서 제일 좋은 웃음이었네.)
+
+핵심 표현:
+key: emlékszel | 기억나 | 지난 일을 기억하는지 물을 때 쓴다.
+key: az ugyanaz | 그게 그거야 | 둘이 다르지 않다고 할 때 쓴다.
+key: merre van | 어느 쪽이야 | 가는 방향을 물을 때 쓴다.
+key: ez nem számít | 그건 안 쳐 | 그건 해당되지 않는다고 할 때 쓴다.
+key: dehogynem | 치고말고 | 상대의 부정을 강하게 뒤집을 때 쓴다.
+key: te kezdted | 네가 시작했어 | 먼저 한 쪽이 상대라고 할 때 쓴다.
+key: jó, legyen | 좋아, 그렇다 치자 | 져 주며 받아들일 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_25
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

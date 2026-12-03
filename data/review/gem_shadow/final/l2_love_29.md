@@ -9,7 +9,7 @@ A | De a hegyekben egész nap gyalogolni kell. | 근데 산에서는 하루 종�
 B | Pont az a jó benne! Friss levegő, nyugalom. | 바로 그게 좋은 점이지! 맑은 공기, 평온함. | az a jó benne = 그게 좋은 점이야
 A | Én inkább pihenni szeretnék, nem hegyet mászni. | 난 차라리 쉬고 싶어, 등산 말고. | pihenni szeretnék = 쉬고 싶어
 B | Akkor mi legyen? Maradunk otthon? | 그럼 어떻게 할까? 집에 있을까? | mi legyen = 어떻게 할까
-A | Várj csak. Van olyan hely, ahol van tenger és hegy is? | 잠깐만. 바다도 산도 있는 곳이 있나? | van olyan hely, ahol = ~한 곳이 있어
+A | Várj csak. Van olyan hely, ahol tenger is meg hegy is van? | 잠깐만. 바다도 산도 있는 곳이 있나? | van olyan hely, ahol = ~한 곳이 있어
 B | Persze, hogy van. Ez elég okos ötlet. | 당연히 있지. 그거 꽤 똑똑한 생각이네. | okos ötlet = 똑똑한 생각
 A | Akkor reggel te mászol, én meg alszom a parton. | 그럼 아침엔 넌 산에 오르고, 난 해변에서 잘게. | én meg = 나는
 B | Délután meg együtt megyünk úszni. Megegyeztünk! | 그리고 오후엔 같이 수영하러 가자. 합의했어! | megegyeztünk = 합의했어

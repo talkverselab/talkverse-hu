@@ -1,0 +1,25 @@
+{
+ "episodes": 39,
+ "zones": [
+  {
+   "zone": "L0",
+   "words": 93,
+   "hit": 91
+  },
+  {
+   "zone": "L1",
+   "words": 308,
+   "hit": 200
+  },
+  {
+   "zone": "L2",
+   "words": 251,
+   "hit": 87
+  },
+  {
+   "zone": "L3",
+   "words": 501,
+   "hit": 105
+  }
+ ]
+}

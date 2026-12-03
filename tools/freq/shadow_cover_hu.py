@@ -23,7 +23,10 @@ for d in dirs:
                     if i > 0 and w[0].isupper(): continue
                     seen |= {y for y in split2(w.lower()) if y and (y[:2] not in ('V:', 'N:') or y in KEEP)}
 print(f'회화 {eps}편')
+cov = {'episodes': eps, 'zones': []}
 for n, a, b in Z:
     ws = W[a - 1:b]; hit = [w for w in ws if w in seen]
+    cov['zones'].append({'zone': n, 'words': len(ws), 'hit': len(hit)})
     print(f'{n} 낱말 {len(ws)} · 회화에 나옴 {len(hit)} · {len(hit) / len(ws) * 100:.0f}%')
     if '--miss' in sys.argv and n in sys.argv: print('  안 나옴:', ' '.join(w for w in ws if w not in seen))
+if not args: json.dump(cov, open(f'{G}/coverage.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)   # 진행률 페이지(progress_hu.py)가 읽는다

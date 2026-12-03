@@ -9,7 +9,7 @@ A | Felírtam magamnak. Nem akartam elfelejteni. | 적어 놨어. 잊고 싶지 
 B | Nem hiszem el. Még a családom is elfelejtette. | 못 믿겠어. 우리 가족도 잊었는데. | még a családom is = 우리 가족조차
 A | Hoztam neked valamit, csak egy apróság. | 너 주려고 뭘 가져왔어, 그냥 작은 거야. | hoztam neked valamit = 너 주려고 뭘 가져왔어
 B | Nem kellett volna! Mi ez? | 안 그래도 되는데! 이게 뭐야? | nem kellett volna = 안 그래도 되는데
-A | Nyisd ki! Remélem, tetszik. | 열어 봐! 마음에 들면 좋겠다. | remélem, tetszik = 마음에 들면 좋겠어
+A | Bontsd ki! Remélem, tetszik. | 풀어 봐! 마음에 들면 좋겠어. | remélem, tetszik = 마음에 들면 좋겠어
 B | Egy könyv! Éppen ezt szerettem volna megvenni. | 책이네! 딱 이걸 사고 싶었는데. | éppen ezt = 딱 이걸
 A | Tudom, ezt is mondtad valamikor. | 알아, 그것도 언젠가 말했잖아. | valamikor = 언젠가
 B | Tényleg figyelsz rám. Ez a legjobb ajándék. | 넌 정말 내 말에 귀 기울이는구나. 이게 최고의 선물이야. | figyelsz rám = 내 말에 귀 기울여
@@ -21,6 +21,6 @@ key: nem kellett volna | 안 그래도 되는데 | 선물을 받으며 고마워
 key: remélem, tetszik | 마음에 들면 좋겠어 | 선물이 마음에 들기를 바랄 때 쓴다.
 key: figyelsz rám | 내 말을 귀담아들어 | 상대가 내게 마음 쓴다고 느낄 때 쓴다.
 dict: Felírtam magamnak. Nem akartam elfelejteni.
-dict: Nyisd ki! Remélem, tetszik.
+dict: Bontsd ki! Remélem, tetszik.
 dict: Tényleg figyelsz rám. Ez a legjobb ajándék.
-src: B C G G C G C G B G G G
+src: B C G G C G C G C G G G
