@@ -1,0 +1,192 @@
+{
+ "l1_chat_10": {
+  "1": [
+   2,
+   "holnap összejövünk = 내일 만나"
+  ],
+  "2": [
+   "Hát persze! Neked mikor jó?",
+   "neked mikor jó = 넌 언제가 좋아"
+  ],
+  "3": [
+   1
+  ],
+  "4": [
+   "Nekem is megfelel, bármikor jó.",
+   "bármikor jó = 아무 때나 좋아",
+   "나도 괜찮아, 아무 때나 좋아."
+  ],
+  "5": [
+   "Így ez sosem fog összejönni.",
+   "sosem fog összejönni = 영영 못 만나겠다",
+   "이러다 영영 못 만나겠다."
+  ],
+  "6": [
+   1,
+   "dönts te = 네가 정해"
+  ],
+  "7": [
+   1,
+   "hatkor a kávézó előtt = 여섯 시에 카페 앞에서",
+   "좋아, 여섯 시에 카페 앞에서."
+  ],
+  "8": [
+   1,
+   "ott leszek = 거기 가 있을게"
+  ]
+ },
+ "l1_chat_12": {
+  "1": [
+   2,
+   "hétkor találkozunk = 일곱 시에 만나",
+   "안녕! 그럼 일곱 시에 만나는 거지?"
+  ],
+  "2": [
+   "Jaj, ne haragudj, de ma sajnos nem tudok menni.",
+   "ne haragudj = 미안해(화내지 마)",
+   "아, 미안해, 근데 오늘은 아쉽게도 못 가."
+  ],
+  "3": [
+   "Semmi baj, ne aggódj.",
+   "semmi baj = 괜찮아",
+   "괜찮아, 걱정 마."
+  ],
+  "4": [
+   "Biztos? Úgy írsz, mintha megbántottalak volna.",
+   "mintha megbántottalak volna = 내가 서운하게 한 것처럼",
+   "정말? 내가 서운하게 한 것처럼 쓰는데."
+  ],
+  "5": [
+   1,
+   "vártam már = 기다리고 있었어",
+   "아니야, 정말 괜찮아. 그냥 많이 기다렸거든."
+  ],
+  "6": [
+   "Tudom, tudom. Holnap ráérsz esetleg?",
+   "holnap ráérsz = 내일 시간 돼",
+   "알아, 알아. 혹시 내일 시간 돼?"
+  ],
+  "7": [
+   1,
+   "egész nap szabad vagyok = 하루 종일 시간 돼"
+  ],
+  "8": [
+   "Oké, akkor holnap, és a kávét én fizetem!",
+   "én fizetem = 내가 낼게",
+   "좋아, 그럼 내일 보자, 커피는 내가 살게!"
+  ]
+ },
+ "l1_chat_13": {
+  "1": [
+   0
+  ],
+  "2": [
+   "Még nem. Akadt egy kis gond.",
+   "akadt egy kis gond = 문제가 좀 생겼어",
+   "아직. 문제가 좀 생겼어."
+  ],
+  "3": [
+   0
+  ],
+  "4": [
+   "Jól vagyok, csak rossz buszra szálltam fel.",
+   "rossz buszra szálltam = 버스를 잘못 탔어"
+  ],
+  "5": [
+   "Komolyan? És most hol vagy?",
+   "komolyan = 정말이야",
+   "정말? 그래서 지금 어디야?"
+  ],
+  "6": [
+   "Fogalmam sincs. Csak fákat látok magam körül.",
+   "fogalmam sincs = 전혀 모르겠어",
+   "전혀 모르겠어. 주변에 나무만 보여."
+  ],
+  "7": [
+   "Szállj le, és írd meg, hol tartasz!",
+   "szállj le = 내려",
+   "내려서 어디쯤인지 문자 보내!"
+  ],
+  "8": [
+   "Jó ötlet. De ne nevess rajtam!",
+   "ne nevess rajtam = 나 보고 웃지 마",
+   "좋은 생각이야. 근데 나 보고 웃지 마!"
+  ]
+ },
+ "l1_chat_14": {
+  "1": [
+   0
+  ],
+  "2": [
+   "Nyugodtan, mondd csak!",
+   "mondd csak = 말해 봐",
+   "편하게 말해 봐!"
+  ],
+  "3": [
+   0
+  ],
+  "4": [
+   "Hát, hogy is mondjam. Hol volt ez kiírva?",
+   "hogy is mondjam = 뭐라고 말해야 하나",
+   "음, 뭐라고 해야 하나. 그게 어디 쓰여 있었어?"
+  ],
+  "5": [
+   "Egy bolt ajtaján volt. Nem tudtam bemenni.",
+   "nem tudtam bemenni = 들어갈 수 없었어",
+   "가게 문에 있었어. 들어갈 수가 없었어."
+  ],
+  "6": [
+   2,
+   "érted is a lényeget = 핵심을 이해했네",
+   "자, 그럼 벌써 핵심은 이해했네! 닫혀 있다는 거야."
+  ],
+  "7": [
+   1
+  ],
+  "8": [
+   "Pontosan. Te tanulás közben is vásárolsz?",
+   "pontosan = 바로 그거야"
+  ]
+ },
+ "l1_chat_15": {
+  "1": [
+   "Ma is két órát tanultam.",
+   "két órát tanultam = 두 시간 공부했어"
+  ],
+  "2": [
+   "Nagyon ügyes vagy! Miért tanulsz magyarul?",
+   "ügyes vagy = 잘한다",
+   "정말 잘한다! 왜 헝가리어를 배워?"
+  ],
+  "3": [
+   2,
+   "szép nyelv = 예쁜 말",
+   "예쁜 말이고, 친구들도 여기 있거든."
+  ],
+  "4": [
+   1,
+   "nehéz, nem = 어렵지, 안 그래",
+   "근데 엄청 어렵지, 안 그래?"
+  ],
+  "5": [
+   "Az. De tudod, mi a legnehezebb benne?",
+   "tudod, mi a legnehezebb = 뭐가 제일 어려운지 알아",
+   "맞아. 근데 그중에 뭐가 제일 어려운지 알아?"
+  ],
+  "6": [
+   "Na, mi? A rengeteg rag?",
+   "na, mi = 뭔데",
+   "뭔데? 그 수많은 어미?"
+  ],
+  "7": [
+   1,
+   "köszönés és búcsú = 만날 때와 헤어질 때 인사",
+   "아니. 「szia」가 만날 때 인사이면서 헤어질 때 인사라는 거."
+  ],
+  "8": [
+   "Ez tényleg így van! Ezen még sosem gondolkodtam.",
+   "ezen még sosem gondolkodtam = 그건 한 번도 생각 안 해 봤어",
+   "진짜 그러네! 그건 한 번도 생각 안 해 봤어."
+  ]
+ }
+}

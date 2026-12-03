@@ -58,7 +58,7 @@ def run(c):
         blank = blank + 1 if not busy and not cur and '/app/' in path else 0
         if blank >= 2:
             blank = 0; c.call('Page.reload'); time.sleep(6); continue
-        if cur and cur == last and not busy:
+        if cur and cur == last and not busy and (not os.environ.get('GEMINI_NEED') or os.environ['GEMINI_NEED'] in cur or k > 40):   # 끝 표시가 나올 때까지 기다린다(생성이 잠깐 멈춘 것을 끝으로 보지 않게)
             stable += 1
             if stable >= 2: break
         else: stable = 0
@@ -67,12 +67,13 @@ def run(c):
         return 'TIMEOUT %s q %s r %s' % (c.ev('location.pathname'), c.ev("document.querySelectorAll('user-query').length"), c.ev("document.querySelectorAll('model-response').length"))
     need = os.environ.get('GEMINI_NEED')  # 답에 꼭 있어야 할 글자(회화 작성이면 '=== '). 없으면 검수 답으로 보고 ①~⑤ 를 찾는다
     if (need not in last) if need else (sum(m in last for m in '①②③④⑤') < 5):  # 기대한 모양이 아닌 답은 저장하지 않는다
+        open(dst + '.refused', 'w', encoding='utf-8').write(last)   # 기대한 모양이 아닌 답도 따로 남긴다(확인용)
         return 'REFUSED ' + last.strip()[:60].replace('\n', ' ')
     open(dst, 'w', encoding='utf-8').write(f'<!-- Gemini 모델: {model} -->\n' + last.strip() + '\n')
     return 'OK ' + dst
 
 
-tid = browser('Target.createTarget', url='https://gemini.google.com/app', background=True)['targetId']
+tid = browser('Target.createTarget', url='https://gemini.google.com/app', background=not os.environ.get('GEMINI_FRONT'))['targetId']   # GEMINI_FRONT=1: 탭을 앞에 띄운다(뒤 탭은 긴 답의 화면 갱신이 멈출 때가 있다)
 try:
     r = run(g.CDP({'webSocketDebuggerUrl': f'ws://127.0.0.1:{PORT}/devtools/page/{tid}'}))
 finally:

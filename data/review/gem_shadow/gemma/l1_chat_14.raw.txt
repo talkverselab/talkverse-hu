@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Bence, kérdezhetek egyet?", "Bence, kérdezhetnék valamit?"],
+  "2": ["Nyugodtan, csak kérdezd!", "Persze, csak mondd!"],
+  "3": ["Mi az a „zárva”?", "Mit jelent pontosan a „zárva”?"],
+  "4": ["Hát, nehéz mondani. Hol volt ez?", "Hú, hogy fogjam fogalmazni. Hol láttad?"],
+  "5": ["Egy bolt ajtaján volt. Nem tudtam belépni.", "Egy boltra volt ráírva. Nem engedtek be."],
+  "6": ["Na, akkor már érted. Nem nyitva van.", "Na, akkor már érted is a lényeget. Zárva van."],
+  "7": ["Aha! Szóval nem lehet bemenni.", "Értem! Szóval tilos belépni."],
+  "8": ["Pontosan. Te a tanulás közben is shoppingolsz?", "Így van. Te tanulás mellett is vásárolsz?"]
+}
+```

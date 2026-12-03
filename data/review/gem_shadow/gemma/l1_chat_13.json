@@ -1,0 +1,39 @@
+{
+ "base": [
+  "Hazaértél már?",
+  "Még nem. Van egy kis baj.",
+  "Mi történt? Jól vagy?",
+  "Jól vagyok, csak rossz buszra szálltam.",
+  "Ne már! És most hol vagy?",
+  "Fogalmam sincs. Sok fa van itt.",
+  "Szállj le, és küldd el, hol vagy!",
+  "Jó ötlet. De ne nevess ki!"
+ ],
+ "var": {
+  "1": [
+   "Már bena?",
+   "Megérkeztél már haza?"
+  ],
+  "2": [
+   "Mégse. Egy kis probléma adódott."
+  ],
+  "3": [
+   "Mi zajlik? Minden okod?"
+  ],
+  "4": [
+   "Oké vagyok, csak rossz buszra ugrottam."
+  ],
+  "5": [
+   "Komolyan? És hol állsz most?"
+  ],
+  "6": [
+   "Se nem tudom. Csak fákat látok körülöttem."
+  ],
+  "7": [
+   "Lépj le, és küldj egy helyzetjelentést!"
+  ],
+  "8": [
+   "Igaz. De ne kacagj rajtam!"
+  ]
+ }
+}

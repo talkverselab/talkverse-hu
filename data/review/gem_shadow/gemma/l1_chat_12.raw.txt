@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Szevasz! Szóval hétre ok?", "Szia! Akkor hétkor találkozunk?"],
+  "2": ["Bocsájat, de ma sajnos nem fogom tudni.", "Jaj, ne haragudj, de ma nem fogom kirúgni magam."],
+  "3": ["Ó, semmi gond.", "Semmi baj, nyugodj meg."],
+  "4": ["Biztos benne? Olyan szomorúnak tűnsz.", "Tényleg? Olyan hangod, mintha megbántottalak."],
+  "5": ["Nem, tényleg nem gond. Csak nagyon vártam már.", "Semmi, csak már nagyon lelkesültem rá."],
+  "6": ["Tudom, tudom. Holnap lenne időd?", "Értem. Holnap ráérnél esetleg?"],
+  "7": ["Holnap egész nap szabad vagyok.", "Holnap bármikor jó nekem."],
+  "8": ["Akkor holnap, és én állom a kávét!", "Oké, holnap, és én meghívlak kávéra!"]
+}
+```

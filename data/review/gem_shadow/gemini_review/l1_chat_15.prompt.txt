@@ -1,0 +1,30 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: Réka가 왜 헝가리어를 배우는지 묻고, John은 가장 어려운 것이 뜻밖에 사소하다고 말한다.
+
+1. A: Ma is két órát tanultam.  (오늘도 두 시간 공부했어.)
+2. B: Nagyon ügyes vagy! Miért tanulsz magyarul?  (정말 대단하다! 왜 헝가리어를 배워?)
+3. A: Szép nyelv, és a barátaim is itt vannak.  (예쁜 말이고, 친구들도 여기 있거든.)
+4. B: De durván nehéz, nem?  (근데 엄청 어렵지, 안 그래?)
+5. A: Az. De tudod, mi a legnehezebb benne?  (맞아. 근데 그중에 뭐가 제일 어려운지 알아?)
+6. B: Na, mi? A rengeteg rag?  (뭔데? 그 수많은 어미?)
+7. A: Nem. Az, hogy a szia egyszerre köszönés és búcsú.  (아니. 「szia」가 만날 때 인사이면서 헤어질 때 인사라는 거.)
+8. B: Ez tényleg így van! Ezen még sosem gondolkodtam.  (진짜 그러네! 그건 한 번도 생각 안 해 봤어.)
+
+핵심 표현:
+key: ügyes vagy | 잘한다 | 상대를 칭찬할 때 쓴다.
+key: miért tanulsz magyarul | 왜 헝가리어를 배워 | 배우는 이유를 물을 때 쓴다.
+key: nehéz, nem | 어렵지, 안 그래 | 동의를 구하며 물을 때 쓴다.
+key: tudod, mi a legnehezebb | 뭐가 제일 어려운지 알아 | 중요한 말을 꺼내기 전에 쓴다.
+key: ezen még sosem gondolkodtam | 그건 한 번도 생각 안 해 봤어 | 새로운 얘기를 들었을 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l1_chat_15
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Ma megint két órát tanultam.",
+  "Ügyes vagy! Miért tanulsz magyarul?",
+  "Mert szép nyelv. És itt vannak a barátaim.",
+  "De nehéz, nem?",
+  "Az. De tudod, mi a legnehezebb?",
+  "Na, mi? A sok rag?",
+  "Nem. Az, hogy a „szia” köszönés és búcsú is.",
+  "Tényleg! Ezen még sosem gondolkodtam."
+ ],
+ "var": {
+  "1": [
+   "Ma is beletettem két órát.",
+   "Ma is két órát nyomtam."
+  ],
+  "2": [
+   "Ez nagyon ügyes! Miért akarod megtanulni a magyart?",
+   "Tiszteletben vagyunk! Miért tanulsz magyarul?"
+  ],
+  "3": [
+   "Szerintem gyönyörű nyelv. Plusz itt laknak a barátaim.",
+   "Szép nyelv, és a barátaim is itt vannak."
+  ],
+  "4": [
+   "De durván nehéz, nem?",
+   "De elég bonyolult, nem úgy?"
+  ],
+  "5": [
+   "Az. De szerinted mi a legnehezebb része?",
+   "Igen. De tudod, mi a legdurvabb benne?"
+  ],
+  "6": [
+   "Hát, mi? A rengeteg rag?",
+   "Na, mi? A sok ragaszkodás?"
+  ],
+  "7": [
+   "Nem. Az, hogy a szia egyszerre köszönés és búcsú.",
+   "Nem. Az, hogy a szia mindkét irányba megy."
+  ],
+  "8": [
+   "Ez igaz! Ekre még nem is gondoltam.",
+   "Ez tényleg így van! Ezer évvel nem jutott eszembe."
+  ]
+ }
+}

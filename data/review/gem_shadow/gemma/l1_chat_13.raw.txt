@@ -1,0 +1,11 @@
+```json
+{
+  "1": ["Már bena?", "Megérkeztél már haza?"],
+  "2": ["Mégse. Egy kis probléma adódott."], "3": ["Mi zajlik? Minden okod?"],
+  "4": ["Oké vagyok, csak rossz buszra ugrottam."],
+  "5": ["Komolyan? És hol állsz most?"],
+  "6": ["Se nem tudom. Csak fákat látok körülöttem."],
+  "7": ["Lépj le, és küldj egy helyzetjelentést!"],
+  "8": ["Igaz. De ne kacagj rajtam!"]
+}
+```

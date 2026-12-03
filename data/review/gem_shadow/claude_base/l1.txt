@@ -8,12 +8,12 @@ B | Nekem is bármikor jó. | 나도 아무 때나 좋아. | bármikor jó = 아
 A | Így sosem lesz belőle semmi. | 이러다 영영 못 만나겠다. | sosem lesz belőle semmi = 영영 아무것도 안 되겠다
 B | Igazad van. Akkor mondd meg te! | 네 말이 맞아. 그럼 네가 정해! | mondd meg te = 네가 말해
 A | Jó. Hatkor a kávézó előtt. | 좋아. 여섯 시에 카페 앞에서. | hatkor a kávézó előtt = 여섯 시에 카페 앞에서
-B | Na látod, megy ez! Ott leszek. | 거봐, 되잖아! 갈게. | ott leszek = 거기 갈게
-key: mikor jó neked | 넌 언제가 좋아 | 약속 시간을 상대에게 물을 때 쓴다.
+B | Na látod, megy ez! Ott leszek. | 거봐, 되잖아! 갈게. | ott leszek = 거기 가 있을게
+key: neked mikor jó | 넌 언제가 좋아 | 약속 시간을 상대에게 물을 때 쓴다.
 key: nekem mindegy | 난 상관없어 | 어느 쪽이든 괜찮다고 할 때 쓴다.
 key: bármikor jó | 아무 때나 좋아 | 시간이 언제든 괜찮다고 할 때 쓴다.
 key: igazad van | 네 말이 맞아 | 상대 말에 동의할 때 쓴다.
-key: ott leszek | 거기 갈게 | 약속 장소에 가겠다고 할 때 쓴다.
+key: ott leszek | 거기 가 있을게 | 약속 장소에 가 있겠다고 할 때 쓴다.
 dict: Persze! Mikor jó neked?
 dict: Nekem is bármikor jó.
 dict: Jó. Hatkor a kávézó előtt.
