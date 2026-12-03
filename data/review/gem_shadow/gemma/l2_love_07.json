@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Anna, van kedved moziba menni szombaton?",
+  "Van! Mit nézünk meg?",
+  "Van egy új vígjáték. Azt mondják, remek.",
+  "Vígjáték? Én inkább valami izgalmasat néznék.",
+  "Jó, akkor egy krimit?",
+  "Az túl sötét. Utána nem tudok aludni.",
+  "Akkor mit szeretnél?",
+  "Nem tudom. Te válassz!",
+  "De hiszen kettőt már választottam!",
+  "Igaz. Bocsi, nehéz eset vagyok.",
+  "Tudod mit? Sétáljunk inkább a városban, és együnk egy fagyit.",
+  "Na, ez az első dolog, amiben egyetértünk."
+ ],
+ "var": {
+  "1": [
+   "Anna, mennél szombaton moziba?",
+   "Anna, lenne kedved mozizni szombaton?"
+  ],
+  "2": [
+   "Persze! Mit néznénk?",
+   "Kezdeményeztem! Mi lenne a terv?"
+  ],
+  "3": [
+   "Van egy új vígjáték, nagyon jó kritikái vannak.",
+   "Kijött egy új vígjáték, állítólag király."
+  ],
+  "4": [
+   "Vígjáték? Én inkább valami pörgősebre vagyom.",
+   "Vígjáték? Inkább valami izgalmasat néznék."
+  ],
+  "5": [
+   "Oké, akkor egy krimi?",
+   "Jól van, akkor egy krimi legyen?"
+  ],
+  "6": [
+   "Az túl nyomnyerű, utána nem tudok aludni.",
+   "Túl sötét az, utána nem fogom tudni aludni."
+  ],
+  "7": [
+   "Szóval te mit akarnál?",
+   "Akkor te mit szeretnél nézni?"
+  ],
+  "8": [
+   "Sesem. Legyél te a döntő!",
+   "Nem tudom. Válassz te!"
+  ],
+  "9": [
+   "De már kettőt javasoltam!",
+   "De hiszen kettőt már mondottam!"
+  ],
+  "10": [
+   "Pfff, igaz. Bocs, nehéz vagyok.",
+   "Igaz. Sorry, elég hinyálkodom."
+  ],
+  "11": [
+   "Tudod mit? Menjünk inkább sétálni a városba, és együnk egy fagyit.",
+   "Szerintem menjünk inkább csak sétálni, meg együnk egy fagyit."
+  ],
+  "12": [
+   "Na, ebben végre egyetértünk!",
+   "Na, ez az első dolog, amiben megegyezünk."
+  ]
+ }
+}

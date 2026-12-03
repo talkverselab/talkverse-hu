@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Zsófi, valami baj van?",
+  "Nincs.",
+  "Biztos? Olyan csendes vagy ma.",
+  "Mondom, hogy nincs semmi.",
+  "Ezt szoktad mondani, amikor van valami.",
+  "Jó. Tegnap nem kérdezted meg, milyen volt a vizsgám.",
+  "Jaj, a vizsgád! Teljesen elfelejtettem.",
+  "Látod. Pedig egy hete erről beszélek.",
+  "Igazad van. Nagyon sajnálom.",
+  "Nem nagy dolog. Csak rosszul esett.",
+  "De nagy dolog. Na, milyen volt?",
+  "Ötöst kaptam! Na látod, most már mosolygok."
+ ],
+ "var": {
+  "1": [
+   "Zsófi, minden okos?",
+   "Zsófi, mi újság, minden rendben?"
+  ],
+  "2": [
+   "Semmi.",
+   "Nincs semmi."
+  ],
+  "3": [
+   "Biztos? Ma nagyon csendes vagy.",
+   "Biztos benne? Olyanre csöppben vagy ma."
+  ],
+  "4": [
+   "Már mondtam, hogy nincs semmi.",
+   "Mondom, hogy minden rendben."
+  ],
+  "5": [
+   "Mindig ezt mondod, ha valami baj van.",
+   "Éppen ezt szoktál mondani, ha valami folyik."
+  ],
+  "6": [
+   "Na jó. Tegnap nem érdekelte, hogy hogy sikerült a vizsgám.",
+   "Oké. De tegnap nem kérdeztél rá, hogy milyen volt a vizsga."
+  ],
+  "7": [
+   "Bassza, a vizsga! Teljesen kimaradt a fejemből.",
+   "A2, a vizsgád! Egyáltalán nem jutott eszembe."
+  ],
+  "8": [
+   "Látod. Pedig egész hete erről beszélek.",
+   "Na, látod. Pedig már egy hete csak erről szólok."
+  ],
+  "9": [
+   "Igazad van. Bocsájt meg nagyon.",
+   "Tényleg igazad van. Nagyon sajnálom."
+  ],
+  "10": [
+   "Nem nagy baj. Csak kicsit rosszul esett.",
+   "Semmi baj. Csak kicsit megbosszantott."
+  ],
+  "11": [
+   "De hogy nem nagy baj! Na, meséld, milyen volt!",
+   "De hogy nem! Na, mondd már, hogy sikerült?"
+  ],
+  "12": [
+   "Ötöst kaptam! Na, látod, most már mosolyogok.",
+   "Ötös lett! Na, látod, most már megmosolyodtam."
+  ]
+ }
+}

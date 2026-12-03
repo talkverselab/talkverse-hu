@@ -1,0 +1,65 @@
+{
+ "base": [
+  "Anna! Végre. Minden rendben veled?",
+  "Igen, persze. Miért?",
+  "Egész nap nem válaszoltál.",
+  "Jaj, tényleg. Otthon hagytam a telefonomat.",
+  "Aha. Hát, jó tudni.",
+  "Haragszol rám?",
+  "Nem haragszom. Aggódtam érted.",
+  "Aggódtál? De hát csak egy nap volt.",
+  "Tudom. De te mindig rögtön válaszolsz.",
+  "Ez igaz. Ne haragudj, nem gondoltam rá.",
+  "Semmi baj. Csak legközelebb szólj előre!",
+  "Szólok. Jó érzés, hogy valaki aggódik értem."
+ ],
+ "var": {
+  "1": [
+   "Anna! Végre itt vagy. Minden oked?",
+   "Anna! Végre. Minden rendben?"
+  ],
+  "2": [
+   "Igen, természeten. Miért kérdezed?",
+   "Persze, igen. Miért?"
+  ],
+  "3": [
+   "Egész nap nem írtál vissza.",
+   "egész nap nem válaszoltál semmire."
+  ],
+  "4": [
+   "Bocs, tényleg. Otthon maradt a mobilm."
+  ],
+  "5": [
+   "Aha. Na japán, jó tudni.",
+   "Értem. Hát, oké."
+  ],
+  "6": [
+   "Haragszol?",
+   "Bánod, hogy nem válaszoltam?"
+  ],
+  "7": [
+   "Nem, csak aggódtam érted.",
+   "Nem haragszom, csak izgultam"
+  ],
+  "8": [
+   "Tényleg aggódtál? De csak egy nap volt.",
+   "Komolyan aggódtál? De hát csak egy nap múlt."
+  ],
+  "9": [
+   "Tudom, de te szokciosan rögtön válaszolsz.",
+   "Értem, de te mindig azonnal írsz vissza."
+  ],
+  "10": [
+   "Pravé. Ne haragudj, teljesen kimaradt a fejemből.",
+   "Igaz. Bocsika, nem is gondoltam rá."
+  ],
+  "11": [
+   "Semmi baj, csak legközelebb jelezd előre!",
+   "Rendben van, csak szólj legközelebb mielőtt elmentnél!"
+  ],
+  "12": [
+   "Szólok. Jó érzés, hogy valaki törődik velem.",
+   "Oké, szólok. Jó tudni, hogy aggódsz értem."
+  ]
+ }
+}

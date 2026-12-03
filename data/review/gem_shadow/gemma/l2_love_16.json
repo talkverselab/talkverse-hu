@@ -1,0 +1,65 @@
+{
+ "base": [
+  "Anna, ráérsz egy percre?",
+  "Igen. Mondd.",
+  "Bocsánatot szeretnék kérni a tegnapi miatt.",
+  "Hallgatlak.",
+  "Nem kellett volna kiabálnom. Hülye voltam.",
+  "Hát, nem voltál túl kedves.",
+  "Tudom. Egész éjjel ezen gondolkodtam.",
+  "Én is. És én sem voltam jobb.",
+  "Te? Te csak igazat mondtál.",
+  "De csúnyán mondtam. Ezt sajnálom.",
+  "Akkor mind a ketten bocsánatot kértünk.",
+  "Igen. Most már megölelhetsz végre."
+ ],
+ "var": {
+  "1": [
+   "Anna, van egy perced?",
+   "Anna, ráérsz most gyorsan?"
+  ],
+  "2": [
+   "Igen, csak mondd.",
+   "Igen, mi az?"
+  ],
+  "3": [
+   "Sajnálom, ami tegnap történt.",
+   "Bocsánat azért, hogy tegnap úgy viselkedtem."
+  ],
+  "4": [
+   "Csak mondd.",
+   "Hallgatlak."
+  ],
+  "5": [
+   "Nem kellett volna kiabálnom, teljesen elbúg voltam.",
+   "Hülye voltam, hogy kiabáltam."
+  ],
+  "6": [
+   "Hát, nem voltál éppen nagyon kedves.",
+   "Hát, nem voltál túl szimpatikus."
+  ],
+  "7": [
+   "Tudom. Egész éjjel ez jarott a fejemben.",
+   "Tisztában vagyok vele, egész éjjel ezen rágottam."
+  ],
+  "8": [
+   "Én is. Sőt, én sem voltam mint gyógyszer.",
+   "Én is gondoltam rá. Én sem voltam éppen példa."
+  ],
+  "9": [
+   "Te? Te csak az igazat mondtad.",
+   "Te? Te csak őszinte voltál."
+  ],
+  "10": [
+   "De nagyon csúnyán fogalmaztam. Ez már bocs."
+  ],
+  "11": [
+   "Szóval most már mindjára bocsánatot kértünk.",
+   "Akkor most már egyenletben vagyunk."
+  ],
+  "12": [
+   "Igen. Na, ölelj már végre!",
+   "Igen. Most már kaphatsz egy ölelést."
+  ]
+ }
+}

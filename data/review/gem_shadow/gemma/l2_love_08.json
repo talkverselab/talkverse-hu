@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Réka! Ne haragudj, hogy késtem.",
+  "Húsz percet. Számoltam.",
+  "Tudom, borzasztó vagyok. Sokáig vártál?",
+  "Mondom, húsz percet.",
+  "A busz nem jött, aztán futottam idáig.",
+  "Látom. Teljesen vörös az arcod.",
+  "Nagyon haragszol?",
+  "Nagyon. Szörnyen haragszom.",
+  "De közben mosolyogsz.",
+  "Nem mosolygok. Ez egy dühös arc.",
+  "Akkor nagyon szép, amikor dühös vagy.",
+  "Jó, megbocsátok. De te fizeted a vacsorát!"
+ ],
+ "var": {
+  "1": [
+   "Réka! Bocsájat, hogy elkéseltem.",
+   "Réka! Ne haragudj, hogy csak most érkeztem."
+  ],
+  "2": [
+   "Húsz percet. Pontosan számoltam.",
+   "Húsz perc. Épp számoltam."
+  ],
+  "3": [
+   "Tudom, nagyon gáz vagyok. Sokáig kellett várnod?",
+   "Tudom, borzasztó vagyok. Régóta vársz?"
+  ],
+  "4": [
+   "Mondtam már, húsz percet.",
+   "Éppen ezt mondom, húsz percet."
+  ],
+  "5": [
+   "Nem jött a busz, utána futottam ide.",
+   "Nem jött a busz, úgyhogy futva jöttem."
+  ],
+  "6": [
+   "Látom. Teljesen vörös lett az arcod.",
+   "Látszik. Egész vörös az arcod."
+  ],
+  "7": [
+   "Súlyosan haragszol?",
+   "Nagyon mérges vagy?"
+  ],
+  "8": [
+   "Nagyon. Egészen szörnyen.",
+   "Igen, nagyon haragszom."
+  ],
+  "9": [
+   "De közben mosolyogsz.",
+   "De most mosolyogsz."
+  ],
+  "10": [
+   "Nem mosolyogok. Ez dühös arc.",
+   "Nem mosolyogok, ez csak a mérgelés."
+  ],
+  "11": [
+   "Akkor nagyon szép vagy, amikor dühös vagy.",
+   "Szépüljél, amikor mérges vagy."
+  ],
+  "12": [
+   "Na jó, megbocsátom. De a vacsorát te fizeted!",
+   "Rendben, elfogadom. Viszont te fizetsz a vacsorát!"
+  ]
+ }
+}

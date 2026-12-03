@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: John이 두 번째 만남을 청하고, Réka는 뜸을 들이다가 먼저 날짜를 말해 버린다.
+
+1. A: Réka, kérdezhetek valamit?  (레카, 뭐 하나 물어봐도 돼?)
+2. B: Persze, mi a kérdés?  (그럼, 뭔데?)
+3. A: Jól éreztem magam veled múltkor. Szeretnélek újra látni.  (저번에 너랑 있어서 즐거웠어. 다시 보고 싶어.)
+4. B: Hmm. Nem is tudom, nem vagyok biztos benne.  (음. 글쎄, 잘 모르겠어.)
+5. A: Á. Túl korán kérdeztem?  (아. 내가 너무 빨리 물어봤나?)
+6. B: Nem, csak éppen nézem a naptáramat.  (아니, 그냥 마침 달력 보는 중이야.)
+7. A: Nem sürgős, gondolkodj rajta nyugodtan.  (급한 거 아니야, 천천히 생각해 봐.)
+8. B: A péntek jó neked? Hétkor?  (금요일 괜찮아? 일곱 시?)
+9. A: Várj egy pillanatot, ezt most tényleg te mondtad?  (잠깐만, 그거 지금 진짜 네가 말한 거야?)
+10. B: Jaj. Azt hiszem, igen.  (아이고. 그런 것 같아.)
+11. A: Oké, péntek lesz akkor. Már nem veheted vissza!  (좋아, 그럼 금요일이야. 이제 못 물러!)
+12. B: Nem is akarom. De ne késs el, legyél pontos!  (무를 생각도 없어. 대신 늦지 말고 제시간에 와!)
+
+핵심 표현:
+key: szeretnélek újra látni | 널 다시 보고 싶어 | 다시 만나자고 청할 때 쓴다.
+key: nem is tudom | 글쎄, 모르겠어 | 바로 답하기 어려울 때 쓴다.
+key: túl korán | 너무 일찍 | 때가 이르다고 할 때 쓴다.
+key: nem sürgős | 급하지 않아 | 서두르지 않아도 된다고 할 때 쓴다.
+key: a péntek jó | 금요일 괜찮아 | 날짜를 제안하며 물을 때 쓴다.
+key: azt hiszem, igen | 그런 것 같아 | 조심스럽게 그렇다고 할 때 쓴다.
+key: ne késs el | 늦지 마 | 시간을 지키라고 할 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_02
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

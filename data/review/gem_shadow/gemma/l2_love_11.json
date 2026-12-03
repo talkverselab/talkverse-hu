@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Mikor megy az utolsó vonatod?",
+  "Tíz perc múlva. Mennem kellene.",
+  "Igen. Menned kellene.",
+  "Akkor miért nem engeded el a kezem?",
+  "Te sem engeded el az enyémet.",
+  "Igaz. Nincs kedvem hazamenni.",
+  "Nekem sincs. Még öt perc?",
+  "Öt perc múlva is ezt fogod mondani.",
+  "Valószínűleg. Honnan tudod?",
+  "Mert én is ezt mondanám.",
+  "Gyerünk, jön a vonat. Most tényleg menj!",
+  "Megyek. De írj, mire hazaérek!"
+ ],
+ "var": {
+  "1": [
+   "Hány órakor jön az utolsó vonatod?",
+   "Mikor indul az utolsó vonatod?"
+  ],
+  "2": [
+   "Tíz perc múlva. Már kellene mennem.",
+   "Tíz percet hagyok még, aztán mennem kell."
+  ],
+  "3": [
+   "Igen, már ideje menned.",
+   "Igaz, már tényleg kellene menned."
+  ],
+  "4": [
+   "Akkor miért nem engeded el a kezem?",
+   "Miért nem engeded el a kezem akkor?"
+  ],
+  "5": [
+   "Te sem engeded el a sajátomat.",
+   "Te sem engeded el a kezem."
+  ],
+  "6": [
+   "Például. Nincs kedvem már hazamenni.",
+   "Igaz. De nincs kedvem menni haza."
+  ],
+  "7": [
+   "Nekem sem. Még öt perc?",
+   "Nekem sincs. Maradjunk még öt percet?"
+  ],
+  "8": [
+   "Öt perc múlva is ugyanezt fogod mondani.",
+   "Szerintem öt perc múlva is ezt fogod mondani."
+  ],
+  "9": [
+   "Valószínűleg. Honnan tudod ezt?",
+   "Valószínűleg. Miért gondolod?"
+  ],
+  "10": [
+   "Mert én is ugyanezt mondanám.",
+   "Mert én is ezt mondnám a helyedben."
+  ],
+  "11": [
+   "Gyerünk, jön már a vonat. Most már menj!",
+   "Na, jön a vonat. Most már tényleg menetelj!"
+  ],
+  "12": [
+   "Megyek. De írj rám, ha hazaértél!",
+   "Megyek már. De írj, amint hazaérek!"
+  ]
+ }
+}

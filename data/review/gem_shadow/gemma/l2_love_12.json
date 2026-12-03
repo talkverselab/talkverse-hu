@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Mikor látlak legközelebb?",
+  "Jaj, nehéz hetem lesz. Hétfőn dolgozom, kedden is.",
+  "És szerdán?",
+  "Szerdán anyukámhoz megyek.",
+  "Csütörtök? Péntek?",
+  "Csütörtökön edzés, pénteken a kolléganőm búcsúzik.",
+  "Értem. Akkor majd valamikor.",
+  "Most szomorú vagy, ugye?",
+  "Nem, dehogy. Na jó, egy kicsit.",
+  "Várj. Szerdán csak ebédre megyek anyához.",
+  "Vagyis este szabad vagy?",
+  "Neked mindig találok időt. Csak keresnem kell."
+ ],
+ "var": {
+  "1": [
+   "Mikor látunk újra?",
+   "Mikor tudnánk találkozni?"
+  ],
+  "2": [
+   "Hát, elég zsúfolt lesz a hetem. Hétfőn meg kedden is dolgozom.",
+   "Báäh, nehéz lesz a hét. Hétfőn is, kedden is munka."
+  ],
+  "3": [
+   "És a szerda?",
+   "Szerdán hogy állsz?"
+  ],
+  "4": [
+   "Szerdán az anyukámhoz megyek.",
+   "Szerdán anyámnál lesznek napom."
+  ],
+  "5": [
+   "Csütörtök? Vagy péntek?",
+   "És a csütörtök? Péntek?"
+  ],
+  "6": [
+   "Csütörtökön edzésem van, pénteken meg egy kollégánőm búcsúztatása.",
+   "Csütörtökön edzés, pénteken pedig egy kollégánőm búcsúzik."
+  ],
+  "7": [
+   "Oké. Akkor valamikor később.",
+   "Értem. Akkor majd beszélünk."
+  ],
+  "8": [
+   "Most már szomorú vagy, mi?",
+   "Most levertél, ugye?"
+  ],
+  "9": [
+   "Nem, egyáltalán. Na jó, egy kicsit.",
+   "Dehogy. Na jó, egy picit."
+  ],
+  "10": [
+   "Várj csak. Szerdán csak ebédre megyek anyukámhoz.",
+   "Tudod mit? Szerdán csak ebédre megyek anyához."
+  ],
+  "11": [
+   "Szóval este szabad vagy?",
+   "Szóval este tudnál?"
+  ],
+  "12": [
+   "Neked mindig megkeresem az időt.",
+   "Neked mindig időt találok, csak egy kicsit nézzük."
+  ]
+ }
+}

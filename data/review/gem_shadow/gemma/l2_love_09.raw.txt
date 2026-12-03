@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Megérkeztél? Köszi a mai estét!", "Hazaértél már? Köszönöm a maiభా!"],
+  "2": ["Én köszönöm, szuperül érztem magam.", "Köszi én is, nagyon jó volt a többzöm."],
+  "3": ["Szeretnék valamit mondani, csak nem mertem.", "Akartam valamit hozzáadni, de csak nem mertem."],
+  "4": ["Hát? Mondd már el!", "Mi az? Csak mondd már!"],
+  "5": ["Hogy nagyon szép voltál ma este.", "Hogy nagyon jól nézkel ma."],
+  "6": ["De jajj. Köszi. Egyébként finom volt a leves, nem?", "Jaj, köszi. Amúgy egész jó volt a leves, szerinted is?"],
+  "7": ["Ígen, finom volt. De most nem a levesre gondolok.", "Képes volt finomra, de most nem a levesről van szó."],
+  "8": ["Tudom. Csak kicsit zavartam.", "Értem. Csak egy kicsit elbeszéltem."],
+  "9": ["Bocsajnalak, nem ez volt a szándékom.", "Ne haragudj, nem akartam zavarni"],
+  "10": ["Semmi baj. Jó volt hallani.", "Ági, nem baj. Jó érzés volt."],
+  "11": ["Szóval máskor is mondhatom?", "Akkor legközelebb is mondhatom?"],
+  "12": ["Mondhatod. De akkor is a levesre fogok térni.", "Kérhetsz, de akkor is a levesről fogunk beszélni."]
+}
+```

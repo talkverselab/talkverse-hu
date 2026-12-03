@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Zsófi, akarok mondani valamit magyarul.", "Zsófi, szeretnék egyet mondani magyarul."],
+  "2": ["Oké, csak mondd.", "Jól van, hallgatlak."],
+  "3": ["Egész hétvégén ezt csiszoltam. Ne nevetj!", "Ezt gyakoroltam egész héten. Ne kacagj!"],
+  "4": ["Nem fogok nevetni, ígérem.", "Szeretem, nem nevetek."],
+  "5": ["Nagyon szeretlek téged enni.", "Téged nagyon szeretnék enni."],
+  "6": ["Mit? Hogy engem szeretnél enni?", "Hogy mit szeretsz? Engem enni?"],
+  "7": ["Á, nem! Rossz volt valamit, ugye?", "Jaj, nem! Valami elmenett, hogy?"],
+  "8": ["Kicsit. De szerintem értem, mire gondoltál.", "Egy kicsit. De szerintem tudom, mit akartál mondani."],
+  "9": ["Csak azt akartam mondani, hogy szeretlek.", "Csak azt akartam elmondani, hogy szeretlek."],
+  "10": ["Így már sokkal jobb.", "Így már jó."],
+  "11": ["És te? Te mit mondasz erre?", "És te? Mit mondasz erre?"],
+  "12": ["Azt, hogy én is. De ne egyél meg!", "Azt, hogy én is. De engem ne egyél!"]
+}
+```

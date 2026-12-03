@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Szép itt este, ugye?",
+  "Nagyon. Szeretek a folyó mellett sétálni.",
+  "Nem fázol? Hideg a szél.",
+  "Egy kicsit fázik a kezem.",
+  "Aha. Az enyém meleg.",
+  "Tényleg? Az jó neked.",
+  "Igen. Szóval, ha szeretnéd, akkor esetleg…",
+  "Akkor esetleg mi?",
+  "Semmi. Nézd, milyen szép az a híd!",
+  "John, tíz perce akarod megfogni a kezem.",
+  "Ennyire látszik?",
+  "Nagyon. Na, add ide, mert megfagyok!"
+ ],
+ "var": {
+  "1": [
+   "Szép itt este, nem?",
+   "Nyugodnyú van itt este, ugye?"
+  ],
+  "2": [
+   "Igen. Imádom a folyónak a partján sétálni.",
+   "Valóban. Szeretem a folyó menti sétálást."
+  ],
+  "3": [
+   "Nem fázol? Zavarja a szél.",
+   "Nem hideg neked? Durván fúj."
+  ],
+  "4": [
+   "Kicsit fázik a kezem.",
+   "A kezem egy kicsit lefagyott."
+  ],
+  "5": [
+   "Értem. Az enyém meleg.",
+   "Aha. Az enyémben viszont meleg van."
+  ],
+  "6": [
+   "Tényleg? Szerencsés vagy.",
+   "Ó, tényleg? Jó neked."
+  ],
+  "7": [
+   "Igen. Szóval, ha akarod, akkor esetleg...",
+   "Igen. Szóval, ha szívesen, akkor esetleg..."
+  ],
+  "8": [
+   "Hát, mi esetleg?",
+   "Hát mi legyen esetleg?"
+  ],
+  "9": [
+   "Semmi. Nézd csak, milyen szép az a híd!",
+   "Felelejts. Nézd, milyen gyönyörű az a híd!"
+  ],
+  "10": [
+   "John, már tíz perce akarod megfogni a kezem.",
+   "John, már tíz perce próbálkozol, hogy megfogd a kezem."
+  ],
+  "11": [
+   "Ennyire egyértelmű?",
+   "Annyira látszik?"
+  ],
+  "12": [
+   "Kutya annyira. Na, add ide a kezed, mert megfagyok!",
+   "Rendesen. Na, nyúlj ide, mert már lefagyok!"
+  ]
+ }
+}
