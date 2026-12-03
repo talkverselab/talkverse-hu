@@ -3,7 +3,7 @@ title: 비밀 하나씩
 scene: Zsófi가 작은 비밀을 털어놓고, John도 하나를 털어놓는다.
 A | Min gondolkodsz? Olyan csendes vagy. | 무슨 생각 해? 되게 조용하네. | min gondolkodsz = 무슨 생각 해
 B | Elmondjak neked egy titkot? | 비밀 하나 말해 줄까? | elmondjak egy titkot = 비밀 하나 말해 줄까
-A | Persze! Nem mondom el senkinek. | 그럼! 아무한테도 말 안 할게. | nem mondom el senkinek = 아무한테도 말 안 해
+A | Persze! Soha nem mondom el senkinek. | 그럼! 절대 아무한테도 말 안 할게. | nem mondom el senkinek = 아무한테도 말 안 해
 B | De tényleg ne! Ígérd meg! | 진짜 하지 마! 약속해! | ígérd meg = 약속해
 A | Megígérem. Na, mi az? | 약속할게. 자, 뭔데? | na, mi az = 자, 뭔데
 B | Félek a sötétben. Még most is égve hagyom a lámpát. | 나 어두운 게 무서워. 지금도 불을 켜 놓고 자. | félek a sötétben = 어두운 게 무서워
@@ -33,7 +33,7 @@ B | Szeretnék egyszer egy kis pékséget nyitni. | 언젠가 작은 빵집을 �
 A | Pékséget? De hiszen te bankban dolgozol! | 빵집? 아니, 너 은행에서 일하잖아! | de hiszen = 아니, ~잖아
 B | Tudom. Ezért mondtam, hogy ne nevess. | 알아. 그래서 웃지 말라고 한 거야. | ezért mondtam = 그래서 말한 거야
 A | Nem nevetek. Csak meglepődtem. Tudsz sütni? | 안 웃어. 그냥 놀랐어. 빵 구울 줄 알아? | tudsz sütni = 빵 구울 줄 알아
-B | Minden vasárnap sütök. A nagymamám tanított. | 일요일마다 구워. 할머니가 가르쳐 주셨어. | a nagymamám tanított = 할머니가 가르쳐 주셨어
+B | Minden vasárnap sütök. Még gyerek voltam, amikor a nagymamám tanított. | 일요일마다 구워. 어릴 때 할머니가 가르쳐 주셨어. | a nagymamám tanított = 할머니가 가르쳐 주셨어
 A | És miért nem csinálod? | 그런데 왜 안 해? | miért nem csinálod = 왜 안 해
 B | Mert félek. Mi lesz, ha nem sikerül? | 겁나니까. 잘 안 되면 어떡해? | mi lesz, ha = ~하면 어떡해
 A | És mi lesz, ha sikerül? Én leszek az első vendéged. | 잘되면 어떡할 건데? 내가 첫 손님이 될게. | az első vendéged = 네 첫 손님
@@ -78,7 +78,7 @@ title: 부모님이 너 보고 싶대
 scene: Zsófi가 집에 초대하자 John은 부모님께 헝가리어로 뭐라고 인사할지 걱정한다.
 A | Mit mondtál? A szüleid meg akarnak ismerni? | 뭐라고? 너희 부모님이 날 만나고 싶어 하신다고? | meg akarnak ismerni = 만나 보고 싶어 해
 B | Igen. Vasárnap ebédre várnak minket. | 응. 일요일 점심에 우릴 기다리셔. | ebédre várnak = 점심에 초대했어
-A | Vasárnap? Az már négy nap múlva van! | 일요일? 그거 나흘 뒤잖아! | négy nap múlva = 나흘 뒤
+A | Vasárnap? Az már három nap múlva van! | 일요일? 그거 사흘 뒤잖아! | három nap múlva = 사흘 뒤
 B | Nyugi. Anya már azt kérdezte, mit szeretsz enni. | 진정해. 엄마가 벌써 네가 뭘 좋아하는지 물어보셨어. | nyugi = 진정해
 A | De hogy köszönjek nekik? Szia? | 근데 뭐라고 인사해? 「szia」? | hogy köszönjek = 뭐라고 인사해
 B | Jaj, ne! Azt mondd, hogy „jó napot kívánok”. | 아, 안 돼! 「jó napot kívánok」라고 해. | azt mondd, hogy = ~라고 말해
@@ -86,7 +86,7 @@ A | Jó napot kívánok. Jól mondtam? | Jó napot kívánok. 맞게 했어? | j
 B | Tökéletes. És apának fogj kezet! | 완벽해. 그리고 아빠랑은 악수해! | fogj kezet = 악수해
 A | És tegeznem vagy magáznom kell őket? | 그리고 반말을 써야 해, 존댓말을 써야 해? | tegezni vagy magázni = 반말하다 또는 존댓말하다
 B | Magázd őket, amíg nem szólnak. Úgyis szólni fognak. | 말씀하시기 전까진 존댓말 써. 어차피 편하게 하라고 하실 거야. | úgyis = 어차피
-A | Ezt mind le kell írnom. | 이거 다 적어 놔야겠다. | le kell írnom = 적어 놔야 해
+A | Ez mind fontos. Le kell írnom. | 이거 다 중요하네. 적어 놔야겠다. | le kell írnom = 적어 놔야 해
 B | Ne félj, már most szeretnek, mert miattad mosolygok. | 겁내지 마, 내가 너 때문에 웃으니까 벌써 널 좋아하셔. | ne félj = 겁내지 마
 key: meg akarnak ismerni | 만나 보고 싶어 해 | 누가 상대를 만나고 싶어 할 때 쓴다.
 key: ebédre várnak minket | 점심에 우리를 기다려 | 식사에 초대받았다고 할 때 쓴다.
@@ -112,7 +112,7 @@ B | Mindenkire mosolygok. Ez nem számít. | 난 누구한테나 웃어. 그건 
 A | Dehogynem számít. Azért mertem megszólalni. | 치고말고. 그래서 내가 말 걸 용기가 났는데. | dehogynem = 치고말고(당연히 그렇지)
 B | Szóval a mosolyom miatt vagyunk most együtt? | 그러니까 우리가 지금 같이 있는 게 내 웃음 때문이야? | miatt = ~때문에
 A | Pontosan. Szóval te kezdted. | 바로 그거야. 그러니까 네가 시작한 거야. | te kezdted = 네가 시작했어
-B | Jó, legyen. Akkor ez volt a legjobb mosolyom. | 좋아, 그렇다 치자. 그럼 그게 내 최고의 웃음이었네. | jó, legyen = 좋아, 그렇다 치자
+B | Jó, legyen. Akkor ez volt a világ legjobb mosolya. | 좋아, 그렇다 치자. 그럼 그게 세상에서 제일 좋은 웃음이었네. | jó, legyen = 좋아, 그렇다 치자
 key: emlékszel | 기억나 | 지난 일을 기억하는지 물을 때 쓴다.
 key: az ugyanaz | 그게 그거야 | 둘이 다르지 않다고 할 때 쓴다.
 key: merre van | 어느 쪽이야 | 가는 방향을 물을 때 쓴다.
@@ -209,7 +209,7 @@ A | A hegyekben meg egész nap gyalogolni kell. | 산에서는 또 하루 종일
 B | Az a jó benne! Friss levegő, csend. | 그게 좋은 거지! 맑은 공기, 고요함. | az a jó benne = 그게 좋은 점이야
 A | Én pihenni szeretnék, nem hegyet mászni. | 난 쉬고 싶은 거지, 산 타고 싶은 게 아니야. | pihenni szeretnék = 쉬고 싶어
 B | Akkor mi legyen? Nem megyünk sehova? | 그럼 어떡해? 아무 데도 안 가? | mi legyen = 어떡할까
-A | Várj. Van olyan tenger, ahol hegyek is vannak? | 잠깐. 산도 있는 바다가 있나? | van olyan = 그런 게 있어
+A | Várj. Van olyan hely, ahol tenger is van, hegyek is? | 잠깐. 바다도 있고 산도 있는 곳이 있나? | van olyan = 그런 게 있어
 B | Persze, hogy van. Ez okos ötlet. | 당연히 있지. 똑똑한 생각이네. | persze, hogy van = 당연히 있지
 A | Akkor reggel te mászol hegyet, én alszom a parton. | 그럼 아침에 넌 산 타고, 난 바닷가에서 잘게. | a parton = 바닷가에서
 B | És délután együtt úszunk. Megegyeztünk! | 그리고 오후엔 같이 수영하고. 정했다! | megegyeztünk = 합의했어

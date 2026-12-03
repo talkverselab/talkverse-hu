@@ -11,7 +11,7 @@ A | Nekem sincs. Még öt perc? | 나도 싫어. 오 분만 더? | még öt perc
 B | Öt perc múlva is ezt fogod mondani. | 오 분 뒤에도 너 그 말 할 거잖아. | ezt fogod mondani = 넌 그 말을 할 거야
 A | Valószínűleg. Honnan tudod? | 아마도. 어떻게 알아? | honnan tudod = 어떻게 알아
 B | Mert én is ezt mondanám. | 나라도 그렇게 말할 거니까. | én is ezt mondanám = 나라도 그렇게 말할 거야
-A | Figyelj, jön a vonat. Most tényleg menj! | 봐, 기차 온다. 이제 진짜 가! | most tényleg = 이제 진짜
+A | Gyerünk, jön a vonat. Most tényleg menj! | 자, 기차 온다. 이제 진짜 가! | most tényleg = 이제 진짜
 B | Megyek. De írj, mire hazaérek! | 갈게. 근데 내가 집에 도착할 때쯤 문자 해! | írj = 문자 해
 key: mennem kellene | 가야 하는데 | 가야 하지만 내키지 않을 때 쓴다.
 key: nem engeded el | 안 놓아 | 붙잡고 놓지 않을 때 쓴다.
@@ -130,8 +130,8 @@ A | Szia! Bocsi, megint késtem egy kicsit. | 안녕! 미안, 또 조금 늦었�
 B | Egy kicsit? John, ez már a harmadik alkalom a héten. | 조금? 존, 이번 주만 벌써 세 번째야. | a harmadik alkalom = 세 번째
 A | Tudom, de most tényleg nem én tehetek róla. | 알아, 근데 이번엔 진짜 내 탓이 아니야. | nem én tehetek róla = 내 탓이 아니야
 B | Na, halljuk! Most mi volt? | 자, 들어 보자! 이번엔 뭐였어? | na, halljuk = 자, 들어 보자
-A | Nem találtam a kulcsomat. | 열쇠를 못 찾았어. | nem találtam = 못 찾았어
-B | Múltkor a pénztárcádat nem találtad. | 저번엔 지갑을 못 찾았고. | múltkor = 저번에
+A | Nem találtam a kulcsomat, pedig a helyén volt. | 열쇠를 못 찾았어, 제자리에 있었는데도. | nem találtam = 못 찾았어
+B | Múltkor meg a pénzedet nem találtad. | 저번엔 또 돈을 못 찾았고. | múltkor = 저번에
 A | Az más volt. Az a kabátomban volt. | 그건 달라. 그건 외투 안에 있었어. | az más volt = 그건 달랐어
 B | Nem az a baj, hogy késel. Hanem hogy nem szólsz. | 늦는 게 문제가 아니야. 말을 안 하는 게 문제지. | nem az a baj, hogy = ~가 문제가 아니야
 A | Ebben igazad van. Írnom kellett volna. | 그건 네 말이 맞아. 문자를 했어야 했어. | írnom kellett volna = 문자를 했어야 했어
@@ -156,7 +156,7 @@ B | Várj, te honnan tudod? | 잠깐, 너 어떻게 알아? | honnan tudod = 어
 A | Egyszer mondtad, még tavasszal. | 네가 한 번 말했어, 봄에. | egyszer mondtad = 한 번 말했어
 B | Az hónapokkal ezelőtt volt! | 그게 몇 달 전인데! | hónapokkal ezelőtt = 몇 달 전에
 A | Felírtam. Nem akartam elfelejteni. | 적어 뒀어. 잊고 싶지 않았거든. | felírtam = 적어 뒀어
-B | Ezt nem hiszem el. Még a testvérem is elfelejtette. | 못 믿겠어. 우리 언니도 잊었는데. | még a testvérem is = 우리 언니조차
+B | Ezt nem hiszem el. Még a családom is elfelejtette. | 못 믿겠어. 우리 가족도 잊었는데. | még a családom is = 우리 가족조차
 A | Hoztam neked valamit. Nem nagy dolog. | 너 주려고 뭘 가져왔어. 대단한 건 아니야. | hoztam neked valamit = 너 주려고 뭘 가져왔어
 B | Nem kellett volna! Mi ez? | 안 그래도 되는데! 이게 뭐야? | nem kellett volna = 안 그래도 되는데
 A | Nyisd ki! Remélem, tetszik. | 열어 봐! 마음에 들면 좋겠다. | remélem, tetszik = 마음에 들면 좋겠어
@@ -207,7 +207,7 @@ A | Átmegyek hozzád. Mit vigyek? | 내가 갈게. 뭐 가져갈까? | mit vigy
 B | Ne gyere, még elkapod tőlem. | 오지 마, 너까지 옮아. | ne gyere = 오지 마
 A | Nem érdekel. Van otthon teád? | 상관없어. 집에 차는 있어? | nem érdekel = 상관없어
 B | Nincs. De tényleg nem kell jönnöd. | 없어. 근데 진짜 안 와도 돼. | nem kell jönnöd = 안 와도 돼
-A | Jó. Akkor nem megyek. | 알았어. 그럼 안 갈게. | akkor nem megyek = 그럼 안 갈게
+A | Jó. Akkor nem megyek oda. | 알았어. 그럼 거기 안 갈게. | akkor nem megyek = 그럼 안 갈게
 B | Ó. Rendben. | 아. 그래. | rendben = 그래
 A | Most csalódott vagy, ugye? | 너 지금 실망했지? | csalódott vagy = 실망했구나
 B | Nem. Na jó, de. Egy kicsit. | 아니. 그래, 맞아. 조금. | na jó, de = 그래, 맞아

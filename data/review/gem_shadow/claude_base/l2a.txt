@@ -34,7 +34,7 @@ A | Ó. Túl korán kérdeztem? | 아. 내가 너무 빨리 물어봤나? | túl
 B | Nem, csak nézem a naptáramat. | 아니, 그냥 달력 보는 중이야. | nézem a naptáramat = 달력을 보고 있어
 A | Nem sürgős. Ráérsz gondolkodni. | 급한 거 아니야. 천천히 생각해도 돼. | ráérsz gondolkodni = 천천히 생각해도 돼
 B | A péntek jó? Hétkor? | 금요일 괜찮아? 일곱 시? | a péntek jó = 금요일 괜찮아
-A | Várj, ezt most te mondtad? | 잠깐, 그거 지금 네가 말한 거야? | ezt most te mondtad = 그거 지금 네가 말했어
+A | Várj egy pillanatot, ezt most te mondtad? | 잠깐만, 그거 지금 네가 말한 거야? | ezt most te mondtad = 그거 지금 네가 말했어
 B | Jaj. Azt hiszem, igen. | 아이고. 그런 것 같아. | azt hiszem, igen = 그런 것 같아
 A | Akkor péntek. Már nem veheted vissza! | 그럼 금요일. 이제 못 물러! | nem veheted vissza = 못 무른다
 B | Nem is akarom. Csak ne késs el! | 무를 생각도 없어. 늦지만 마! | ne késs el = 늦지 마
@@ -85,7 +85,7 @@ B | És te? Biztos valami hangosat. | 너는? 분명 뭔가 시끄러운 거겠�
 A | Eltaláltad. Minél hangosabb, annál jobb. | 맞혔어. 시끄러울수록 좋아. | eltaláltad = 맞혔어
 B | Jaj ne. Akkor mi sosem megyünk együtt koncertre. | 아, 안 돼. 그럼 우린 콘서트는 영영 같이 못 가겠다. | jaj ne = 아, 안 돼
 A | Miért ne? Egyszer te választasz, egyszer én. | 왜 못 가? 한 번은 네가 고르고 한 번은 내가. | egyszer te, egyszer én = 한 번은 너, 한 번은 나
-B | Ez igazságosan hangzik. | 그건 공평하게 들리네. | igazságosan hangzik = 공평하게 들려
+B | Szerintem ez igazságosan hangzik. | 내 생각엔 그거 공평하게 들려. | igazságosan hangzik = 공평하게 들려
 A | És közben mindketten szenvedünk egy kicsit. | 그러면서 둘 다 조금씩 괴롭고. | mindketten = 둘 다
 B | De legalább együtt szenvedünk. | 그래도 같이 괴로운 거잖아. | de legalább = 그래도 적어도
 key: milyen zenét szeretsz | 어떤 음악 좋아해 | 취향을 물을 때 쓴다.
@@ -153,7 +153,7 @@ title: 영화는 못 고르고
 scene: 첫 데이트로 영화를 보기로 했지만 볼 영화를 못 골라 결국 다른 걸 하기로 한다.
 A | Anna, van kedved moziba menni szombaton? | 안나, 토요일에 영화 보러 갈래? | van kedved = ~할 마음 있어
 B | Van! Mit nézünk meg? | 좋아! 뭐 볼까? | mit nézünk meg = 뭐 볼까
-A | Van egy új vígjáték. Azt mondják, jó. | 새로 나온 코미디가 있어. 재밌대. | azt mondják = ~라고들 해
+A | Van egy új vígjáték. Azt mondják, remek. | 새로 나온 코미디가 있어. 아주 좋대. | azt mondják = ~라고들 해
 B | Vígjáték? Én inkább valami izgalmasat néznék. | 코미디? 난 뭔가 긴장감 있는 걸 보고 싶은데. | én inkább = 난 차라리
 A | Jó, akkor egy krimit? | 좋아, 그럼 범죄물? | akkor = 그럼
 B | Az túl sötét. Utána nem tudok aludni. | 그건 너무 어두워. 보고 나면 잠을 못 자. | nem tudok aludni = 잠을 못 자
@@ -161,7 +161,7 @@ A | Akkor mit szeretnél? | 그럼 뭐가 좋겠어? | mit szeretnél = 뭘 원�
 B | Nem tudom. Te válassz! | 모르겠어. 네가 골라! | te válassz = 네가 골라
 A | De hiszen kettőt már választottam! | 아니, 벌써 두 개나 골랐잖아! | de hiszen = 아니, ~잖아
 B | Igaz. Bocsi, nehéz eset vagyok. | 맞네. 미안, 내가 까다롭지. | nehéz eset vagyok = 내가 까다로운 사람이야
-A | Tudod mit? Sétáljunk inkább, és együnk egy fagyit. | 있잖아, 차라리 걷자, 아이스크림도 먹고. | tudod mit = 있잖아
+A | Tudod mit? Sétáljunk inkább a városban, és együnk egy fagyit. | 있잖아, 차라리 시내를 걷자, 아이스크림도 먹고. | tudod mit = 있잖아
 B | Na, ez az első dolog, amiben egyetértünk. | 봐, 이게 우리가 처음으로 뜻이 맞은 거네. | egyetértünk = 우리 뜻이 맞아
 key: van kedved | ~할 마음 있어 | 같이 무엇을 하자고 청할 때 쓴다.
 key: azt mondják | ~라고들 해 | 들은 얘기를 전할 때 쓴다.
