@@ -107,10 +107,13 @@ class UiLang {
     try {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
-    try {
-      final f = await _contentFile(code);
-      if (f.existsSync()) texts.add(await f.readAsString());
-    } catch (_) {}
+    // 고른 언어의 뜻풀이가 아직 없으면 영어 뜻풀이라도 — 그 위에 고른 언어 것을 얹는다(vi 5286523)
+    for (final c in {'en', code}) {
+      try {
+        final f = await _contentFile(c);
+        if (f.existsSync()) texts.add(await f.readAsString());
+      } catch (_) {}
+    }
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
@@ -134,7 +137,10 @@ class UiLang {
     }
     _s = s;
     _t = t;
-    if (fetch) _fetchContent(code).ignore();
+    if (fetch) {
+      if (code != 'en') _fetchContent('en').ignore();
+      _fetchContent(code).ignore();
+    }
   }
 
   /// 학습 자료 뜻풀이 묶음 — 언어마다 크므로(수만 문장) 고른 언어 것만, 서버 자리
