@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Szia Anna! Jól érkeztél haza?", "Szia Anna! Minden rendben volt az utazással?"],
+  "2": ["Szia! Igen, most léptek be a ajtón.", "Szia! Igen, most érkeztem meg."],
+  "3": ["Csak úgy érdeklődtem.", "Csak szerettem volna lemarni."],
+  "4": ["Képes tőled. Nem is számítottam rá, hogy írsz.", "Süperszép. Nem is gondoltam, hogy keresel."],
+  "5": ["Komolyan?", "Tényleg?"],
+  "6": ["Na jó, egy kicsit reménykedtem.", "Oké, egy kicsit vártam"],
+  "7": ["Én meg már fél órája frissítem a telefont.", "Én már fél órája csak a mobilt nézem."],
+  "8": ["Fél órája? Miért nem írtál korábban?", "Fél órája? És miért nem küldöttél valamit előbb?"],
+  "9": ["Nem akartam túl türelmetlennek tűnni.", "Félrértem, hogy túl gyors lesz."],
+  "10": ["Hát, én sem akartam elsőnek szólni.", "Hát, én sem akartam én kezdem."],
+  "11": ["Akkor mindketten nyomáknak voltunk.", "Szóval mind a kettőnk butaságot csinált."],
+  "12": ["Úgy tűnik. De szuper este volt, John.", "Úgy látszik. De nagyon jó volt az este, John."]
+}
+```

@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Szia Zsófi! Minden rendben?",
+  "Igen. Csak éppen rád gondoltam.",
+  "Rám? Miért, mi történt?",
+  "Semmi. Nem kell, hogy történjen valami.",
+  "Igaz. Csak meglepődtem.",
+  "Rossz értelemben?",
+  "Dehogy! Nagyon is jó értelemben.",
+  "Láttam egy piros biciklit, és te jutottál eszembe.",
+  "Mert múltkor leestem róla?",
+  "Igen. És mert utána is nevettél.",
+  "Jó tudni, hogy erről jutok eszedbe.",
+  "Nem csak erről. De azt majd máskor mondom el."
+ ],
+ "var": {
+  "1": [
+   "Szia Zsófi! Hogy vagy?",
+   "Szia Zsófi! Minden okos?"
+  ],
+  "2": [
+   "Igen, pont rád gondoltam.",
+   "Igen, éppen most jutottál eszembe."
+  ],
+  "3": [
+   "Rám? Miért, mi történt?",
+   "Én? Miért, történt valami?"
+  ],
+  "4": [
+   "Semmi, nem kell történtnek valaminek.",
+   "Semmi, csak úgy gondoltam rád."
+  ],
+  "5": [
+   "Igaz, csak kicsit meglepődtem.",
+   "Valóban, csak furcsának találtam."
+  ],
+  "6": [
+   "Rossz értelemben?",
+   "Szerinted rossz értelemben?"
+  ],
+  "7": [
+   "Dehogy! És nagyon is jó.",
+   "Ugyanáráé! Sőt, nagyon jó."
+  ],
+  "8": [
+   "Láttam egy piros biciklit, és eszedbe jutottál.",
+   "Egy piros bringát láttam, és rögtön rád gondoltam."
+  ],
+  "9": [
+   "Azért, mert múltkor leestem róla?",
+   "Mert legutóbb leestem róla?"
+  ],
+  "10": [
+   "Igen, és mert utána is tudtál nevetni.",
+   "Igen, és mert utána is nevettél."
+  ],
+  "11": [
+   "Kellemes tudni, hogy ez jut eszedbe.",
+   "Hát, jó tudni, hogy erre gondolsz."
+  ],
+  "12": [
+   "Nem csak erre. De azt majd később mondom.",
+   "Nem csak erre. De azt majd máskor mesélem."
+  ]
+ }
+}

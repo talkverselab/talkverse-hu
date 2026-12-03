@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Réka, kérdezhetek valamit?",
+  "Persze. Mi az?",
+  "Jó volt veled a múltkor. Szeretnélek újra látni.",
+  "Hm. Nem is tudom.",
+  "Ó. Túl korán kérdeztem?",
+  "Nem, csak nézem a naptáramat.",
+  "Nem sürgős. Ráérsz gondolkodni.",
+  "A péntek jó? Hétkor?",
+  "Várj egy pillanatot, ezt most te mondtad?",
+  "Jaj. Azt hiszem, igen.",
+  "Akkor péntek. Már nem veheted vissza!",
+  "Nem is akarom. Csak ne késs el!"
+ ],
+ "var": {
+  "1": [
+   "Réka, kérdezhetek valamit?",
+   "Réka, kérhetem a figyelmedet egy percre?"
+  ],
+  "2": [
+   "Csak nyugodtan. Mi legyen?",
+   "Persze, mi a kérdés?"
+  ],
+  "3": [
+   "Szuper volt veled legutóbb, szívesen látlak újra.",
+   "Jól éreztem magam veled múltkor, találkozzunk újra!"
+  ],
+  "4": [
+   "Hm. Nem tudom most egyből.",
+   "Hmm. Nem vagyok biztos benne."
+  ],
+  "5": [
+   "Ó. Túl korai volt a kérdés?",
+   "Á. Túl gyorsan kérdeztem?"
+  ],
+  "6": [
+   "Nem, csak éppen nézem a naptáramat.",
+   "Nem, csak hogy legyen időm ellenőrizni a naptáramat."
+  ],
+  "7": [
+   "Sürgős nem, gondolkodj rajta nyugodtan.",
+   "Nem kell sietni, ráérsz mérlegelni."
+  ],
+  "8": [
+   "Jó a péntek? Hétre?",
+   "Megtenné a péntek hétkor?"
+  ],
+  "9": [
+   "Várj egy perc, ezt most tényleg te mondtad?",
+   "Hátra egy pillanat, ez most komolyan az volt?"
+  ],
+  "10": [
+   "Hát igen, úgy tűnik.",
+   "Jaj, úgy hiszem, igen."
+  ],
+  "11": [
+   "Akkor péntek. Már nem lehet visszavonni!",
+   "Oké, péntek lesz akkor. Már nem veheted vissza!"
+  ],
+  "12": [
+   "Nem is akarom. Csak ne csússz!",
+   "Nem is akarom. De legyél pontos!"
+  ]
+ }
+}

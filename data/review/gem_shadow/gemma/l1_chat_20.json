@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Mit csinálsz a hétvégén?",
+  "Jaj, nagyon sok mindent.",
+  "Például?",
+  "Szombaton foci, aztán mozi, vasárnap kirándulás.",
+  "Hű. Nekem nincs semmi tervem.",
+  "Akkor gyere velünk vasárnap!",
+  "Komolyan? Nem zavarok?",
+  "Dehogy! Csak hozz jó cipőt."
+ ],
+ "var": {
+  "1": [
+   "Mi a terved a hétvégére?",
+   "Mit tervezel a hétvégére?"
+  ],
+  "2": [
+   "Hát, rengeteg minden.",
+   "Jaj, tele vagyok programmal."
+  ],
+  "3": [
+   "Mint például?",
+   "Mesélj részleteket!"
+  ],
+  "4": [
+   "Szombaton foci, utána mozi, vasárnap pedig kirándulás.",
+   "Szombaton megyek focizni, aztán moziba, vasárnap pedig kirándulunk."
+  ],
+  "5": [
+   "Hű. Én még semmit nem terveztem.",
+   "Az durva. Nekem nincs még semmi program."
+  ],
+  "6": [
+   "Akkor gyere te is velünk vasárnap!",
+   "Tárgyalás Fukár, gyere te is velünk vasárnap!"
+  ],
+  "7": [
+   "Tényleg? Nem zavarom ezzel?",
+   "Komolyan? Nem gond, ha csatlakozom?"
+  ],
+  "8": [
+   "Hát persze, hogy nem! Csak legyen nálad jó cipő.",
+   "Dehogy, teljesen oké! Csak vegyél egy jó cipőt."
+  ]
+ }
+}

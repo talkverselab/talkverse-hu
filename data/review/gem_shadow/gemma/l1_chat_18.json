@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Zsófi, nem fogod elhinni!",
+  "Na, mi történt? Mesélj!",
+  "Ma magyarul kértem kenyeret a boltban.",
+  "És? Megértették?",
+  "Igen! Azt mondtam, amit tegnap tanítottál.",
+  "De jó! Nagyon büszke vagyok rád.",
+  "Köszönöm, ez neked köszönhető.",
+  "Ugyan már. Holnap jön a következő mondat!"
+ ],
+ "var": {
+  "1": [
+   "Zsófi, nem fogod elhinni!",
+   "Zsófi, hallgasd csak ezt!"
+  ],
+  "2": [
+   "Na, mi a helyzet? Meséld!",
+   "Hát mi történt? Lőjön!"
+  ],
+  "3": [
+   "Ma már magyarul kértem a kenyeret a boltban.",
+   "Sikerült magyarul megvennem a kenyeret a boltban."
+  ],
+  "4": [
+   "És mi történt? Megértették?",
+   "És? Értették, mit mondottál?"
+  ],
+  "5": [
+   "Igen! Pont azt mondtam, amit tegnap tanítottál.",
+   "Igen! pontosan azt használtam, amit tegnap mutatottál."
+  ],
+  "6": [
+   "Szuper! Nagyon büszke vagyok rád.",
+   "De jó! Gratulálok, büszke vagyok rád."
+  ],
+  "7": [
+   "Köszi, csak neked köszönhető.",
+   "Köszi, ez mind a te érdemed."
+  ],
+  "8": [
+   "Ne sokat beszélj. Holnap jön a következő mondat!",
+   "Ugyan már. Holnap tanulunk egy újat!"
+  ]
+ }
+}

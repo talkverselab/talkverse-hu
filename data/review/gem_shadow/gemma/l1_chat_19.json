@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Szia! Mi újság?",
+  "Ülsz? Van egy nagy hírem.",
+  "Ülök. Na, mondd!",
+  "Van egy kutyám! Ma hoztam haza.",
+  "Nem hiszem el. Te félsz a kutyáktól!",
+  "Ettől az egytől nem. Várj, küldök képet.",
+  "Jaj, de kicsi! Mi a neve?",
+  "Még nincs neve. Segítesz találni egyet?"
+ ],
+ "var": {
+  "1": [
+   "Szia! Hogy vagy?",
+   "Szia! Mi a helyzet?"
+  ],
+  "2": [
+   "Leülsz? Van egy brutális hírem.",
+   "Ülsz már? Van egy nagy hírem."
+  ],
+  "3": [
+   "Igen, ülök. Szólj már!",
+   "Ülök. Na, spillents!"
+  ],
+  "4": [
+   "Kutyám van! Ma hoztam haza.",
+   "Kutyát vettem! Ma jött haza."
+  ],
+  "5": [
+   "Hát ne mondd! Te kanálzod a kutyáktól!",
+   "Nem hiszem! Te kanálzod a kutyáktól!"
+  ],
+  "6": [
+   "Erre nem félek. Várj, küldök egy fotót.",
+   "Erre nem. Egy perc, küldök képet."
+  ],
+  "7": [
+   "De apró csak! Hogy hívják?",
+   "De kicsi csak! Mi a neve?"
+  ],
+  "8": [
+   "Még nincs neve. Tudnál segíteni?",
+   "Még nem találtam neki nevet. Segíts egyet kiszűre!"
+  ]
+ }
+}

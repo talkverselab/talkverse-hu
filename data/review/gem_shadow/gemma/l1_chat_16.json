@@ -1,0 +1,45 @@
+{
+ "base": [
+  "Mondd meg őszintén: jó a magyarom?",
+  "Nagyon jó! Mindent értek, amit írsz.",
+  "Tényleg? Mindig félek, hogy rosszul írok.",
+  "Ne félj! Így lehet tanulni.",
+  "Köszi. Akkor ma nem volt hibám?",
+  "Hát, egy volt. De csak egy kicsi.",
+  "Tudtam! Melyik volt az?",
+  "Majd este megmutatom. De tényleg ügyes vagy!"
+ ],
+ "var": {
+  "1": [
+   "Mondd őszintén, jó a magyarom?",
+   "Légy őszinte, úgy érzed, jól beszélek magyarul?"
+  ],
+  "2": [
+   "Szuper! Minden egyes szót értek."
+  ],
+  "3": [
+   "Tényleg? Mindig aggódom, hogy elírnék valamit.",
+   "Komolyan? Szorongom, hogy nyelvtani hibákat csinálok."
+  ],
+  "4": [
+   "Ne aggódj! Így fogod elsajátítani.",
+   "Ne félj, így lehet tanulni."
+  ],
+  "5": [
+   "Köszi. Szóval ma egyáltalán nem hibáztam?",
+   "Köszi. Akkor ma tiszta volt a szöveg?"
+  ],
+  "6": [
+   "Hát, volt egy, de csak apróság.",
+   "Volt egy hiba, de csak egy apródi."
+  ],
+  "7": [
+   "Tudtam, hogy lesz valamit! Melyik volt?",
+   "Sejtettem! Hol rontottam?"
+  ],
+  "8": [
+   "Este megmutatom neked. De tényleg nagyon ügyes vagy!",
+   "Majd este lemutatom. De komolyan, nagyon jól megyél!"
+  ]
+ }
+}

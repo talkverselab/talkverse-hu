@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Dávid, segítenél nekem egy kicsit?",
+  "Persze. Miben?",
+  "Írtam egy rövid levelet magyarul. Megnéznéd?",
+  "Most éppen dolgozom. Este jó lesz?",
+  "Jó, nem sürgős.",
+  "Kinek írtad amúgy?",
+  "A szomszédomnak. Túl hangos a zenéje.",
+  "Na, ezt meg kell néznem! Küldd most!"
+ ],
+ "var": {
+  "1": [
+   "Dávid, tudnál segíteni egy picit?",
+   "Szia Dávid, segítenél egy apróban?"
+  ],
+  "2": [
+   "Kéreesz, miben?",
+   "Persze, miről van szó?"
+  ],
+  "3": [
+   "Írtam egy rövid levelet magyarul, átnéznéd?",
+   "Szakadékos magyarul írtam egy rövid levelet, megnéznéd egyszerre?"
+  ],
+  "4": [
+   "Most éppen dolgozom, jó lesz este?",
+   "Éppen a munka közben vagyok, este megfelel?"
+  ],
+  "5": [
+   "Rendben, nem siet.",
+   "Oké, nincs vele nagy sürgős."
+  ],
+  "6": [
+   "Kinek írtad egyébként?",
+   "Kinek szól ez amúgy?"
+  ],
+  "7": [
+   "A szomszédomnak. Túl hangosan szól a zenéje.",
+   "A szomszédnak. Nagyon nyomatja a zenét."
+  ],
+  "8": [
+   "Na, ezt mindenképp meg kell néznem! Küldd már!",
+   "Hát, ezt látnom kell! Dobd át most!"
+  ]
+ }
+}

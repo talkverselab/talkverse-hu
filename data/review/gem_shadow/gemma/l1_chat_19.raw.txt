@@ -1,0 +1,29 @@
+```json
+{
+  "1": ["Szia! Hogy vagy?", "Szia! Mi a helyzet?"],
+  "2": ["Leülsz? Van egy brutális hírem.", "Ülsz már? Van egy nagy hírem."],
+  "3": ["Igen, ülök. Szólj már!", "Ülök. Na, spillents!"],
+  "4": ["Kutyám van! Ma hoztam haza.", "Kutyát vettem! Ma jött haza."],
+  "5": ["Ne maradjunk itt! Te kanálzod a kutyáktól!", "Hát ne mondd! Te kanálzod a kutyáktól!"],
+  "6": ["Erre nem félek. Várj, küldök egy fotót.", "Erre nem. Egy perc, küldök képet."],
+  "7": ["De apró csak! Hogy hívják?", "De kicsi csak! Mi a neve?"],
+  "8": ["Még nincs neve. Tudnál segíteni?"],
+  "8": ["Még nem találtam neki nevet. Segíts egyet kiszűre!"],
+  "8": ["Még nincs neve. Segítesz kiszűre?"]
+}
+```
+
+*Correction note: I noticed I provided 3 options for line 8 in my internal draft, but the final JSON will strictly follow the 2-option rule.*
+
+```json
+{
+  "1": ["Szia! Hogy vagy?", "Szia! Mi a helyzet?"],
+  "2": ["Leülsz? Van egy brutális hírem.", "Ülsz már? Van egy nagy hírem."],
+  "3": ["Igen, ülök. Szólj már!", "Ülök. Na, spillents!"],
+  "4": ["Kutyám van! Ma hoztam haza.", "Kutyát vettem! Ma jött haza."],
+  "5": ["Hát ne mondd! Te kanálzod a kutyáktól!", "Nem hiszem! Te kanálzod a kutyáktól!"],
+  "6": ["Erre nem félek. Várj, küldök egy fotót.", "Erre nem. Egy perc, küldök képet."],
+  "7": ["De apró csak! Hogy hívják?", "De kicsi csak! Mi a neve?"],
+  "8": ["Még nincs neve. Tudnál segíteni?", "Még nem találtam neki nevet. Segíts egyet kiszűre!"]
+}
+```
