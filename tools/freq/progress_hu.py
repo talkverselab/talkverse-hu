@@ -58,7 +58,9 @@ DOM = {'travel': '여행', 'survival': '여행', 'life': '생활', 'love': '연�
 CL = {r['id']: r for r in csv.DictReader(open(f'{R}/data/review/cliff_classify_hu.csv', encoding='utf-8-sig'))}   # tools/freq/cliff_classify_hu.py 를 먼저 돌릴 것
 seen = {r: set() for r in ('L1', 'L2', 'L3')}; neps = {r: 0 for r in seen}; dom = {}; alltok = []; oldn = {}
 for p in glob.glob(f'{R}/assets/data/dialogues/R[0-4]/*/*.json'):
-    d = json.load(open(p, encoding='utf-8')); c = CL[d['id']]['cliff']; neps[c] += 1; oldn[d['region']] = oldn.get(d['region'], 0) + 1
+    d = json.load(open(p, encoding='utf-8'))
+    if d['id'] not in CL: continue   # 새 회화(l1_·l2_)는 아래 「새 회화 진행」에서 따로 센다
+    c = CL[d['id']]['cliff']; neps[c] += 1; oldn[d['region']] = oldn.get(d['region'], 0) + 1
     k = DOM.get(d['island'], d['island'])
     if c == 'L3': dom.setdefault(k, {}).setdefault(d['region'], 0); dom[k][d['region']] += 1
     for t in d['turns']:
@@ -200,23 +202,25 @@ def _nrow(l):
     c = _src(l); k, n = _rev(l); t = max(sum(c.values()), 1)
     return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{GOAL[l][2]}편</td><td class="m">{meter(len(NEWD[l]), GOAL[l][2], col[l])}</td>'
             f'<td>{c["G"]}<span class="sub">{c["G"] / t * 100:.0f}%</span></td><td>{c["C"]}<span class="sub">{c["C"] / t * 100:.0f}%</span></td><td>{c["B"]}<span class="sub">{c["B"] / t * 100:.0f}%</span></td>'
-            f'<td class="m">{meter(k, max(len(NEWD[l]), 1), col[l])}</td><td>{n}</td><td>{APPL.get(l, "—")}</td><td>0</td></tr>')
+            f'<td class="m">{meter(k, max(len(NEWD[l]), 1), col[l])}</td><td>{n}</td><td>{APPL.get(l, "—")}</td><td>{len(NEWD[l])}</td></tr>')
 NEWSEC = ('<section><h2>새 회화 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th>목표</th><th style="text-align:left">확정한 편</th><th>젬마 그대로(줄)</th><th>젬마를 고침(줄)</th><th>밑글(줄)</th>'
           '<th style="text-align:left">Gemini 검수한 편</th><th>Gemini 지적</th><th>반영</th><th>앱에 넣은 편</th></tr></thead><tbody>' + ''.join(_nrow(l) for l in ('L1', 'L2')) + '</tbody></table></div>'
           '<p class="mut" style="margin-top:10px">쓰는 법(12-03): Claude 가 밑글을 쓰고, GB10 의 젬마가 줄마다 두 가지로 바꿔 말하고, Claude 가 줄마다 고릅니다 — 젬마 문장을 그대로 쓰거나, 틀린 낱말·빠진 핵심 표현만 고쳐 살리거나, 쓸 변형이 없으면 밑글을 둡니다. 그다음 Gemini 가 편마다 검수하고 맞는 지적만 반영합니다. '
-          '확정한 편은 저장소에만 있고 앱·서버·음성에는 넣지 않았습니다(사용자 결정 전). 그전에 Gemini 가 쓴 11편(L1 10 · L2 1)은 따로 보관 중이라 이 표의 편 수에 들어가지 않습니다. 학습자 이름은 John 입니다.</p>'
+          '확정한 50편은 모두 앱과 서버 원고에 넣었습니다(12-03 저녁, 빌드 46). 음성은 아직 없어 기기 음성으로 나옵니다. 그전에 다른 방식으로 받아 둔 11편은 쓰지 않고 같은 장면을 이 방식으로 다시 썼습니다. 학습자 이름은 John 입니다.</p>'
           f'<h2 style="margin-top:22px">절벽구간 커버률 — 새 회화 {COV["episodes"]}편</h2><div class="tw"><table><thead><tr><th>구간</th><th>낱말 수</th><th>회화에 나온 수</th><th style="text-align:left">커버률</th></tr></thead><tbody>'
           + ''.join(f'<tr><th><span class="dot {col[z["zone"]]}"></span>{z["zone"]}</th><td>{z["words"]:,}</td><td>{z["hit"]:,}</td><td class="m">{meter(z["hit"], z["words"], col[z["zone"]])}</td></tr>' for z in COV['zones'])
           + '</tbody></table></div><p class="mut" style="margin-top:10px">새 회화의 대사에 한 번이라도 나온 구간 낱말의 수입니다(원형·접미사 단위, 이름 제외). 옛 회화 150편과 「자주 쓰는 문장」은 이 표에 넣지 않았습니다.</p></section>')
 # 지금 상태 한눈에(12-03 저녁) — 화면 언어·음성·그림·빌드·정할 것. 수치는 손으로 적는다(바뀌면 여기를 고친다).
 STATUS = ('<section><h2>지금 상태</h2><div class="tw"><table><thead><tr><th style="text-align:left">갈래</th><th style="text-align:left">상태</th></tr></thead><tbody>'
-          '<tr><td style="text-align:left">회화</td><td style="text-align:left">앱에 든 것 155편(정규 150편 1,601줄 + 첫 만남 5편). 그중 검수 모델이 본 것 65편(공개 범위), 안 본 것 85편. 새로 쓴 것 39편 428줄은 저장소에만 있음(아래 표).</td></tr>'
-          '<tr><td style="text-align:left">무료 범위</td><td style="text-align:left">L0 전부 · L1 절반(37편) · L2 5편 · L3 5편. 화면 목록 186개 = 무료 73 · 이용권 113. 잠금은 편을 여는 자리에서.</td></tr>'
-          '<tr><td style="text-align:left">화면 언어</td><td style="text-align:left">22개 가운데 고름(처음 켤 때 · 프로필). 화면 문구 738개를 21개 언어로 옮김(언어마다 빈 값 2 = 화면에 안 나오는 조각). 뜻풀이 5,414문장은 영어만 끝남. 원어민 검수 전.</td></tr>'
-          '<tr><td style="text-align:left">음성</td><td style="text-align:left">녹음 있는 줄 0 — 지금은 전부 기기 음성. 녹음을 기다리는 확정 줄 804(L0 문장 292 · 회화 512). 예시(L0 10줄 + 회화 1편)를 먼저 만들어 들어 본 뒤 나머지를 만듦. 앱은 녹음이 서버에 오르면 새 빌드 없이 녹음으로 읽음.</td></tr>'
+          '<tr><td style="text-align:left"><b>회화</b></td><td style="text-align:left"><b>다 씀 50편</b>(1단계 문자 대화 20 · 2단계 사랑 30, 536줄) — 앱과 서버 원고에 넣음. 전체 200편.</td></tr>'
+          '<tr><td style="text-align:left"><b>빌드</b></td><td style="text-align:left"><b>46 끝</b> — <a href="https://apps.talkverse.uk/wIk0E/954">apps.talkverse.uk/wIk0E/954</a>(안드로이드, 12월 3일 20:29). 아이폰은 아직.</td></tr>'
+          '<tr><td style="text-align:left">회화 내용</td><td style="text-align:left">앱에 든 것 205편(정규 200편 + 첫 만남 5편). 옛 150편 가운데 검수 모델이 본 것 65편, 안 본 것 85편. 새 50편은 밑글 → 바꿔쓰기 모델 → 검수 모델을 모두 거침(아래 표).</td></tr>'
+          '<tr><td style="text-align:left">무료 범위</td><td style="text-align:left">L0 전부 · L1 절반(47편) · L2 5편 · L3 5편. 화면 목록 236개 = 무료 83 · 이용권 153. 잠금은 편을 여는 자리에서.</td></tr>'
+          '<tr><td style="text-align:left">화면 언어</td><td style="text-align:left">22개 가운데 고름(처음 켤 때 · 프로필). 화면 문구 738개가 21개 언어로 들어 있음. 더 나은 모델로 전부 다시 옮기는 일은 11개 언어까지 하고 멈춤(앱에는 아직 옛 번역). 뜻풀이는 영어만 있고 새 50편은 뜻풀이 번역 없음. 원어민 검수 전.</td></tr>'
+          '<tr><td style="text-align:left">음성</td><td style="text-align:left">녹음 있는 줄 0 — 지금은 전부 기기 음성. 녹음할 줄 1,240개를 표시만 해 둠(L0 문장 292 · 새 회화 520 · 옛 무료 회화 428). 며칠 뒤 한꺼번에 만듦.</td></tr>'
           '<tr><td style="text-align:left">낱말 그림</td><td style="text-align:left">그림 있는 낱말 0 · 없는 낱말 전부(그리지 않음 — 사용자 지시 대기). L0 문장 그림도 없음.</td></tr>'
-          '<tr><td style="text-align:left">마지막 빌드</td><td style="text-align:left">안드로이드 빌드 42(12월 3일) · 서버 원고 rev 14. 아이폰은 빌드 기계 디스크 여유가 모자라 보류.</td></tr>'
-          '<tr><td style="text-align:left">사용자가 정할 것</td><td style="text-align:left">① 남자 학습자 이름(John / Alex) ② 먼저 써 둔 새 회화 11편을 쓸지 다시 쓸지 ③ 새 회화 39편을 앱에 넣을지 ④ 첫 출시 기준에서 남은 것(홈 차례 · 새 낱말/문법 한 장 · L0 열두 문장 흐름 · 달성 · 부록) ⑤ 옛 회화 6편의 술 대사 ⑥ 음성 예시 통과 여부(만든 뒤)</td></tr>'
+          '<tr><td style="text-align:left">마지막 빌드</td><td style="text-align:left">안드로이드 빌드 46(12월 3일) · 서버 원고 rev 17. 아이폰은 빌드 기계 디스크 여유가 모자라 보류.</td></tr>'
+          '<tr><td style="text-align:left">사용자가 정할 것</td><td style="text-align:left">① 남자 학습자 이름(John / Alex) ② 새 회화의 여자 학습자 판을 만들지 ③ 화면 문구 다시 옮기기를 이어 갈지(11/21 언어에서 멈춤) ④ 첫 출시 기준에서 남은 것(홈 차례 · 새 낱말/문법 한 장 · L0 열두 문장 흐름 · 달성 · 부록) ⑤ 옛 회화 6편의 술 대사 ⑥ 음성 예시 통과 여부(만든 뒤)</td></tr>'
           '</tbody></table></div></section>')
 leg = lambda *ks: '<div class="leg">' + ''.join(f'<span><span class="dot {c}"></span>{n}</span>' for n, c in ks) + '</div>'
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
