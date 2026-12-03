@@ -1,0 +1,2970 @@
+[
+{
+"n": 1,
+"ko": "들은 얘기를 전할 때 쓴다.",
+"hu": "azt mondják"
+},
+{
+"n": 2,
+"ko": "난 차라리",
+"hu": "én inkább"
+},
+{
+"n": 3,
+"ko": "다른 쪽이 더 좋다고 할 때 쓴다.",
+"hu": "én inkább"
+},
+{
+"n": 4,
+"ko": "뭘 원해",
+"hu": "mit szeretnél"
+},
+{
+"n": 5,
+"ko": "상대가 바라는 것을 물을 때 쓴다.",
+"hu": "mit szeretnél"
+},
+{
+"n": 6,
+"ko": "네가 골라",
+"hu": "te válassz"
+},
+{
+"n": 7,
+"ko": "고르는 일을 상대에게 넘길 때 쓴다.",
+"hu": "te válassz"
+},
+{
+"n": 8,
+"ko": "있잖아",
+"hu": "tudod mit"
+},
+{
+"n": 9,
+"ko": "새 제안을 꺼낼 때 쓴다.",
+"hu": "tudod mit"
+},
+{
+"n": 10,
+"ko": "우리 뜻이 맞아",
+"hu": "egyetértünk"
+},
+{
+"n": 11,
+"ko": "서로 같은 생각일 때 쓴다.",
+"hu": "egyetértünk"
+},
+{
+"n": 12,
+"ko": "늦어서 미안, 기다렸지?"
+},
+{
+"n": 13,
+"ko": "데이트에 늦은 John을 Réka가 화난 척하다가 봐준다."
+},
+{
+"n": 14,
+"ko": "레카! 늦어서 미안해.",
+"hu": "Réka! Ne haragudj, hogy késtem."
+},
+{
+"n": 15,
+"ko": "ne haragudj, hogy késtem = 늦어서 미안해",
+"hu": "Réka! Ne haragudj, hogy késtem."
+},
+{
+"n": 16,
+"ko": "이십 분. 정확히 셌어.",
+"hu": "Húsz percet. Pontosan számoltam."
+},
+{
+"n": 17,
+"ko": "számoltam = 세고 있었어",
+"hu": "Húsz percet. Pontosan számoltam."
+},
+{
+"n": 18,
+"ko": "알아, 나 진짜 나쁘지. 오래 기다렸어?",
+"hu": "Tudom, borzasztó vagyok. Sokáig vártál?"
+},
+{
+"n": 19,
+"ko": "sokáig vártál = 오래 기다렸어",
+"hu": "Tudom, borzasztó vagyok. Sokáig vártál?"
+},
+{
+"n": 20,
+"ko": "바로 그 말이잖아, 이십 분.",
+"hu": "Éppen ezt mondom, húsz percet."
+},
+{
+"n": 21,
+"ko": "mondom = 말하잖아",
+"hu": "Éppen ezt mondom, húsz percet."
+},
+{
+"n": 22,
+"ko": "버스가 안 와서, 여기까지 뛰어왔어.",
+"hu": "Nem jött a busz, aztán futottam idáig."
+},
+{
+"n": 23,
+"ko": "futottam idáig = 여기까지 뛰어왔어",
+"hu": "Nem jött a busz, aztán futottam idáig."
+},
+{
+"n": 24,
+"ko": "그래 보여. 얼굴이 온통 빨개.",
+"hu": "Látszik. Egész vörös az arcod."
+},
+{
+"n": 25,
+"ko": "vörös az arcod = 얼굴이 빨개",
+"hu": "Látszik. Egész vörös az arcod."
+},
+{
+"n": 26,
+"ko": "나한테 많이 화났어?",
+"hu": "Nagyon haragszol rám?"
+},
+{
+"n": 27,
+"ko": "nagyon haragszol = 많이 화났어",
+"hu": "Nagyon haragszol rám?"
+},
+{
+"n": 28,
+"ko": "응, 많이 화났어.",
+"hu": "Igen, nagyon haragszom."
+},
+{
+"n": 29,
+"ko": "haragszom = 화났어",
+"hu": "Igen, nagyon haragszom."
+},
+{
+"n": 30,
+"ko": "근데 너 지금 웃고 있는데.",
+"hu": "De közben mosolyogsz."
+},
+{
+"n": 31,
+"ko": "közben = 그러면서",
+"hu": "De közben mosolyogsz."
+},
+{
+"n": 32,
+"ko": "안 웃어. 이건 화난 얼굴이야.",
+"hu": "Nem mosolygok. Ez egy dühös arc."
+},
+{
+"n": 33,
+"ko": "dühös arc = 화난 얼굴",
+"hu": "Nem mosolygok. Ez egy dühös arc."
+},
+{
+"n": 34,
+"ko": "그럼 넌 화났을 때 정말 예쁘네.",
+"hu": "Akkor nagyon szép vagy, amikor dühös vagy."
+},
+{
+"n": 35,
+"ko": "amikor dühös vagy = 네가 화났을 때",
+"hu": "Akkor nagyon szép vagy, amikor dühös vagy."
+},
+{
+"n": 36,
+"ko": "좋아, 용서할게. 대신 저녁은 네가 사!",
+"hu": "Na jó, megbocsátok. De te fizeted a vacsorát!"
+},
+{
+"n": 37,
+"ko": "megbocsátok = 용서할게",
+"hu": "Na jó, megbocsátok. De te fizeted a vacsorát!"
+},
+{
+"n": 38,
+"ko": "늦어서 미안해",
+"hu": "ne haragudj, hogy késtem"
+},
+{
+"n": 39,
+"ko": "약속에 늦어 사과할 때 쓴다.",
+"hu": "ne haragudj, hogy késtem"
+},
+{
+"n": 40,
+"ko": "오래 기다렸어",
+"hu": "sokáig vártál"
+},
+{
+"n": 41,
+"ko": "기다린 사람에게 물을 때 쓴다.",
+"hu": "sokáig vártál"
+},
+{
+"n": 42,
+"ko": "말했잖아",
+"hu": "mondom"
+},
+{
+"n": 43,
+"ko": "같은 말을 되풀이할 때 쓴다.",
+"hu": "mondom"
+},
+{
+"n": 44,
+"ko": "여기까지 뛰어왔어",
+"hu": "futottam idáig"
+},
+{
+"n": 45,
+"ko": "서둘러 왔다고 할 때 쓴다.",
+"hu": "futottam idáig"
+},
+{
+"n": 46,
+"ko": "많이 화났어",
+"hu": "nagyon haragszol"
+},
+{
+"n": 47,
+"ko": "상대 기분을 살피며 물을 때 쓴다.",
+"hu": "nagyon haragszol"
+},
+{
+"n": 48,
+"ko": "용서할게",
+"hu": "megbocsátok"
+},
+{
+"n": 49,
+"ko": "저녁은 네가 사",
+"hu": "te fizeted a vacsorát"
+},
+{
+"n": 50,
+"ko": "벌로 한턱내라고 할 때 쓴다.",
+"hu": "te fizeted a vacsorát"
+},
+{
+"n": 51,
+"ko": "오늘 예뻤어"
+},
+{
+"n": 52,
+"ko": "데이트가 끝난 뒤 John이 칭찬하자 Zsófi는 쑥스러워 말을 돌린다."
+},
+{
+"n": 53,
+"ko": "벌써 집에 도착했어? 오늘 저녁 고마워!",
+"hu": "Hazaértél már? Köszönöm a mai estét!"
+},
+{
+"n": 54,
+"ko": "köszönöm a mai estét = 오늘 저녁 고마워",
+"hu": "Hazaértél már? Köszönöm a mai estét!"
+},
+{
+"n": 55,
+"ko": "내가 고맙지. 정말 즐거웠어.",
+"hu": "Én köszönöm, nagyon jól éreztem magam."
+},
+{
+"n": 56,
+"ko": "jól éreztem magam = 즐거웠어",
+"hu": "Én köszönöm, nagyon jól éreztem magam."
+},
+{
+"n": 57,
+"ko": "하고 싶은 말이 있었는데 용기가 안 났어.",
+"hu": "Akartam valamit mondani, csak nem mertem."
+},
+{
+"n": 58,
+"ko": "nem mertem = 용기가 안 났어",
+"hu": "Akartam valamit mondani, csak nem mertem."
+},
+{
+"n": 59,
+"ko": "뭔데? 얼른 말해 봐!",
+"hu": "Mi az? Csak mondd már!"
+},
+{
+"n": 60,
+"ko": "오늘 저녁에 정말 예뻤다고.",
+"hu": "Hogy nagyon szép voltál ma este."
+},
+{
+"n": 61,
+"ko": "nagyon szép voltál = 정말 예뻤어",
+"hu": "Hogy nagyon szép voltál ma este."
+},
+{
+"n": 62,
+"ko": "아, 고마워. 그건 그렇고 수프 꽤 맛있었지, 너도 그렇게 생각해?",
+"hu": "Jaj, köszi. Amúgy egész jó volt a leves, szerinted is?"
+},
+{
+"n": 63,
+"ko": "amúgy = 그건 그렇고",
+"hu": "Jaj, köszi. Amúgy egész jó volt a leves, szerinted is?"
+},
+{
+"n": 64,
+"ko": "응, 맛있었어. 근데 지금 수프 얘기가 아니야.",
+"hu": "Igen, finom volt. De most nem a levesre gondolok."
+},
+{
+"n": 65,
+"ko": "nem a levesre gondolok = 수프 얘기가 아니야",
+"hu": "Igen, finom volt. De most nem a levesre gondolok."
+},
+{
+"n": 66,
+"ko": "알아. 그냥 조금 쑥스러워서.",
+"hu": "Tudom. Csak kicsit zavarba jöttem."
+},
+{
+"n": 67,
+"ko": "zavarba jöttem = 쑥스러워졌어",
+"hu": "Tudom. Csak kicsit zavarba jöttem."
+},
+{
+"n": 68,
+"ko": "미안, 그럴 뜻은 아니었어.",
+"hu": "Ne haragudj, nem ez volt a szándékom."
+},
+{
+"n": 69,
+"ko": "nem ez volt a szándékom = 그럴 뜻은 아니었어",
+"hu": "Ne haragudj, nem ez volt a szándékom."
+},
+{
+"n": 70,
+"ko": "괜찮아. 듣기 좋았어.",
+"hu": "Semmi baj. Jó érzés volt hallani."
+},
+{
+"n": 71,
+"ko": "jó érzés volt = 기분 좋았어",
+"hu": "Semmi baj. Jó érzés volt hallani."
+},
+{
+"n": 72,
+"ko": "그럼 다음번에도 말해도 돼?",
+"hu": "Akkor legközelebb is mondhatom?"
+},
+{
+"n": 73,
+"ko": "legközelebb = 다음번에",
+"hu": "Akkor legközelebb is mondhatom?"
+},
+{
+"n": 74,
+"ko": "해도 돼. 근데 그때도 난 수프 얘기 할 거야.",
+"hu": "Mondhatod. De akkor is a levesről fogok beszélni."
+},
+{
+"n": 75,
+"ko": "akkor is = 그때도",
+"hu": "Mondhatod. De akkor is a levesről fogok beszélni."
+},
+{
+"n": 76,
+"ko": "오늘 저녁 고마워",
+"hu": "köszönöm a mai estét"
+},
+{
+"n": 77,
+"ko": "데이트가 끝난 뒤 인사할 때 쓴다.",
+"hu": "köszönöm a mai estét"
+},
+{
+"n": 78,
+"ko": "즐거웠어",
+"hu": "jól éreztem magam"
+},
+{
+"n": 79,
+"ko": "좋은 시간을 보냈다고 할 때 쓴다.",
+"hu": "jól éreztem magam"
+},
+{
+"n": 80,
+"ko": "용기가 안 났어",
+"hu": "nem mertem"
+},
+{
+"n": 81,
+"ko": "하고 싶었지만 못 했다고 할 때 쓴다.",
+"hu": "nem mertem"
+},
+{
+"n": 82,
+"ko": "정말 예뻤어",
+"hu": "nagyon szép voltál"
+},
+{
+"n": 83,
+"ko": "상대의 모습을 칭찬할 때 쓴다.",
+"hu": "nagyon szép voltál"
+},
+{
+"n": 84,
+"ko": "말을 돌릴 때 쓴다.",
+"hu": "amúgy"
+},
+{
+"n": 85,
+"ko": "쑥스러웠어",
+"hu": "zavarba jöttem"
+},
+{
+"n": 86,
+"ko": "민망하거나 부끄러웠을 때 쓴다.",
+"hu": "zavarba jöttem"
+},
+{
+"n": 87,
+"ko": "기분 좋았어",
+"hu": "jó érzés volt"
+},
+{
+"n": 88,
+"ko": "들어서 좋았다고 할 때 쓴다.",
+"hu": "jó érzés volt"
+},
+{
+"n": 89,
+"ko": "손 잡을 타이밍"
+},
+{
+"n": 90,
+"ko": "강가를 걷는 동안 John은 손을 잡고 싶은데 타이밍을 못 잡고, Anna가 먼저 눈치챈다."
+},
+{
+"n": 91,
+"ko": "저녁에 여기 예쁘다, 그치?",
+"hu": "Szép itt este, nem?"
+},
+{
+"n": 92,
+"ko": "szép itt = 여기 예쁘다",
+"hu": "Szép itt este, nem?"
+},
+{
+"n": 93,
+"ko": "응. 강가에서 걷는 거 정말 좋아해.",
+"hu": "Igen. Imádok a folyó partján sétálni."
+},
+{
+"n": 94,
+"ko": "a folyó partján = 강가에서",
+"hu": "Igen. Imádok a folyó partján sétálni."
+},
+{
+"n": 95,
+"ko": "안 추워? 바람이 많이 부네.",
+"hu": "Nem fázol? Nagyon fúj a szél."
+},
+{
+"n": 96,
+"ko": "nem fázol = 안 추워",
+"hu": "Nem fázol? Nagyon fúj a szél."
+},
+{
+"n": 97,
+"ko": "손이 조금 시려.",
+"hu": "Kicsit fázik a kezem."
+},
+{
+"n": 98,
+"ko": "fázik a kezem = 손이 시려",
+"hu": "Kicsit fázik a kezem."
+},
+{
+"n": 99,
+"ko": "그렇구나. 내 손은 따뜻해.",
+"hu": "Értem. Az enyém meleg."
+},
+{
+"n": 100,
+"ko": "정말? 넌 좋겠다.",
+"hu": "Ó, tényleg? Jó neked."
+},
+{
+"n": 101,
+"ko": "jó neked = 넌 좋겠다",
+"hu": "Ó, tényleg? Jó neked."
+},
+{
+"n": 102,
+"ko": "응. 그러니까, 네가 원하면, 혹시…",
+"hu": "Igen. Szóval, ha szeretnéd, akkor esetleg…"
+},
+{
+"n": 103,
+"ko": "ha szeretnéd = 네가 원하면",
+"hu": "Igen. Szóval, ha szeretnéd, akkor esetleg…"
+},
+{
+"n": 104,
+"ko": "혹시 뭐?",
+"hu": "Hát, esetleg mi?"
+},
+{
+"n": 105,
+"ko": "esetleg = 혹시",
+"hu": "Hát, esetleg mi?"
+},
+{
+"n": 106,
+"ko": "아니야. 저기 봐, 저 다리 진짜 예쁘다!",
+"hu": "Semmi. Nézd csak, milyen szép az a híd!"
+},
+{
+"n": 107,
+"ko": "nézd = 저기 봐",
+"hu": "Semmi. Nézd csak, milyen szép az a híd!"
+},
+{
+"n": 108,
+"ko": "존, 너 십 분째 내 손 잡으려고 하고 있잖아.",
+"hu": "John, már tíz perce akarod megfogni a kezem."
+},
+{
+"n": 109,
+"ko": "megfogni a kezem = 내 손을 잡다",
+"hu": "John, már tíz perce akarod megfogni a kezem."
+},
+{
+"n": 110,
+"ko": "그렇게 티 나?",
+"hu": "Ennyire látszik?"
+},
+{
+"n": 111,
+"ko": "ennyire látszik = 그렇게 티 나",
+"hu": "Ennyire látszik?"
+},
+{
+"n": 112,
+"ko": "엄청. 자, 손 이리 줘, 얼어 죽겠어!",
+"hu": "Nagyon. Na, add ide a kezed, mert megfagyok!"
+},
+{
+"n": 113,
+"ko": "여기 예쁘다",
+"hu": "szép itt"
+},
+{
+"n": 114,
+"ko": "장소가 마음에 들 때 쓴다.",
+"hu": "szép itt"
+},
+{
+"n": 115,
+"ko": "안 추워",
+"hu": "nem fázol"
+},
+{
+"n": 116,
+"ko": "상대가 추운지 챙길 때 쓴다.",
+"hu": "nem fázol"
+},
+{
+"n": 117,
+"ko": "손이 시려",
+"hu": "fázik a kezem"
+},
+{
+"n": 118,
+"ko": "손이 차다고 할 때 쓴다.",
+"hu": "fázik a kezem"
+},
+{
+"n": 119,
+"ko": "네가 원하면",
+"hu": "ha szeretnéd"
+},
+{
+"n": 120,
+"ko": "조심스럽게 제안할 때 쓴다.",
+"hu": "ha szeretnéd"
+},
+{
+"n": 121,
+"ko": "저기 봐",
+"hu": "nézd"
+},
+{
+"n": 122,
+"ko": "무엇을 가리키며 보라고 할 때 쓴다.",
+"hu": "nézd"
+},
+{
+"n": 123,
+"ko": "그렇게 티 나",
+"hu": "ennyire látszik"
+},
+{
+"n": 124,
+"ko": "속마음을 들켰을 때 쓴다.",
+"hu": "ennyire látszik"
+},
+{
+"n": 125,
+"ko": "이리 줘",
+"hu": "add ide"
+},
+{
+"n": 126,
+"ko": "무엇을 달라고 할 때 쓴다.",
+"hu": "add ide"
+},
+{
+"n": 127,
+"ko": "막차가 오는데"
+},
+{
+"n": 128,
+"ko": "역 앞에서 막차 시간이 다가오지만 John과 Réka 둘 다 가지 않는다."
+},
+{
+"n": 129,
+"ko": "네 막차 언제 출발해?",
+"hu": "Mikor indul az utolsó vonatod?"
+},
+{
+"n": 130,
+"ko": "mikor indul = 언제 출발해",
+"hu": "Mikor indul az utolsó vonatod?"
+},
+{
+"n": 131,
+"ko": "십 분 뒤에. 가야 하는데.",
+"hu": "Tíz perc múlva. Már mennem kellene."
+},
+{
+"n": 132,
+"ko": "mennem kellene = 가야 하는데",
+"hu": "Tíz perc múlva. Már mennem kellene."
+},
+{
+"n": 133,
+"ko": "맞아, 이제 정말 가야지.",
+"hu": "Igaz, már tényleg kellene menned."
+},
+{
+"n": 134,
+"ko": "menned = 네가 가는 것",
+"hu": "Igaz, már tényleg kellene menned."
+},
+{
+"n": 135,
+"ko": "그럼 왜 내 손을 안 놓아?",
+"hu": "Akkor miért nem engeded el a kezem?"
+},
+{
+"n": 136,
+"ko": "nem engeded el = 안 놓아",
+"hu": "Akkor miért nem engeded el a kezem?"
+},
+{
+"n": 137,
+"ko": "너도 내 손 안 놓잖아.",
+"hu": "Te sem engeded el az enyémet."
+},
+{
+"n": 138,
+"ko": "te sem = 너도 안",
+"hu": "Te sem engeded el az enyémet."
+},
+{
+"n": 139,
+"ko": "맞아. 집에 가기 싫어.",
+"hu": "Igaz. De nincs kedvem hazamenni."
+},
+{
+"n": 140,
+"ko": "nincs kedvem = ~하기 싫어",
+"hu": "Igaz. De nincs kedvem hazamenni."
+},
+{
+"n": 141,
+"ko": "나도 그래. 오 분만 더? 조금만 더 있자!",
+"hu": "Nekem sincs. Még öt perc? Maradjunk még!"
+},
+{
+"n": 142,
+"ko": "még öt perc = 오 분만 더",
+"hu": "Nekem sincs. Még öt perc? Maradjunk még!"
+},
+{
+"n": 143,
+"ko": "오 분 뒤에도 너 그 말 할 거잖아.",
+"hu": "Szerintem öt perc múlva is ezt fogod mondani."
+},
+{
+"n": 144,
+"ko": "ezt fogod mondani = 넌 그 말을 할 거야",
+"hu": "Szerintem öt perc múlva is ezt fogod mondani."
+},
+{
+"n": 145,
+"ko": "아마도. 어떻게 알아?",
+"hu": "Valószínűleg. Honnan tudod ezt?"
+},
+{
+"n": 146,
+"ko": "honnan tudod = 어떻게 알아",
+"hu": "Valószínűleg. Honnan tudod ezt?"
+},
+{
+"n": 147,
+"ko": "나라도 똑같이 말할 테니까.",
+"hu": "Mert én is ugyanezt mondanám."
+},
+{
+"n": 148,
+"ko": "ugyanezt = 똑같은 것",
+"hu": "Mert én is ugyanezt mondanám."
+},
+{
+"n": 149,
+"ko": "자, 기차 온다. 이제 진짜 가!",
+"hu": "Na, jön már a vonat. Most tényleg menj!"
+},
+{
+"n": 150,
+"ko": "most tényleg = 이제 진짜",
+"hu": "Na, jön már a vonat. Most tényleg menj!"
+},
+{
+"n": 151,
+"ko": "갈게. 근데 내가 집에 도착할 때쯤 문자 해!",
+"hu": "Megyek már. De írj, mire hazaérek!"
+},
+{
+"n": 152,
+"ko": "írj = 문자 해",
+"hu": "Megyek már. De írj, mire hazaérek!"
+},
+{
+"n": 153,
+"ko": "가야 하는데",
+"hu": "mennem kellene"
+},
+{
+"n": 154,
+"ko": "가야 하지만 내키지 않을 때 쓴다.",
+"hu": "mennem kellene"
+},
+{
+"n": 155,
+"ko": "안 놓아",
+"hu": "nem engeded el"
+},
+{
+"n": 156,
+"ko": "붙잡고 놓지 않을 때 쓴다.",
+"hu": "nem engeded el"
+},
+{
+"n": 157,
+"ko": "~하기 싫어",
+"hu": "nincs kedvem"
+},
+{
+"n": 158,
+"ko": "무엇을 할 마음이 없을 때 쓴다.",
+"hu": "nincs kedvem"
+},
+{
+"n": 159,
+"ko": "나도 없어",
+"hu": "nekem sincs"
+},
+{
+"n": 160,
+"ko": "상대의 부정에 나도 그렇다고 할 때 쓴다.",
+"hu": "nekem sincs"
+},
+{
+"n": 161,
+"ko": "오 분만 더",
+"hu": "még öt perc"
+},
+{
+"n": 162,
+"ko": "조금만 더 있자고 할 때 쓴다.",
+"hu": "még öt perc"
+},
+{
+"n": 163,
+"ko": "어떻게 알아",
+"hu": "honnan tudod"
+},
+{
+"n": 164,
+"ko": "어떻게 알았는지 물을 때 쓴다.",
+"hu": "honnan tudod"
+},
+{
+"n": 165,
+"ko": "이제 진짜",
+"hu": "most tényleg"
+},
+{
+"n": 166,
+"ko": "이번엔 정말이라고 할 때 쓴다.",
+"hu": "most tényleg"
+},
+{
+"n": 167,
+"ko": "다음에 언제 봐?"
+},
+{
+"n": 168,
+"ko": "Zsófi의 일정이 꽉 차 있어 John이 서운해하고, Zsófi가 시간을 만들어 낸다."
+},
+{
+"n": 169,
+"ko": "다음에 언제 볼 수 있어?",
+"hu": "Mikor látlak legközelebb?"
+},
+{
+"n": 170,
+"ko": "mikor látlak legközelebb = 다음에 언제 봐",
+"hu": "Mikor látlak legközelebb?"
+},
+{
+"n": 171,
+"ko": "음, 힘든 한 주가 될 거야. 월요일도 화요일도 일해.",
+"hu": "Hát, nehéz hetem lesz. Hétfőn meg kedden is dolgozom."
+},
+{
+"n": 172,
+"ko": "nehéz hetem lesz = 힘든 한 주가 될 거야",
+"hu": "Hát, nehéz hetem lesz. Hétfőn meg kedden is dolgozom."
+},
+{
+"n": 173,
+"ko": "그럼 수요일은?",
+"hu": "És a szerda?"
+},
+{
+"n": 174,
+"ko": "a szerda = 수요일",
+"hu": "És a szerda?"
+},
+{
+"n": 175,
+"ko": "수요일엔 엄마한테 가.",
+"hu": "Szerdán az anyukámhoz megyek."
+},
+{
+"n": 176,
+"ko": "anyukámhoz megyek = 엄마한테 가",
+"hu": "Szerdán az anyukámhoz megyek."
+},
+{
+"n": 177,
+"ko": "목요일? 금요일?",
+"hu": "Csütörtök? Vagy péntek?"
+},
+{
+"n": 178,
+"ko": "— = (요일 이름)",
+"hu": "Csütörtök? Vagy péntek?"
+},
+{
+"n": 179,
+"ko": "목요일엔 운동이 있고, 금요일엔 동료 한 명이 떠나.",
+"hu": "Csütörtökön edzésem van, pénteken pedig egy kolléganőm búcsúzik."
+},
+{
+"n": 180,
+"ko": "búcsúzik = 작별하다",
+"hu": "Csütörtökön edzésem van, pénteken pedig egy kolléganőm búcsúzik."
+},
+{
+"n": 181,
+"ko": "알겠어. 그럼 나중에 언젠가.",
+"hu": "Értem. Akkor majd valamikor később."
+},
+{
+"n": 182,
+"ko": "majd valamikor = 언젠가 나중에",
+"hu": "Értem. Akkor majd valamikor később."
+},
+{
+"n": 183,
+"ko": "이제 속상하지, 그렇지?",
+"hu": "Most már szomorú vagy, ugye?"
+},
+{
+"n": 184,
+"ko": "szomorú vagy, ugye = 속상하지, 그렇지",
+"hu": "Most már szomorú vagy, ugye?"
+},
+{
+"n": 185,
+"ko": "아니야. 그래, 사실 조금.",
+"hu": "Dehogy. Na jó, egy picit."
+},
+{
+"n": 186,
+"ko": "na jó = 그래, 사실은",
+"hu": "Dehogy. Na jó, egy picit."
+},
+{
+"n": 187,
+"ko": "잠깐. 수요일엔 엄마한테 점심만 먹으러 가.",
+"hu": "Várj csak. Szerdán csak ebédre megyek anyukámhoz."
+},
+{
+"n": 188,
+"ko": "várj = 잠깐",
+"hu": "Várj csak. Szerdán csak ebédre megyek anyukámhoz."
+},
+{
+"n": 189,
+"ko": "그러니까 저녁엔 시간 된다는 거지?",
+"hu": "Szóval este szabad vagy?"
+},
+{
+"n": 190,
+"ko": "este szabad vagy = 저녁에 시간 돼",
+"hu": "Szóval este szabad vagy?"
+},
+{
+"n": 191,
+"ko": "너한테는 언제나 시간을 내. 찾아보기만 하면 돼.",
+"hu": "Neked mindig találok időt, csak meg kell keresnem."
+},
+{
+"n": 192,
+"ko": "találok időt = 시간을 내",
+"hu": "Neked mindig találok időt, csak meg kell keresnem."
+},
+{
+"n": 193,
+"ko": "다음에 언제 봐",
+"hu": "mikor látlak legközelebb"
+},
+{
+"n": 194,
+"ko": "다음 만남을 물을 때 쓴다.",
+"hu": "mikor látlak legközelebb"
+},
+{
+"n": 195,
+"ko": "힘든 한 주가 될 거야",
+"hu": "nehéz hetem lesz"
+},
+{
+"n": 196,
+"ko": "힘들거나 바쁜 한 주가 될 거라고 말할 때 쓴다.",
+"hu": "nehéz hetem lesz"
+},
+{
+"n": 197,
+"ko": "알겠어",
+"hu": "értem"
+},
+{
+"n": 198,
+"ko": "상대 말을 받아들일 때 쓴다.",
+"hu": "értem"
+},
+{
+"n": 199,
+"ko": "언젠가",
+"hu": "majd valamikor"
+},
+{
+"n": 200,
+"ko": "날짜를 정하지 않고 미룰 때 쓴다.",
+"hu": "majd valamikor"
+},
+{
+"n": 201,
+"ko": "서운하지, 그치",
+"hu": "szomorú vagy, ugye"
+},
+{
+"n": 202,
+"ko": "상대의 기분을 알아챘을 때 쓴다.",
+"hu": "szomorú vagy, ugye"
+},
+{
+"n": 203,
+"ko": "저녁에 시간 있어",
+"hu": "este szabad vagy"
+},
+{
+"n": 204,
+"ko": "저녁에 한가한지 물을 때 쓴다.",
+"hu": "este szabad vagy"
+},
+{
+"n": 205,
+"ko": "시간을 내",
+"hu": "találok időt"
+},
+{
+"n": 206,
+"ko": "바빠도 시간을 만들겠다고 할 때 쓴다.",
+"hu": "találok időt"
+},
+{
+"n": 207,
+"ko": "화난 게 아니라 걱정한 거야"
+},
+{
+"n": 208,
+"ko": "Anna가 하루 종일 답이 없었고, John은 화난 게 아니라 걱정했다고 말한다."
+},
+{
+"n": 209,
+"ko": "안나! 드디어. 너 괜찮은 거야?",
+"hu": "Anna! Végre. Minden rendben?"
+},
+{
+"n": 210,
+"ko": "végre = 드디어",
+"hu": "Anna! Végre. Minden rendben?"
+},
+{
+"n": 211,
+"ko": "그럼, 당연하지. 왜 물어?",
+"hu": "Persze, igen. Miért kérdezed?"
+},
+{
+"n": 212,
+"ko": "하루 종일 아무 답도 없었잖아.",
+"hu": "Egész nap nem válaszoltál semmire."
+},
+{
+"n": 213,
+"ko": "egész nap nem válaszoltál = 하루 종일 답이 없었어",
+"hu": "Egész nap nem válaszoltál semmire."
+},
+{
+"n": 214,
+"ko": "미안, 진짜네. 휴대폰을 집에 두고 왔어.",
+"hu": "Bocs, tényleg. Otthon hagytam a mobilomat."
+},
+{
+"n": 215,
+"ko": "otthon hagytam = 집에 두고 왔어",
+"hu": "Bocs, tényleg. Otthon hagytam a mobilomat."
+},
+{
+"n": 216,
+"ko": "그렇구나. 음, 알겠어.",
+"hu": "Értem. Hát, rendben."
+},
+{
+"n": 217,
+"ko": "hát, rendben = 음, 알겠어",
+"hu": "Értem. Hát, rendben."
+},
+{
+"n": 218,
+"ko": "나한테 화났어?",
+"hu": "Haragszol rám?"
+},
+{
+"n": 219,
+"ko": "haragszol rám = 나한테 화났어",
+"hu": "Haragszol rám?"
+},
+{
+"n": 220,
+"ko": "화난 거 아니야, 그냥 네 걱정을 했어.",
+"hu": "Nem haragszom, csak aggódtam érted."
+},
+{
+"n": 221,
+"ko": "aggódtam érted = 네 걱정을 했어",
+"hu": "Nem haragszom, csak aggódtam érted."
+},
+{
+"n": 222,
+"ko": "정말 걱정했어? 겨우 하루였는데.",
+"hu": "Tényleg aggódtál? De csak egy nap volt."
+},
+{
+"n": 223,
+"ko": "csak egy nap volt = 하루뿐이었어",
+"hu": "Tényleg aggódtál? De csak egy nap volt."
+},
+{
+"n": 224,
+"ko": "알아, 근데 넌 언제나 바로 답하잖아.",
+"hu": "Tudom, de te mindig azonnal válaszolsz."
+},
+{
+"n": 225,
+"ko": "azonnal válaszolsz = 바로 답해",
+"hu": "Tudom, de te mindig azonnal válaszolsz."
+},
+{
+"n": 226,
+"ko": "맞아. 미안, 그 생각을 못 했어.",
+"hu": "Igaz. Bocsi, nem gondoltam rá."
+},
+{
+"n": 227,
+"ko": "nem gondoltam rá = 그 생각을 못 했어",
+"hu": "Igaz. Bocsi, nem gondoltam rá."
+},
+{
+"n": 228,
+"ko": "괜찮아. 다음엔 미리 말만 해 줘!",
+"hu": "Semmi baj, csak legközelebb szólj előre!"
+},
+{
+"n": 229,
+"ko": "szólj előre = 미리 말해 줘",
+"hu": "Semmi baj, csak legközelebb szólj előre!"
+},
+{
+"n": 230,
+"ko": "말할게. 누가 나를 신경 써 준다는 게 기분 좋네.",
+"hu": "Szólok. Jó érzés, hogy valaki törődik velem."
+},
+{
+"n": 231,
+"ko": "törődik velem = 나를 신경 써 줘",
+"hu": "Szólok. Jó érzés, hogy valaki törődik velem."
+},
+{
+"n": 232,
+"ko": "드디어",
+"hu": "végre"
+},
+{
+"n": 233,
+"ko": "기다리던 일이 일어났을 때 쓴다.",
+"hu": "végre"
+},
+{
+"n": 234,
+"ko": "하루 종일 답이 없었어",
+"hu": "egész nap nem válaszoltál"
+},
+{
+"n": 235,
+"ko": "연락이 없었다고 말할 때 쓴다.",
+"hu": "egész nap nem válaszoltál"
+},
+{
+"n": 236,
+"ko": "집에 두고 왔어",
+"hu": "otthon hagytam"
+},
+{
+"n": 237,
+"ko": "물건을 두고 나왔을 때 쓴다.",
+"hu": "otthon hagytam"
+},
+{
+"n": 238,
+"ko": "나한테 화났어",
+"hu": "haragszol rám"
+},
+{
+"n": 239,
+"ko": "상대가 화났는지 물을 때 쓴다.",
+"hu": "haragszol rám"
+},
+{
+"n": 240,
+"ko": "네 걱정을 했어",
+"hu": "aggódtam érted"
+},
+{
+"n": 241,
+"ko": "걱정했다는 마음을 전할 때 쓴다.",
+"hu": "aggódtam érted"
+},
+{
+"n": 242,
+"ko": "그 생각을 못 했어",
+"hu": "nem gondoltam rá"
+},
+{
+"n": 243,
+"ko": "미처 생각하지 못했다고 할 때 쓴다.",
+"hu": "nem gondoltam rá"
+},
+{
+"n": 244,
+"ko": "미리 말해 줘",
+"hu": "szólj előre"
+},
+{
+"n": 245,
+"ko": "다음엔 먼저 알려 달라고 할 때 쓴다.",
+"hu": "szólj előre"
+},
+{
+"n": 246,
+"ko": "사진 속 그 남자 누구야?"
+},
+{
+"n": 247,
+"ko": "카페에서 Réka의 휴대폰 사진을 같이 보다가 John이 낯선 남자를 보고 은근히 질투하는데, 알고 보니 사촌이다."
+},
+{
+"n": 248,
+"ko": "사진 예쁘다. 어디서 찍었어?",
+"hu": "Szép a fotó. Hol készült?"
+},
+{
+"n": 249,
+"ko": "hol készült = 어디서 찍었어",
+"hu": "Szép a fotó. Hol készült?"
+},
+{
+"n": 250,
+"ko": "벌러톤에서, 작년 여름에.",
+"hu": "A Balatonon, tavaly nyáron."
+},
+{
+"n": 251,
+"ko": "tavaly nyáron = 작년 여름에",
+"hu": "A Balatonon, tavaly nyáron."
+},
+{
+"n": 252,
+"ko": "근데 네 옆에 이 남자는 누구야?",
+"hu": "És ki ez a fiú melletted?"
+},
+{
+"n": 253,
+"ko": "ki ez a fiú = 이 남자 누구야",
+"hu": "És ki ez a fiú melletted?"
+},
+{
+"n": 254,
+"ko": "걔? 게르괴야.",
+"hu": "Ő? Ő a Gergő."
+},
+{
+"n": 255,
+"ko": "아. 둘이 꽤 가까이 서 있네.",
+"hu": "Aha. Elég közel álltok egymáshoz."
+},
+{
+"n": 256,
+"ko": "közel álltok egymáshoz = 서로 가까이 서 있어",
+"hu": "Aha. Elég közel álltok egymáshoz."
+},
+{
+"n": 257,
+"ko": "그럼, 걔를 엄청 좋아해.",
+"hu": "Hát persze, nagyon szeretem őt."
+},
+{
+"n": 258,
+"ko": "nagyon szeretem = 엄청 좋아해",
+"hu": "Hát persze, nagyon szeretem őt."
+},
+{
+"n": 259,
+"ko": "그렇구나. 걔는 좋겠네.",
+"hu": "Értem. Jó neki."
+},
+{
+"n": 260,
+"ko": "jó neki = 걔는 좋겠다",
+"hu": "Értem. Jó neki."
+},
+{
+"n": 261,
+"ko": "잠깐만. 너 지금 질투하는 거야?",
+"hu": "Várj csak. Te most féltékeny vagy?"
+},
+{
+"n": 262,
+"ko": "féltékeny vagy = 질투해",
+"hu": "Várj csak. Te most féltékeny vagy?"
+},
+{
+"n": 263,
+"ko": "내가? 아니, 아니거든. 그냥 물어본 거야.",
+"hu": "Én? Nem, dehogy. Csak kérdeztem."
+},
+{
+"n": 264,
+"ko": "csak kérdeztem = 그냥 물어본 거야",
+"hu": "Én? Nem, dehogy. Csak kérdeztem."
+},
+{
+"n": 265,
+"ko": "존, 게르괴는 내 사촌이야.",
+"hu": "John, a Gergő az unokatestvérem."
+},
+{
+"n": 266,
+"ko": "az unokatestvérem = 내 사촌",
+"hu": "John, a Gergő az unokatestvérem."
+},
+{
+"n": 267,
+"ko": "아. 그럼 되게 좋은 사람 같네.",
+"hu": "Ó. Hát akkor nagyon kedvesnek tűnik."
+},
+{
+"n": 268,
+"ko": "kedvesnek tűnik = 좋은 사람 같아",
+"hu": "Ó. Hát akkor nagyon kedvesnek tűnik."
+},
+{
+"n": 269,
+"ko": "하하! 너 질투할 때 진짜 귀여워.",
+"hu": "Haha! Olyan aranyos vagy, amikor féltékeny vagy."
+},
+{
+"n": 270,
+"ko": "olyan aranyos vagy = 너 진짜 귀여워",
+"hu": "Haha! Olyan aranyos vagy, amikor féltékeny vagy."
+},
+{
+"n": 271,
+"ko": "어디서 찍었어",
+"hu": "hol készült"
+},
+{
+"n": 272,
+"ko": "사진을 찍은 곳을 물을 때 쓴다.",
+"hu": "hol készült"
+},
+{
+"n": 273,
+"ko": "작년 여름에",
+"hu": "tavaly nyáron"
+},
+{
+"n": 274,
+"ko": "지난해 여름 일을 말할 때 쓴다.",
+"hu": "tavaly nyáron"
+},
+{
+"n": 275,
+"ko": "이 남자 누구야",
+"hu": "ki ez a fiú"
+},
+{
+"n": 276,
+"ko": "모르는 사람이 누구인지 물을 때 쓴다.",
+"hu": "ki ez a fiú"
+},
+{
+"n": 277,
+"ko": "질투해",
+"hu": "féltékeny vagy"
+},
+{
+"n": 278,
+"ko": "상대가 질투하는지 물을 때 쓴다.",
+"hu": "féltékeny vagy"
+},
+{
+"n": 279,
+"ko": "그냥 물어본 거야",
+"hu": "csak kérdeztem"
+},
+{
+"n": 280,
+"ko": "별 뜻 없이 물었다고 둘러댈 때 쓴다.",
+"hu": "csak kérdeztem"
+},
+{
+"n": 281,
+"ko": "내 사촌",
+"hu": "az unokatestvérem"
+},
+{
+"n": 282,
+"ko": "사촌을 소개할 때 쓴다.",
+"hu": "az unokatestvérem"
+},
+{
+"n": 283,
+"ko": "너 진짜 귀여워",
+"hu": "olyan aranyos vagy"
+},
+{
+"n": 284,
+"ko": "상대가 귀여울 때 하는 다정한 말.",
+"hu": "olyan aranyos vagy"
+},
+{
+"n": 285,
+"ko": "화났어?"
+},
+{
+"n": 286,
+"ko": "Zsófi가 말이 없어 John이 이유를 묻고, 알고 보니 사소한 일이 서운했다."
+},
+{
+"n": 287,
+"ko": "조피, 어떻게 지내, 무슨 일 있어?",
+"hu": "Zsófi, mi újság, valami baj van?"
+},
+{
+"n": 288,
+"ko": "valami baj van = 무슨 문제 있어",
+"hu": "Zsófi, mi újság, valami baj van?"
+},
+{
+"n": 289,
+"ko": "nincs semmi = 아무것도 아니야",
+"hu": "Nincs semmi."
+},
+{
+"n": 290,
+"ko": "정말? 오늘 너무 조용한데.",
+"hu": "Biztos? Ma olyan csendes vagy."
+},
+{
+"n": 291,
+"ko": "olyan csendes vagy = 너무 조용하네",
+"hu": "Biztos? Ma olyan csendes vagy."
+},
+{
+"n": 292,
+"ko": "벌써 말했잖아, 아무것도 아니라고.",
+"hu": "Már mondtam, hogy nincs semmi."
+},
+{
+"n": 293,
+"ko": "már mondtam = 벌써 말했잖아",
+"hu": "Már mondtam, hogy nincs semmi."
+},
+{
+"n": 294,
+"ko": "뭔가 문제 있을 때 넌 언제나 그렇게 말하잖아.",
+"hu": "Mindig ezt mondod, ha valami baj van."
+},
+{
+"n": 295,
+"ko": "mindig ezt mondod = 넌 언제나 그렇게 말해",
+"hu": "Mindig ezt mondod, ha valami baj van."
+},
+{
+"n": 296,
+"ko": "좋아. 근데 어제 내 시험 어땠는지 안 물어봤잖아.",
+"hu": "Oké. De tegnap nem kérdezted meg, milyen volt a vizsgám."
+},
+{
+"n": 297,
+"ko": "nem kérdezted meg = 안 물어봤어",
+"hu": "Oké. De tegnap nem kérdezted meg, milyen volt a vizsgám."
+},
+{
+"n": 298,
+"ko": "아, 네 시험! 완전히 잊어버렸어.",
+"hu": "Jaj, a vizsgád! Teljesen elfelejtettem."
+},
+{
+"n": 299,
+"ko": "teljesen elfelejtettem = 완전히 잊어버렸어",
+"hu": "Jaj, a vizsgád! Teljesen elfelejtettem."
+},
+{
+"n": 300,
+"ko": "거봐. 벌써 일주일째 그 얘기만 했는데.",
+"hu": "Na, látod. Pedig már egy hete csak erről beszélek."
+},
+{
+"n": 301,
+"ko": "egy hete = 일주일째",
+"hu": "Na, látod. Pedig már egy hete csak erről beszélek."
+},
+{
+"n": 302,
+"ko": "정말 네 말이 맞아. 진짜 미안해.",
+"hu": "Tényleg igazad van. Nagyon sajnálom."
+},
+{
+"n": 303,
+"ko": "igazad van = 네 말이 맞아",
+"hu": "Tényleg igazad van. Nagyon sajnálom."
+},
+{
+"n": 304,
+"ko": "큰일은 아니야. 그냥 조금 서운했어.",
+"hu": "Nem nagy baj. Csak kicsit rosszul esett."
+},
+{
+"n": 305,
+"ko": "rosszul esett = 서운했어",
+"hu": "Nem nagy baj. Csak kicsit rosszul esett."
+},
+{
+"n": 306,
+"ko": "큰일이지 왜 아니야! 자, 얘기해 봐, 어땠어!",
+"hu": "Dehogynem nagy baj! Na, meséld el, milyen volt!"
+},
+{
+"n": 307,
+"ko": "milyen volt = 어땠어",
+"hu": "Dehogynem nagy baj! Na, meséld el, milyen volt!"
+},
+{
+"n": 308,
+"ko": "최고 점수 받았어! 봐, 이제 나 웃잖아.",
+"hu": "Ötöst kaptam! Na, látod, most már mosolygok."
+},
+{
+"n": 309,
+"ko": "ötöst kaptam = 최고 점수 받았어",
+"hu": "Ötöst kaptam! Na, látod, most már mosolygok."
+},
+{
+"n": 310,
+"ko": "무슨 일 있어",
+"hu": "valami baj van"
+},
+{
+"n": 311,
+"ko": "상대의 기분이 안 좋아 보일 때 쓴다.",
+"hu": "valami baj van"
+},
+{
+"n": 312,
+"ko": "되게 조용하네",
+"hu": "olyan csendes vagy"
+},
+{
+"n": 313,
+"ko": "평소와 다르게 말이 없을 때 쓴다.",
+"hu": "olyan csendes vagy"
+},
+{
+"n": 314,
+"ko": "아무 일 없어",
+"hu": "nincs semmi"
+},
+{
+"n": 315,
+"ko": "괜찮다고 넘길 때 쓴다.",
+"hu": "nincs semmi"
+},
+{
+"n": 316,
+"ko": "완전히 잊어버렸어",
+"hu": "teljesen elfelejtettem"
+},
+{
+"n": 317,
+"ko": "까맣게 잊었다고 할 때 쓴다.",
+"hu": "teljesen elfelejtettem"
+},
+{
+"n": 318,
+"ko": "정말 미안해",
+"hu": "nagyon sajnálom"
+},
+{
+"n": 319,
+"ko": "진심으로 사과할 때 쓴다.",
+"hu": "nagyon sajnálom"
+},
+{
+"n": 320,
+"ko": "서운했어",
+"hu": "rosszul esett"
+},
+{
+"n": 321,
+"ko": "상대 행동에 마음이 상했을 때 쓴다.",
+"hu": "rosszul esett"
+},
+{
+"n": 322,
+"ko": "어땠어",
+"hu": "milyen volt"
+},
+{
+"n": 323,
+"ko": "지난 일이 어땠는지 물을 때 쓴다.",
+"hu": "milyen volt"
+},
+{
+"n": 324,
+"ko": "내가 잘못했어"
+},
+{
+"n": 325,
+"ko": "다툰 다음 날 John이 먼저 사과하고, Anna도 자기 잘못을 말한다."
+},
+{
+"n": 326,
+"ko": "안나, 잠깐 시간 돼?",
+"hu": "Anna, ráérsz egy percre?"
+},
+{
+"n": 327,
+"ko": "ráérsz egy percre = 잠깐 시간 돼",
+"hu": "Anna, ráérsz egy percre?"
+},
+{
+"n": 328,
+"ko": "응. 말해.",
+"hu": "Igen, csak mondd."
+},
+{
+"n": 329,
+"ko": "mondd = 말해",
+"hu": "Igen, csak mondd."
+},
+{
+"n": 330,
+"ko": "어제 내가 한 행동, 사과하고 싶어.",
+"hu": "Bocsánatot szeretnék kérni azért, ahogy tegnap viselkedtem."
+},
+{
+"n": 331,
+"ko": "bocsánatot szeretnék kérni = 사과하고 싶어",
+"hu": "Bocsánatot szeretnék kérni azért, ahogy tegnap viselkedtem."
+},
+{
+"n": 332,
+"ko": "듣고 있어.",
+"hu": "Hallgatlak."
+},
+{
+"n": 333,
+"ko": "소리 지르는 게 아니었어. 내가 바보였어.",
+"hu": "Nem kellett volna kiabálnom, hülye voltam."
+},
+{
+"n": 334,
+"ko": "nem kellett volna = ~하지 말았어야 했어",
+"hu": "Nem kellett volna kiabálnom, hülye voltam."
+},
+{
+"n": 335,
+"ko": "음, 그다지 다정하진 않았지.",
+"hu": "Hát, nem voltál éppen nagyon kedves."
+},
+{
+"n": 336,
+"ko": "nem voltál éppen nagyon kedves = 그다지 다정하진 않았어",
+"hu": "Hát, nem voltál éppen nagyon kedves."
+},
+{
+"n": 337,
+"ko": "알아. 밤새 이 생각만 했어, 머릿속에서 떠나질 않더라.",
+"hu": "Tudom. Egész éjjel ezen gondolkodtam, ez járt a fejemben."
+},
+{
+"n": 338,
+"ko": "ezen gondolkodtam = 이 생각을 했어",
+"hu": "Tudom. Egész éjjel ezen gondolkodtam, ez járt a fejemben."
+},
+{
+"n": 339,
+"ko": "나도. 오히려 나도 나을 게 없었어.",
+"hu": "Én is. Sőt, én sem voltam jobb."
+},
+{
+"n": 340,
+"ko": "én sem voltam jobb = 나도 나을 게 없었어",
+"hu": "Én is. Sőt, én sem voltam jobb."
+},
+{
+"n": 341,
+"ko": "네가? 넌 맞는 말만 했잖아.",
+"hu": "Te? Te csak az igazat mondtad."
+},
+{
+"n": 342,
+"ko": "az igazat mondtad = 사실을 말했어",
+"hu": "Te? Te csak az igazat mondtad."
+},
+{
+"n": 343,
+"ko": "근데 말을 너무 못되게 했어. 그건 미안해.",
+"hu": "De nagyon csúnyán fogalmaztam. Ezt sajnálom."
+},
+{
+"n": 344,
+"ko": "ezt sajnálom = 이건 미안해",
+"hu": "De nagyon csúnyán fogalmaztam. Ezt sajnálom."
+},
+{
+"n": 345,
+"ko": "그러니까 이제 우리 둘 다 사과했네.",
+"hu": "Szóval most már mind a ketten bocsánatot kértünk."
+},
+{
+"n": 346,
+"ko": "응. 자, 이제 좀 안아 줘!",
+"hu": "Igen. Na, ölelj meg már végre!"
+},
+{
+"n": 347,
+"ko": "ölelj meg = 안아 줘",
+"hu": "Igen. Na, ölelj meg már végre!"
+},
+{
+"n": 348,
+"ko": "잠깐 시간 돼",
+"hu": "ráérsz egy percre"
+},
+{
+"n": 349,
+"ko": "얘기할 틈을 청할 때 쓴다.",
+"hu": "ráérsz egy percre"
+},
+{
+"n": 350,
+"ko": "사과하고 싶어",
+"hu": "bocsánatot szeretnék kérni"
+},
+{
+"n": 351,
+"ko": "정식으로 사과를 꺼낼 때 쓴다.",
+"hu": "bocsánatot szeretnék kérni"
+},
+{
+"n": 352,
+"ko": "듣고 있어",
+"hu": "hallgatlak"
+},
+{
+"n": 353,
+"ko": "상대 말을 들을 준비가 됐을 때 쓴다.",
+"hu": "hallgatlak"
+},
+{
+"n": 354,
+"ko": "~하는 게 아니었어",
+"hu": "nem kellett volna"
+},
+{
+"n": 355,
+"ko": "한 일을 후회할 때 쓴다.",
+"hu": "nem kellett volna"
+},
+{
+"n": 356,
+"ko": "그 생각을 했어",
+"hu": "ezen gondolkodtam"
+},
+{
+"n": 357,
+"ko": "계속 마음에 걸렸다고 할 때 쓴다.",
+"hu": "ezen gondolkodtam"
+},
+{
+"n": 358,
+"ko": "나도 나을 게 없었어",
+"hu": "én sem voltam jobb"
+},
+{
+"n": 359,
+"ko": "나도 잘못했다고 인정할 때 쓴다.",
+"hu": "én sem voltam jobb"
+},
+{
+"n": 360,
+"ko": "그건 미안해",
+"hu": "ezt sajnálom"
+},
+{
+"n": 361,
+"ko": "어떤 한 가지를 짚어 사과할 때 쓴다.",
+"hu": "ezt sajnálom"
+},
+{
+"n": 362,
+"ko": "맨날 늦는 사람"
+},
+{
+"n": 363,
+"ko": "Réka가 John의 늦는 버릇을 따지고, John은 변명하다가 약속을 한다."
+},
+{
+"n": 364,
+"ko": "안녕! 미안, 또 조금 늦었어.",
+"hu": "Szia! Bocsánat, megint késtem egy kicsit."
+},
+{
+"n": 365,
+"ko": "megint késtem = 또 늦었어",
+"hu": "Szia! Bocsánat, megint késtem egy kicsit."
+},
+{
+"n": 366,
+"ko": "조금? 존, 이번 주만 벌써 세 번째야.",
+"hu": "Kicsit? John, ez már a harmadik alkalom ezen a héten."
+},
+{
+"n": 367,
+"ko": "a harmadik alkalom = 세 번째",
+"hu": "Kicsit? John, ez már a harmadik alkalom ezen a héten."
+},
+{
+"n": 368,
+"ko": "나도 잘 알아, 근데 이번엔 진짜 내 탓이 아니야.",
+"hu": "Tisztában vagyok vele, de most tényleg nem én tehetek róla."
+},
+{
+"n": 369,
+"ko": "nem én tehetek róla = 내 탓이 아니야",
+"hu": "Tisztában vagyok vele, de most tényleg nem én tehetek róla."
+},
+{
+"n": 370,
+"ko": "어디 들어 보자! 이번엔 무슨 일이었어?",
+"hu": "Na, halljuk! Most mi történt?"
+},
+{
+"n": 371,
+"ko": "na, halljuk = 어디 들어 보자",
+"hu": "Na, halljuk! Most mi történt?"
+},
+{
+"n": 372,
+"ko": "열쇠를 못 찾았어, 제자리에 있다고 확신했는데.",
+"hu": "Nem találtam a kulcsomat, pedig biztos voltam benne, hogy a helyén van."
+},
+{
+"n": 373,
+"ko": "nem találtam = 못 찾았어",
+"hu": "Nem találtam a kulcsomat, pedig biztos voltam benne, hogy a helyén van."
+},
+{
+"n": 374,
+"ko": "지난번엔 돈을 못 찾았잖아.",
+"hu": "Legutóbb meg a pénzedet nem találtad meg."
+},
+{
+"n": 375,
+"ko": "legutóbb = 지난번에",
+"hu": "Legutóbb meg a pénzedet nem találtad meg."
+},
+{
+"n": 376,
+"ko": "그건 달랐어. 그건 결국 외투 안에 있었어.",
+"hu": "Az más volt. Az végül a kabátomban volt."
+},
+{
+"n": 377,
+"ko": "az más volt = 그건 달랐어",
+"hu": "Az más volt. Az végül a kabátomban volt."
+},
+{
+"n": 378,
+"ko": "문제는 늦는 게 아니라 말을 안 한다는 거야.",
+"hu": "Nem az a baj, hogy késel, hanem az, hogy nem szólsz."
+},
+{
+"n": 379,
+"ko": "nem az a baj, hogy = 문제는 ~이 아니야",
+"hu": "Nem az a baj, hogy késel, hanem az, hogy nem szólsz."
+},
+{
+"n": 380,
+"ko": "그건 전적으로 네 말이 맞아. 문자를 보냈어야 했어.",
+"hu": "Ebben teljesen igazad van. Írnom kellett volna."
+},
+{
+"n": 381,
+"ko": "írnom kellett volna = 문자를 보냈어야 했어",
+"hu": "Ebben teljesen igazad van. Írnom kellett volna."
+},
+{
+"n": 382,
+"ko": "짧은 문자 하나면 돼. 너한테 그것만 부탁해.",
+"hu": "Csak egy gyors üzenet. Ennyit kérek tőled."
+},
+{
+"n": 383,
+"ko": "ennyit kérek = 그것만 부탁해",
+"hu": "Csak egy gyors üzenet. Ennyit kérek tőled."
+},
+{
+"n": 384,
+"ko": "약속할게. 다음엔 말하거나 제시간에 올게.",
+"hu": "Megígérem. Legközelebb szólok, vagy pontosan érkezem."
+},
+{
+"n": 385,
+"ko": "legközelebb szólok = 다음엔 말할게",
+"hu": "Megígérem. Legközelebb szólok, vagy pontosan érkezem."
+},
+{
+"n": 386,
+"ko": "둘 다 하는 게 제일 좋겠어. 그래도 네가 와서 기뻐.",
+"hu": "Szerintem mindkettő lenne a legjobb. De örülök, hogy itt vagy."
+},
+{
+"n": 387,
+"ko": "örülök, hogy itt vagy = 네가 와서 기뻐",
+"hu": "Szerintem mindkettő lenne a legjobb. De örülök, hogy itt vagy."
+},
+{
+"n": 388,
+"ko": "또 늦었어",
+"hu": "megint késtem"
+},
+{
+"n": 389,
+"ko": "거듭 늦어 사과할 때 쓴다.",
+"hu": "megint késtem"
+},
+{
+"n": 390,
+"ko": "내 탓이 아니야",
+"hu": "nem én tehetek róla"
+},
+{
+"n": 391,
+"ko": "어쩔 수 없었다고 변명할 때 쓴다.",
+"hu": "nem én tehetek róla"
+},
+{
+"n": 392,
+"ko": "자, 들어 보자",
+"hu": "na, halljuk"
+},
+{
+"n": 393,
+"ko": "변명을 들어 주겠다고 할 때 쓴다.",
+"hu": "na, halljuk"
+},
+{
+"n": 394,
+"ko": "그건 달랐어",
+"hu": "az más volt"
+},
+{
+"n": 395,
+"ko": "같은 경우가 아니라고 할 때 쓴다.",
+"hu": "az más volt"
+},
+{
+"n": 396,
+"ko": "~가 문제가 아니야",
+"hu": "nem az a baj, hogy"
+},
+{
+"n": 397,
+"ko": "진짜 문제를 짚을 때 쓴다.",
+"hu": "nem az a baj, hogy"
+},
+{
+"n": 398,
+"ko": "그것만 부탁해",
+"hu": "ennyit kérek"
+},
+{
+"n": 399,
+"ko": "바라는 것이 그것뿐이라고 할 때 쓴다.",
+"hu": "ennyit kérek"
+},
+{
+"n": 400,
+"ko": "네가 와서 좋아",
+"hu": "örülök, hogy itt vagy"
+},
+{
+"n": 401,
+"ko": "상대가 와 줘서 반가울 때 쓴다.",
+"hu": "örülök, hogy itt vagy"
+},
+{
+"n": 402,
+"ko": "생일을 기억한 사람"
+},
+{
+"n": 403,
+"ko": "John이 작은 선물로 생일을 축하하고, Zsófi는 그걸 기억한 데 놀란다."
+},
+{
+"n": 404,
+"ko": "생일 축하해, 조피!",
+"hu": "Boldog születésnapot, Zsófi!"
+},
+{
+"n": 405,
+"ko": "boldog születésnapot = 생일 축하해",
+"hu": "Boldog születésnapot, Zsófi!"
+},
+{
+"n": 406,
+"ko": "아니, 네가 어떻게 알아?",
+"hu": "Hát te honnan tudod?"
+},
+{
+"n": 407,
+"ko": "네가 한 번 말했어, 봄에.",
+"hu": "Mondtad egyszer, még tavasszal."
+},
+{
+"n": 408,
+"ko": "mondtad egyszer = 한 번 말했잖아",
+"hu": "Mondtad egyszer, még tavasszal."
+},
+{
+"n": 409,
+"ko": "그게 몇 달 전인데!",
+"hu": "De az hónapokkal ezelőtt volt!"
+},
+{
+"n": 410,
+"ko": "hónapokkal ezelőtt = 몇 달 전에",
+"hu": "De az hónapokkal ezelőtt volt!"
+},
+{
+"n": 411,
+"ko": "적어 놨어. 잊고 싶지 않았거든.",
+"hu": "Felírtam magamnak. Nem akartam elfelejteni."
+},
+{
+"n": 412,
+"ko": "nem akartam elfelejteni = 잊고 싶지 않았어",
+"hu": "Felírtam magamnak. Nem akartam elfelejteni."
+},
+{
+"n": 413,
+"ko": "못 믿겠어. 우리 가족도 잊었는데.",
+"hu": "Nem hiszem el. Még a családom is elfelejtette."
+},
+{
+"n": 414,
+"ko": "még a családom is = 우리 가족조차",
+"hu": "Nem hiszem el. Még a családom is elfelejtette."
+},
+{
+"n": 415,
+"ko": "너 주려고 뭘 가져왔어, 그냥 작은 거야.",
+"hu": "Hoztam neked valamit, csak egy apróság."
+},
+{
+"n": 416,
+"ko": "hoztam neked valamit = 너 주려고 뭘 가져왔어",
+"hu": "Hoztam neked valamit, csak egy apróság."
+},
+{
+"n": 417,
+"ko": "안 그래도 되는데! 이게 뭐야?",
+"hu": "Nem kellett volna! Mi ez?"
+},
+{
+"n": 418,
+"ko": "nem kellett volna = 안 그래도 되는데",
+"hu": "Nem kellett volna! Mi ez?"
+},
+{
+"n": 419,
+"ko": "풀어 봐! 마음에 들면 좋겠어.",
+"hu": "Bontsd ki! Remélem, tetszik."
+},
+{
+"n": 420,
+"ko": "remélem, tetszik = 마음에 들면 좋겠어",
+"hu": "Bontsd ki! Remélem, tetszik."
+},
+{
+"n": 421,
+"ko": "책이네! 딱 이걸 사고 싶었는데.",
+"hu": "Egy könyv! Éppen ezt szerettem volna megvenni."
+},
+{
+"n": 422,
+"ko": "éppen ezt = 딱 이걸",
+"hu": "Egy könyv! Éppen ezt szerettem volna megvenni."
+},
+{
+"n": 423,
+"ko": "알아, 그것도 언젠가 말했잖아.",
+"hu": "Tudom, ezt is mondtad valamikor."
+},
+{
+"n": 424,
+"ko": "valamikor = 언젠가",
+"hu": "Tudom, ezt is mondtad valamikor."
+},
+{
+"n": 425,
+"ko": "넌 정말 내 말에 귀 기울이는구나. 이게 최고의 선물이야.",
+"hu": "Tényleg figyelsz rám. Ez a legjobb ajándék."
+},
+{
+"n": 426,
+"ko": "figyelsz rám = 내 말에 귀 기울여",
+"hu": "Tényleg figyelsz rám. Ez a legjobb ajándék."
+},
+{
+"n": 427,
+"ko": "생일 축하해",
+"hu": "boldog születésnapot"
+},
+{
+"n": 428,
+"ko": "생일을 축하할 때 쓴다.",
+"hu": "boldog születésnapot"
+},
+{
+"n": 429,
+"ko": "어떻게 알았는지 놀라며 물을 때 쓴다.",
+"hu": "honnan tudod"
+},
+{
+"n": 430,
+"ko": "잊고 싶지 않았어",
+"hu": "nem akartam elfelejteni"
+},
+{
+"n": 431,
+"ko": "일부러 기억해 뒀다고 할 때 쓴다.",
+"hu": "nem akartam elfelejteni"
+},
+{
+"n": 432,
+"ko": "너 주려고 뭘 가져왔어",
+"hu": "hoztam neked valamit"
+},
+{
+"n": 433,
+"ko": "선물을 건넬 때 쓴다.",
+"hu": "hoztam neked valamit"
+},
+{
+"n": 434,
+"ko": "안 그래도 되는데",
+"hu": "nem kellett volna"
+},
+{
+"n": 435,
+"ko": "선물을 받으며 고마워할 때 쓴다.",
+"hu": "nem kellett volna"
+},
+{
+"n": 436,
+"ko": "마음에 들면 좋겠어",
+"hu": "remélem, tetszik"
+},
+{
+"n": 437,
+"ko": "선물이 마음에 들기를 바랄 때 쓴다.",
+"hu": "remélem, tetszik"
+},
+{
+"n": 438,
+"ko": "내 말을 귀담아들어",
+"hu": "figyelsz rám"
+},
+{
+"n": 439,
+"ko": "상대가 내게 마음 쓴다고 느낄 때 쓴다.",
+"hu": "figyelsz rám"
+},
+{
+"n": 440,
+"ko": "그냥 들어 줄게"
+},
+{
+"n": 441,
+"ko": "Anna가 지친 하루를 말하고, John은 해결책을 내놓으려다 그냥 들어 주기로 한다."
+},
+{
+"n": 442,
+"ko": "안녕! 오늘 하루 어땠어?",
+"hu": "Szia! Milyen napod volt?"
+},
+{
+"n": 443,
+"ko": "milyen napod volt = 오늘 하루 어땠어",
+"hu": "Szia! Milyen napod volt?"
+},
+{
+"n": 444,
+"ko": "끔찍했어. 묻지도 마.",
+"hu": "Borzasztó. Ne is kérdezd."
+},
+{
+"n": 445,
+"ko": "ne is kérdezd = 묻지도 마",
+"hu": "Borzasztó. Ne is kérdezd."
+},
+{
+"n": 446,
+"ko": "무슨 일이야? 얘기해 봐!",
+"hu": "Mi történt? Meséld el!"
+},
+{
+"n": 447,
+"ko": "meséld el = 얘기해 줘",
+"hu": "Mi történt? Meséld el!"
+},
+{
+"n": 448,
+"ko": "상사가 또 일을 전부 나한테 떠넘겼어.",
+"hu": "A főnököm ismét mindent rám hagyott."
+},
+{
+"n": 449,
+"ko": "mindent rám hagyott = 다 나한테 떠넘겼어",
+"hu": "A főnököm ismét mindent rám hagyott."
+},
+{
+"n": 450,
+"ko": "내일 그 사람한테 말해, 그러니까…",
+"hu": "Mondd meg neki holnap, hogy..."
+},
+{
+"n": 451,
+"ko": "mondd meg neki = 그 사람한테 말해",
+"hu": "Mondd meg neki holnap, hogy..."
+},
+{
+"n": 452,
+"ko": "존, 지금 조언을 구하는 게 아니야.",
+"hu": "John, most nem tanácsot kérek."
+},
+{
+"n": 453,
+"ko": "nem tanácsot kérek = 조언을 구하는 게 아니야",
+"hu": "John, most nem tanácsot kérek."
+},
+{
+"n": 454,
+"ko": "네 말이 맞아. 미안. 그냥 들을게.",
+"hu": "Igazad van. Bocs. Csak hallgatlak."
+},
+{
+"n": 455,
+"ko": "csak hallgatlak = 그냥 들을게",
+"hu": "Igazad van. Bocs. Csak hallgatlak."
+},
+{
+"n": 456,
+"ko": "고마워. 저녁 여덟 시까지 회사에 있었어.",
+"hu": "Köszi. Este nyolcig voltam bent."
+},
+{
+"n": 457,
+"ko": "nyolcig = 여덟 시까지",
+"hu": "Köszi. Este nyolcig voltam bent."
+},
+{
+"n": 458,
+"ko": "여덟 시까지? 너무하네. 정말 피곤하겠다.",
+"hu": "Nyolcig? Az brutális. Nagyon fáradt lehetsz."
+},
+{
+"n": 459,
+"ko": "fáradt lehetsz = 피곤하겠다",
+"hu": "Nyolcig? Az brutális. Nagyon fáradt lehetsz."
+},
+{
+"n": 460,
+"ko": "맞아. 게다가 아직 밥도 못 먹었어.",
+"hu": "Az vagyok. Ráadásul még nem is ettem."
+},
+{
+"n": 461,
+"ko": "még nem is ettem = 아직 먹지도 못했어",
+"hu": "Az vagyok. Ráadásul még nem is ettem."
+},
+{
+"n": 462,
+"ko": "이건 조언이 아니야, 그냥 저녁 가져갈게.",
+"hu": "Ez nem tanács, csak viszek neked vacsorát."
+},
+{
+"n": 463,
+"ko": "viszek neked vacsorát = 저녁 가져갈게",
+"hu": "Ez nem tanács, csak viszek neked vacsorát."
+},
+{
+"n": 464,
+"ko": "그게 오늘 들은 말 중에 제일 좋다.",
+"hu": "Ez a legjobb dolog, amit ma hallottam."
+},
+{
+"n": 465,
+"ko": "a legjobb dolog = 제일 좋은 것",
+"hu": "Ez a legjobb dolog, amit ma hallottam."
+},
+{
+"n": 466,
+"ko": "오늘 하루 어땠어",
+"hu": "milyen napod volt"
+},
+{
+"n": 467,
+"ko": "하루가 어땠는지 물을 때 쓴다.",
+"hu": "milyen napod volt"
+},
+{
+"n": 468,
+"ko": "묻지도 마",
+"hu": "ne is kérdezd"
+},
+{
+"n": 469,
+"ko": "말하기 싫을 만큼 나빴을 때 쓴다.",
+"hu": "ne is kérdezd"
+},
+{
+"n": 470,
+"ko": "다 나한테 떠넘겼어",
+"hu": "mindent rám hagyott"
+},
+{
+"n": 471,
+"ko": "일을 혼자 떠맡았을 때 쓴다.",
+"hu": "mindent rám hagyott"
+},
+{
+"n": 472,
+"ko": "조언을 구하는 게 아니야",
+"hu": "nem tanácsot kérek"
+},
+{
+"n": 473,
+"ko": "그냥 들어 주기를 바랄 때 쓴다.",
+"hu": "nem tanácsot kérek"
+},
+{
+"n": 474,
+"ko": "그냥 들을게",
+"hu": "csak hallgatlak"
+},
+{
+"n": 475,
+"ko": "말없이 들어 주겠다고 할 때 쓴다.",
+"hu": "csak hallgatlak"
+},
+{
+"n": 476,
+"ko": "피곤하겠다",
+"hu": "fáradt lehetsz"
+},
+{
+"n": 477,
+"ko": "상대가 힘들겠다고 헤아릴 때 쓴다.",
+"hu": "fáradt lehetsz"
+},
+{
+"n": 478,
+"ko": "아직 먹지도 못했어",
+"hu": "még nem is ettem"
+},
+{
+"n": 479,
+"ko": "밥도 못 먹었다고 할 때 쓴다.",
+"hu": "még nem is ettem"
+},
+{
+"n": 480,
+"ko": "오지 말라면서"
+},
+{
+"n": 481,
+"ko": "아픈 Réka는 John에게 오지 말라고 하지만 사실은 와 주길 바란다."
+},
+{
+"n": 482,
+"ko": "레카, 목소리가 이상한데. 아파?",
+"hu": "Réka, milyen furcsa a hangod. Beteg vagy?"
+},
+{
+"n": 483,
+"ko": "beteg vagy = 아파",
+"hu": "Réka, milyen furcsa a hangod. Beteg vagy?"
+},
+{
+"n": 484,
+"ko": "음, 조금. 목이 아프고 열도 있어.",
+"hu": "Hát egy picit. Fáj a torkom, és lázam van."
+},
+{
+"n": 485,
+"ko": "fáj a torkom = 목이 아파",
+"hu": "Hát egy picit. Fáj a torkom, és lázam van."
+},
+{
+"n": 486,
+"ko": "잠깐 들를게. 뭘 가져갈까?",
+"hu": "Átugrom hozzád. Mit vigyek?"
+},
+{
+"n": 487,
+"ko": "mit vigyek = 뭘 가져갈까",
+"hu": "Átugrom hozzád. Mit vigyek?"
+},
+{
+"n": 488,
+"ko": "오지 마, 옮을 수도 있어.",
+"hu": "Ne gyere, mert még elkapod."
+},
+{
+"n": 489,
+"ko": "ne gyere = 오지 마",
+"hu": "Ne gyere, mert még elkapod."
+},
+{
+"n": 490,
+"ko": "상관없어. 집에 차 있어?",
+"hu": "Nem érdekel. Van nálad tea?"
+},
+{
+"n": 491,
+"ko": "nem érdekel = 상관없어",
+"hu": "Nem érdekel. Van nálad tea?"
+},
+{
+"n": 492,
+"ko": "없어. 근데 진짜, 올 필요 없어.",
+"hu": "Nincs. De komolyan, nem kell jönnöd."
+},
+{
+"n": 493,
+"ko": "nem kell jönnöd = 올 필요 없어",
+"hu": "Nincs. De komolyan, nem kell jönnöd."
+},
+{
+"n": 494,
+"ko": "알겠어. 그럼 안 갈게.",
+"hu": "Jól van. Akkor nem megyek."
+},
+{
+"n": 495,
+"ko": "akkor nem megyek = 그럼 안 갈게",
+"hu": "Jól van. Akkor nem megyek."
+},
+{
+"n": 496,
+"ko": "아. 음, 그래.",
+"hu": "Ó. Hát jó."
+},
+{
+"n": 497,
+"ko": "근데 지금 실망했지, 그렇지?",
+"hu": "De most csalódott lettél, ugye?"
+},
+{
+"n": 498,
+"ko": "csalódott = 실망한",
+"hu": "De most csalódott lettél, ugye?"
+},
+{
+"n": 499,
+"ko": "아니. 그래, 맞아. 조금.",
+"hu": "Nem. Na jó, de. Egy picit."
+},
+{
+"n": 500,
+"ko": "이십 분 뒤에 도착해, 차랑 수프 가져갈게.",
+"hu": "Húsz perc múlva ott vagyok, hozok teát és levest."
+},
+{
+"n": 501,
+"ko": "húsz perc múlva = 이십 분 뒤에",
+"hu": "Húsz perc múlva ott vagyok, hozok teát és levest."
+},
+{
+"n": 502,
+"ko": "레몬도 가져와! 그리고 빨리 와 줘.",
+"hu": "Hozz citromot is, és siess, kérlek!"
+},
+{
+"n": 503,
+"ko": "siess, kérlek = 서둘러 줘",
+"hu": "Hozz citromot is, és siess, kérlek!"
+},
+{
+"n": 504,
+"ko": "아파",
+"hu": "beteg vagy"
+},
+{
+"n": 505,
+"ko": "상대가 아픈지 물을 때 쓴다.",
+"hu": "beteg vagy"
+},
+{
+"n": 506,
+"ko": "목이 아파",
+"hu": "fáj a torkom"
+},
+{
+"n": 507,
+"ko": "아픈 곳을 말할 때 쓴다.",
+"hu": "fáj a torkom"
+},
+{
+"n": 508,
+"ko": "뭐 가져갈까",
+"hu": "mit vigyek"
+},
+{
+"n": 509,
+"ko": "무엇이 필요한지 물을 때 쓴다.",
+"hu": "mit vigyek"
+},
+{
+"n": 510,
+"ko": "오지 마",
+"hu": "ne gyere"
+},
+{
+"n": 511,
+"ko": "오지 말라고 할 때 쓴다.",
+"hu": "ne gyere"
+},
+{
+"n": 512,
+"ko": "상관없어",
+"hu": "nem érdekel"
+},
+{
+"n": 513,
+"ko": "그런 건 신경 쓰지 않는다고 할 때 쓴다.",
+"hu": "nem érdekel"
+},
+{
+"n": 514,
+"ko": "안 와도 돼",
+"hu": "nem kell jönnöd"
+},
+{
+"n": 515,
+"ko": "올 필요 없다고 사양할 때 쓴다.",
+"hu": "nem kell jönnöd"
+},
+{
+"n": 516,
+"ko": "빨리 와 줘",
+"hu": "siess, kérlek"
+},
+{
+"n": 517,
+"ko": "서둘러 달라고 부탁할 때 쓴다.",
+"hu": "siess, kérlek"
+},
+{
+"n": 518,
+"ko": "비밀 하나씩"
+},
+{
+"n": 519,
+"ko": "Zsófi가 작은 비밀을 털어놓고, John도 하나를 털어놓는다."
+},
+{
+"n": 520,
+"ko": "무슨 생각 해? 엄청 조용해졌네.",
+"hu": "Min gondolkodsz? Nagyon csendes lettél."
+},
+{
+"n": 521,
+"ko": "min gondolkodsz = 무슨 생각 해",
+"hu": "Min gondolkodsz? Nagyon csendes lettél."
+},
+{
+"n": 522,
+"ko": "비밀 하나 말해 줄까?",
+"hu": "Elmondjak neked egy titkot?"
+},
+{
+"n": 523,
+"ko": "elmondjak neked egy titkot = 비밀 하나 말해 줄까",
+"hu": "Elmondjak neked egy titkot?"
+},
+{
+"n": 524,
+"ko": "그럼! 아무한테도 말 안 해, 한마디도.",
+"hu": "Persze! Nem mondom el senkinek, egy szót sem."
+},
+{
+"n": 525,
+"ko": "nem mondom el senkinek = 아무한테도 말 안 해",
+"hu": "Persze! Nem mondom el senkinek, egy szót sem."
+},
+{
+"n": 526,
+"ko": "진짜 하지 마! 약속해!",
+"hu": "De tényleg ne! Ígérd meg!"
+},
+{
+"n": 527,
+"ko": "ígérd meg = 약속해",
+"hu": "De tényleg ne! Ígérd meg!"
+},
+{
+"n": 528,
+"ko": "약속할게. 자, 비밀이 뭐야?",
+"hu": "Megígérem. Na, mi a titok?"
+},
+{
+"n": 529,
+"ko": "mi a titok = 비밀이 뭐야",
+"hu": "Megígérem. Na, mi a titok?"
+},
+{
+"n": 530,
+"ko": "난 어둠이 무서워. 지금도 불을 켜 놔.",
+"hu": "Félek a sötéttől. Még most is égve hagyom a lámpát."
+},
+{
+"n": 531,
+"ko": "félek a sötéttől = 어둠이 무서워",
+"hu": "Félek a sötéttől. Még most is égve hagyom a lámpát."
+},
+{
+"n": 532,
+"ko": "정말? 그거 되게 귀엽다.",
+"hu": "Tényleg? Ez nagyon aranyos."
+},
+{
+"n": 533,
+"ko": "ez nagyon aranyos = 그거 정말 귀엽다",
+"hu": "Tényleg? Ez nagyon aranyos."
+},
+{
+"n": 534,
+"ko": "귀여운 게 아니라 창피한 거야! 나 어른인데.",
+"hu": "Nem aranyos, hanem ciki! Már felnőtt vagyok."
+},
+{
+"n": 535,
+"ko": "ciki = 창피한",
+"hu": "Nem aranyos, hanem ciki! Már felnőtt vagyok."
+},
+{
+"n": 536,
+"ko": "그럼 나도 하나 말할게, 너 혼자가 아니게.",
+"hu": "Akkor én is mondok egyet, hogy ne legyél egyedül."
+},
+{
+"n": 537,
+"ko": "mondok egyet = 하나 말할게",
+"hu": "Akkor én is mondok egyet, hogy ne legyél egyedül."
+},
+{
+"n": 538,
+"ko": "자, 얼른 말해 봐!",
+"hu": "Hát, csak mondd már!"
+},
+{
+"n": 539,
+"ko": "난 아직도 곰 인형이랑 자.",
+"hu": "Én még mindig a plüssmacimmal alszom."
+},
+{
+"n": 540,
+"ko": "좋아, 그럼 우리 둘 다 창피하네. 그게 위로가 돼.",
+"hu": "Jó, akkor mindketten cikik vagyunk. Ez megnyugtat."
+},
+{
+"n": 541,
+"ko": "ez megnyugtat = 그게 위로가 돼",
+"hu": "Jó, akkor mindketten cikik vagyunk. Ez megnyugtat."
+},
+{
+"n": 542,
+"ko": "무슨 생각 해",
+"hu": "min gondolkodsz"
+},
+{
+"n": 543,
+"ko": "상대가 생각에 잠겨 있을 때 쓴다.",
+"hu": "min gondolkodsz"
+},
+{
+"n": 544,
+"ko": "비밀 하나 말해 줄까",
+"hu": "elmondjak neked egy titkot"
+},
+{
+"n": 545,
+"ko": "비밀을 꺼내기 전에 쓴다.",
+"hu": "elmondjak neked egy titkot"
+},
+{
+"n": 546,
+"ko": "아무한테도 말 안 해",
+"hu": "nem mondom el senkinek"
+},
+{
+"n": 547,
+"ko": "비밀을 지키겠다고 할 때 쓴다.",
+"hu": "nem mondom el senkinek"
+},
+{
+"n": 548,
+"ko": "약속을 받아낼 때 쓴다.",
+"hu": "ígérd meg"
+},
+{
+"n": 549,
+"ko": "그거 정말 귀엽다",
+"hu": "ez nagyon aranyos"
+},
+{
+"n": 550,
+"ko": "상대의 말이나 행동이 귀여울 때 쓴다.",
+"hu": "ez nagyon aranyos"
+},
+{
+"n": 551,
+"ko": "아직도",
+"hu": "még mindig"
+},
+{
+"n": 552,
+"ko": "지금까지 계속 그렇다고 할 때 쓴다.",
+"hu": "még mindig"
+},
+{
+"n": 553,
+"ko": "마음이 놓여",
+"hu": "ez megnyugtat"
+},
+{
+"n": 554,
+"ko": "걱정이 풀렸을 때 쓴다.",
+"hu": "ez megnyugtat"
+},
+{
+"n": 555,
+"ko": "꿈이 뭐야?"
+},
+{
+"n": 556,
+"ko": "Anna의 꿈이 뜻밖이어서 John이 놀라고, 응원한다."
+},
+{
+"n": 557,
+"ko": "안나, 넌 꿈이 뭐야?",
+"hu": "Anna, neked mi az álmod?"
+},
+{
+"n": 558,
+"ko": "mi az álmod = 꿈이 뭐야",
+"hu": "Anna, neked mi az álmod?"
+},
+{
+"n": 559,
+"ko": "와, 진지한 질문이네. 나 보고 안 웃을 거지?",
+"hu": "Hú, ez komoly kérdés. Nem fogsz rajtam nevetni?"
+},
+{
+"n": 560,
+"ko": "nem fogsz rajtam nevetni = 나 보고 안 웃을 거지",
+"hu": "Hú, ez komoly kérdés. Nem fogsz rajtam nevetni?"
+},
+{
+"n": 561,
+"ko": "안 웃어. 진심으로, 정말 궁금해.",
+"hu": "Nem fogok. Komolyan, tényleg érdekel."
+},
+{
+"n": 562,
+"ko": "tényleg érdekel = 정말 궁금해",
+"hu": "Nem fogok. Komolyan, tényleg érdekel."
+},
+{
+"n": 563,
+"ko": "언젠가 아주 작은 빵집을 열고 싶어.",
+"hu": "Szeretnék egyszer egy pici pékséget nyitni."
+},
+{
+"n": 564,
+"ko": "szeretnék egyszer = 언젠가 ~하고 싶어",
+"hu": "Szeretnék egyszer egy pici pékséget nyitni."
+},
+{
+"n": 565,
+"ko": "빵집? 아니, 너 은행원이잖아!",
+"hu": "Pékséget? De hiszen te banki alkalmazott vagy!"
+},
+{
+"n": 566,
+"ko": "나도 알아. 그래서 나 보고 웃지 말라고 했잖아.",
+"hu": "Én is tudom. Ezért mondtam, hogy ne nevess rajtam."
+},
+{
+"n": 567,
+"ko": "ezért mondtam = 그래서 말했잖아",
+"hu": "Én is tudom. Ezért mondtam, hogy ne nevess rajtam."
+},
+{
+"n": 568,
+"ko": "안 웃어, 그냥 놀랐어. 빵 구울 줄 알아?",
+"hu": "Nem nevetek, csak meglepődtem. Értesz a sütéshez?"
+},
+{
+"n": 569,
+"ko": "értesz a sütéshez = 빵 구울 줄 알아",
+"hu": "Nem nevetek, csak meglepődtem. Értesz a sütéshez?"
+},
+{
+"n": 570,
+"ko": "일요일마다 뭔가를 구워. 아주 어릴 때 할머니가 가르쳐 주셨어.",
+"hu": "Minden vasárnap sütök valamit. Még kicsi voltam, amikor a nagymamám megtanított."
+},
+{
+"n": 571,
+"ko": "minden vasárnap = 일요일마다",
+"hu": "Minden vasárnap sütök valamit. Még kicsi voltam, amikor a nagymamám megtanított."
+},
+{
+"n": 572,
+"ko": "그런데 왜 안 해?",
+"hu": "És miért nem csinálod?"
+},
+{
+"n": 573,
+"ko": "miért nem csinálod = 왜 안 해",
+"hu": "És miért nem csinálod?"
+},
+{
+"n": 574,
+"ko": "걱정되니까. 잘 안 되면 어떡해?",
+"hu": "Mert aggódom. Mi lesz, ha nem sikerül?"
+},
+{
+"n": 575,
+"ko": "mi lesz, ha = ~하면 어떡해",
+"hu": "Mert aggódom. Mi lesz, ha nem sikerül?"
+},
+{
+"n": 576,
+"ko": "잘되면 어떡할 건데? 내가 첫 손님이 될게.",
+"hu": "És mi lesz, ha sikerül? Én leszek az első vendéged!"
+},
+{
+"n": 577,
+"ko": "az első vendéged = 네 첫 손님",
+"hu": "És mi lesz, ha sikerül? Én leszek az első vendéged!"
+},
+{
+"n": 578,
+"ko": "그럼 넌 언제나 빵 하나는 공짜야.",
+"hu": "Akkor neked mindig jár egy ingyen kifli."
+},
+{
+"n": 579,
+"ko": "neked mindig jár = 너한테는 언제나 줄게",
+"hu": "Akkor neked mindig jár egy ingyen kifli."
+},
+{
+"n": 580,
+"ko": "꿈이 뭐야",
+"hu": "mi az álmod"
+},
+{
+"n": 581,
+"ko": "상대의 꿈을 물을 때 쓴다.",
+"hu": "mi az álmod"
+},
+{
+"n": 582,
+"ko": "정말 궁금해",
+"hu": "tényleg érdekel"
+},
+{
+"n": 583,
+"ko": "진심으로 알고 싶다고 할 때 쓴다.",
+"hu": "tényleg érdekel"
+},
+{
+"n": 584,
+"ko": "언젠가 ~하고 싶어",
+"hu": "szeretnék egyszer"
+},
+{
+"n": 585,
+"ko": "앞으로 하고 싶은 일을 말할 때 쓴다.",
+"hu": "szeretnék egyszer"
+},
+{
+"n": 586,
+"ko": "그래서 말한 거야",
+"hu": "ezért mondtam"
+},
+{
+"n": 587,
+"ko": "앞서 한 말의 이유를 밝힐 때 쓴다.",
+"hu": "ezért mondtam"
+},
+{
+"n": 588,
+"ko": "왜 안 해",
+"hu": "miért nem csinálod"
+},
+{
+"n": 589,
+"ko": "하지 않는 이유를 물을 때 쓴다.",
+"hu": "miért nem csinálod"
+},
+{
+"n": 590,
+"ko": "~하면 어떡해",
+"hu": "mi lesz, ha"
+},
+{
+"n": 591,
+"ko": "걱정되는 일을 말할 때 쓴다.",
+"hu": "mi lesz, ha"
+},
+{
+"n": 592,
+"ko": "내가 첫 번째가 될게",
+"hu": "én leszek az első"
+},
+{
+"n": 593,
+"ko": "가장 먼저 응원하겠다고 할 때 쓴다.",
+"hu": "én leszek az első"
+},
+{
+"n": 594,
+"ko": "내 친구들 만나 볼래?"
+},
+{
+"n": 595,
+"ko": "Réka가 친구들을 소개하려 하자 John은 떨리고, Réka가 괜찮다고 다독인다."
+},
+{
+"n": 596,
+"ko": "토요일 저녁에 계획이 뭐야?",
+"hu": "Mi a terved szombat estére?"
+},
+{
+"n": 597,
+"ko": "mi a terved = 계획이 뭐야",
+"hu": "Mi a terved szombat estére?"
+},
+{
+"n": 598,
+"ko": "친구들 만나. 나랑 같이 갈래?",
+"hu": "Találkozom a barátaimmal. Eljössz velem?"
+},
+{
+"n": 599,
+"ko": "eljössz velem = 나랑 같이 갈래",
+"hu": "Találkozom a barátaimmal. Eljössz velem?"
+},
+{
+"n": 600,
+"ko": "내가? 네 친구들 사이에?",
+"hu": "Én? A barátaid közé?"
+}
+]
