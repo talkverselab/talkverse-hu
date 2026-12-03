@@ -2,3 +2,13 @@
 12-03 13:22 l1_chat_11 통과 · 턴 8 · 87% · 밖 6종 ['bocsi', 'indul', 'kép', 'majdnem', 'otthon', 'öt']
 12-03 13:24 l2_love_14 통과 · 턴 12 · 95% · 밖 6종 ['féltékeny', 'hasonlít', 'jaj', 'nevet', 'tegnapi', 'unokatestvér']
 12-03 13:25 끝
+12-03 13:26 l1_chat_01 통과 · 턴 8 · 74% · 밖 9종 ['aranyos', 'bocsánat', 'gyakorol', 'jaj', 'magyar', 'nyelv', 'sziasztok', 'szíves', 'tanul']
+12-03 13:27 l1_chat_02 통과 · 턴 8 · 87% · 밖 4종 ['?tom', 'bocsánat', 'szuper', 'úristen']
+12-03 13:29 l1_chat_03 통과 · 턴 8 · 81% · 밖 9종 ['alszik', 'fen', 'kedves', 'kel', 'rég', 'szerencsés', 'ágy', 'írj', 'öt']
+12-03 13:31 l1_chat_04 통과 · 턴 8 · 77% · 밖 13종 ['V:alak', 'V:nam', 'alszik', 'beszélget', 'eltűnik', 'kel', 'kávé', 'köszi', 'máris', 'tea', 'utolsó', 'álom', 'éj']
+12-03 13:32 l1_chat_05 통과 · 턴 8 · 77% · 밖 10종 ['bél', 'cukor', 'főz', 'helyett', 'leves', 'szörnyű', 'só', 'tett', 'tészta', 'édes']
+12-03 13:34 l1_chat_06 통과 · 턴 8 · 74% · 밖 12종 ['elhagy', 'hú', 'kedves', 'különös', 'mai', 'meglesz', 'napod', 'pénztár', 'szerencs', 'szerencse', 'szokásos', 'átlagos']
+12-03 13:36 l1_chat_07 통과 · 턴 8 · 77% · 밖 9종 ['esz', 'friss', 'itthon', 'jaj', 'kenyere', 'leves', 'meleg', 'éhes', 'étvágy']
+12-03 13:37 l1_chat_08 미달 dict 3 · 턴 8 · 92% · 밖 4종 ['hála', 'isten', 'otthon', 'telefon']
+12-03 13:39 l1_chat_08 통과 · 턴 8 · 82% · 밖 8종 ['?haragudj', 'bocs', 'elő', 'fordul', 'késés', 'köszi', 'otthon', 'telefon']
+12-03 13:41 l1_chat_09 통과 · 턴 8 · 77% · 밖 7종 ['hat', 'kár', 'park', 'ráérik', 'sajnos', 'szuper', 'tökéletes']

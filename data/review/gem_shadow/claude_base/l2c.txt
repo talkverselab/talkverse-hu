@@ -1,0 +1,250 @@
+=== l2_love_21
+title: 비밀 하나씩
+scene: Zsófi가 작은 비밀을 털어놓고, John도 하나를 털어놓는다.
+A | Min gondolkodsz? Olyan csendes vagy. | 무슨 생각 해? 되게 조용하네. | min gondolkodsz = 무슨 생각 해
+B | Elmondjak neked egy titkot? | 비밀 하나 말해 줄까? | elmondjak egy titkot = 비밀 하나 말해 줄까
+A | Persze! Nem mondom el senkinek. | 그럼! 아무한테도 말 안 할게. | nem mondom el senkinek = 아무한테도 말 안 해
+B | De tényleg ne! Ígérd meg! | 진짜 하지 마! 약속해! | ígérd meg = 약속해
+A | Megígérem. Na, mi az? | 약속할게. 자, 뭔데? | na, mi az = 자, 뭔데
+B | Félek a sötétben. Még most is égve hagyom a lámpát. | 나 어두운 게 무서워. 지금도 불을 켜 놓고 자. | félek a sötétben = 어두운 게 무서워
+A | Komolyan? Ez nagyon aranyos. | 정말? 그거 되게 귀엽다. | ez nagyon aranyos = 그거 정말 귀엽다
+B | Nem aranyos, hanem ciki! Felnőtt vagyok. | 귀여운 게 아니라 창피한 거야! 나 어른인데. | ciki = 창피한
+A | Akkor én is mondok egyet, hogy ne legyen ciki. | 그럼 안 창피하게 나도 하나 말할게. | én is mondok egyet = 나도 하나 말할게
+B | Na, halljuk! | 자, 들어 보자! | na, halljuk = 자, 들어 보자
+A | Én még mindig a plüssmacimmal alszom. | 난 아직도 곰 인형이랑 자. | még mindig = 아직도
+B | Jó, akkor egyformán cikik vagyunk. Ez megnyugtat. | 좋아, 그럼 우리 똑같이 창피하네. 마음이 놓인다. | ez megnyugtat = 마음이 놓여
+key: min gondolkodsz | 무슨 생각 해 | 상대가 생각에 잠겨 있을 때 쓴다.
+key: elmondjak neked egy titkot | 비밀 하나 말해 줄까 | 비밀을 꺼내기 전에 쓴다.
+key: nem mondom el senkinek | 아무한테도 말 안 해 | 비밀을 지키겠다고 할 때 쓴다.
+key: ígérd meg | 약속해 | 약속을 받아낼 때 쓴다.
+key: ez nagyon aranyos | 그거 정말 귀엽다 | 상대의 말이나 행동이 귀여울 때 쓴다.
+key: még mindig | 아직도 | 지금까지 계속 그렇다고 할 때 쓴다.
+key: ez megnyugtat | 마음이 놓여 | 걱정이 풀렸을 때 쓴다.
+dict: Elmondjak neked egy titkot?
+dict: Komolyan? Ez nagyon aranyos.
+dict: Én még mindig a plüssmacimmal alszom.
+=== l2_love_22
+title: 꿈이 뭐야?
+scene: Anna의 꿈이 뜻밖이어서 John이 놀라고, 응원한다.
+A | Anna, neked mi az álmod? | 안나, 넌 꿈이 뭐야? | mi az álmod = 꿈이 뭐야
+B | Hú, ez nagy kérdés. Nem fogsz nevetni? | 와, 큰 질문이네. 안 웃을 거지? | nagy kérdés = 큰 질문
+A | Nem fogok. Tényleg érdekel. | 안 웃어. 정말 궁금해. | tényleg érdekel = 정말 궁금해
+B | Szeretnék egyszer egy kis pékséget nyitni. | 언젠가 작은 빵집을 열고 싶어. | szeretnék egyszer = 언젠가 ~하고 싶어
+A | Pékséget? De hiszen te bankban dolgozol! | 빵집? 아니, 너 은행에서 일하잖아! | de hiszen = 아니, ~잖아
+B | Tudom. Ezért mondtam, hogy ne nevess. | 알아. 그래서 웃지 말라고 한 거야. | ezért mondtam = 그래서 말한 거야
+A | Nem nevetek. Csak meglepődtem. Tudsz sütni? | 안 웃어. 그냥 놀랐어. 빵 구울 줄 알아? | tudsz sütni = 빵 구울 줄 알아
+B | Minden vasárnap sütök. A nagymamám tanított. | 일요일마다 구워. 할머니가 가르쳐 주셨어. | a nagymamám tanított = 할머니가 가르쳐 주셨어
+A | És miért nem csinálod? | 그런데 왜 안 해? | miért nem csinálod = 왜 안 해
+B | Mert félek. Mi lesz, ha nem sikerül? | 겁나니까. 잘 안 되면 어떡해? | mi lesz, ha = ~하면 어떡해
+A | És mi lesz, ha sikerül? Én leszek az első vendéged. | 잘되면 어떡할 건데? 내가 첫 손님이 될게. | az első vendéged = 네 첫 손님
+B | Akkor neked mindig jár egy ingyen kifli. | 그럼 넌 언제나 빵 하나는 공짜야. | jár neked = 네 몫이야
+key: mi az álmod | 꿈이 뭐야 | 상대의 꿈을 물을 때 쓴다.
+key: tényleg érdekel | 정말 궁금해 | 진심으로 알고 싶다고 할 때 쓴다.
+key: szeretnék egyszer | 언젠가 ~하고 싶어 | 앞으로 하고 싶은 일을 말할 때 쓴다.
+key: ezért mondtam | 그래서 말한 거야 | 앞서 한 말의 이유를 밝힐 때 쓴다.
+key: miért nem csinálod | 왜 안 해 | 하지 않는 이유를 물을 때 쓴다.
+key: mi lesz, ha | ~하면 어떡해 | 걱정되는 일을 말할 때 쓴다.
+key: én leszek az első | 내가 첫 번째가 될게 | 가장 먼저 응원하겠다고 할 때 쓴다.
+dict: Szeretnék egyszer egy kis pékséget nyitni.
+dict: Mert félek. Mi lesz, ha nem sikerül?
+dict: És mi lesz, ha sikerül? Én leszek az első vendéged.
+=== l2_love_23
+title: 내 친구들 만나 볼래?
+scene: Réka가 친구들을 소개하려 하자 John은 떨리고, Réka가 괜찮다고 다독인다.
+A | Mit csinálsz szombat este? | 토요일 저녁에 뭐 해? | mit csinálsz szombat este = 토요일 저녁에 뭐 해
+B | A barátaimmal találkozom. Eljössz velem? | 친구들 만나. 나랑 같이 갈래? | eljössz velem = 나랑 같이 갈래
+A | Én? A barátaidhoz? | 내가? 네 친구들한테? | a barátaidhoz = 네 친구들한테
+B | Igen. Már nagyon kíváncsiak rád. | 응. 다들 널 엄청 궁금해해. | kíváncsiak rád = 널 궁금해해
+A | Jaj. És ha nem értem, amit mondanak? | 아이고. 걔네 말을 못 알아들으면 어떡해? | és ha nem értem = 못 알아들으면
+B | Akkor megkérdezed. Nem harapnak. | 그럼 물어보면 되지. 안 물어. | nem harapnak = 안 물어
+A | Túl gyorsan beszélnek a magyarok. | 헝가리 사람들은 말이 너무 빨라. | túl gyorsan beszélnek = 말이 너무 빨라
+B | Szólok nekik, hogy lassabban beszéljenek. | 천천히 말하라고 내가 얘기해 둘게. | szólok nekik = 내가 얘기해 둘게
+A | És mit mondtál nekik rólam? | 그런데 나에 대해 뭐라고 했어? | mit mondtál rólam = 나에 대해 뭐라고 했어
+B | Csak jókat. Talán egy kicsit túl sokat is. | 좋은 말만. 어쩌면 좀 너무 많이 했나 봐. | csak jókat = 좋은 말만
+A | Akkor most nagyon izgulok. | 그럼 이제 엄청 떨리네. | izgulok = 떨려
+B | Ne izgulj! Ha én szeretlek, ők is szeretni fognak. | 떨지 마! 내가 널 좋아하니까 걔들도 좋아할 거야. | ne izgulj = 떨지 마
+key: eljössz velem | 나랑 같이 갈래 | 같이 가자고 청할 때 쓴다.
+key: kíváncsiak rád | 널 궁금해해 | 다른 사람들이 상대를 보고 싶어 할 때 쓴다.
+key: és ha nem értem | 못 알아들으면 | 걱정되는 경우를 물을 때 쓴다.
+key: túl gyorsan beszélnek | 말이 너무 빨라 | 말이 빨라 알아듣기 어려울 때 쓴다.
+key: szólok nekik | 내가 얘기해 둘게 | 미리 말해 두겠다고 할 때 쓴다.
+key: mit mondtál nekik rólam | 나에 대해 뭐라고 했어 | 내 얘기를 어떻게 했는지 물을 때 쓴다.
+key: ne izgulj | 떨지 마 | 긴장한 사람을 다독일 때 쓴다.
+dict: A barátaimmal találkozom. Eljössz velem?
+dict: Túl gyorsan beszélnek a magyarok.
+dict: Ne izgulj! Ha én szeretlek, ők is szeretni fognak.
+=== l2_love_24
+title: 부모님이 너 보고 싶대
+scene: Zsófi가 집에 초대하자 John은 부모님께 헝가리어로 뭐라고 인사할지 걱정한다.
+A | Mit mondtál? A szüleid meg akarnak ismerni? | 뭐라고? 너희 부모님이 날 만나고 싶어 하신다고? | meg akarnak ismerni = 만나 보고 싶어 해
+B | Igen. Vasárnap ebédre várnak minket. | 응. 일요일 점심에 우릴 기다리셔. | ebédre várnak = 점심에 초대했어
+A | Vasárnap? Az már négy nap múlva van! | 일요일? 그거 나흘 뒤잖아! | négy nap múlva = 나흘 뒤
+B | Nyugi. Anya már azt kérdezte, mit szeretsz enni. | 진정해. 엄마가 벌써 네가 뭘 좋아하는지 물어보셨어. | nyugi = 진정해
+A | De hogy köszönjek nekik? Szia? | 근데 뭐라고 인사해? 「szia」? | hogy köszönjek = 뭐라고 인사해
+B | Jaj, ne! Azt mondd, hogy „jó napot kívánok”. | 아, 안 돼! 「jó napot kívánok」라고 해. | azt mondd, hogy = ~라고 말해
+A | Jó napot kívánok. Jól mondtam? | Jó napot kívánok. 맞게 했어? | jól mondtam = 맞게 말했어
+B | Tökéletes. És apának fogj kezet! | 완벽해. 그리고 아빠랑은 악수해! | fogj kezet = 악수해
+A | És tegeznem vagy magáznom kell őket? | 그리고 반말을 써야 해, 존댓말을 써야 해? | tegezni vagy magázni = 반말하다 또는 존댓말하다
+B | Magázd őket, amíg nem szólnak. Úgyis szólni fognak. | 말씀하시기 전까진 존댓말 써. 어차피 편하게 하라고 하실 거야. | úgyis = 어차피
+A | Ezt mind le kell írnom. | 이거 다 적어 놔야겠다. | le kell írnom = 적어 놔야 해
+B | Ne félj, már most szeretnek, mert miattad mosolygok. | 겁내지 마, 내가 너 때문에 웃으니까 벌써 널 좋아하셔. | ne félj = 겁내지 마
+key: meg akarnak ismerni | 만나 보고 싶어 해 | 누가 상대를 만나고 싶어 할 때 쓴다.
+key: ebédre várnak minket | 점심에 우리를 기다려 | 식사에 초대받았다고 할 때 쓴다.
+key: nyugi | 진정해 | 당황한 사람을 가볍게 달랠 때 쓴다.
+key: hogy köszönjek | 뭐라고 인사해 | 인사하는 법을 물을 때 쓴다.
+key: jó napot kívánok | 안녕하세요 | 어른이나 처음 뵙는 분께 인사할 때 쓴다.
+key: jól mondtam | 맞게 말했어 | 내 말이 맞는지 확인할 때 쓴다.
+key: ne félj | 겁내지 마 | 걱정하는 사람을 다독일 때 쓴다.
+dict: Igen. Vasárnap ebédre várnak minket.
+dict: De hogy köszönjek nekik? Szia?
+dict: Jó napot kívánok. Jól mondtam?
+=== l2_love_25
+title: 누가 먼저 말을 걸었지?
+scene: 처음 만난 날을 떠올리는데 둘의 기억이 달라서 누가 먼저 말을 걸었는지 다툰다.
+A | Emlékszel az első napra, amikor találkoztunk? | 우리 처음 만난 날 기억나? | emlékszel = 기억나
+B | Persze. Esett az eső, és te eltévedtél. | 그럼. 비가 왔고 넌 길을 잃었지. | eltévedtél = 길을 잃었어
+A | Nem tévedtem el. Csak nem találtam az utcát. | 길 잃은 거 아니야. 그냥 그 길을 못 찾은 거지. | nem találtam = 못 찾았어
+B | Az ugyanaz, John. | 그게 그거야, 존. | az ugyanaz = 그게 그거야
+A | És te szóltál hozzám először. | 그리고 네가 먼저 나한테 말 걸었어. | te szóltál hozzám először = 네가 먼저 말 걸었어
+B | Én? Te kérdezted meg, merre van a metró! | 내가? 네가 지하철이 어느 쪽이냐고 물었잖아! | merre van = 어느 쪽이야
+A | Csak azután, hogy rám mosolyogtál. | 네가 나한테 웃어 준 다음에야. | csak azután, hogy = ~한 다음에야
+B | Mindenkire mosolygok. Ez nem számít. | 난 누구한테나 웃어. 그건 안 쳐. | ez nem számít = 그건 안 쳐
+A | Dehogynem számít. Azért mertem megszólalni. | 치고말고. 그래서 내가 말 걸 용기가 났는데. | dehogynem = 치고말고(당연히 그렇지)
+B | Szóval a mosolyom miatt vagyunk most együtt? | 그러니까 우리가 지금 같이 있는 게 내 웃음 때문이야? | miatt = ~때문에
+A | Pontosan. Szóval te kezdted. | 바로 그거야. 그러니까 네가 시작한 거야. | te kezdted = 네가 시작했어
+B | Jó, legyen. Akkor ez volt a legjobb mosolyom. | 좋아, 그렇다 치자. 그럼 그게 내 최고의 웃음이었네. | jó, legyen = 좋아, 그렇다 치자
+key: emlékszel | 기억나 | 지난 일을 기억하는지 물을 때 쓴다.
+key: az ugyanaz | 그게 그거야 | 둘이 다르지 않다고 할 때 쓴다.
+key: merre van | 어느 쪽이야 | 가는 방향을 물을 때 쓴다.
+key: ez nem számít | 그건 안 쳐 | 그건 해당되지 않는다고 할 때 쓴다.
+key: dehogynem | 치고말고 | 상대의 부정을 강하게 뒤집을 때 쓴다.
+key: te kezdted | 네가 시작했어 | 먼저 한 쪽이 상대라고 할 때 쓴다.
+key: jó, legyen | 좋아, 그렇다 치자 | 져 주며 받아들일 때 쓴다.
+dict: Emlékszel az első napra, amikor találkoztunk?
+dict: Én? Te kérdezted meg, merre van a metró!
+dict: Pontosan. Szóval te kezdted.
+=== l2_love_26
+title: 「사랑해」는 뭐라고 해?
+scene: John이 헝가리어로 「사랑해」를 묻고, Réka가 따라 말해 보라고 한다.
+A | Réka, tanítasz nekem egy új mondatot? | 레카, 새 문장 하나 가르쳐 줄래? | tanítasz nekem = 나한테 가르쳐 줄래
+B | Persze. Mit szeretnél tudni? | 그럼. 뭘 알고 싶어? | mit szeretnél tudni = 뭘 알고 싶어
+A | Hogy mondják magyarul azt, hogy valakit nagyon szeretsz? | 누군가를 아주 좋아한다는 걸 헝가리어로 뭐라고 해? | hogy mondják magyarul = 헝가리어로 뭐라고 해
+B | Azt, hogy „szeretlek”. | 「szeretlek」라고 해. | szeretlek = 사랑해
+A | Csak ennyi? Egyetlen szó? | 그게 다야? 한 낱말? | csak ennyi = 그게 다야
+B | Csak ennyi. Benne van az is, hogy én, és az is, hogy téged. | 그게 다야. 그 안에 「내가」도 「너를」도 들어 있어. | benne van = 그 안에 들어 있어
+A | Ez nagyon szép. Egy szóban két ember. | 그거 참 예쁘다. 한 낱말 안에 두 사람이. | egy szóban = 한 낱말 안에
+B | Na, próbáld meg! Mondd utánam: szeretlek. | 자, 해 봐! 나 따라 해. szeretlek. | mondd utánam = 나 따라 말해
+A | Szeretlek. | Szeretlek. | — = (따라 말함)
+B | Még egyszer, a szemembe nézve. | 한 번 더, 내 눈을 보면서. | még egyszer = 한 번 더
+A | Szeretlek, Réka. Ez most nem gyakorlás volt. | 사랑해, 레카. 이번 건 연습이 아니었어. | nem gyakorlás volt = 연습이 아니었어
+B | Tudom. Azért kértem még egyszer. | 알아. 그래서 한 번 더 해 달라고 한 거야. | azért kértem = 그래서 부탁한 거야
+key: tanítasz nekem | 나한테 가르쳐 줄래 | 가르쳐 달라고 할 때 쓴다.
+key: hogy mondják magyarul | 헝가리어로 뭐라고 해 | 어떤 말을 헝가리어로 어떻게 하는지 물을 때 쓴다.
+key: csak ennyi | 그게 다야 | 생각보다 짧거나 적을 때 쓴다.
+key: benne van | 그 안에 들어 있어 | 무엇 안에 포함돼 있다고 할 때 쓴다.
+key: próbáld meg | 해 봐 | 한번 해 보라고 할 때 쓴다.
+key: mondd utánam | 나 따라 말해 | 따라 말하게 할 때 쓴다.
+key: még egyszer | 한 번 더 | 다시 해 달라고 할 때 쓴다.
+dict: Csak ennyi? Egyetlen szó?
+dict: Na, próbáld meg! Mondd utánam: szeretlek.
+dict: Szeretlek, Réka. Ez most nem gyakorlás volt.
+=== l2_love_27
+title: 보고 싶어서 날짜를 세
+scene: 며칠 못 보는 사이, John과 Zsófi는 만날 날까지 날짜를 세고 있다.
+A | Szia! Hogy vagy ott messze? | 안녕! 멀리서 어떻게 지내? | hogy vagy = 어떻게 지내
+B | Jól, csak nagyon hiányzol. | 잘 지내, 그냥 네가 많이 보고 싶어. | hiányzol = 보고 싶어
+A | Te is nekem. Hány nap van még hátra? | 나도 네가 보고 싶어. 며칠 남았어? | hány nap van még hátra = 며칠 남았어
+B | Négy. Minden reggel megszámolom. | 나흘. 아침마다 세어 봐. | megszámolom = 세어 봐
+A | Én is számolom. Tegnap még öt volt. | 나도 세고 있어. 어제는 닷새였는데. | tegnap még = 어제만 해도
+B | Tudom. Lassan megy az idő nélküled. | 알아. 네가 없으니 시간이 천천히 가. | lassan megy az idő = 시간이 천천히 가
+A | Mit csinálsz, amikor hiányzom? | 내가 보고 싶을 땐 뭐 해? | amikor hiányzom = 내가 보고 싶을 때
+B | Megnézem a képeinket. És te? | 우리 사진을 봐. 너는? | megnézem a képeinket = 우리 사진을 봐
+A | Én elolvasom a régi üzeneteidet. | 난 네가 예전에 보낸 문자를 읽어. | a régi üzeneteidet = 네 예전 문자들을
+B | Azokat is, amikben hibásan írtam a nevedet? | 내가 네 이름을 틀리게 쓴 것도? | hibásan írtam = 틀리게 썼어
+A | Azokat a legjobban. Azokon mindig nevetek. | 그게 제일 좋아. 볼 때마다 웃어. | a legjobban = 제일 많이
+B | Még négy nap. Aztán nem engedlek el sehova. | 이제 나흘. 그다음엔 아무 데도 안 보내 줄 거야. | nem engedlek el = 안 보내 줄 거야
+key: hiányzol | 보고 싶어 | 떨어져 있는 사람이 그리울 때 쓴다.
+key: te is nekem | 나도 네가 (보고 싶어) | 같은 마음을 돌려줄 때 쓴다.
+key: hány nap van még hátra | 며칠 남았어 | 남은 날을 물을 때 쓴다.
+key: lassan megy az idő | 시간이 천천히 가 | 기다림이 길게 느껴질 때 쓴다.
+key: és te | 너는 | 같은 질문을 되돌려 물을 때 쓴다.
+key: a legjobban | 제일 많이 | 가장 좋아하는 것을 말할 때 쓴다.
+key: nem engedlek el | 안 보내 줄 거야 | 곁에 두고 싶다고 할 때 쓴다.
+dict: Jól, csak nagyon hiányzol.
+dict: Tudom. Lassan megy az idő nélküled.
+dict: Még négy nap. Aztán nem engedlek el sehova.
+=== l2_love_28
+title: 늦어도 기다릴게
+scene: John은 목소리가 듣고 싶고 Anna는 일이 늦게 끝나지만, John은 그래도 기다리겠다고 한다.
+A | Felhívhatlak ma este? | 오늘 밤에 전화해도 돼? | felhívhatlak = 전화해도 돼
+B | Jaj, ma későn végzek. Talán csak tizenegykor. | 아, 오늘 늦게 끝나. 아마 열한 시는 돼야 할 거야. | későn végzek = 늦게 끝나
+A | Nem baj. Megvárlak. | 괜찮아. 기다릴게. | megvárlak = 기다릴게
+B | De neked holnap korán kell kelned. | 근데 너 내일 일찍 일어나야 하잖아. | korán kell kelned = 일찍 일어나야 해
+A | Tudom. Mégis szeretném hallani a hangodat. | 알아. 그래도 네 목소리가 듣고 싶어. | hallani a hangodat = 네 목소리를 듣다
+B | Csak öt percig tudok beszélni, nagyon fáradt leszek. | 오 분밖에 통화 못 해, 엄청 피곤할 거야. | csak öt percig = 오 분만
+A | Öt perc is elég. | 오 분이면 충분해. | is elég = ~로도 충분해
+B | Biztos? Nem fogsz elaludni addig? | 정말? 그때까지 안 잠들 거야? | nem fogsz elaludni = 안 잠들 거야
+A | Iszom egy kávét. Vagy kettőt. | 커피 한 잔 마실게. 아니면 두 잔. | iszom egy kávét = 커피 한 잔 마실게
+B | Bolond vagy. De örülök neki. | 바보야. 근데 기분 좋다. | örülök neki = 그게 기뻐
+A | Akkor tizenegykor. Te hívsz, vagy én hívjalak? | 그럼 열한 시에. 네가 걸래, 내가 걸까? | te hívsz, vagy én = 네가 걸래, 내가 걸까
+B | Én hívlak, amint kilépek az ajtón. | 문 나서자마자 내가 걸게. | amint = ~하자마자
+key: felhívhatlak | 전화해도 돼 | 전화해도 되는지 물을 때 쓴다.
+key: későn végzek | 늦게 끝나 | 일이 늦게 끝난다고 할 때 쓴다.
+key: megvárlak | 기다릴게 | 상대를 기다리겠다고 할 때 쓴다.
+key: korán kell kelned | 일찍 일어나야 해 | 상대의 내일을 걱정할 때 쓴다.
+key: szeretném hallani a hangodat | 네 목소리가 듣고 싶어 | 통화하고 싶은 마음을 말할 때 쓴다.
+key: öt perc is elég | 오 분이면 충분해 | 조금이라도 좋다고 할 때 쓴다.
+key: örülök neki | 그게 기뻐 | 상대의 마음이 반가울 때 쓴다.
+dict: Jaj, ma későn végzek. Talán csak tizenegykor.
+dict: Tudom. Mégis szeretném hallani a hangodat.
+dict: Én hívlak, amint kilépek az ajtón.
+=== l2_love_29
+title: 산이냐 바다냐
+scene: 같이 여행을 가기로 했는데 가고 싶은 곳이 달라서 하나씩 양보한다.
+A | Réka, menjünk el valahova nyáron! | 레카, 여름에 어디 가자! | menjünk el valahova = 어디 가자
+B | Jó ötlet! Én a hegyekbe mennék. | 좋은 생각! 난 산으로 가고 싶어. | a hegyekbe mennék = 산으로 가고 싶어
+A | A hegyekbe? Én a tengerre gondoltam. | 산? 난 바다를 생각했는데. | a tengerre gondoltam = 바다를 생각했어
+B | A tengernél túl meleg van, és sok az ember. | 바다는 너무 덥고 사람도 많아. | sok az ember = 사람이 많아
+A | A hegyekben meg egész nap gyalogolni kell. | 산에서는 또 하루 종일 걸어야 하잖아. | egész nap gyalogolni = 하루 종일 걷다
+B | Az a jó benne! Friss levegő, csend. | 그게 좋은 거지! 맑은 공기, 고요함. | az a jó benne = 그게 좋은 점이야
+A | Én pihenni szeretnék, nem hegyet mászni. | 난 쉬고 싶은 거지, 산 타고 싶은 게 아니야. | pihenni szeretnék = 쉬고 싶어
+B | Akkor mi legyen? Nem megyünk sehova? | 그럼 어떡해? 아무 데도 안 가? | mi legyen = 어떡할까
+A | Várj. Van olyan tenger, ahol hegyek is vannak? | 잠깐. 산도 있는 바다가 있나? | van olyan = 그런 게 있어
+B | Persze, hogy van. Ez okos ötlet. | 당연히 있지. 똑똑한 생각이네. | persze, hogy van = 당연히 있지
+A | Akkor reggel te mászol hegyet, én alszom a parton. | 그럼 아침에 넌 산 타고, 난 바닷가에서 잘게. | a parton = 바닷가에서
+B | És délután együtt úszunk. Megegyeztünk! | 그리고 오후엔 같이 수영하고. 정했다! | megegyeztünk = 합의했어
+key: menjünk el valahova | 어디 가자 | 함께 떠나자고 청할 때 쓴다.
+key: jó ötlet | 좋은 생각 | 제안이 마음에 들 때 쓴다.
+key: sok az ember | 사람이 많아 | 붐빈다고 할 때 쓴다.
+key: az a jó benne | 그게 좋은 점이야 | 상대가 단점이라 한 것을 장점이라 할 때 쓴다.
+key: pihenni szeretnék | 쉬고 싶어 | 쉬고 싶은 마음을 말할 때 쓴다.
+key: mi legyen | 어떡할까 | 어떻게 정할지 물을 때 쓴다.
+key: megegyeztünk | 합의했어 | 서로 뜻을 맞췄을 때 쓴다.
+dict: Jó ötlet! Én a hegyekbe mennék.
+dict: Én pihenni szeretnék, nem hegyet mászni.
+dict: És délután együtt úszunk. Megegyeztünk!
+=== l2_love_30
+title: 별말 아닌데 끊기 싫어
+scene: 하루 끝에 문자를 나누는 John과 Zsófi는 별말 아닌데도 끊기 싫다.
+A | Alszol már? | 벌써 자? | alszol már = 벌써 자
+B | Még nem. Te miért vagy fent? | 아직. 넌 왜 안 자? | miért vagy fent = 왜 안 자
+A | Unatkozom nélküled. Csendes a lakás. | 네가 없으니 심심해. 집이 조용해. | unatkozom nélküled = 네가 없으니 심심해
+B | Ma egész nap együtt voltunk! | 우리 오늘 하루 종일 같이 있었잖아! | egész nap együtt voltunk = 하루 종일 같이 있었어
+A | Tudom. Pont ezért furcsa most egyedül. | 알아. 바로 그래서 지금 혼자인 게 이상해. | pont ezért = 바로 그래서
+B | Nálam is túl nagy a csend. | 나도 너무 조용해. | nálam is = 나한테도
+A | Mit csinálsz most? | 지금 뭐 해? | mit csinálsz most = 지금 뭐 해
+B | Fekszem, és nézem a plafont. Nagyon izgalmas. | 누워서 천장 보고 있어. 아주 흥미진진해. | nézem a plafont = 천장을 보고 있어
+A | Én is. Az enyém fehér. | 나도. 내 건 하얀색이야. | az enyém = 내 것
+B | Az enyém is. Látod, mennyi közös van bennünk. | 내 것도. 봐, 우리 공통점이 이렇게 많아. | mennyi közös van bennünk = 우리 공통점이 얼마나 많은지
+A | Na jó, aludj. Jó éjszakát! | 그래, 자. 잘 자! | jó éjszakát = 잘 자
+B | Jó éjt. De még ne tedd le a telefont. | 잘 자. 근데 아직 휴대폰 내려놓지는 마. | még ne tedd le = 아직 내려놓지 마
+key: alszol már | 벌써 자 | 밤늦게 상대가 자는지 물을 때 쓴다.
+key: miért vagy fent | 왜 안 자 | 늦게까지 깨어 있는 이유를 물을 때 쓴다.
+key: unatkozom nélküled | 네가 없으니 심심해 | 상대가 없어 허전할 때 쓴다.
+key: pont ezért | 바로 그래서 | 그것이 바로 이유라고 할 때 쓴다.
+key: mit csinálsz most | 지금 뭐 해 | 지금 하는 일을 물을 때 쓴다.
+key: jó éjszakát | 잘 자 | 자기 전에 인사할 때 쓴다.
+key: még ne tedd le | 아직 내려놓지 마 | 끊지 말라고 붙잡을 때 쓴다.
+dict: Unatkozom nélküled. Csendes a lakás.
+dict: Ma egész nap együtt voltunk!
+dict: Jó éjt. De még ne tedd le a telefont.

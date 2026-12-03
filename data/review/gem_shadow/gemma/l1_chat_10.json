@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Akkor holnap találkozunk?",
+  "Persze! Mikor jó neked?",
+  "Nekem mindegy. És neked?",
+  "Nekem is bármikor jó.",
+  "Így sosem lesz belőle semmi.",
+  "Igazad van. Akkor mondd meg te!",
+  "Jó. Hatkor a kávézó előtt.",
+  "Na látod, megy ez! Ott leszek."
+ ],
+ "var": {
+  "1": [
+   "Szóval holnap látunk?",
+   "Akkor holnap összejövünk?"
+  ],
+  "2": [
+   "Persze, mikor lenne jó?",
+   "Hát persze, neked mikor passzol?"
+  ],
+  "3": [
+   "Nekem mindegy, neked mikor?",
+   "Mindegy nekem, te mikor tudnál?"
+  ],
+  "4": [
+   "Nekem is bármikor megfelel.",
+   "Én is bármikor oké vagyok."
+  ],
+  "5": [
+   "Így sosem fogunk megbeszélni semmit.",
+   "Így ez sosem fog sikerülni."
+  ],
+  "6": [
+   "Igazad van, akkor dönts te!",
+   "Törényes, akkor mondd te, mikor!"
+  ],
+  "7": [
+   "Oké, hatkor a kávézó előtt.",
+   "Jól van, hatkor találkozunk a kávézó előtt."
+  ],
+  "8": [
+   "Na látod, megy a dolog! Ott leszek.",
+   "Na, így már sikerül! Ott leszek."
+  ]
+ }
+}

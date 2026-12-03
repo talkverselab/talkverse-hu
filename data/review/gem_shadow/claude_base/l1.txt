@@ -1,0 +1,190 @@
+=== l1_chat_10
+title: 아무 때나 괜찮다는 두 사람
+scene: 내일 만나기로 했는데 둘 다 「아무 때나 괜찮아」만 해서 결국 John이 시간과 장소를 정한다.
+A | Akkor holnap találkozunk? | 그럼 내일 만나는 거지? | holnap találkozunk = 내일 만나
+B | Persze! Mikor jó neked? | 당연하지! 너 언제가 좋아? | mikor jó neked = 넌 언제가 좋아
+A | Nekem mindegy. És neked? | 난 상관없어. 너는? | nekem mindegy = 난 상관없어
+B | Nekem is bármikor jó. | 나도 아무 때나 좋아. | bármikor jó = 아무 때나 좋아
+A | Így sosem lesz belőle semmi. | 이러다 영영 못 만나겠다. | sosem lesz belőle semmi = 영영 아무것도 안 되겠다
+B | Igazad van. Akkor mondd meg te! | 네 말이 맞아. 그럼 네가 정해! | mondd meg te = 네가 말해
+A | Jó. Hatkor a kávézó előtt. | 좋아. 여섯 시에 카페 앞에서. | hatkor a kávézó előtt = 여섯 시에 카페 앞에서
+B | Na látod, megy ez! Ott leszek. | 거봐, 되잖아! 갈게. | ott leszek = 거기 갈게
+key: mikor jó neked | 넌 언제가 좋아 | 약속 시간을 상대에게 물을 때 쓴다.
+key: nekem mindegy | 난 상관없어 | 어느 쪽이든 괜찮다고 할 때 쓴다.
+key: bármikor jó | 아무 때나 좋아 | 시간이 언제든 괜찮다고 할 때 쓴다.
+key: igazad van | 네 말이 맞아 | 상대 말에 동의할 때 쓴다.
+key: ott leszek | 거기 갈게 | 약속 장소에 가겠다고 할 때 쓴다.
+dict: Persze! Mikor jó neked?
+dict: Nekem is bármikor jó.
+dict: Jó. Hatkor a kávézó előtt.
+=== l1_chat_12
+title: 오늘 못 가, 미안
+scene: Zsófi가 저녁 약속을 미루고, John은 괜찮다고 하지만 아쉬운 마음을 들킨다.
+A | Szia! Akkor hétkor, ugye? | 안녕! 그럼 일곱 시 맞지? | hétkor, ugye = 일곱 시 맞지
+B | Jaj, ne haragudj, ma nem tudok menni. | 아, 미안해, 오늘 못 가. | ne haragudj = 미안해(화내지 마)
+A | Ó. Semmi baj. | 아. 괜찮아. | semmi baj = 괜찮아
+B | Biztos? Olyan szomorúnak tűnsz. | 정말? 너 되게 서운해 보이는데. | szomorúnak tűnsz = 슬퍼 보여
+A | Nem, tényleg nem baj. Csak vártam már. | 아니야, 정말 괜찮아. 그냥 기다렸거든. | vártam már = 기다리고 있었어
+B | Tudom. Holnap ráérsz? | 알아. 내일 시간 돼? | holnap ráérsz = 내일 시간 돼
+A | Holnap egész nap ráérek. | 내일은 하루 종일 돼. | egész nap ráérek = 하루 종일 시간 돼
+B | Akkor holnap, és én fizetem a kávét! | 그럼 내일 보자, 커피는 내가 살게! | én fizetem = 내가 낼게
+key: ne haragudj | 미안해 | 가볍게 사과할 때 쓴다(글자 그대로는 「화내지 마」).
+key: nem tudok menni | 못 가 | 약속에 갈 수 없다고 할 때 쓴다.
+key: semmi baj | 괜찮아 | 사과를 받아 줄 때 쓴다.
+key: holnap ráérsz | 내일 시간 돼 | 상대가 한가한지 물을 때 쓴다.
+key: én fizetem | 내가 낼게 | 내가 사겠다고 할 때 쓴다.
+dict: Jaj, ne haragudj, ma nem tudok menni.
+dict: Tudom. Holnap ráérsz?
+dict: Holnap egész nap ráérek.
+=== l1_chat_13
+title: 버스를 반대로 탔어
+scene: 헤어진 뒤 John이 집에 잘 갔는지 묻자, Anna는 버스를 반대 방향으로 탔다고 털어놓는다.
+A | Hazaértél már? | 집에 도착했어? | hazaértél már = 벌써 집에 도착했어
+B | Még nem. Van egy kis baj. | 아직. 문제가 좀 있어. | van egy kis baj = 문제가 좀 있어
+A | Mi történt? Jól vagy? | 무슨 일이야? 괜찮아? | mi történt = 무슨 일이야
+B | Jól vagyok, csak rossz buszra szálltam. | 괜찮아, 그냥 버스를 잘못 탔어. | rossz buszra szálltam = 버스를 잘못 탔어
+A | Ne már! És most hol vagy? | 말도 안 돼! 그래서 지금 어디야? | ne már = 말도 안 돼
+B | Fogalmam sincs. Sok fa van itt. | 전혀 모르겠어. 여기 나무가 많아. | fogalmam sincs = 전혀 모르겠어
+A | Szállj le, és küldd el, hol vagy! | 내려서 어디인지 보내 줘! | szállj le = 내려
+B | Jó ötlet. De ne nevess ki! | 좋은 생각이야. 근데 비웃지 마! | ne nevess ki = 비웃지 마
+key: hazaértél már | 집에 도착했어 | 헤어진 뒤 잘 들어갔는지 물을 때 쓴다.
+key: mi történt | 무슨 일이야 | 무슨 일이 있었는지 물을 때 쓴다.
+key: rossz buszra szálltam | 버스를 잘못 탔어 | 다른 버스를 탔다고 말할 때 쓴다.
+key: fogalmam sincs | 전혀 모르겠어 | 아무것도 모르겠다고 할 때 쓴다.
+key: jó ötlet | 좋은 생각이야 | 상대의 제안이 마음에 들 때 쓴다.
+dict: Hazaértél már?
+dict: Jól vagyok, csak rossz buszra szálltam.
+dict: Fogalmam sincs. Sok fa van itt.
+=== l1_chat_14
+title: 이 말 무슨 뜻이야?
+scene: John이 가게 문에서 본 낱말을 묻고, Bence는 설명이 어려워 예를 들어 준다.
+A | Bence, kérdezhetek valamit? | 벤체, 뭐 하나 물어봐도 돼? | kérdezhetek valamit = 뭐 물어봐도 돼
+B | Persze, mondd csak! | 그럼, 말해 봐! | mondd csak = 말해 봐
+A | Mit jelent az, hogy „zárva”? | 「zárva」가 무슨 뜻이야? | mit jelent az, hogy = ~가 무슨 뜻이야
+B | Hú, hogy is mondjam. Hol láttad? | 음, 뭐라고 해야 하나. 어디서 봤어? | hogy is mondjam = 뭐라고 말해야 하나
+A | Egy bolt ajtaján. Nem tudtam bemenni. | 가게 문에서. 들어갈 수가 없었어. | nem tudtam bemenni = 들어갈 수 없었어
+B | Na, akkor már érted is! Nincs nyitva. | 자, 그럼 벌써 이해했네! 안 열었다는 거야. | nincs nyitva = 안 열었어
+A | Aha! Szóval nem lehet bemenni. | 아하! 그러니까 못 들어간다는 거구나. | szóval = 그러니까
+B | Pontosan. Te tanulás közben is vásárolsz? | 바로 그거야. 넌 공부하면서 쇼핑도 해? | pontosan = 바로 그거야
+key: kérdezhetek valamit | 뭐 물어봐도 돼 | 질문을 꺼낼 때 쓴다.
+key: mondd csak | 말해 봐 | 편하게 말하라고 할 때 쓴다.
+key: mit jelent az, hogy | ~가 무슨 뜻이야 | 모르는 말의 뜻을 물을 때 쓴다.
+key: hogy is mondjam | 뭐라고 해야 하나 | 말을 고를 때 쓴다.
+key: pontosan | 바로 그거야 | 상대 말이 딱 맞을 때 쓴다.
+dict: Bence, kérdezhetek valamit?
+dict: Egy bolt ajtaján. Nem tudtam bemenni.
+dict: Aha! Szóval nem lehet bemenni.
+=== l1_chat_15
+title: 제일 어려운 건 인사
+scene: Réka가 왜 헝가리어를 배우는지 묻고, John은 가장 어려운 것이 뜻밖에 사소하다고 말한다.
+A | Ma megint két órát tanultam. | 오늘도 두 시간 공부했어. | két órát tanultam = 두 시간 공부했어
+B | Ügyes vagy! Miért tanulsz magyarul? | 대단하다! 왜 헝가리어를 배워? | ügyes vagy = 잘한다
+A | Mert szép nyelv. És itt vannak a barátaim. | 예쁜 말이니까. 그리고 여기 친구들이 있거든. | szép nyelv = 예쁜 말
+B | De nehéz, nem? | 근데 어렵지, 안 그래? | nehéz, nem = 어렵지, 안 그래
+A | Az. De tudod, mi a legnehezebb? | 맞아. 근데 뭐가 제일 어려운지 알아? | tudod, mi a legnehezebb = 뭐가 제일 어려운지 알아
+B | Na, mi? A sok rag? | 뭔데? 그 많은 어미? | na, mi = 뭔데
+A | Nem. Az, hogy a „szia” köszönés és búcsú is. | 아니. 「szia」가 만날 때도 헤어질 때도 쓰는 인사라는 거. | köszönés és búcsú = 만날 때와 헤어질 때 인사
+B | Tényleg! Ezen még sosem gondolkodtam. | 진짜네! 그건 한 번도 생각 안 해 봤어. | sosem gondolkodtam ezen = 그건 생각해 본 적 없어
+key: ügyes vagy | 잘한다 | 상대를 칭찬할 때 쓴다.
+key: miért tanulsz magyarul | 왜 헝가리어를 배워 | 배우는 이유를 물을 때 쓴다.
+key: nehéz, nem | 어렵지, 안 그래 | 동의를 구하며 물을 때 쓴다.
+key: tudod, mi a legnehezebb | 뭐가 제일 어려운지 알아 | 중요한 말을 꺼내기 전에 쓴다.
+key: ezen még sosem gondolkodtam | 그건 한 번도 생각 안 해 봤어 | 새로운 얘기를 들었을 때 쓴다.
+dict: Ügyes vagy! Miért tanulsz magyarul?
+dict: De nehéz, nem?
+dict: Tényleg! Ezen még sosem gondolkodtam.
+=== l1_chat_16
+title: 내 헝가리어 어때?
+scene: John이 자기 헝가리어가 괜찮은지 묻고, Máté는 칭찬하다가 방금 문장의 틀린 데를 하나 짚어 준다.
+A | Mondd meg őszintén: jó a magyarom? | 솔직히 말해 줘. 내 헝가리어 괜찮아? | mondd meg őszintén = 솔직히 말해 줘
+B | Nagyon jó! Mindent értek, amit írsz. | 아주 좋아! 네가 쓰는 거 다 알아들어. | mindent értek = 다 알아들어
+A | Tényleg? Mindig félek, hogy rosszul írok. | 진짜? 난 늘 틀리게 쓸까 봐 겁나. | félek, hogy = ~할까 봐 겁나
+B | Ne félj! Így lehet tanulni. | 겁내지 마! 그렇게 배우는 거야. | ne félj = 겁내지 마
+A | Köszi. Akkor ma nem volt hibám? | 고마워. 그럼 오늘은 틀린 거 없었어? | nem volt hibám = 틀린 게 없었어
+B | Hát, egy volt. De csak egy kicsi. | 음, 하나 있었어. 근데 아주 작은 거. | csak egy kicsi = 아주 조금만
+A | Tudtam! Melyik volt az? | 그럴 줄 알았어! 어떤 거였어? | melyik volt az = 어떤 거였어
+B | Majd este megmutatom. De tényleg ügyes vagy! | 이따 저녁에 보여 줄게. 근데 진짜 잘해! | majd megmutatom = 이따 보여 줄게
+key: mondd meg őszintén | 솔직히 말해 줘 | 솔직한 대답을 바랄 때 쓴다.
+key: mindent értek | 다 알아들어 | 상대 말을 다 이해한다고 할 때 쓴다.
+key: ne félj | 겁내지 마 | 걱정하는 사람을 다독일 때 쓴다.
+key: csak egy kicsi | 아주 조금만 | 별것 아니라고 할 때 쓴다.
+key: majd este megmutatom | 이따 저녁에 보여 줄게 | 나중에 보여 주겠다고 할 때 쓴다.
+dict: Nagyon jó! Mindent értek, amit írsz.
+dict: Ne félj! Így lehet tanulni.
+dict: Hát, egy volt. De csak egy kicsi.
+=== l1_chat_17
+title: 글 좀 봐 줄래?
+scene: John이 짧은 글을 봐 달라고 부탁하고, Dávid는 지금은 안 되지만 저녁에 보겠다고 한다.
+A | Dávid, segítenél nekem egy kicsit? | 다비드, 나 좀 도와줄래? | segítenél nekem = 나 좀 도와줄래
+B | Persze. Miben? | 그럼. 뭘? | miben = 뭘(무엇에서)
+A | Írtam egy rövid levelet magyarul. Megnéznéd? | 헝가리어로 짧은 편지를 썼어. 봐 줄래? | megnéznéd = 봐 줄래
+B | Most éppen dolgozom. Este jó lesz? | 지금은 일하는 중이야. 저녁이면 괜찮아? | most éppen dolgozom = 지금 일하는 중이야
+A | Jó, nem sürgős. | 응, 급한 거 아니야. | nem sürgős = 급하지 않아
+B | Kinek írtad amúgy? | 근데 누구한테 쓴 거야? | kinek írtad = 누구한테 썼어
+A | A szomszédomnak. Túl hangos a zenéje. | 옆집 사람한테. 음악 소리가 너무 커. | túl hangos = 너무 시끄러워
+B | Na, ezt meg kell néznem! Küldd most! | 오, 이건 꼭 봐야겠다! 지금 보내! | meg kell néznem = 꼭 봐야겠어
+key: segítenél nekem | 나 좀 도와줄래 | 정중하게 도움을 청할 때 쓴다.
+key: megnéznéd | 봐 줄래 | 무엇을 봐 달라고 부탁할 때 쓴다.
+key: most éppen dolgozom | 지금 일하는 중이야 | 지금은 바쁘다고 할 때 쓴다.
+key: este jó lesz | 저녁이면 괜찮아 | 다른 시간을 제안할 때 쓴다.
+key: nem sürgős | 급하지 않아 | 천천히 해도 된다고 할 때 쓴다.
+dict: Dávid, segítenél nekem egy kicsit?
+dict: Most éppen dolgozom. Este jó lesz?
+dict: Jó, nem sürgős.
+=== l1_chat_18
+title: 네 덕분에 통했어
+scene: John이 Zsófi가 알려 준 말을 빵집에서 실제로 써 봤고, 알아들어서 신이 났다.
+A | Zsófi, nem fogod elhinni! | 조피, 너 안 믿을걸! | nem fogod elhinni = 너 안 믿을걸
+B | Na, mi történt? Mesélj! | 왜, 무슨 일인데? 얘기해 봐! | mesélj = 얘기해 봐
+A | Ma magyarul kértem kenyeret a boltban. | 오늘 가게에서 헝가리어로 빵을 달라고 했어. | magyarul kértem = 헝가리어로 달라고 했어
+B | És? Megértették? | 그래서? 알아들었어? | megértették = 알아들었어
+A | Igen! Azt mondtam, amit tegnap tanítottál. | 응! 어제 네가 가르쳐 준 말을 했어. | amit tegnap tanítottál = 어제 네가 가르쳐 준 것
+B | De jó! Nagyon büszke vagyok rád. | 잘됐다! 네가 정말 자랑스러워. | büszke vagyok rád = 네가 자랑스러워
+A | Köszönöm, ez neked köszönhető. | 고마워, 다 네 덕분이야. | neked köszönhető = 네 덕분이야
+B | Ugyan már. Holnap jön a következő mondat! | 에이, 뭘. 내일은 다음 문장이다! | ugyan már = 에이, 뭘
+key: nem fogod elhinni | 너 안 믿을걸 | 놀라운 얘기를 꺼낼 때 쓴다.
+key: mesélj | 얘기해 봐 | 무슨 일인지 들려 달라고 할 때 쓴다.
+key: megértették | 알아들었어 | 상대방들이 이해했는지 말할 때 쓴다.
+key: büszke vagyok rád | 네가 자랑스러워 | 상대가 잘해냈을 때 쓴다.
+key: ez neked köszönhető | 다 네 덕분이야 | 고마움을 전할 때 쓴다.
+dict: Zsófi, nem fogod elhinni!
+dict: És? Megértették?
+dict: De jó! Nagyon büszke vagyok rád.
+=== l1_chat_19
+title: 진짜야? 사진 보내 봐
+scene: Anna에게 놀라운 소식이 있는데 John이 믿지 않아서 사진을 보낸다.
+A | Szia! Mi újság? | 안녕! 별일 없어? | mi újság = 별일 없어
+B | Ülsz? Van egy nagy hírem. | 앉아 있어? 큰 소식이 있어. | van egy hírem = 소식이 있어
+A | Ülök. Na, mondd! | 앉아 있어. 자, 말해! | na, mondd = 자, 말해
+B | Van egy kutyám! Ma hoztam haza. | 나 강아지 생겼어! 오늘 집에 데려왔어. | ma hoztam haza = 오늘 집에 데려왔어
+A | Nem hiszem el. Te félsz a kutyáktól! | 못 믿겠어. 너 개 무서워하잖아! | nem hiszem el = 못 믿겠어
+B | Ettől az egytől nem. Várj, küldök képet. | 얘는 안 무서워. 기다려, 사진 보낼게. | küldök képet = 사진 보낼게
+A | Jaj, de kicsi! Mi a neve? | 어머, 진짜 작다! 이름이 뭐야? | mi a neve = 이름이 뭐야
+B | Még nincs neve. Segítesz találni egyet? | 아직 이름이 없어. 하나 찾는 거 도와줄래? | még nincs neve = 아직 이름이 없어
+key: mi újság | 별일 없어 | 안부를 가볍게 물을 때 쓴다.
+key: van egy nagy hírem | 큰 소식이 있어 | 중요한 소식을 꺼낼 때 쓴다.
+key: nem hiszem el | 못 믿겠어 | 놀라서 믿기지 않을 때 쓴다.
+key: küldök képet | 사진 보낼게 | 사진을 보내겠다고 할 때 쓴다.
+key: mi a neve | 이름이 뭐야 | 사람이나 동물의 이름을 물을 때 쓴다.
+dict: Ülsz? Van egy nagy hírem.
+dict: Nem hiszem el. Te félsz a kutyáktól!
+dict: Jaj, de kicsi! Mi a neve?
+=== l1_chat_20
+title: 주말 계획이 너무 많은 친구
+scene: John은 주말 계획이 없고 Bence는 계획이 너무 많아서, 그중 하나에 John을 끼워 준다.
+A | Mit csinálsz a hétvégén? | 주말에 뭐 해? | mit csinálsz a hétvégén = 주말에 뭐 해
+B | Jaj, nagyon sok mindent. | 아, 엄청 많아. | sok mindent = 이것저것 많이
+A | Például? | 예를 들면? | például = 예를 들면
+B | Szombaton foci, aztán mozi, vasárnap kirándulás. | 토요일엔 축구, 그다음 영화, 일요일엔 나들이. | aztán = 그다음에
+A | Hű. Nekem nincs semmi tervem. | 와. 난 아무 계획도 없는데. | nincs semmi tervem = 아무 계획도 없어
+B | Akkor gyere velünk vasárnap! | 그럼 일요일에 우리랑 같이 가! | gyere velünk = 우리랑 같이 가
+A | Komolyan? Nem zavarok? | 정말? 방해 안 돼? | nem zavarok = 방해 안 돼
+B | Dehogy! Csak hozz jó cipőt. | 무슨 소리! 편한 신발만 가져와. | dehogy = 무슨 소리(전혀 아니야)
+key: mit csinálsz a hétvégén | 주말에 뭐 해 | 주말 계획을 물을 때 쓴다.
+key: például | 예를 들면 | 예를 들어 달라고 할 때 쓴다.
+key: nincs semmi tervem | 아무 계획도 없어 | 할 일이 없다고 할 때 쓴다.
+key: gyere velünk | 우리랑 같이 가 | 함께 가자고 청할 때 쓴다.
+key: nem zavarok | 방해 안 돼 | 끼어도 되는지 조심스럽게 물을 때 쓴다.
+dict: Mit csinálsz a hétvégén?
+dict: Hű. Nekem nincs semmi tervem.
+dict: Akkor gyere velünk vasárnap!
