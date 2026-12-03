@@ -1,6 +1,7 @@
 {
  "id": "r3_travel_b2",
  "region": "R3",
+ "free": true,
  "island": "travel",
  "kind": "long",
  "purpose": [

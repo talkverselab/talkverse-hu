@@ -1,6 +1,7 @@
 {
  "id": "r1_friends_b1",
  "region": "R1",
+ "free": true,
  "island": "friends",
  "kind": "long",
  "purpose": [

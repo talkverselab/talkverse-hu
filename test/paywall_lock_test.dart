@@ -45,10 +45,13 @@ void main() {
     expect(Entitlement.premium, isFalse);
   });
 
-  test('회화: R1 편 열림 · R2 편 잠김', () {
-    final r1 = DialogueService.instance.list(region: 'R1').first;
-    final r2 = DialogueService.instance.list(region: 'R2').first;
-    expect(CurriculumService.locked(CurriculumService.dialogueFree(r1)), isFalse);
+  test('회화: 무료 = L1 절반 · L2·L3 다섯 편씩(편 파일의 free), 나머지는 잠김', () {
+    int open(String r) => DialogueService.instance.list(region: r).where((d) => !CurriculumService.locked(CurriculumService.dialogueFree(d))).length;
+    final n1 = DialogueService.instance.list(region: 'R1').length;
+    expect(open('R1'), (n1 / 2).ceil());
+    expect(open('R2'), 5);
+    expect(open('R3'), 5);
+    final r2 = DialogueService.instance.list(region: 'R2').firstWhere((d) => !d.free);
     expect(CurriculumService.locked(CurriculumService.dialogueFree(r2)), isTrue);
     expect(CurriculumService.locked(CurriculumService.dialogueFree(r2), premium: true), isFalse);
   });

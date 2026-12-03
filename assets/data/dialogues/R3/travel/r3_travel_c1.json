@@ -1,6 +1,7 @@
 {
  "id": "r3_travel_c1",
  "region": "R3",
+ "free": true,
  "island": "travel",
  "kind": "chat",
  "purpose": [

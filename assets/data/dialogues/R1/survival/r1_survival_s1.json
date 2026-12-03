@@ -1,6 +1,7 @@
 {
  "id": "r1_survival_s1",
  "region": "R1",
+ "free": true,
  "island": "survival",
  "kind": "survival",
  "purpose": [

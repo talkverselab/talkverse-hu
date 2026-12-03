@@ -422,8 +422,8 @@ class CurriculumService {
     return _stages!.isNotEmpty && '${_stages!.first['n']}' == lv;
   }
 
-  /// 회화 편이 무료인가 — 1단계(R0·R1) 편만.
-  static bool dialogueFree(Dialogue d) => d.region == 'R0' || d.region == 'R1' || d.region == 'L1';
+  /// 회화 편이 무료인가 — 편 파일에 `free` 가 붙은 편만(L1 절반 · L2·L3 다섯 편씩, 12-03 전 언어 통일). 옛 L1 이야기(앱 안 5편)는 그대로 무료.
+  static bool dialogueFree(Dialogue d) => d.free || d.region == 'R0' || d.region == 'L1';
 
   /// 잠겼나 = 무료가 아니고 이용권도 없음. [premium] 은 시험용.
   static bool locked(bool free, {bool? premium}) => !free && !(premium ?? Entitlement.premium);

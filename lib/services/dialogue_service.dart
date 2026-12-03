@@ -75,6 +75,9 @@ class Dialogue {
   final List<String> expressions;
   final List<DialogueTurn> turns;
   final String? art;
+
+  /// 이용권 없이 열리는 편(편 파일의 `free`). L1 의 절반과 L2·L3 다섯 편씩 — 서버 원고로 바꿀 수 있다(12-03, vi 와 같게).
+  final bool free;
   const Dialogue({
     required this.id,
     required this.region,
@@ -86,6 +89,7 @@ class Dialogue {
     required this.genders,
     required this.expressions,
     required this.turns,
+    this.free = false,
     this.art,
   });
 
@@ -200,6 +204,7 @@ class DialogueService {
             genders: ((m['genders'] as Map?) ?? const {}).map((k, v) => MapEntry('$k', '$v')),
             expressions: ((m['expressions'] as List?) ?? const []).map((e) => '$e').toList(),
             turns: turns,
+            free: m['free'] == true,
           ));
         } catch (_) {}
       }
