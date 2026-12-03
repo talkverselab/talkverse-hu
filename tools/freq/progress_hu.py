@@ -208,6 +208,16 @@ NEWSEC = ('<section><h2>새 회화 진행</h2><div class="tw"><table><thead><tr>
           f'<h2 style="margin-top:22px">절벽구간 커버률 — 새 회화 {COV["episodes"]}편</h2><div class="tw"><table><thead><tr><th>구간</th><th>낱말 수</th><th>회화에 나온 수</th><th style="text-align:left">커버률</th></tr></thead><tbody>'
           + ''.join(f'<tr><th><span class="dot {col[z["zone"]]}"></span>{z["zone"]}</th><td>{z["words"]:,}</td><td>{z["hit"]:,}</td><td class="m">{meter(z["hit"], z["words"], col[z["zone"]])}</td></tr>' for z in COV['zones'])
           + '</tbody></table></div><p class="mut" style="margin-top:10px">새 회화의 대사에 한 번이라도 나온 구간 낱말의 수입니다(원형·접미사 단위, 이름 제외). 옛 회화 150편과 「자주 쓰는 문장」은 이 표에 넣지 않았습니다.</p></section>')
+# 지금 상태 한눈에(12-03 저녁) — 화면 언어·음성·그림·빌드·정할 것. 수치는 손으로 적는다(바뀌면 여기를 고친다).
+STATUS = ('<section><h2>지금 상태</h2><div class="tw"><table><thead><tr><th style="text-align:left">갈래</th><th style="text-align:left">상태</th></tr></thead><tbody>'
+          '<tr><td style="text-align:left">회화</td><td style="text-align:left">앱에 든 것 155편(정규 150편 1,601줄 + 첫 만남 5편). 그중 검수 모델이 본 것 65편(공개 범위), 안 본 것 85편. 새로 쓴 것 39편 428줄은 저장소에만 있음(아래 표).</td></tr>'
+          '<tr><td style="text-align:left">무료 범위</td><td style="text-align:left">L0 전부 · L1 절반(37편) · L2 5편 · L3 5편. 화면 목록 186개 = 무료 73 · 이용권 113. 잠금은 편을 여는 자리에서.</td></tr>'
+          '<tr><td style="text-align:left">화면 언어</td><td style="text-align:left">22개 가운데 고름(처음 켤 때 · 프로필). 화면 문구 738개를 21개 언어로 옮김(언어마다 빈 값 2 = 화면에 안 나오는 조각). 뜻풀이 5,414문장은 영어만 끝남. 원어민 검수 전.</td></tr>'
+          '<tr><td style="text-align:left">음성</td><td style="text-align:left">녹음 있는 줄 0 — 지금은 전부 기기 음성. 녹음을 기다리는 확정 줄 804(L0 문장 292 · 회화 512). 예시(L0 10줄 + 회화 1편)를 먼저 만들어 들어 본 뒤 나머지를 만듦. 앱은 녹음이 서버에 오르면 새 빌드 없이 녹음으로 읽음.</td></tr>'
+          '<tr><td style="text-align:left">낱말 그림</td><td style="text-align:left">그림 있는 낱말 0 · 없는 낱말 전부(그리지 않음 — 사용자 지시 대기). L0 문장 그림도 없음.</td></tr>'
+          '<tr><td style="text-align:left">마지막 빌드</td><td style="text-align:left">안드로이드 빌드 42(12월 3일) · 서버 원고 rev 14. 아이폰은 빌드 기계 디스크 여유가 모자라 보류.</td></tr>'
+          '<tr><td style="text-align:left">사용자가 정할 것</td><td style="text-align:left">① 남자 학습자 이름(John / Alex) ② 먼저 써 둔 새 회화 11편을 쓸지 다시 쓸지 ③ 새 회화 39편을 앱에 넣을지 ④ 첫 출시 기준에서 남은 것(홈 차례 · 새 낱말/문법 한 장 · L0 열두 문장 흐름 · 달성 · 부록) ⑤ 옛 회화 6편의 술 대사 ⑥ 음성 예시 통과 여부(만든 뒤)</td></tr>'
+          '</tbody></table></div></section>')
 leg = lambda *ks: '<div class="leg">' + ''.join(f'<span><span class="dot {c}"></span>{n}</span>' for n, c in ks) + '</div>'
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 STYLE = open(f'{R}/data/review/cliff/hu_style.html', encoding='utf-8').read()
@@ -224,6 +234,7 @@ page = f'''<!DOCTYPE html>
 <p class="mut" style="margin-top:10px">소수언어 회화 계획(12-02 확정): 새로 쓰는 회화는 L1 20편 × 8턴, L2 30편 × 12턴입니다. 지금 있는 150편은 장면을 먼저 정하고 쓴 것이라 절벽구간으로 분류하니 모두 L3 가 됐습니다(옛 초보 {oldn.get("R1", 0)} · 중급 {oldn.get("R2", 0)} · 고급 {oldn.get("R3", 0)}편). L1·L2 에 남길 기준은 그 레벨까지 낱말을 90% 이상 알고 레벨 밖 낱말이 4종 이하인 편인데, 가장 쉬운 편도 L1 낱말로는 90%에 못 미칩니다(가장 높은 편 89.6%, 가운데 편 72.5%, 레벨 밖 낱말이 가운데 편 기준 15종). 그래서 L1·L2 는 모두 새로 씁니다. 앱 화면은 아직 옛 단계 그대로이고, 새 회화 쓰기는 시작하지 않았습니다. 헝가리어는 녹음이 없어 기기 음성으로 읽습니다.</p>
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>L3 주제(임시)</th><th>옛 초보에서</th><th>옛 중급에서</th><th>옛 고급에서</th><th>합</th></tr></thead><tbody>{drows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">주제 다섯은 임시입니다(다른 언어 L4 의 묶음을 빌림 — 이름과 개수는 정해지지 않음).</p></section>
+{STATUS}
 {NEWSEC}
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{"".join(wrow(l) for l in LV)}</tbody></table></div>
@@ -251,5 +262,10 @@ page = f'''<!DOCTYPE html>
 <p class="mut">앱에 들어간 문장입니다(하루 20문장). Claude 가 쓰고 한 번 훑어 고쳤고 원어민 검수는 거치지 않았습니다. 문장 그림은 아직 없습니다.</p>
 <div style="margin-top:14px">{sents}</div></section>
 </main></body></html>'''
+# 공개 페이지: 도구 이름을 쓰지 않는다
+for _a, _b in (('GB10 의 젬마', '바꿔쓰기 모델'), ('젬마', '바꿔쓰기 모델'), ('Gemini', '검수 모델'), ('Grok', '다시쓰기 모델'), ('Claude', 'AI')):
+    page = page.replace(_a, _b)
+for _a, _b in (('모델가', '모델이'), ('모델 가 ', '모델이 '), ('모델 를', '모델을'), ('모델를', '모델을'), ('모델 는', '모델은'), ('모델는', '모델은'), ('모델 와', '모델과')):
+    page = page.replace(_a, _b)
 open(f'{R}/data/review/cliff/hu_cliff.html', 'w', encoding='utf-8').write(page)
 print(POP, E5, {l: (WS[l]['learn'], WS[l]['ex'], WS[l]['upto'], WS[l]['any']) for l in LV}, len(page))
