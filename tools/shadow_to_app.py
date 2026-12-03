@@ -12,7 +12,7 @@ import glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, f'{R}/tools')
 import hu_dialogue as H
 PK = json.load(open(f'{R}/data/review/gem_shadow/picks.json', encoding='utf-8'))
-FREE = {'l1_chat_10', 'l1_chat_12', 'l1_chat_13', 'l1_chat_14', 'l1_chat_15'}
+FREE = {'l1_chat_01', 'l1_chat_02', 'l1_chat_03', 'l1_chat_04', 'l1_chat_05', 'l1_chat_10', 'l1_chat_12', 'l1_chat_13', 'l1_chat_14', 'l1_chat_15'}
 MALE = {'Bence', 'Máté', 'Dávid'}
 lex = json.load(open(H.LEX, encoding='utf-8'))['words']; lem = H.lemmas_of(lex); new = {1: [], 2: []}
 for f in sorted(glob.glob(f'{R}/data/review/gem_shadow/final/*.md')):

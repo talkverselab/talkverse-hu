@@ -1,0 +1,290 @@
+{
+ "id": "l1_chat_03",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "딱 5분만 더",
+ "emoji": "💬",
+ "scene": "일찍 일어난 John이 아침 인사를 보내고, 아직 침대에 있는 Réka는 5분만 더 자고 싶어 한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "jó reggelt",
+  "fent vagy már",
+  "még alszom",
+  "kelj fel",
+  "még öt percet"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Jó reggelt, Réka! Fent vagy már?",
+   "rd": "요 렉겔트, 레커! 펜트 버지 마르?",
+   "ko": "좋은 아침, 레커! 벌써 일어났어?",
+   "note": "fent vagy már = 벌써 일어났어",
+   "tags": [
+    "expr:jó reggelt",
+    "expr:fent vagy már"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "reggelt",
+     "reggel",
+     "렉겔"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Nem. Még alszom.",
+   "rd": "넴. 멕 얼쏨.",
+   "ko": "아니. 아직 자.",
+   "note": "még alszom = 아직 자",
+   "tags": [
+    "expr:még alszom"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "alszom",
+     "alszik",
+     "얼루시크"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "De hogy válaszolsz, ha alszol?",
+   "rd": "데 호지 발러쏠쓰, 허 얼쏠?",
+   "ko": "근데 자는데 어떻게 답장해?",
+   "note": "ha alszol = 자고 있으면",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "válaszolsz",
+     "válaszol",
+     "발러졸"
+    ],
+    [
+     "alszol",
+     "alszik",
+     "얼루시크"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Csukott szemmel írok.",
+   "rd": "추코트 쎔멜 이록.",
+   "ko": "눈 감고 쓰는 거야.",
+   "note": "csukott szemmel = 눈 감고",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Csukott",
+     "csuk",
+     ""
+    ],
+    [
+     "szemmel",
+     "szem",
+     "쎔"
+    ],
+    [
+     "írok",
+     "ír",
+     "이르"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Én már hatkor keltem.",
+   "rd": "엔 마르 허트코르 켈템.",
+   "ko": "난 벌써 여섯 시에 일어났어.",
+   "note": "hatkor keltem = 여섯 시에 일어났어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "keltem",
+     "kelt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Hatkor? Te teljesen megőrültél.",
+   "rd": "허트코르? 테 텔예센 메괴륄텔.",
+   "ko": "여섯 시? 너 완전히 미쳤구나.",
+   "note": "megőrültél = 너 미쳤구나",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "teljesen",
+     "teljes",
+     "텔예슈"
+    ],
+    [
+     "megőrültél",
+     "megőrül",
+     "메그외륄"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Kelj fel már, nézd, milyen jó idő van!",
+   "rd": "켈이 펠 마르, 네즈드, 미옌 요 이되 번!",
+   "ko": "이제 좀 일어나, 봐, 날씨 진짜 좋아!",
+   "note": "kelj fel = 일어나",
+   "tags": [
+    "expr:kelj fel"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Kelj",
+     "kel",
+     "켈"
+    ],
+    [
+     "fel",
+     "fel",
+     "펠"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "nézd",
+     "néz",
+     "네즈"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "idő",
+     "idő",
+     "이뢰"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Oké, oké. Csak még öt percet!",
+   "rd": "오케, 오케. 척 멕 외트 페르체트!",
+   "ko": "오케이, 오케이. 딱 5분만 더!",
+   "note": "még öt percet = 5분만 더",
+   "tags": [
+    "expr:még öt percet"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "percet",
+     "perce",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "jó reggelt",
+   "ko": "좋은 아침",
+   "note": "아침에 하는 인사."
+  },
+  {
+   "hu": "fent vagy már",
+   "ko": "벌써 일어났어",
+   "note": "상대가 깼는지 물을 때 쓴다."
+  },
+  {
+   "hu": "még alszom",
+   "ko": "아직 자",
+   "note": "아직 자고 있다고 할 때 쓴다."
+  },
+  {
+   "hu": "kelj fel",
+   "ko": "일어나",
+   "note": "일어나라고 할 때 쓴다."
+  },
+  {
+   "hu": "még öt percet",
+   "ko": "5분만 더",
+   "note": "조금만 더 시간을 달라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Jó reggelt, Réka! Fent vagy már?",
+  "Én már hatkor keltem.",
+  "Oké, oké. Csak még öt percet!"
+ ],
+ "new": true,
+ "written_by": "cg"
+}

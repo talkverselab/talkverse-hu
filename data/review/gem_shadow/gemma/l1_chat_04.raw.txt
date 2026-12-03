@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Na, én már lefekszem. Jó éj!", "Én már megyek nyuşálódni. Jó éj!"],
+  "2": ["Már? Hiszen csak tíz van.", "Már? Még csak tíz óra lett."],
+  "3": ["Holnap korán kell kelnem.", "Reggel korán kell kelnem."],
+  "4": ["Oké, de nézd meg még gyorsan ezt a képet!", "Jól van, de nézd meg előbb ezt a fotót!"],
+  "5": ["Haha, ez király. Na, jó éjt!", "Haha, ez jó. Na, én már megyek, jó éjt!"],
+  "6": ["Jó éjt! Á, várj, még egy dolog.", "Szia! Várj, még valamit mondani akartam."],
+  "7": ["Máté, ez már a harmadik jó éjt.", "Máté, már háromszor mondom, hogy jó éjt."],
+  "8": ["Tudom. Holnap mesélem. Jó éjt!", "Tiszem. Holnap elmesélem. Jó éjt!"]
+}
+```

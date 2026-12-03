@@ -1,0 +1,277 @@
+{
+ "id": "l1_chat_06",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "별일 없었다더니",
+ "emoji": "💬",
+ "scene": "John이 오늘 어땠냐고 묻자 Zsófi는 별일 없었다고 하다가, 지갑을 잃어버렸다가 찾았다고 털어놓는다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "milyen napod volt",
+  "semmi különös",
+  "elvesztettem",
+  "megtaláltam",
+  "hol volt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia, Zsófi! Milyen napod volt?",
+   "rd": "씨어, 죠피! 미옌 너포드 볼트?",
+   "ko": "안녕, 조피! 하루 어땠어?",
+   "note": "milyen napod volt = 하루 어땠어",
+   "tags": [
+    "expr:milyen napod volt"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "napod",
+     "napod",
+     ""
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Szia! Nem történt semmi különös.",
+   "rd": "씨어! 넴 퇴르텐트 셈미 퀼뢰뇌시.",
+   "ko": "안녕! 별일 없었어.",
+   "note": "semmi különös = 별일 없어",
+   "tags": [
+    "expr:semmi különös"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ],
+    [
+     "különös",
+     "különös",
+     "퀼뢰뫼시"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Tényleg? Semmi sem történt?",
+   "rd": "테닐렉? 셈미 셈 퇴르텐트?",
+   "ko": "정말? 아무 일도 없었어?",
+   "note": "semmi sem történt = 아무 일도 없었어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Hát, elvesztettem a pénztárcámat.",
+   "rd": "하트, 엘베쓰테뗌 어 펜즈타르차머트.",
+   "ko": "음, 지갑을 잃어버렸어.",
+   "note": "elvesztettem = 잃어버렸어",
+   "tags": [
+    "expr:elvesztettem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "elvesztettem",
+     "elvesztett",
+     ""
+    ],
+    [
+     "pénztárcámat",
+     "pénztár",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Micsoda? És ez szerinted semmi különös?",
+   "rd": "미초더? 에시 에즈 쎄린테드 셈미 퀼뢰뇌시?",
+   "ko": "뭐라고? 넌 그게 별일 없는 거야?",
+   "note": "micsoda = 뭐라고",
+   "tags": [
+    "expr:semmi különös"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "különös",
+     "különös",
+     "퀼뢰뫼시"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "De utána megtaláltam.",
+   "rd": "데 우타너 멕털랄텀.",
+   "ko": "근데 그 뒤에 찾았어.",
+   "note": "megtaláltam = 찾았어",
+   "tags": [
+    "expr:megtaláltam"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "megtaláltam",
+     "megtalál",
+     "메그털랄"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "De jó! Hol volt végül?",
+   "rd": "데 요! 홀 볼트 베귈?",
+   "ko": "다행이다! 결국 어디 있었어?",
+   "note": "hol volt = 어디 있었어",
+   "tags": [
+    "expr:hol volt"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "végül",
+     "vég",
+     "베그"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "A táskámban. Ott volt egész nap.",
+   "rd": "어 타슈캄번. 오트 볼트 에게쓰 너프.",
+   "ko": "내 가방 안에. 하루 종일 거기 있었어.",
+   "note": "egész nap = 하루 종일",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "táskámban",
+     "táskám.",
+     ""
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "milyen napod volt",
+   "ko": "하루 어땠어",
+   "note": "상대의 하루를 물을 때 쓴다."
+  },
+  {
+   "hu": "semmi különös",
+   "ko": "별일 없었어",
+   "note": "특별한 일이 없었다고 할 때 쓴다."
+  },
+  {
+   "hu": "elvesztettem",
+   "ko": "잃어버렸어",
+   "note": "물건을 잃어버렸을 때 쓴다."
+  },
+  {
+   "hu": "megtaláltam",
+   "ko": "찾았어",
+   "note": "잃어버린 것을 찾았을 때 쓴다."
+  },
+  {
+   "hu": "hol volt",
+   "ko": "어디 있었어",
+   "note": "어디에 있었는지 물을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szia, Zsófi! Milyen napod volt?",
+  "Tényleg? Semmi sem történt?",
+  "A táskámban. Ott volt egész nap."
+ ],
+ "new": true,
+ "written_by": "cg"
+}

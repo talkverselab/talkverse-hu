@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Szia! John vagyok.", "Jó estét! John vagyok."],
+  "2": ["Haha, szia! De most kanikocka délután van.", "Haha, sziasz! De most még délután van."],
+  "3": ["Upsz. Akkor mit mondjak?", "Bakancs. És akkor mit mondjak?"],
+  "4": ["Szerintem elég egy egyszerű szia.", "Csak mondd, hogy szia."],
+  "5": ["Szia! Most már jó?", "Szia! Így már rendben van?"],
+  "6": ["Tökéletes. De miért tanulsz magyarul?", "Pont jó. És miért akarod megtanulni a magyart?"],
+  "7": ["Mert szép nyelv. Gyakorolnál velem?", "Szerintem szép nyelv. Gyakorolnánk együtt?"],
+  "8": ["Szívesen. De a jó éjszakát csak este mondd!", "Hogyne. De a jó éjszakát csak este használjuk!"]
+}
+```

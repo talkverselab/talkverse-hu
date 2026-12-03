@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Szia Réka! Van időd ma este?", "Szia Réka! Ráérnél ma este?"],
+  "2": ["Ma este sajnos nem férek bele, dolgoznom kell.", "Sajnos nem lesz lehetőség ma este, mert dolgozom."],
+  "3": ["Kár, pedig szívesen összefutottunk volna.", "Bárcsak, pedig szerettem volna látni"],
+  "4": ["Én is. Holnap menne?", "Én is. Mi a holnap?"],
+  "5": ["Holnap jó. Hánykor fejezel?", "Holnap oké. Hánykor végzel?"],
+  "6": ["Ötkor. Hatra odaérnék.", "Ötkor. Hatra ott tudok lenni."],
+  "7": ["Szuper, akkor holnap hatkor!", "Király, akkor holnap hatra!"],
+  "8": ["Oké, most már hagyj dolgozni!", "Rendben, most már engedd dolgozni!"]
+}
+```

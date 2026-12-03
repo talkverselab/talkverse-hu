@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Szia! Mit csinálsz most?",
+  "Szia! Hát, nehéz megmondani.",
+  "Miért? Unatkozom, mesélj!",
+  "A macskámat próbálom megfürdetni.",
+  "Komolyan? És hogy megy?",
+  "Rosszul. Ő száraz, én vizes vagyok.",
+  "Haha! Küldj egy képet!",
+  "Jó, csak előbb megtörlöm a kezem."
+ ],
+ "var": {
+  "1": [
+   "Szia! Mi újod?",
+   "Szia! Mit csinálsz?"
+  ],
+  "2": [
+   "Szia! Hát, nehéz mondani.",
+   "Szia! Hát,あんnem tudom."
+  ],
+  "3": [
+   "Miért? Unalmasan várok, meséld már!",
+   "Miért? Unalmasan ülök, beszélj már!"
+  ],
+  "4": [
+   "Próbálom megfürdetni a macskát.",
+   "Küzdek a macskával, hogy megfürdJesszem."
+  ],
+  "5": [
+   "Tényleg? És milyen a helyzet?",
+   "Komolyan? És hogy megy a dolog?"
+  ],
+  "6": [
+   "Szerencsétlenül. Ő száraz maradt, én viszont vizes vagyok.",
+   "Károsul. Ő száraz, én viszont teljesen ázott vagyok."
+  ],
+  "7": [
+   "Haha! Küldj egy fotót!",
+   "Haha! Adj egy képet!"
+  ],
+  "8": [
+   "Oké, csak töröljem le a kezem.",
+   "Jól van, csak megtörlöm a kezem előbb."
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: 카페에서 Réka의 휴대폰 사진을 같이 보다가 John이 낯선 남자를 보고 은근히 질투하는데, 알고 보니 사촌이다.
+
+1. A: Szép a fotó. Hol készült?  (사진 예쁘다. 어디서 찍었어?)
+2. B: A Balatonon, tavaly nyáron.  (벌러톤에서, 작년 여름에.)
+3. A: És ki ez a fiú melletted?  (근데 네 옆에 이 남자는 누구야?)
+4. B: Ő? Ő a Gergő.  (걔? 게르괴야.)
+5. A: Aha. Elég közel álltok egymáshoz.  (아. 둘이 꽤 가까이 서 있네.)
+6. B: Hát persze, nagyon szeretem őt.  (그럼, 걔를 엄청 좋아하니까.)
+7. A: Értem. Jó neki.  (그렇구나. 걔는 좋겠네.)
+8. B: Várj csak. Te most féltékeny vagy?  (잠깐만. 너 지금 질투하는 거야?)
+9. A: Én? Nem, dehogy. Csak kérdeztem.  (내가? 아니, 아니거든. 그냥 물어본 거야.)
+10. B: John, a Gergő az unokatestvérem.  (존, 게르괴는 내 사촌이야.)
+11. A: Ó. Hát akkor nagyon kedvesnek tűnik.  (아. 그럼 되게 좋은 사람 같네.)
+12. B: Haha! Olyan aranyos vagy, amikor féltékeny vagy.  (하하! 너 질투할 때 진짜 귀여워.)
+
+핵심 표현:
+key: hol készült | 어디서 찍었어 | 사진을 찍은 곳을 물을 때 쓴다.
+key: tavaly nyáron | 작년 여름에 | 지난해 여름 일을 말할 때 쓴다.
+key: ki ez a fiú | 이 남자 누구야 | 모르는 사람이 누구인지 물을 때 쓴다.
+key: féltékeny vagy | 질투해 | 상대가 질투하는지 물을 때 쓴다.
+key: csak kérdeztem | 그냥 물어본 거야 | 별 뜻 없이 물었다고 둘러댈 때 쓴다.
+key: az unokatestvérem | 내 사촌 | 사촌을 소개할 때 쓴다.
+key: olyan aranyos vagy | 너 진짜 귀여워 | 상대가 귀여울 때 하는 다정한 말.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_14
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

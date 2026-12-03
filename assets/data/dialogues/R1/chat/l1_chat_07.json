@@ -1,0 +1,330 @@
+{
+ "id": "l1_chat_07",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "듣기만 해도 배고파",
+ "emoji": "💬",
+ "scene": "저녁을 못 정한 John이 Anna가 방금 먹은 것을 듣다가 더 배고파진다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "mit egyek",
+  "nagyon finom volt",
+  "mit ettél",
+  "éhes vagyok",
+  "gyere át"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia! Nem tudom, mit egyek ma este.",
+   "rd": "씨어! 넴 투돔, 미트 에젝 머 에슈테.",
+   "ko": "안녕! 오늘 저녁 뭐 먹을지 모르겠어.",
+   "note": "mit egyek = 뭘 먹을까",
+   "tags": [
+    "expr:mit egyek"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Én most ettem. Nagyon finom volt.",
+   "rd": "엔 모슈트 에뗌. 너죤 피놈 볼트.",
+   "ko": "난 방금 먹었어. 진짜 맛있었어.",
+   "note": "nagyon finom volt = 진짜 맛있었어",
+   "tags": [
+    "expr:nagyon finom volt"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "ettem",
+     "esz",
+     ""
+    ],
+    [
+     "finom",
+     "finom",
+     "피놈"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "És mit ettél?",
+   "rd": "에시 미트 에뗄?",
+   "ko": "그래서 뭐 먹었어?",
+   "note": "mit ettél = 뭐 먹었어",
+   "tags": [
+    "expr:mit ettél"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "ettél",
+     "esz",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Egy tál levest meg friss kenyeret.",
+   "rd": "에지 탈 레베슈트 멕 프리시 케네레트.",
+   "ko": "수프 한 그릇이랑 갓 구운 빵.",
+   "note": "egy tál levest = 수프 한 그릇을",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "tál",
+     "tál",
+     ""
+    ],
+    [
+     "levest",
+     "leves",
+     ""
+    ],
+    [
+     "friss",
+     "friss",
+     "프리시"
+    ],
+    [
+     "kenyeret",
+     "kenyere",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Jaj, ne mondd tovább!",
+   "rd": "여이, 네 몬드 토바브!",
+   "ko": "아, 그만 말해!",
+   "note": "ne mondd tovább = 더 말하지 마",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "mondd",
+     "mond",
+     "몬드"
+    ],
+    [
+     "tovább",
+     "tovább",
+     "토밥"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Utána még volt egy kis süti is.",
+   "rd": "우타너 멕 볼트 에지 키시 쉬티 이시.",
+   "ko": "그다음엔 케이크도 조금 있었어.",
+   "note": "egy kis süti = 케이크 조금",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "kis",
+     "kis",
+     "키시"
+    ],
+    [
+     "süti",
+     "süt",
+     "슈트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Most már tényleg éhes vagyok.",
+   "rd": "모슈트 마르 테닐렉 에헤시 버죡.",
+   "ko": "이제 진짜 배고파.",
+   "note": "éhes vagyok = 배고파",
+   "tags": [
+    "expr:éhes vagyok"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "éhes",
+     "éhes",
+     "에헤시"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Gyere át akkor, van még leves!",
+   "rd": "제레 아트 어꼬르, 번 멕 레베시!",
+   "ko": "그럼 건너와, 수프 아직 있어!",
+   "note": "gyere át = 건너와",
+   "tags": [
+    "expr:gyere át"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Gyere",
+     "jön",
+     "왼"
+    ],
+    [
+     "át",
+     "át",
+     "아트"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "leves",
+     "leves",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "mit egyek",
+   "ko": "뭘 먹을까",
+   "note": "먹을 것을 못 정했을 때 쓴다."
+  },
+  {
+   "hu": "nagyon finom volt",
+   "ko": "진짜 맛있었어",
+   "note": "먹은 것이 맛있었다고 할 때 쓴다."
+  },
+  {
+   "hu": "mit ettél",
+   "ko": "뭐 먹었어",
+   "note": "상대가 먹은 것을 물을 때 쓴다."
+  },
+  {
+   "hu": "éhes vagyok",
+   "ko": "배고파",
+   "note": "배가 고플 때 쓴다."
+  },
+  {
+   "hu": "gyere át",
+   "ko": "건너와",
+   "note": "우리 집으로 오라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Én most ettem. Nagyon finom volt.",
+  "Most már tényleg éhes vagyok.",
+  "Gyere át akkor, van még leves!"
+ ],
+ "new": true,
+ "written_by": "cg"
+}

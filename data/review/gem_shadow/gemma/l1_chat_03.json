@@ -1,0 +1,43 @@
+{
+ "base": [
+  "Jó reggelt, Réka! Fent vagy már?",
+  "Nem. Még alszom.",
+  "De hát válaszolsz!",
+  "Csukott szemmel írok.",
+  "Én már hatkor felkeltem.",
+  "Hatkor? Te nem vagy normális.",
+  "Gyere, kelj fel, süt a nap!",
+  "Jó, jó. Csak még öt percet!"
+ ],
+ "var": {
+  "1": [
+   "Szia Réka, jó reggelt! Ébredtél már?",
+   "Jó reggelt, Réka! Felkeltél már?"
+  ],
+  "2": [
+   "Nem, még álmodom."
+  ],
+  "3": [
+   "De hát akkor már válaszolsz!",
+   "De hogy válaszolsz, ha alszol?"
+  ],
+  "4": [
+   "Szemmel csukva írok."
+  ],
+  "5": [
+   "Én már hatkor keltem."
+  ],
+  "6": [
+   "Hatkor? Elmegettél!",
+   "Hatkor? Te teljesen megőrültél."
+  ],
+  "7": [
+   "Na gyere, kelj már, gyönyörű idő!",
+   "Kelj fel már, nézd, milyen napos idő van!"
+  ],
+  "8": [
+   "Jól van, csak még öt perc!",
+   "Oké, oké. Csak még öt percet!"
+  ]
+ }
+}

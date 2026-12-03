@@ -1,0 +1,382 @@
+{
+ "id": "l2_love_14",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "사진 속 그 남자 누구야?",
+ "emoji": "💞",
+ "scene": "카페에서 Réka의 휴대폰 사진을 같이 보다가 John이 낯선 남자를 보고 은근히 질투하는데, 알고 보니 사촌이다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "hol készült",
+  "tavaly nyáron",
+  "ki ez a fiú",
+  "féltékeny vagy",
+  "csak kérdeztem",
+  "az unokatestvérem",
+  "olyan aranyos vagy"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szép a fotó. Hol készült?",
+   "rd": "쎄프 어 포토. 홀 케쓀트?",
+   "ko": "사진 예쁘다. 어디서 찍었어?",
+   "note": "hol készült = 어디서 찍었어",
+   "tags": [
+    "expr:hol készült"
+   ],
+   "lemmas": [
+    [
+     "Szép",
+     "szép",
+     "쎕"
+    ],
+    [
+     "fotó",
+     "fotó",
+     ""
+    ],
+    [
+     "készült",
+     "készül",
+     "케쓸"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "A Balatonon, tavaly nyáron.",
+   "rd": "어 벌러토논, 터버이 냐론.",
+   "ko": "벌러톤에서, 작년 여름에.",
+   "note": "tavaly nyáron = 작년 여름에",
+   "tags": [
+    "expr:tavaly nyáron"
+   ],
+   "lemmas": [
+    [
+     "tavaly",
+     "tavaly",
+     ""
+    ],
+    [
+     "nyáron",
+     "nyár",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "És ki ez a fiú melletted?",
+   "rd": "에시 키 에즈 어 피우 멜레떼드?",
+   "ko": "근데 네 옆에 이 남자는 누구야?",
+   "note": "ki ez a fiú = 이 남자 누구야",
+   "tags": [
+    "expr:ki ez a fiú"
+   ],
+   "lemmas": [
+    [
+     "ki",
+     "ki",
+     "키"
+    ],
+    [
+     "fiú",
+     "fiú",
+     "피우"
+    ],
+    [
+     "melletted",
+     "mellette",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Ő? Ő a Gergő.",
+   "rd": "외? 외 어 게르괴.",
+   "ko": "걔? 게르괴야.",
+   "note": "—",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Aha. Elég közel álltok egymáshoz.",
+   "rd": "어허. 엘렉 쾨젤 알톡 에지마슈호즈.",
+   "ko": "아. 둘이 꽤 가까이 서 있네.",
+   "note": "közel álltok egymáshoz = 서로 가까이 서 있어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Aha",
+     "aha",
+     "어허"
+    ],
+    [
+     "közel",
+     "közel",
+     "쾨젤"
+    ],
+    [
+     "álltok",
+     "áll",
+     "알"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Hát persze, nagyon szeretem őt.",
+   "rd": "하트 페르쎄, 너죤 쎄레템 외트.",
+   "ko": "그럼, 걔를 엄청 좋아해.",
+   "note": "nagyon szeretem = 엄청 좋아해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "szeretem",
+     "szeret",
+     "쎄레트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Értem. Jó neki.",
+   "rd": "에르템. 요 네키.",
+   "ko": "그렇구나. 걔는 좋겠네.",
+   "note": "jó neki = 걔는 좋겠다",
+   "tags": [],
+   "lemmas": [
+    [
+     "Értem",
+     "ért",
+     "에르트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Várj csak. Te most féltékeny vagy?",
+   "rd": "바르이 척. 테 모슈트 펠테케니 버지?",
+   "ko": "잠깐만. 너 지금 질투하는 거야?",
+   "note": "féltékeny vagy = 질투해",
+   "tags": [
+    "expr:féltékeny vagy"
+   ],
+   "lemmas": [
+    [
+     "Várj",
+     "vár",
+     "바르"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "féltékeny",
+     "féltékeny",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Én? Nem, dehogy. Csak kérdeztem.",
+   "rd": "엔? 넴, 데호지. 척 케르데즈템.",
+   "ko": "내가? 아니, 아니거든. 그냥 물어본 거야.",
+   "note": "csak kérdeztem = 그냥 물어본 거야",
+   "tags": [
+    "expr:csak kérdeztem"
+   ],
+   "lemmas": [
+    [
+     "dehogy",
+     "dehogy",
+     "데허고"
+    ],
+    [
+     "kérdeztem",
+     "kérdez",
+     "케르데즈"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "John, a Gergő az unokatestvérem.",
+   "rd": "요흔, 어 게르괴 어즈 우노커테슈트베렘.",
+   "ko": "존, 게르괴는 내 사촌이야.",
+   "note": "az unokatestvérem = 내 사촌",
+   "tags": [
+    "expr:az unokatestvérem"
+   ],
+   "lemmas": [
+    [
+     "John",
+     "john",
+     "존"
+    ],
+    [
+     "unokatestvérem",
+     "unokatestvér",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Ó. Hát akkor nagyon kedvesnek tűnik.",
+   "rd": "오. 하트 어꼬르 너죤 케드베슈넥 튀닉.",
+   "ko": "아. 그럼 되게 좋은 사람 같네.",
+   "note": "kedvesnek tűnik = 좋은 사람 같아",
+   "tags": [],
+   "lemmas": [
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "kedvesnek",
+     "kedves",
+     "케드베슈"
+    ],
+    [
+     "tűnik",
+     "tűnik",
+     "튀닉"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Haha! Olyan aranyos vagy, amikor féltékeny vagy.",
+   "rd": "허허! 오연 어러뇨시 버지, 어미코르 펠테케니 버지.",
+   "ko": "하하! 너 질투할 때 진짜 귀여워.",
+   "note": "olyan aranyos vagy = 너 진짜 귀여워",
+   "tags": [
+    "expr:féltékeny vagy",
+    "expr:olyan aranyos vagy"
+   ],
+   "lemmas": [
+    [
+     "Haha",
+     "haha",
+     ""
+    ],
+    [
+     "aranyos",
+     "aranyos",
+     "어러뇨시"
+    ],
+    [
+     "féltékeny",
+     "féltékeny",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "hol készült",
+   "ko": "어디서 찍었어",
+   "note": "사진을 찍은 곳을 물을 때 쓴다."
+  },
+  {
+   "hu": "tavaly nyáron",
+   "ko": "작년 여름에",
+   "note": "지난해 여름 일을 말할 때 쓴다."
+  },
+  {
+   "hu": "ki ez a fiú",
+   "ko": "이 남자 누구야",
+   "note": "모르는 사람이 누구인지 물을 때 쓴다."
+  },
+  {
+   "hu": "féltékeny vagy",
+   "ko": "질투해",
+   "note": "상대가 질투하는지 물을 때 쓴다."
+  },
+  {
+   "hu": "csak kérdeztem",
+   "ko": "그냥 물어본 거야",
+   "note": "별 뜻 없이 물었다고 둘러댈 때 쓴다."
+  },
+  {
+   "hu": "az unokatestvérem",
+   "ko": "내 사촌",
+   "note": "사촌을 소개할 때 쓴다."
+  },
+  {
+   "hu": "olyan aranyos vagy",
+   "ko": "너 진짜 귀여워",
+   "note": "상대가 귀여울 때 하는 다정한 말."
+  }
+ ],
+ "dict": [
+  "És ki ez a fiú melletted?",
+  "Várj csak. Te most féltékeny vagy?",
+  "John, a Gergő az unokatestvérem."
+ ],
+ "new": true,
+ "written_by": "cg"
+}

@@ -19,15 +19,15 @@ void main() {
     expect(Usage.lang, 'hu');
   });
 
-  test('화면 목록: 회화 189편(옛 150 + 새 39) · 언어감각 S5 까지 무료, S6 부터 유료', () {
+  test('화면 목록: 회화 200편(옛 150 + 새 50) · 언어감각 S5 까지 무료, S6 부터 유료', () {
     final pages = {for (final p in (json.decode(File('tool/usage_catalog.json').readAsStringSync()) as Map)['pages'] as List) p['page']: p['tier']};
-    expect(pages.keys.where((k) => !'$k'.contains('/')).length, 189);
+    expect(pages.keys.where((k) => !'$k'.contains('/')).length, 200);
     expect(pages['sense/L5-1'], 'free');
     expect(pages['sense/L6-1'], 'pro');
     // 회화 무료 = 편 파일의 free(12-03): L1 절반(37) · L2·L3 다섯 편씩
     int free(String pre) => pages.entries.where((e) => '${e.key}'.startsWith(pre) && e.value == 'free').length;
     expect(free('r1_'), 37);
-    expect(free('l1_'), 5); // 새 1단계 문자 대화 10편 중 5편
+    expect(free('l1_'), 10); // 새 1단계 문자 대화 20편 중 10편
     expect(free('l2_'), 0);
     expect(free('r2_'), 5);
     expect(free('r3_'), 5);

@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Szia Réka, jó reggelt! Ébredtél már?", "Jó reggelt, Réka! Felkeltél már?"],
+  "2": ["Nem, még álmodom."], ["Nem, még csak most ébredtem."],
+  "3": ["De hát akkor már válaszolsz!", "De hogy válaszolsz, ha alszol?"],
+  "4": ["Szemmel csukva írok."], ["Le sem nyitottam a szemem."],
+  "5": ["Én már hatkor keltem."], ["Én már fél hatkor fent voltam."],
+  "6": ["Hatkor? Elmegettél!", "Hatkor? Te teljesen megőrültél."],
+  "7": ["Na gyere, kelj már, gyönyörű idő!", "Kelj fel már, nézd, milyen napos idő van!"],
+  "8": ["Jól van, csak még öt perc!", "Oké, oké. Csak még öt percet!"]
+}
+```

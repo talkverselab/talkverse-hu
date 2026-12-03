@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Jó ez a kép. Hol készült?",
+  "A Balatonnál, tavaly nyáron.",
+  "És ki ez a fiú melletted?",
+  "Ő? Ő Gergő.",
+  "Aha. Elég közel álltok egymáshoz.",
+  "Persze, hiszen nagyon szeretem.",
+  "Értem. Jó neki.",
+  "Várj csak. Te most féltékeny vagy?",
+  "Én? Dehogy. Csak kérdeztem.",
+  "John, Gergő az unokatestvérem.",
+  "Ó. Akkor nagyon kedves fiúnak tűnik.",
+  "Haha! Olyan aranyos vagy, amikor féltékeny vagy."
+ ],
+ "var": {
+  "1": [
+   "Szuper a kép. Hol volt készítve?",
+   "Szép a fotó. Hol készült?"
+  ],
+  "2": [
+   "A Balatonon, tavaly nyáron.",
+   "Balatonnál, múlt év nyarán."
+  ],
+  "3": [
+   "És ki ez a srác melletted?",
+   "Ki ez a fiú veled"
+  ],
+  "4": [
+   "Ő? Gergő a neve.",
+   "Ő? Ez a Gergő."
+  ],
+  "5": [
+   "Aha. elég szorosan álltok egymás mellett.",
+   "Értem. elég közel vagytok egymáshoz."
+  ],
+  "6": [
+   "Hát persze, nagyon szeretem őt.",
+   "Ez természetes, hiszen imárom."
+  ],
+  "7": [
+   "Oké. Szerencsés fiú.",
+   "Értem. Jó neki."
+  ],
+  "8": [
+   "Hátra pihenj. Te most féltékeny lettél?",
+   "Várj csak. Te most féltékenységedben mondod ezt?"
+  ],
+  "9": [
+   "Én? Nem, dehogy. Csak kíváncsi voltam.",
+   "Én? Nem is remotely. Csak úgy kérdeztem."
+  ],
+  "10": [
+   "John, a Gergő az unokatestvérem.",
+   "Tudod mi a vicc, John? Gergő az unokatestvérem."
+  ],
+  "11": [
+   "Áá. Akkor nagyon kedves srácnak tűnik.",
+   "Ó. Hát akkor nagyon kedvesnek tűnik."
+  ],
+  "12": [
+   "Haha! Mennyire aranyos vagy, hogy féltékeny lettél!",
+   "Haha! Olyan cukis vagy, amikor féltékeny vagy!"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "base": [
+  "Szia! Hol vagy? Én már itt vagyok.",
+  "Mindjárt ott vagyok!",
+  "Jó. Mennyi idő még?",
+  "Öt perc. Talán tíz.",
+  "Dávid. Hol vagy pontosan?",
+  "Hát, még otthon. De már cipő van rajtam!",
+  "Ez nem igaz. Már megint?",
+  "Rendelj nekem is egy kávét, futok!"
+ ],
+ "var": {
+  "1": [
+   "Szia! Hol jársz? Én már megérkeztem.",
+   "Szia! Hol maradtál? Én már itt vagyok."
+  ],
+  "2": [
+   "Pár perc múlva ott vagyok!",
+   "Most jövök, már majdnem ott vagyok!"
+  ],
+  "3": [
+   "Oké. Mennyi idő kell még?",
+   "Jól van. Mire számíthatok?"
+  ],
+  "4": [
+   "Öt perc, esetleg tíz.",
+   "Öt perc, max tíz."
+  ],
+  "5": [
+   "Dávid! Hol a francba vagy?",
+   "Dávid! Pontosan hol maradtál?"
+  ],
+  "6": [
+   "Hát, még otthon vagyok. De már felöltöztem!",
+   "Hát, még itthon vagyok, de már felhúzom a cipőmet!"
+  ],
+  "7": [
+   "Nem hiszem. Már megint ezt csináld?",
+   "Hát ezt nem hiszem. Megint?"
+  ],
+  "8": [
+   "Rendelj nekem is egy kávét, már szalagolok!",
+   "Veggy nekem is egy kávét, már repetek!"
+  ]
+ }
+}

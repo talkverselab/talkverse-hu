@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Bence! Minden ok?", "Bence! Minden rendben veled?"],
+  "2": ["Szia! Igen, miért kérdezed?", "Szia! Persze, miért kérdezed?"],
+  "3": ["Írtam reggel, de nem válaszoltál.", "Reggel küldtem egy üzenetet, de nem sikerült válaszolnod."],
+  "4": ["Ó, bocsika! Csak most látom.", "Jaj, sincsen harag! Csak most vettem észre."],
+  "5": ["Már azt hittem, történt valami.", "Már aggódtam, hogy baj van."],
+  "6": ["Szemben nincs semmi, csak lemerült a telefonom.", "Semmi baj nincs, egyszerűen lemerült a telu."],
+  "7": ["Ez az egész?", "Csak ennyi?"],
+  "8": ["Igen, ennyi. Ráadásul nem találtam a töltőt.", "Ennyi. És nem találtam a töltőt se."]
+}
+```

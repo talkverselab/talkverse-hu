@@ -1,0 +1,315 @@
+{
+ "id": "l1_chat_09",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "오늘은 안 되고 내일은 돼",
+ "emoji": "💬",
+ "scene": "John이 오늘 저녁에 만나자고 하지만 Réka는 일이 있어서, 둘은 바로 내일로 약속을 잡는다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "ráérsz ma este",
+  "dolgoznom kell",
+  "kár",
+  "hánykor végzel",
+  "akkor holnap"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia, Réka! Ráérsz ma este?",
+   "rd": "씨어, 레커! 라에르쓰 머 에슈테?",
+   "ko": "안녕, 레커! 오늘 저녁에 시간 돼?",
+   "note": "ráérsz ma este = 오늘 저녁에 시간 돼",
+   "tags": [
+    "expr:ráérsz ma este"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Ma este sajnos nem. Dolgoznom kell.",
+   "rd": "머 에슈테 셔이노시 넴. 돌고즈놈 켈.",
+   "ko": "오늘 저녁은 아쉽지만 안 돼. 일해야 해.",
+   "note": "dolgoznom kell = 일해야 해",
+   "tags": [
+    "expr:dolgoznom kell"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Ma",
+     "ma",
+     "머"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ],
+    [
+     "sajnos",
+     "sajnos",
+     "셔이노시"
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Kár. Pedig szerettem volna találkozni.",
+   "rd": "카르. 페딕 쎄레뗌 볼너 털랄코즈니.",
+   "ko": "아쉽다. 만나고 싶었는데.",
+   "note": "kár = 아쉽다",
+   "tags": [
+    "expr:kár"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Kár",
+     "kár",
+     "카르"
+    ],
+    [
+     "szerettem",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "volna",
+     "van",
+     "번"
+    ],
+    [
+     "találkozni",
+     "találkozik",
+     "털랄코지크"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Én is. És holnap jó lenne?",
+   "rd": "엔 이시. 에시 홀너프 요 렌네?",
+   "ko": "나도. 내일은 괜찮아?",
+   "note": "jó lenne = 괜찮을까",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "holnap",
+     "holnap",
+     "홀넙"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "lenne",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Holnap oké. Hánykor végzel?",
+   "rd": "홀너프 오케. 하니코르 벡젤?",
+   "ko": "내일 좋아. 몇 시에 끝나?",
+   "note": "hánykor végzel = 몇 시에 끝나",
+   "tags": [
+    "expr:hánykor végzel"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Holnap",
+     "holnap",
+     "홀넙"
+    ],
+    [
+     "oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "végzel",
+     "végez",
+     "베게즈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Ötkor. Hatra oda tudok érni.",
+   "rd": "외트코르. 허트러 오더 투독 에르니.",
+   "ko": "다섯 시에. 여섯 시까지 갈 수 있어.",
+   "note": "oda tudok érni = 맞춰 갈 수 있어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "oda",
+     "oda",
+     "오더"
+    ],
+    [
+     "tudok",
+     "tud",
+     "투드"
+    ],
+    [
+     "érni",
+     "ér",
+     "에르"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Szuper, akkor holnap hatkor!",
+   "rd": "쑤페르, 어꼬르 홀너프 허트코르!",
+   "ko": "좋아. 그럼 내일 여섯 시에!",
+   "note": "akkor holnap = 그럼 내일",
+   "tags": [
+    "expr:akkor holnap"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szuper",
+     "szuper",
+     "쑤페르"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "holnap",
+     "holnap",
+     "홀넙"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Oké, most már hagyj dolgozni!",
+   "rd": "오케, 모슈트 마르 허지이 돌고즈니!",
+   "ko": "알았어, 이제 일 좀 하게 놔 둬!",
+   "note": "hagyj dolgozni = 일하게 놔 둬",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "hagyj",
+     "hagy",
+     "허지"
+    ],
+    [
+     "dolgozni",
+     "dolgoz",
+     "돌고즈"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "ráérsz ma este",
+   "ko": "오늘 저녁에 시간 돼",
+   "note": "저녁에 만날 수 있는지 물을 때 쓴다."
+  },
+  {
+   "hu": "dolgoznom kell",
+   "ko": "일해야 해",
+   "note": "일이 있어 안 된다고 할 때 쓴다."
+  },
+  {
+   "hu": "kár",
+   "ko": "아쉽다",
+   "note": "일이 뜻대로 안 돼 아쉬울 때 쓴다."
+  },
+  {
+   "hu": "hánykor végzel",
+   "ko": "몇 시에 끝나",
+   "note": "일이 끝나는 시간을 물을 때 쓴다."
+  },
+  {
+   "hu": "akkor holnap",
+   "ko": "그럼 내일",
+   "note": "약속을 내일로 정할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szia, Réka! Ráérsz ma este?",
+  "Ma este sajnos nem. Dolgoznom kell.",
+  "Holnap oké. Hánykor végzel?"
+ ],
+ "new": true,
+ "written_by": "cg"
+}

@@ -1,0 +1,336 @@
+{
+ "id": "l1_chat_04",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "세 번째 「잘 자」",
+ "emoji": "💬",
+ "scene": "내일 일찍 일어나야 하는 John이 자러 가려는데, 더 얘기하고 싶은 Máté 때문에 「잘 자」를 세 번이나 한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Máté"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "megyek aludni",
+  "jó éjt",
+  "korán kell kelnem",
+  "még valami",
+  "holnap elmondom"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Na, én megyek aludni. Jó éjt!",
+   "rd": "너, 엔 메젝 얼루드니. 요 에이트!",
+   "ko": "자, 난 자러 갈게. 잘 자!",
+   "note": "megyek aludni = 자러 가",
+   "tags": [
+    "expr:megyek aludni",
+    "expr:jó éjt"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "megyek",
+     "megye",
+     "메예"
+    ],
+    [
+     "aludni",
+     "alszik",
+     "얼루시크"
+    ],
+    [
+     "éjt",
+     "éj",
+     "에이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Már? Hiszen még csak tíz óra van.",
+   "rd": "마르? 히쎈 멕 척 티즈 오러 번.",
+   "ko": "벌써? 아직 열 시밖에 안 됐잖아.",
+   "note": "még csak = 아직 ~밖에",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Már",
+     "már",
+     "마르"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Holnap korán kell kelnem.",
+   "rd": "홀너프 코란 켈 켈넴.",
+   "ko": "내일 일찍 일어나야 해.",
+   "note": "korán kell kelnem = 일찍 일어나야 해",
+   "tags": [
+    "expr:korán kell kelnem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Holnap",
+     "holnap",
+     "홀넙"
+    ],
+    [
+     "korán",
+     "kor",
+     "코르"
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ],
+    [
+     "kelnem",
+     "kel",
+     "켈"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Jól van, de nézd meg előbb ezt a fotót!",
+   "rd": "욜 번, 데 네즈드 멕 엘뢰브 에즈트 어 포토트!",
+   "ko": "알았어, 근데 먼저 이 사진 좀 봐!",
+   "note": "nézd meg előbb = 먼저 좀 봐",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "nézd",
+     "néz",
+     "네즈"
+    ],
+    [
+     "előbb",
+     "előbb",
+     "엘뢰브"
+    ],
+    [
+     "fotót",
+     "fotó",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Haha, ez király. Na, jó éjt!",
+   "rd": "허허, 에즈 키라이. 너, 요 에이트!",
+   "ko": "하하, 이거 끝내준다. 자, 잘 자!",
+   "note": "ez király = 이거 끝내준다",
+   "tags": [
+    "expr:jó éjt"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Haha",
+     "haha",
+     ""
+    ],
+    [
+     "király",
+     "király",
+     "키라이"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "éjt",
+     "éj",
+     "에이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Jó éjt! Várj, még valami.",
+   "rd": "요 에이트! 바르이, 멕 벌러미.",
+   "ko": "잘 자! 잠깐, 하나만 더.",
+   "note": "még valami = 하나만 더",
+   "tags": [
+    "expr:jó éjt",
+    "expr:még valami"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "éjt",
+     "éj",
+     "에이"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Máté, ez már a harmadik jó éjt.",
+   "rd": "마테, 에즈 마르 어 허르머딕 요 에이트.",
+   "ko": "마테. 이게 벌써 세 번째 「잘 자」야.",
+   "note": "ez már a harmadik = 이게 벌써 세 번째야",
+   "tags": [
+    "expr:jó éjt"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Máté",
+     "máté",
+     ""
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "éjt",
+     "éj",
+     "에이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Tudom. Holnap elmondom. Jó éjt!",
+   "rd": "투돔. 홀너프 엘몬돔. 요 에이트!",
+   "ko": "알아. 내일 말해 줄게. 잘 자!",
+   "note": "holnap elmondom = 내일 말해 줄게",
+   "tags": [
+    "expr:jó éjt",
+    "expr:holnap elmondom"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "elmondom",
+     "elmond",
+     "엘몬드"
+    ],
+    [
+     "éjt",
+     "éj",
+     "에이"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "male"
+ },
+ "keys": [
+  {
+   "hu": "megyek aludni",
+   "ko": "자러 가",
+   "note": "이제 자겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "jó éjt",
+   "ko": "잘 자",
+   "note": "자기 전에 하는 인사."
+  },
+  {
+   "hu": "korán kell kelnem",
+   "ko": "일찍 일어나야 해",
+   "note": "일찍 자야 하는 까닭을 말할 때 쓴다."
+  },
+  {
+   "hu": "még valami",
+   "ko": "하나만 더",
+   "note": "할 말이 더 있을 때 쓴다."
+  },
+  {
+   "hu": "holnap elmondom",
+   "ko": "내일 말해 줄게",
+   "note": "얘기를 내일로 미룰 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Na, én megyek aludni. Jó éjt!",
+  "Holnap korán kell kelnem.",
+  "Jó éjt! Várj, még valami."
+ ],
+ "new": true,
+ "written_by": "cg"
+}

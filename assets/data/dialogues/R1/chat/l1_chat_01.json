@@ -1,0 +1,321 @@
+{
+ "id": "l1_chat_01",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "낮에 「안녕히 주무세요」",
+ "emoji": "💬",
+ "scene": "언어교류 앱에서 John이 처음 말을 걸면서 낮에 밤 인사를 하고, Anna가 웃으며 고쳐 준다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "John vagyok",
+  "mit mondjak",
+  "így már jó",
+  "miért tanulsz magyarul",
+  "gyakorolsz velem"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Jó éjszakát! John vagyok.",
+   "rd": "요 에이써카트! 요흔 버죡.",
+   "ko": "좋은 밤 보내! 난 존이야.",
+   "note": "John vagyok = 난 존이야",
+   "tags": [
+    "expr:John vagyok"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "éjszakát",
+     "éjszaka",
+     "에이사카"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Haha, szia! De most még délután van.",
+   "rd": "허허, 씨어! 데 모슈트 멕 델루탄 번.",
+   "ko": "하하, 안녕! 근데 지금 아직 오후인데.",
+   "note": "még délután van = 아직 오후야",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Haha",
+     "haha",
+     ""
+    ],
+    [
+     "szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "délután",
+     "délután",
+     "델우탄"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Jaj. Akkor mit mondjak?",
+   "rd": "여이. 어꼬르 미트 몬드역?",
+   "ko": "아. 그럼 뭐라고 해야 해?",
+   "note": "mit mondjak = 뭐라고 해야 해",
+   "tags": [
+    "expr:mit mondjak"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "mondjak",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Csak mondd, hogy szia.",
+   "rd": "척 몬드, 호지 씨어.",
+   "ko": "그냥 「szia」라고 하면 돼.",
+   "note": "mondd, hogy = ~라고 말해",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "mondd",
+     "mond",
+     "몬드"
+    ],
+    [
+     "szia",
+     "szia",
+     "씨어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Szia! Így már jó?",
+   "rd": "씨어! 이지 마르 요?",
+   "ko": "Szia! 이제 맞아?",
+   "note": "így már jó = 이제 맞아",
+   "tags": [
+    "expr:így már jó"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Tökéletes. És miért tanulsz magyarul?",
+   "rd": "퇴켈레테시. 에시 미에르트 터눌쓰 머져룰?",
+   "ko": "완벽해. 근데 헝가리어는 왜 배워?",
+   "note": "miért tanulsz magyarul = 왜 헝가리어를 배워",
+   "tags": [
+    "expr:miért tanulsz magyarul"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Tökéletes",
+     "tökéletes",
+     "퇴켈레시"
+    ],
+    [
+     "miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "tanulsz",
+     "tanul",
+     "타눌"
+    ],
+    [
+     "magyarul",
+     "magyar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Mert szép nyelv. Gyakorolsz velem?",
+   "rd": "메르트 쎄프 넬브. 져코롤쓰 벨렘?",
+   "ko": "예쁜 말이라서. 나랑 연습할래?",
+   "note": "gyakorolsz velem = 나랑 연습할래",
+   "tags": [
+    "expr:gyakorolsz velem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "szép",
+     "szép",
+     "쎕"
+    ],
+    [
+     "nyelv",
+     "nyelv",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Szívesen. De a jó éjszakát csak este mondd!",
+   "rd": "씨베센. 데 어 요 에이써카트 척 에슈테 몬드!",
+   "ko": "좋아. 근데 「jó éjszakát」는 밤에만 해!",
+   "note": "szívesen = 기꺼이",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szívesen",
+     "szíves",
+     "시베시"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "éjszakát",
+     "éjszaka",
+     "에이사카"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ],
+    [
+     "mondd",
+     "mond",
+     "몬드"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "John vagyok",
+   "ko": "난 존이야",
+   "note": "처음 만나 이름을 말할 때 쓴다."
+  },
+  {
+   "hu": "mit mondjak",
+   "ko": "뭐라고 해야 해",
+   "note": "맞는 말을 물어볼 때 쓴다."
+  },
+  {
+   "hu": "így már jó",
+   "ko": "이제 맞아",
+   "note": "고친 것이 맞는지 확인할 때 쓴다."
+  },
+  {
+   "hu": "miért tanulsz magyarul",
+   "ko": "왜 헝가리어를 배워",
+   "note": "배우는 까닭을 물을 때 쓴다."
+  },
+  {
+   "hu": "gyakorolsz velem",
+   "ko": "나랑 연습할래",
+   "note": "같이 연습하자고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Jaj. Akkor mit mondjak?",
+  "Tökéletes. És miért tanulsz magyarul?",
+  "Mert szép nyelv. Gyakorolsz velem?"
+ ],
+ "new": true,
+ "written_by": "cg"
+}

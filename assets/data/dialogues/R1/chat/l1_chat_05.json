@@ -1,0 +1,311 @@
+{
+ "id": "l1_chat_05",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "고양이 목욕시키는 중",
+ "emoji": "💬",
+ "scene": "심심한 John이 뭐 하냐고 묻자, Dávid는 고양이를 목욕시키다가 자기만 젖었다고 한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Dávid"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "mit csinálsz",
+  "nehéz megmondani",
+  "unatkozom",
+  "hogy megy",
+  "küldj egy képet"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia! Mit csinálsz?",
+   "rd": "씨어! 미트 치날쓰?",
+   "ko": "안녕! 뭐 해?",
+   "note": "mit csinálsz = 뭐 해",
+   "tags": [
+    "expr:mit csinálsz"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "csinálsz",
+     "csinál",
+     "치날"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Szia! Hát, nehéz megmondani.",
+   "rd": "씨어! 하트, 네헤즈 멕몬더니.",
+   "ko": "안녕! 음, 말하기 어려운데.",
+   "note": "nehéz megmondani = 말하기 어려워",
+   "tags": [
+    "expr:nehéz megmondani"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "nehéz",
+     "nehéz",
+     "네헤즈"
+    ],
+    [
+     "megmondani",
+     "megmond",
+     "메그몬드"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Miért? Unatkozom, mesélj!",
+   "rd": "미에르트? 우너트코좀, 메셀이!",
+   "ko": "왜? 나 심심해, 얘기해 줘!",
+   "note": "unatkozom = 심심해",
+   "tags": [
+    "expr:unatkozom"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "mesélj",
+     "mesélj",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Próbálom megfürdetni a macskát.",
+   "rd": "프로발롬 멕퓌르데트니 어 머치카트.",
+   "ko": "고양이를 목욕시키려는 중이야.",
+   "note": "próbálom = ~하려고 해",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Próbálom",
+     "próbál",
+     "프로발"
+    ],
+    [
+     "megfürdetni",
+     "megfürdetni",
+     ""
+    ],
+    [
+     "macskát",
+     "macska",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Komolyan? És hogy megy a dolog?",
+   "rd": "코모연? 에시 호지 메지 어 돌록?",
+   "ko": "진짜? 일은 잘 돼 가?",
+   "note": "hogy megy = 어떻게 돼 가",
+   "tags": [
+    "expr:hogy megy"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Komolyan",
+     "komoly",
+     "코모이"
+    ],
+    [
+     "megy",
+     "megy",
+     "메지"
+    ],
+    [
+     "dolog",
+     "dolog",
+     "돌록"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Rosszul. Ő száraz maradt, csak én lettem vizes.",
+   "rd": "로쑬. 외 싸러즈 머러드트, 척 엔 레뗌 비제시.",
+   "ko": "안 좋아. 걔는 말짱하고 나만 젖었어.",
+   "note": "csak én lettem vizes = 나만 젖었어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Rosszul",
+     "rossz",
+     "로쓰"
+    ],
+    [
+     "száraz",
+     "száraz",
+     ""
+    ],
+    [
+     "maradt",
+     "marad",
+     "머러드"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "lettem",
+     "lett",
+     "레트"
+    ],
+    [
+     "vizes",
+     "vizes",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Haha! Küldj egy képet!",
+   "rd": "허허! 퀼드이 에지 케페트!",
+   "ko": "하하! 사진 한 장 보내 줘!",
+   "note": "küldj egy képet = 사진 보내 줘",
+   "tags": [
+    "expr:küldj egy képet"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Haha",
+     "haha",
+     ""
+    ],
+    [
+     "képet",
+     "képe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Jól van, csak megtörlöm a kezem előbb.",
+   "rd": "욜 번, 척 멕퇴를룀 어 케젬 엘뢰브.",
+   "ko": "알았어, 손부터 좀 닦고.",
+   "note": "megtörlöm a kezem = 손을 닦을게",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "megtörlöm",
+     "megtör",
+     ""
+    ],
+    [
+     "kezem",
+     "kéz",
+     "케즈"
+    ],
+    [
+     "előbb",
+     "előbb",
+     "엘뢰브"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "male"
+ },
+ "keys": [
+  {
+   "hu": "mit csinálsz",
+   "ko": "뭐 해",
+   "note": "상대가 지금 뭘 하는지 물을 때 쓴다."
+  },
+  {
+   "hu": "nehéz megmondani",
+   "ko": "말하기 어려워",
+   "note": "한마디로 답하기 어려울 때 쓴다."
+  },
+  {
+   "hu": "unatkozom",
+   "ko": "심심해",
+   "note": "할 일이 없어 심심할 때 쓴다."
+  },
+  {
+   "hu": "hogy megy",
+   "ko": "어떻게 돼 가",
+   "note": "일이 잘되는지 물을 때 쓴다."
+  },
+  {
+   "hu": "küldj egy képet",
+   "ko": "사진 보내 줘",
+   "note": "사진을 보내 달라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szia! Mit csinálsz?",
+  "Komolyan? És hogy megy a dolog?",
+  "Haha! Küldj egy képet!"
+ ],
+ "new": true,
+ "written_by": "cg"
+}

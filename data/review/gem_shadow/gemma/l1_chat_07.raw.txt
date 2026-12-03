@@ -1,0 +1,36 @@
+```json
+{
+  "1": [
+    "Szia! Nem tudom, mit fogjam enni ma este.",
+    "Szevasz! Semmi ötletem nincs, mit egyek ma este."
+  ],
+  "2": [
+    "Én épp most ettem. Brutálfinom volt.",
+    "Én már evtem. Nagyon jó volt."
+  ],
+  "3": [
+    "És mit ettél?",
+    "Mi volt a menü?"
+  ],
+  "4": [
+    "Meleg levest és friss kenyeret.",
+    "Egy tál levest meg friss kenyeret."
+  ],
+  "5": [
+    "Hát már, ne mondd!",
+    "Ne mondd, komolyan?"
+  ],
+  "6": [
+    "Utána még volt egy kis süti is.",
+    "És utána még egy kis süteményt is খেttem."
+  ],
+  "7": [
+    "Most már nagyon megéheltem.",
+    "Most már tényleg éhes vagyok."
+  ],
+  "8": [
+    "Akkor gyere ide, maradt még leves!",
+    "Gyere át akkor, van még leves!"
+  ]
+}
+```

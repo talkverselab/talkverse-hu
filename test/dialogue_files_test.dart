@@ -7,7 +7,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await t.runAsync(() => DialogueService.instance.ensureLoaded());
     final s = DialogueService.instance;
-    expect(s.all.length, 189); // 옛 150 + 새 회화 39(12-03)
+    expect(s.all.length, 200); // 옛 150 + 새 회화 50(12-03)
     expect(s.regions, ['R1', 'R2', 'R3']);
     expect(s.topicsOf('R1'), isNotEmpty);
     final d = s.all.firstWhere((d) => RegExp(r'(?<![A-Za-z])A [가-힣]').hasMatch(d.scene));

@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Szia Zsófi! Hogy múlt a napod?", "Szia Zsófi! Mi történt ma veled?"],
+  "2": ["Szia! Nem történt semmi különös.", "Szia! Semmi izgalmas."],
+  "3": ["Ez minden? Tényleg semmi nem történt?", "Tényleg? Egyetlen dolog sem?"],
+  "4": ["Hát, elhagytam a pénztárcámat.", "Hát, eluntam a pénztárcámat."],
+  "5": ["Mi?! És ezt nevezed semminél?", "Hát mi?! És ez szerinted nem különös?"],
+  "6": ["De utána megtaláltam.", "De aztán előjött."],
+  "7": ["Hú, szerencsés voltál! Hol volt?", "De jó! Hol volt végül?"],
+  "8": ["A táskámban volt. Egész nap ott volt.", "A táskámban. Ott volt egész nap."]
+}
+```

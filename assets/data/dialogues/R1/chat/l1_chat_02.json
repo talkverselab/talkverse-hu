@@ -1,0 +1,286 @@
+{
+ "id": "l1_chat_02",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "어제 얘기한 그 사람, 이름이 뭐였더라",
+ "emoji": "💬",
+ "scene": "어제 처음 얘기한 Bence에게 John이 다시 말을 걸고, Bence는 이름을 헷갈리고 바쁜 척하지만 반가워한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Bence"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "emlékszel rám",
+  "majdnem",
+  "ráérsz most",
+  "sok a dolgom",
+  "majd később írok"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia, Bence! Emlékszel rám?",
+   "rd": "씨어, 벤체! 엠렉쎌 람?",
+   "ko": "안녕, 벤체! 나 기억해?",
+   "note": "emlékszel rám = 나 기억해",
+   "tags": [
+    "expr:emlékszel rám"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Szia! Persze. Tom, ugye?",
+   "rd": "씨어! 페르쎄. 톰, 우제?",
+   "ko": "안녕! 그럼. 톰 맞지?",
+   "note": "ugye = 맞지",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Majdnem. John a nevem.",
+   "rd": "머이드넴. 요흔 어 네벰.",
+   "ko": "거의 맞았어. 내 이름은 존이야.",
+   "note": "majdnem = 거의",
+   "tags": [
+    "expr:majdnem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Majdnem",
+     "majdnem",
+     "머이드넴"
+    ],
+    [
+     "nevem",
+     "név",
+     "네브"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Jaj, bocs, John! Tegnap annyi emberrel beszéltem.",
+   "rd": "여이, 보치, 요흔! 텍너프 어니 엠베렐 베쎌템.",
+   "ko": "아, 미안, 존! 어제 워낙 여러 사람이랑 얘기해서.",
+   "note": "bocs = 미안",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "bocs",
+     "bocs",
+     "버치"
+    ],
+    [
+     "emberrel",
+     "ember",
+     "엠베르"
+    ],
+    [
+     "beszéltem",
+     "beszélt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Semmi gond. Ráérsz most egy kicsit?",
+   "rd": "셈미 곤드. 라에르쓰 모슈트 에지 키치트?",
+   "ko": "괜찮아. 지금 잠깐 시간 돼?",
+   "note": "ráérsz most = 지금 시간 돼",
+   "tags": [
+    "expr:ráérsz most"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "gond",
+     "gond",
+     "곤드"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Hát, sok a dolgom ma.",
+   "rd": "하트, 쇽 어 돌곰 머.",
+   "ko": "음, 오늘 할 일이 많아.",
+   "note": "sok a dolgom = 할 일이 많아",
+   "tags": [
+    "expr:sok a dolgom"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "dolgom",
+     "dolog",
+     "돌록"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Értem. Akkor majd később írok.",
+   "rd": "에르템. 어꼬르 머이드 케쇠브 이록.",
+   "ko": "알겠어. 그럼 나중에 연락할게.",
+   "note": "majd később írok = 나중에 연락할게",
+   "tags": [
+    "expr:majd később írok"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Értem",
+     "ért",
+     "에르트"
+    ],
+    [
+     "majd",
+     "majd",
+     "머이드"
+    ],
+    [
+     "később",
+     "késő",
+     "께쇠"
+    ],
+    [
+     "írok",
+     "ír",
+     "이르"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Na jó, öt percem azért lenne. Mesélj!",
+   "rd": "너 요, 외트 페르쳄 어제르트 렌네. 메셀이!",
+   "ko": "그래, 그래도 5분은 낼 수 있어. 얘기해 봐!",
+   "note": "mesélj = 얘기해 봐",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "percem",
+     "percem",
+     ""
+    ],
+    [
+     "lenne",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "male"
+ },
+ "keys": [
+  {
+   "hu": "emlékszel rám",
+   "ko": "나 기억해",
+   "note": "상대가 나를 기억하는지 물을 때 쓴다."
+  },
+  {
+   "hu": "majdnem",
+   "ko": "거의",
+   "note": "조금 틀렸다고 부드럽게 말할 때 쓴다."
+  },
+  {
+   "hu": "ráérsz most",
+   "ko": "지금 시간 돼",
+   "note": "지금 한가한지 물을 때 쓴다."
+  },
+  {
+   "hu": "sok a dolgom",
+   "ko": "할 일이 많아",
+   "note": "바쁘다고 할 때 쓴다."
+  },
+  {
+   "hu": "majd később írok",
+   "ko": "나중에 연락할게",
+   "note": "나중에 다시 쓰겠다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szia, Bence! Emlékszel rám?",
+  "Semmi gond. Ráérsz most egy kicsit?",
+  "Értem. Akkor majd később írok."
+ ],
+ "new": true,
+ "written_by": "cg"
+}

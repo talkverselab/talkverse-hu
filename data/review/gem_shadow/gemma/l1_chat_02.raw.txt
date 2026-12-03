@@ -1,0 +1,12 @@
+```json
+{
+  "1": ["Szia Bence! Emlékszel még rám?", "Szia Bence! Ismerel még?"],
+  "2": ["Szia! Persze, Tom vagyod, nem?", "Szia! Természetesen. Tom, ugye?"],
+  "3": ["Majdnem, John a nevem.", "Szinte, csak John vagyok."],
+  "4": ["Bocsájat, John! Tegnap annyi emberrel volt dolgom.", "Jaj, bocs, John! Tegnap sokan jöttek rám."],
+  "5": ["Semmi gond. Van most egy kis időd?", "Ági, nem baj. Ráérsz most egy percre?"],
+    "6": ["Hát, elég sok tegnapom van ma.", "Hát, elég zsúfolt a napom ma."],
+  "7": ["Értem, akkor később jelentkezem.", "Oké, akkor majd később írok"],
+  "8": ["Na jó, öt percem azért lenne. Mesélj!", "Jó, van egy öt percem. Mi új?"]
+}
+```

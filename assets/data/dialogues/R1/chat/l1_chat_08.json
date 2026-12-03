@@ -1,0 +1,295 @@
+{
+ "id": "l1_chat_08",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "답장이 왜 이렇게 늦어?",
+ "emoji": "💬",
+ "scene": "아침부터 답이 없던 Bence를 John이 걱정했는데, 이유는 휴대폰이 꺼져 있었던 것뿐이다.",
+ "speakers": {
+  "A": "John",
+  "B": "Bence"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "minden rendben",
+  "miért kérdezed",
+  "csak most láttam",
+  "azt hittem",
+  "lemerült a telefonom"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Bence! Minden rendben veled?",
+   "rd": "벤체! 민덴 렌드벤 벨레드?",
+   "ko": "벤체! 너 괜찮은 거야?",
+   "note": "minden rendben = 다 괜찮아",
+   "tags": [
+    "expr:minden rendben"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Bence",
+     "bence",
+     ""
+    ],
+    [
+     "rendben",
+     "rend",
+     "렌드"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Szia! Persze, miért kérdezed?",
+   "rd": "씨어! 페르쎄, 미에르트 케르데제드?",
+   "ko": "안녕! 그럼. 왜 물어?",
+   "note": "miért kérdezed = 왜 물어",
+   "tags": [
+    "expr:miért kérdezed"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "kérdezed",
+     "kérdez",
+     "케르데즈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Írtam reggel, de nem válaszoltál.",
+   "rd": "이르텀 렉겔, 데 넴 발러쏠탈.",
+   "ko": "아침에 보냈는데 답이 없었잖아.",
+   "note": "nem válaszoltál = 답이 없었어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Írtam",
+     "írt",
+     ""
+    ],
+    [
+     "reggel",
+     "reggel",
+     "렉겔"
+    ],
+    [
+     "válaszoltál",
+     "válaszol",
+     "발러졸"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Jaj, bocsi! Csak most láttam.",
+   "rd": "여이, 보치! 척 모슈트 라떰.",
+   "ko": "아, 미안! 이제야 봤어.",
+   "note": "csak most láttam = 이제야 봤어",
+   "tags": [
+    "expr:csak most láttam"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "bocsi",
+     "bocsi",
+     "보치"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "láttam",
+     "lát",
+     "라트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Már azt hittem, történt valami.",
+   "rd": "마르 어즈트 히뗌, 퇴르텐트 벌러미.",
+   "ko": "무슨 일 생긴 줄 알았어.",
+   "note": "azt hittem = ~인 줄 알았어",
+   "tags": [
+    "expr:azt hittem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Már",
+     "már",
+     "마르"
+    ],
+    [
+     "hittem",
+     "hitt",
+     ""
+    ],
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Semmi baj, egyszerűen lemerült a telefonom.",
+   "rd": "셈미 버이, 에지쎄뤼엔 레메륄트 어 텔레포놈.",
+   "ko": "아무 일 없어, 그냥 휴대폰 배터리가 나갔어.",
+   "note": "lemerült a telefonom = 휴대폰 배터리가 나갔어",
+   "tags": [
+    "expr:lemerült a telefonom"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "egyszerűen",
+     "egyszerű",
+     "에지세루"
+    ],
+    [
+     "lemerült",
+     "lemerül",
+     ""
+    ],
+    [
+     "telefonom",
+     "telefon",
+     "텔레폰"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Csak ennyi?",
+   "rd": "척 에니?",
+   "ko": "그게 다야?",
+   "note": "csak ennyi = 그게 다야",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "ennyi",
+     "ennyi",
+     "엔니"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Ennyi. És a töltőt se találtam.",
+   "rd": "에니. 에시 어 퇼퇴트 세 털랄텀.",
+   "ko": "그게 다야. 충전기도 못 찾았고.",
+   "note": "se találtam = ~도 못 찾았어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Ennyi",
+     "ennyi",
+     "엔니"
+    ],
+    [
+     "töltőt",
+     "töltő",
+     ""
+    ],
+    [
+     "találtam",
+     "talált",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "male"
+ },
+ "keys": [
+  {
+   "hu": "minden rendben",
+   "ko": "다 괜찮아",
+   "note": "상대가 무사한지 물을 때 쓴다."
+  },
+  {
+   "hu": "miért kérdezed",
+   "ko": "왜 물어",
+   "note": "묻는 까닭이 궁금할 때 쓴다."
+  },
+  {
+   "hu": "csak most láttam",
+   "ko": "이제야 봤어",
+   "note": "메시지를 늦게 봤다고 할 때 쓴다."
+  },
+  {
+   "hu": "azt hittem",
+   "ko": "~인 줄 알았어",
+   "note": "잘못 짐작했다고 할 때 쓴다."
+  },
+  {
+   "hu": "lemerült a telefonom",
+   "ko": "휴대폰 배터리가 나갔어",
+   "note": "배터리가 다 됐다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Írtam reggel, de nem válaszoltál.",
+  "Már azt hittem, történt valami.",
+  "Semmi baj, egyszerűen lemerült a telefonom."
+ ],
+ "new": true,
+ "written_by": "cg"
+}
