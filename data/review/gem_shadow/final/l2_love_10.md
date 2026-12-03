@@ -3,7 +3,7 @@ title: 손 잡을 타이밍
 scene: 강가를 걷는 동안 John은 손을 잡고 싶은데 타이밍을 못 잡고, Anna가 먼저 눈치챈다.
 A | Szép itt este, nem? | 저녁에 여기 예쁘다, 그치? | szép itt = 여기 예쁘다
 B | Igen. Imádok a folyó partján sétálni. | 응. 강가에서 걷는 거 정말 좋아해. | a folyó partján = 강가에서
-A | Nem fázol? Durván fúj a szél. | 안 추워? 바람이 엄청 부네. | nem fázol = 안 추워
+A | Nem fázol? Nagyon fúj a szél. | 안 추워? 바람이 많이 부네. | nem fázol = 안 추워
 B | Kicsit fázik a kezem. | 손이 조금 시려. | fázik a kezem = 손이 시려
 A | Értem. Az enyém meleg. | 그렇구나. 내 손은 따뜻해. | az enyém = 내 것
 B | Ó, tényleg? Jó neked. | 정말? 넌 좋겠다. | jó neked = 넌 좋겠다

@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: 데이트에 늦은 John을 Réka가 화난 척하다가 봐준다.
+
+1. A: Réka! Ne haragudj, hogy késtem.  (레카! 늦어서 미안해.)
+2. B: Húsz percet. Pontosan számoltam.  (이십 분. 정확히 셌어.)
+3. A: Tudom, nagyon gáz vagyok. Sokáig vártál?  (알아, 나 진짜 별로지. 오래 기다렸어?)
+4. B: Éppen ezt mondom, húsz percet.  (방금 말하잖아, 이십 분.)
+5. A: Nem jött a busz, aztán futottam idáig.  (버스가 안 와서, 여기까지 뛰어왔어.)
+6. B: Látszik. Egész vörös az arcod.  (그래 보여. 얼굴이 온통 빨개.)
+7. A: Nagyon haragszol rám?  (나한테 많이 화났어?)
+8. B: Igen, nagyon haragszom.  (응, 많이 화났어.)
+9. A: De közben mosolyogsz.  (근데 너 지금 웃고 있는데.)
+10. B: Nem mosolygok. Ez dühös arc.  (안 웃어. 이건 화난 얼굴이야.)
+11. A: Akkor nagyon szép vagy, amikor dühös vagy.  (그럼 넌 화났을 때 정말 예쁘네.)
+12. B: Na jó, megbocsátok. De te fizeted a vacsorát!  (좋아, 용서할게. 대신 저녁은 네가 사!)
+
+핵심 표현:
+key: ne haragudj, hogy késtem | 늦어서 미안해 | 약속에 늦어 사과할 때 쓴다.
+key: sokáig vártál | 오래 기다렸어 | 기다린 사람에게 물을 때 쓴다.
+key: mondom | 말했잖아 | 같은 말을 되풀이할 때 쓴다.
+key: futottam idáig | 여기까지 뛰어왔어 | 서둘러 왔다고 할 때 쓴다.
+key: nagyon haragszol | 많이 화났어 | 상대 기분을 살피며 물을 때 쓴다.
+key: megbocsátok | 용서할게 | 사과를 받아 줄 때 쓴다.
+key: te fizeted a vacsorát | 저녁은 네가 사 | 벌로 한턱내라고 할 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_08
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

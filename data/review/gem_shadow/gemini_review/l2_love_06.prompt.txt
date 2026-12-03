@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: John이 준비한 고백을 틀리게 말해 Zsófi가 웃고, 그 덕에 분위기가 풀린다.
+
+1. A: Zsófi, szeretnék mondani valamit magyarul.  (조피, 헝가리어로 하고 싶은 말이 있어.)
+2. B: Jól van, hallgatlak.  (그래, 듣고 있어.)
+3. A: Ezt gyakoroltam egész héten. Ne nevess!  (일주일 내내 이걸 연습했어. 웃지 마!)
+4. B: Nem fogok nevetni, megígérem.  (안 웃을게, 약속해.)
+5. A: Nagyon szeretlek téged enni.  (나는 너를 먹는 걸 아주 좋아해.)
+6. B: Hogy mit szeretsz? Engem enni?  (뭘 좋아한다고? 나를 먹는 거?)
+7. A: Á, nem! Valamit rosszul mondtam, ugye?  (아, 아니야! 나 뭐 틀리게 말했지?)
+8. B: Egy kicsit. De szerintem tudom, mit akartál mondani.  (조금. 그래도 뭘 말하려던 건지 알 것 같아.)
+9. A: Csak azt akartam mondani, hogy szeretlek.  (그냥 좋아한다고 말하고 싶었어.)
+10. B: Így már sokkal jobb.  (이제 훨씬 낫네.)
+11. A: És te? Mit mondasz erre?  (너는? 넌 뭐라고 할 거야?)
+12. B: Azt, hogy én is. De ne egyél meg!  (나도라고. 근데 나는 먹지 마!)
+
+핵심 표현:
+key: szeretnék mondani valamit | 하고 싶은 말이 있어 | 중요한 말을 꺼낼 때 쓴다.
+key: ne nevess | 웃지 마 | 놀리지 말라고 할 때 쓴다.
+key: megígérem | 약속해 | 꼭 그러겠다고 할 때 쓴다.
+key: rosszul mondtam | 틀리게 말했어 | 말이 틀렸다는 걸 알아챘을 때 쓴다.
+key: azt akartam mondani, hogy | ~라고 말하고 싶었어 | 하려던 말을 다시 할 때 쓴다.
+key: sokkal jobb | 훨씬 나아 | 전보다 좋아졌다고 할 때 쓴다.
+key: én is | 나도 | 같은 마음이라고 할 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_06
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

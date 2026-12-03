@@ -1,0 +1,65 @@
+{
+ "base": [
+  "Réka, olyan furcsa a hangod. Beteg vagy?",
+  "Egy kicsit. Fáj a torkom, és lázam van.",
+  "Átmegyek hozzád. Mit vigyek?",
+  "Ne gyere, még elkapod tőlem.",
+  "Nem érdekel. Van otthon teád?",
+  "Nincs. De tényleg nem kell jönnöd.",
+  "Jó. Akkor nem megyek oda.",
+  "Ó. Rendben.",
+  "Most csalódott vagy, ugye?",
+  "Nem. Na jó, de. Egy kicsit.",
+  "Húsz perc múlva ott vagyok, teával és levessel.",
+  "Hozz citromot is! És siess, kérlek."
+ ],
+ "var": {
+  "1": [
+   "Réka, nagyon furcsán zengsz. Beteg lettél?",
+   "Réka, milyen különös a hangod. Nem vagy beteg?"
+  ],
+  "2": [
+   "Kicsit igen. Torkom fáj, meg lázam is van.",
+   "Hát egy picit. Fáj a torkom, és lázam van."
+  ],
+  "3": [
+   "Átmegyek hozzád. Vigyek valamit?",
+   "Ugrę át hozzád. Kell valamit vinni?"
+  ],
+  "4": [
+   "Ne gyere, mert még elkapod.",
+   "Maradj otthon, mert még megfertőződsz."
+  ],
+  "5": [
+   "Nem érdekel. Van nálad tea?",
+   "Mindegy. Van otthon teád?"
+  ],
+  "6": [
+   "Nincs. De komolyan, ne gyere."
+  ],
+  "7": [
+   "Oké. Akkor maradok itthon.",
+   "Jól van. Akkor nem megyek."
+  ],
+  "8": [
+   "Ó. Oké.",
+   "Hát oké."
+  ],
+  "9": [
+   "Most csalódott vagy, mi?",
+   "De most csalódott lettél, ugye?"
+  ],
+  "10": [
+   "Nem. Na jó, igen. Egy kicsit.",
+   "Nem. De oké, igen, egy picit."
+  ],
+  "11": [
+   "Húsz perc múlva ott vagyok teával és levessel.",
+   "Húsz perc múlva ott vagyok, hozok teát és levest."
+  ],
+  "12": [
+   "Hozz citromot is! És siess már!",
+   "Hozz citromot is, és kérlek, siess!"
+  ]
+ }
+}

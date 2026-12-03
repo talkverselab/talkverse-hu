@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Boldog születésnapot, Zsófi!",
+  "Várj, te honnan tudod?",
+  "Egyszer mondtad, még tavasszal.",
+  "Az hónapokkal ezelőtt volt!",
+  "Felírtam. Nem akartam elfelejteni.",
+  "Ezt nem hiszem el. Még a családom is elfelejtette.",
+  "Hoztam neked valamit. Nem nagy dolog.",
+  "Nem kellett volna! Mi ez?",
+  "Nyisd ki! Remélem, tetszik.",
+  "Egy könyv! Pont ezt akartam megvenni.",
+  "Tudom. Azt is mondtad egyszer.",
+  "Te tényleg figyelsz rám. Ez a legszebb ajándék."
+ ],
+ "var": {
+  "1": [
+   "Boldog szülinapot, Zsófi!",
+   "Isten éltessen, Zsófi!"
+  ],
+  "2": [
+   "Kicsi várj, honnan tudod?",
+   "Hát te honnan tudod ezt?"
+  ],
+  "3": [
+   "Mondtad egyszer, még tavasszal.",
+   "Ezer évvel ezelőtt, tavasszal említetted."
+  ],
+  "4": [
+   "De az hónapokkal ezelőtt volt!",
+   "De az már ezer éve volt!"
+  ],
+  "5": [
+   "Felírtam sobie, hogy ne felejtem el.",
+   "Lejegyeztem, nem akartam elszalasztani."
+  ],
+  "6": [
+   "Nem hiszem el. Még a családom is elfelejtette.",
+   "Hát ezt már ne is higgyem. A családom is elfelejtette."
+  ],
+  "7": [
+   "Hoztam egy apróságot.",
+   "Kaptál valamit, csak egy apróság."
+  ],
+  "8": [
+   "Nem kellett volna! Mi ez?",
+   "De nem kellett volna! Mi ez itt?"
+  ],
+  "9": [
+   "Nyisd ki! Remélem, tetszeni fog.",
+   "Térítsd ki! Reméllek, tetszik."
+  ],
+  "10": [
+   "Egy könyv! Pont ezt akartam venni.",
+   "Egy könyv! Éppen ezt szerettem volna megvenni."
+  ],
+  "11": [
+   "Tudom. Ezt is említetted egyszer.",
+   "Tudom, ezt is mondtad valamikor."
+  ],
+  "12": [
+   "Tényleg figyelsz rám. Ez a legjobb ajándék.",
+   "Te tényleg figyelmes vagy. Ez a legszebb ajándék."
+  ]
+ }
+}

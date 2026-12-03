@@ -12,7 +12,7 @@ B | Egy kicsit. De szerintem tudom, mit akartál mondani. | 조금. 그래도 �
 A | Csak azt akartam mondani, hogy szeretlek. | 그냥 좋아한다고 말하고 싶었어. | azt akartam mondani, hogy = ~라고 말하고 싶었어
 B | Így már sokkal jobb. | 이제 훨씬 낫네. | sokkal jobb = 훨씬 나아
 A | És te? Mit mondasz erre? | 너는? 넌 뭐라고 할 거야? | mit mondasz erre = 이 말에 뭐라고 할 거야
-B | Azt, hogy én is. De ne egyél meg! | 나도라고. 근데 나는 먹지 마! | én is = 나도
+B | Azt, hogy én is. De azért ne egyél meg! | 나도라고. 근데 나는 먹지 마! | én is = 나도
 key: szeretnék mondani valamit | 하고 싶은 말이 있어 | 중요한 말을 꺼낼 때 쓴다.
 key: ne nevess | 웃지 마 | 놀리지 말라고 할 때 쓴다.
 key: megígérem | 약속해 | 꼭 그러겠다고 할 때 쓴다.
@@ -23,4 +23,4 @@ key: én is | 나도 | 같은 마음이라고 할 때 쓴다.
 dict: Ezt gyakoroltam egész héten. Ne nevess!
 dict: Csak azt akartam mondani, hogy szeretlek.
 dict: Így már sokkal jobb.
-src: B G C C G G C G G G G G
+src: B G C C G G C G G G G C

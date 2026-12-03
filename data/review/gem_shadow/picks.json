@@ -697,7 +697,7 @@
    2
   ],
   "12": [
-   1
+   "Azt, hogy én is. De azért ne egyél meg!"
   ]
  },
  "l2_love_07": {
@@ -707,9 +707,9 @@
    "안나, 토요일에 영화 보러 갈래?"
   ],
   "2": [
-   "Persze, van! Mit néznénk?",
+   "Persze, van kedvem! Mit néznénk?",
    "mit néznénk = 뭘 볼까",
-   "그럼, 있지! 뭐 볼까?"
+   "그럼, 가고 싶지! 뭐 볼까?"
   ],
   "3": [
    "Kijött egy új vígjáték. Azt mondják, király.",
@@ -727,7 +727,9 @@
    "túl sötét = 너무 어두워"
   ],
   "7": [
-   2
+   2,
+   "mit szeretnél = 뭐가 좋겠어",
+   "그럼 넌 뭐 보고 싶어?"
   ],
   "8": [
    0
@@ -760,14 +762,12 @@
    "이십 분. 정확히 셌어."
   ],
   "3": [
-   "Tudom, nagyon gáz vagyok. Sokáig vártál?",
-   "sokáig vártál = 오래 기다렸어",
-   "알아, 나 진짜 별로지. 오래 기다렸어?"
+   0
   ],
   "4": [
    2,
    "mondom = 말하잖아",
-   "방금 말하잖아, 이십 분."
+   "바로 그 말이잖아, 이십 분."
   ],
   "5": [
    "Nem jött a busz, aztán futottam idáig.",
@@ -792,7 +792,7 @@
    1
   ],
   "10": [
-   "Nem mosolygok. Ez dühös arc.",
+   "Nem mosolygok. Ez egy dühös arc.",
    "dühös arc = 화난 얼굴"
   ],
   "11": [
@@ -870,9 +870,9 @@
    "응. 강가에서 걷는 거 정말 좋아해."
   ],
   "3": [
-   "Nem fázol? Durván fúj a szél.",
+   "Nem fázol? Nagyon fúj a szél.",
    "nem fázol = 안 추워",
-   "안 추워? 바람이 엄청 부네."
+   "안 추워? 바람이 많이 부네."
   ],
   "4": [
    1
@@ -906,6 +906,277 @@
    "Nagyon. Na, add ide a kezed, mert megfagyok!",
    "add ide = 이리 줘",
    "엄청. 자, 손 이리 줘, 얼어 죽겠어!"
+  ]
+ },
+ "l2_love_11": {
+  "1": [
+   2,
+   "mikor indul = 언제 출발해",
+   "네 막차 언제 출발해?"
+  ],
+  "2": [
+   "Tíz perc múlva. Már mennem kellene."
+  ],
+  "3": [
+   2,
+   "menned = 네가 가는 것",
+   "맞아, 이제 정말 가야지."
+  ],
+  "4": [
+   1
+  ],
+  "5": [
+   0
+  ],
+  "6": [
+   "Igaz. De nincs kedvem hazamenni."
+  ],
+  "7": [
+   "Nekem sincs. Még öt perc? Maradjunk még!",
+   "még öt perc = 오 분만 더",
+   "나도 없어. 오 분만 더? 조금만 더 있자!"
+  ],
+  "8": [
+   2
+  ],
+  "9": [
+   1
+  ],
+  "10": [
+   1,
+   "ugyanezt = 똑같은 것",
+   "나라도 똑같이 말할 테니까."
+  ],
+  "11": [
+   "Na, jön már a vonat. Most tényleg menj!",
+   "most tényleg = 이제 진짜"
+  ],
+  "12": [
+   "Megyek már. De írj, mire hazaérek!"
+  ]
+ },
+ "l2_love_12": {
+  "1": [
+   0
+  ],
+  "2": [
+   "Hát, nehéz hetem lesz. Hétfőn meg kedden is dolgozom.",
+   "nehéz hetem lesz = 힘든 한 주가 될 거야",
+   "음, 힘든 한 주가 될 거야. 월요일도 화요일도 일해."
+  ],
+  "3": [
+   1,
+   "a szerda = 수요일",
+   "그럼 수요일은?"
+  ],
+  "4": [
+   1
+  ],
+  "5": [
+   1
+  ],
+  "6": [
+   "Csütörtökön edzésem van, pénteken pedig egy kolléganőm búcsúzik.",
+   "búcsúzik = 작별하다",
+   "목요일엔 운동이 있고, 금요일엔 동료 한 명이 떠나."
+  ],
+  "7": [
+   "Értem. Akkor majd valamikor később.",
+   "majd valamikor = 언젠가 나중에",
+   "알겠어. 그럼 나중에 언젠가."
+  ],
+  "8": [
+   "Most már szomorú vagy, ugye?",
+   "szomorú vagy, ugye = 속상하지, 그렇지",
+   "이제 속상하지, 그렇지?"
+  ],
+  "9": [
+   2,
+   "na jó = 그래, 사실은",
+   "아니야. 그래, 사실 조금."
+  ],
+  "10": [
+   1
+  ],
+  "11": [
+   1,
+   "este szabad vagy = 저녁에 시간 돼",
+   "그러니까 저녁엔 시간 된다는 거지?"
+  ],
+  "12": [
+   "Neked mindig találok időt, csak meg kell keresnem.",
+   "találok időt = 시간을 내",
+   "너한테는 언제나 시간을 내. 찾아보기만 하면 돼."
+  ]
+ },
+ "l2_love_13": {
+  "1": [
+   2
+  ],
+  "2": [
+   "Persze, igen. Miért kérdezed?",
+   "miért kérdezed = 왜 물어",
+   "그럼, 당연하지. 왜 물어?"
+  ],
+  "3": [
+   "Egész nap nem válaszoltál semmire.",
+   "egész nap nem válaszoltál = 하루 종일 답이 없었어",
+   "하루 종일 아무 답도 없었잖아."
+  ],
+  "4": [
+   "Bocs, tényleg. Otthon hagytam a mobilomat.",
+   "otthon hagytam = 집에 두고 왔어",
+   "미안, 진짜네. 휴대폰을 집에 두고 왔어."
+  ],
+  "5": [
+   2,
+   "hát, oké = 음, 알겠어",
+   "그렇구나. 음, 알겠어."
+  ],
+  "6": [
+   0
+  ],
+  "7": [
+   "Nem haragszom, csak aggódtam érted.",
+   "aggódtam érted = 네 걱정을 했어",
+   "화난 거 아니야, 그냥 네 걱정을 했어."
+  ],
+  "8": [
+   1,
+   "csak egy nap volt = 하루뿐이었어",
+   "정말 걱정했어? 겨우 하루였는데."
+  ],
+  "9": [
+   "Tudom, de te mindig azonnal válaszolsz.",
+   "azonnal válaszolsz = 바로 답해",
+   "알아, 근데 넌 언제나 바로 답하잖아."
+  ],
+  "10": [
+   "Igaz. Bocsi, nem gondoltam rá.",
+   "nem gondoltam rá = 그 생각을 못 했어",
+   "맞아. 미안, 그 생각을 못 했어."
+  ],
+  "11": [
+   "Semmi baj, csak legközelebb szólj előre!",
+   "szólj előre = 미리 말해 줘"
+  ],
+  "12": [
+   1,
+   "törődik velem = 나를 신경 써 줘",
+   "말할게. 누가 나를 신경 써 준다는 게 기분 좋네."
+  ]
+ },
+ "l2_love_15": {
+  "1": [
+   "Zsófi, mi újság, valami baj van?",
+   "valami baj van = 무슨 문제 있어",
+   "조피, 어떻게 지내, 무슨 일 있어?"
+  ],
+  "2": [
+   2,
+   "nincs semmi = 아무것도 아니야",
+   "아무것도 아니야."
+  ],
+  "3": [
+   "Biztos? Ma olyan csendes vagy.",
+   "olyan csendes vagy = 너무 조용하네",
+   "정말? 오늘 너무 조용한데."
+  ],
+  "4": [
+   1,
+   "már mondtam = 벌써 말했잖아",
+   "벌써 말했잖아, 아무것도 아니라고."
+  ],
+  "5": [
+   1,
+   "mindig ezt mondod = 넌 언제나 그렇게 말해",
+   "뭔가 문제 있을 때 넌 언제나 그렇게 말하잖아."
+  ],
+  "6": [
+   "Oké. De tegnap nem kérdezted meg, milyen volt a vizsgám.",
+   "nem kérdezted meg = 안 물어봤어",
+   "좋아. 근데 어제 내 시험 어땠는지 안 물어봤잖아."
+  ],
+  "7": [
+   0
+  ],
+  "8": [
+   "Na, látod. Pedig már egy hete csak erről beszélek.",
+   "egy hete = 일주일째",
+   "거봐. 벌써 일주일째 그 얘기만 했는데."
+  ],
+  "9": [
+   2,
+   "igazad van = 네 말이 맞아",
+   "정말 네 말이 맞아. 진짜 미안해."
+  ],
+  "10": [
+   "Nem nagy baj. Csak kicsit rosszul esett.",
+   "rosszul esett = 서운했어",
+   "큰일은 아니야. 그냥 조금 서운했어."
+  ],
+  "11": [
+   "Dehogynem nagy baj! Na, meséld, milyen volt!",
+   "milyen volt = 어땠어",
+   "큰일이지 왜 아니야! 자, 얘기해 봐, 어땠어!"
+  ],
+  "12": [
+   "Ötöst kaptam! Na, látod, most már mosolygok.",
+   "ötöst kaptam = 최고 점수 받았어"
+  ]
+ },
+ "l2_love_16": {
+  "1": [
+   0
+  ],
+  "2": [
+   1
+  ],
+  "3": [
+   "Bocsánatot szeretnék kérni azért, ahogy tegnap viselkedtem.",
+   "bocsánatot szeretnék kérni = 사과하고 싶어",
+   "어제 내가 한 행동, 사과하고 싶어."
+  ],
+  "4": [
+   2
+  ],
+  "5": [
+   "Nem kellett volna kiabálnom, hülye voltam.",
+   "nem kellett volna = ~하지 말았어야 했어"
+  ],
+  "6": [
+   1,
+   "nem voltál éppen nagyon kedves = 그다지 다정하진 않았어",
+   "음, 그다지 다정하진 않았지."
+  ],
+  "7": [
+   "Tudom. Egész éjjel ezen gondolkodtam, ez járt a fejemben.",
+   "ezen gondolkodtam = 이 생각을 했어",
+   "알아. 밤새 이 생각만 했어, 머릿속에서 떠나질 않더라."
+  ],
+  "8": [
+   "Én is. Sőt, én sem voltam jobb.",
+   "én sem voltam jobb = 나도 나을 게 없었어",
+   "나도. 오히려 나도 나을 게 없었어."
+  ],
+  "9": [
+   1,
+   "az igazat mondtad = 사실을 말했어"
+  ],
+  "10": [
+   "De nagyon csúnyán fogalmaztam. Ezt sajnálom.",
+   "ezt sajnálom = 이건 미안해",
+   "근데 말을 너무 못되게 했어. 그건 미안해."
+  ],
+  "11": [
+   "Szóval most már mind a ketten bocsánatot kértünk.",
+   "mind a ketten = 우리 둘 다",
+   "그러니까 이제 우리 둘 다 사과했네."
+  ],
+  "12": [
+   "Igen. Na, ölelj meg már végre!",
+   "ölelj meg = 안아 줘",
+   "응. 자, 이제 좀 안아 줘!"
   ]
  }
 }

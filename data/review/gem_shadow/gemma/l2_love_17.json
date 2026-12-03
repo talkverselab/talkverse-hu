@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Szia! Bocsi, megint késtem egy kicsit.",
+  "Egy kicsit? John, ez már a harmadik alkalom a héten.",
+  "Tudom, de most tényleg nem én tehetek róla.",
+  "Na, halljuk! Most mi volt?",
+  "Nem találtam a kulcsomat, pedig a helyén volt.",
+  "Múltkor meg a pénzedet nem találtad.",
+  "Az más volt. Az a kabátomban volt.",
+  "Nem az a baj, hogy késel. Hanem hogy nem szólsz.",
+  "Ebben igazad van. Írnom kellett volna.",
+  "Csak egy üzenet. Ennyit kérek.",
+  "Megígérem. Legközelebb írok, vagy pontos leszek.",
+  "Inkább mindkettő. De azért örülök, hogy itt vagy."
+ ],
+ "var": {
+  "1": [
+   "Szia! Bocsánat, hogy megint kicsit elcsúszott.",
+   "Szia! Sorry, hogy megint egy kicsit késlem."
+  ],
+  "2": [
+   "Kicsit? John, ez már a harmadikszor ezen a héten.",
+   "Kicsit? Ez már a harmadik alkalom mostanra."
+  ],
+  "3": [
+   "Tudom, de most tényleg nem én a hibás.",
+   "Tisztában vagyok vele, de most tényleg nem én tehetem."
+  ],
+  "4": [
+   "Na, beszélj! Most mi történt?",
+   "Na, hallani akarom! Most mi volt a probléma?"
+  ],
+  "5": [
+   "Nem láttam a kulcsomat, pedig ott kellett lennie.",
+   "Elveszett a kulcsum, pedig biztos voltam benne, hogy a helyén van."
+  ],
+  "6": [
+   "Legutóbb meg a pénzedet nem találtad meg.",
+   "Múltkor is ugyanolyan volt, csak akkor a pénzed hiányzott."
+  ],
+  "7": [
+   "Az teljesen más volt. Az végül a kabátomban volt.",
+   "Az már más történet. Az egyszerűen a kabátomban maradt."
+  ],
+  "8": [
+   "Nem a késés a baj, hanem az, hogy nem szólsz.",
+   "Nem azért haragszom, hogy késel, hanem mert nem jelezel."
+  ],
+  "9": [
+   "Ebben teljesen igazad van. Kellett volna írnom.",
+   "Igazad van. Az biztos, hogy küldtem volna egy üzenetet."
+  ],
+  "10": [
+   "Csak egy gyors üzenet. Ennyit kérek tőled.",
+   "Egy egyszerű szzó lenne elég. Csak ennyit kérek."
+  ],
+  "11": [
+   "Megígérem. Legközelebb szólok, vagy pontosan érkezem.",
+   "Promise. Legközelebb írok, vagy inkább pontosabb leszokom."
+  ],
+  "12": [
+   "Inkább csináld mindkettőt. De azért jó, hogy megjöttél.",
+   "Szerintem mindkettő lenne a legjobb. De örülök, hogy itt vagy."
+  ]
+ }
+}

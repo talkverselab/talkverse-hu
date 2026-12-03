@@ -1,0 +1,65 @@
+{
+ "base": [
+  "Szia! Milyen napod volt?",
+  "Borzasztó. Ne is kérdezd.",
+  "Mi történt? Mesélj!",
+  "A főnököm megint mindent rám hagyott.",
+  "Akkor holnap mondd meg neki, hogy…",
+  "John, most nem tanácsot kérek.",
+  "Igazad van. Bocsi. Csak hallgatlak.",
+  "Köszönöm. Este nyolcig bent voltam.",
+  "Nyolcig? Akkor nagyon fáradt lehetsz.",
+  "Az vagyok. És még nem is ettem.",
+  "Ezt most sem tanácsnak szánom, de viszek vacsorát.",
+  "Ez a legjobb dolog, amit ma hallottam."
+ ],
+ "var": {
+  "1": [
+   "Szia! Hogy telt a napod?",
+   "Szia! Mi volt ma a helyzet?"
+  ],
+  "2": [
+   "Káromfolyam. Ne is kérdezz."
+  ],
+  "3": [
+   "Mi történt? Meséld!",
+   "Mi történt? Tudom már mindent!"
+  ],
+  "4": [
+   "A főnökem ismét mindent rám hárított.",
+   "A főnököm megint rám dobott mindent."
+  ],
+  "5": [
+   "Szóralj neki holnap, hogy...",
+   "Mondd meg neki holnap, hogy..."
+  ],
+  "6": [
+   "John, most nem tanácsokat akarok.",
+   "John, most nem a tanácsokra van szükség."
+  ],
+  "7": [
+   "Igazad van. Bocsájt MEG. Csak figyellek.",
+   "Igazad van. Bocs. Csak hallgatok."
+  ],
+  "8": [
+   "Köszi. Nyolcig kellett maradnom.",
+   "Köszi. Este nyolcig voltam bent."
+  ],
+  "9": [
+   "Nyolcig? Akkor biztos nagyon fáradt vagy.",
+   "Nyolcig? Az akkor brutális, biztos kész vagy."
+  ],
+  "10": [
+   "Az vagyok. Ráadásul még nem ettem.",
+   "Igen. És még egy falat sem ment be."
+  ],
+  "11": [
+   "Nem akarok tanácsolni, de hozok valamit vacsorára.",
+   "Ez nem tanács, csak viszek neked vacsorát."
+  ],
+  "12": [
+   "Ez a legjobb hír egész napom alatt.",
+   "Ez a legjobb dolog, amit ma hallottam."
+  ]
+ }
+}
