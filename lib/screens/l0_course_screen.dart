@@ -10,7 +10,7 @@ import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/usage.dart';
 
 /// 토크버스 커리큘럼 L0 — 자주 쓰는 문장, 하루 20문장(베트남어앱 `l0_course_screen.dart` 를 옮김, 2026-12-02 사용자 「L0는 리뷰없이 바로 게시」).
@@ -293,7 +293,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -388,7 +388,7 @@ class L0Card extends StatelessWidget {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppColors.line)),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
-            onTap: () => TtsService.instance.speak(item.hu),
+            onTap: () => speakPhrase(item.hu),
             child: Padding(
               padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
               child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -425,7 +425,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -496,7 +496,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
             child: InkWell(
               onTap: () {
                 setState(() => _open = !_open);
-                if (_open) TtsService.instance.speak(x.hu);
+                if (_open) speakPhrase(x.hu);
               },
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -508,7 +508,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
                   if (_open) ...[
                     Text(x.hu, key: const ValueKey('l0-q-hu'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: _green)),
                     if (x.rd.isNotEmpty) KoReadingText(x.rd, textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumiLight)),
-                    IconButton(onPressed: () => TtsService.instance.speak(x.hu), icon: const Icon(Icons.volume_up_rounded), tooltip: tr('다시 듣기')),
+                    IconButton(onPressed: () => speakPhrase(x.hu), icon: const Icon(Icons.volume_up_rounded), tooltip: tr('다시 듣기')),
                   ] else
                     Text(tr('카드를 누르면 뒤집혀요'), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
                 ]),

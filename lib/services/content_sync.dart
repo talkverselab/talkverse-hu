@@ -6,6 +6,7 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/widgets.dart';
 import '../core/prefs.dart';
+import 'learner_prefs.dart';
 
 /// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04
 /// "앱 시작할 때 로딩하면서 다운로드 받고, 업데이트 번호가 다르면 갱신".
@@ -17,6 +18,19 @@ import '../core/prefs.dart';
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
 /// - 회화·단어 DB 버전은 번들 `assets/data/version.json` 의 `db` 번호(SeedLoader 가 비교).
+/// - 녹음 음성(회화 턴·자주 쓰는 문장, 2026-12-03): `/art/hu/audio/manifest`. 재생은 `DialogueAudio`.
+///   시작을 붙잡지 않도록 목록은 뒤에서 받는다 — 지난번에 받아 둔 목록으로 색인을 먼저 채우고,
+///   새 목록은 오는 대로 색인에 반영한다(파일 내려받기는 다음 실행부터, 그 전에는 주소로 바로 재생).
+///   목록이 없거나 비었거나 못 받으면 색인이 비고, 앱은 지금까지처럼 기기 TTS 로 읽는다.
+
+/// 녹음 음성 한 줄. key 는 `?v=` 포함, text = 그 음성이 읽는 본문.
+class AudioLine {
+  final String key;
+  final int ms;
+  final String text;
+  const AudioLine(this.key, this.ms, this.text);
+}
+
 class SyncProgress {
   final String phase; // idle | manifest | download | done | offline
   final int done, total;
@@ -31,6 +45,9 @@ class ContentSync {
 
   static const wordsManifestUrl = 'https://auth.talkverse.uk/art/hu/manifest';
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/hu/scene/manifest';
+  /// 녹음 음성 목록. 아직 없거나 실패해도 그림 동기화는 그대로 간다.
+  static const audioManifestUrl = 'https://auth.talkverse.uk/art/hu/audio/manifest';
+  static const _prefAudio = 'art_audio_manifest_v1';
   static const _prefVersion = 'art_version_v1';
   static const _prefScene = 'art_scene_manifest_v1';
   static const _concurrency = 6;
@@ -44,6 +61,7 @@ class ContentSync {
   bool _large = false;
   bool _cancel = false;
   Map<String, Map<int, String>> sceneIndex = {}; // 편id → {컷 → 키(?v 포함)} — ArtService 가 네트워크 전에 본다
+  Map<String, Map<int, Map<String, AudioLine>>> audioIndex = {}; // 편id → {턴 → {m|f → 음성}} — 바뀌면 새 맵으로 갈아 끼운다
   String get base => _base;
 
   /// 시작 때 한 번. 색인을 읽고 매니페스트를 받아 "받을 게 있는지"를 돌려준다(오프라인이면 false).
@@ -61,6 +79,9 @@ class ContentSync {
     // 저장된 장면 매니페스트가 있으면 먼저 색인으로(오프라인 대비)
     final cachedScene = prefs.getString(_prefScene);
     if (cachedScene != null) _applyScene(cachedScene);
+    final cachedAudio = prefs.getString(_prefAudio);
+    if (cachedAudio != null) _applyAudio(cachedAudio);
+    unawaited(_refreshAudio(prefs)); // 기다리지 않는다 — 실패해도 조용히 지나간다
     progress.value = const SyncProgress('manifest', 0, 0, true);
     final ok = await _fetchManifests(prefs);
     if (!ok) {
@@ -89,11 +110,60 @@ class ContentSync {
       }
       _applyScene(s);
       await prefs.setString(_prefScene, s);
+      // _wanted 를 비웠으니 받아 둔 음성 목록으로 다시 채운다(새 목록은 _refreshAudio 가 뒤에서)
+      final a = prefs.getString(_prefAudio);
+      if (a != null) _applyAudio(a);
       final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
       _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
       return true;
     } catch (e) {
       debugPrint('ContentSync: 매니페스트 실패 $e');
+      return false;
+    }
+  }
+
+  /// 음성 목록을 뒤에서 받아 색인에 반영하고 저장한다. 404·시간 초과·깨진 JSON 은 지난 목록(없으면 빈 색인) 그대로.
+  Future<void> _refreshAudio(Prefs prefs) async {
+    try {
+      final a = await _get(audioManifestUrl);
+      if (a == null || a == prefs.getString(_prefAudio)) return;
+      if (_applyAudio(a, wanted: false)) await prefs.setString(_prefAudio, a);
+    } catch (e) {
+      debugPrint('ContentSync: 음성 매니페스트 없음 $e');
+    }
+  }
+
+  /// 음성 목록 본문 → 색인(없는 칸·모르는 모양의 줄은 건너뜀). 테스트에서도 쓴다.
+  @visibleForTesting
+  static Map<String, Map<int, Map<String, AudioLine>>> parseAudio(String body) {
+    final aj = json.decode(body) as Map<String, dynamic>;
+    final idx = <String, Map<int, Map<String, AudioLine>>>{};
+    for (final it in (aj['items'] as List? ?? const [])) {
+      if (it is! Map) continue;
+      final ep = it['episode'], k = it['key'], voice = it['voice'], turn = it['turn'], text = it['text'];
+      if (ep is! String || k is! String || voice is! String || turn is! int || text is! String) continue;
+      idx.putIfAbsent(ep, () => {}).putIfAbsent(turn, () => {})[voice] = AudioLine(k, (it['ms'] as num?)?.toInt() ?? 0, text);
+    }
+    return idx;
+  }
+
+  /// 음성 목록 → 색인 + ([wanted] 면) 받을 목록(학습자 성별 판만 — 다른 판은 주소로 바로 재생).
+  bool _applyAudio(String body, {bool wanted = true}) {
+    try {
+      final idx = parseAudio(body);
+      if (wanted) {
+        final mine = LearnerPrefs.isFemale ? 'f' : 'm';
+        for (final ep in idx.values) {
+          for (final t in ep.values) {
+            final l = t[mine] ?? t.values.firstOrNull;
+            if (l != null) _put(l.key);
+          }
+        }
+      }
+      audioIndex = idx;
+      return true;
+    } catch (e) {
+      debugPrint('ContentSync: 음성 매니페스트 해석 실패 $e');
       return false;
     }
   }
@@ -228,7 +298,8 @@ class ContentSync {
   (int, int) get estimate {
     final n = _wanted.length;
     final cuts = _wanted.keys.where((k) => k.startsWith('scene/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + (n - cuts) * 27) ~/ 1024;
+    final aud = _wanted.keys.where((k) => k.startsWith('audio/')).length;
+    final mb = (cuts * (_large ? 120 : 44) + aud * 42 + (n - cuts - aud) * 27) ~/ 1024;
     return (n, mb);
   }
 }

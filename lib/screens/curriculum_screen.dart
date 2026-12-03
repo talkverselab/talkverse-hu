@@ -10,6 +10,7 @@ import '../core/theme.dart';
 import '../data/entitlement.dart';
 import '../services/curriculum_service.dart';
 import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/spanish_decor.dart';
 
@@ -466,7 +467,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   @override
   void dispose() {
     _stop = true;
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -482,7 +483,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   Future<void> _playOne(int i) async {
     _stop = true;
-    await TtsService.instance.stop();
+    await DialogueAudio.instance.stop();
     _stop = false;
     final t = d.turns[i];
     setState(() => _playing = t.num);
@@ -492,7 +493,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   Future<void> _quiz() async {
     _stop = true;
-    await TtsService.instance.stop();
+    await DialogueAudio.instance.stop();
     final svc = CurriculumService.instance;
     final qs = buildQuestions(d, limit: 10, pool: svc.poolFor(d), seed: DateTime.now().millisecondsSinceEpoch);
     if (!mounted) return;
@@ -551,7 +552,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
             child: OutlinedButton.icon(
               onPressed: _playing == null ? _playAll : () async {
                 _stop = true;
-                await TtsService.instance.stop();
+                await DialogueAudio.instance.stop();
                 if (mounted) setState(() => _playing = null);
               },
               icon: Icon(_playing == null ? Icons.play_arrow : Icons.stop),
@@ -758,10 +759,11 @@ class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
   }
 }
 
-/// 턴 하나 읽기 — 헝가리어는 녹음이 없어 기기 TTS(11-22 전 언어 지시). 기기 TTS 는 끝날 때를 알려 주지 않아 글자 수로 기다린다.
+/// 턴 하나 읽기 — 서버에 녹음이 있으면 그것(끝까지 기다림), 없으면 기기 TTS. 기기 TTS 는 끝날 때를 알려 주지 않아 글자 수로 기다린다.
 Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {
   final s = t.tl.replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   if (s.isEmpty) return;
+  if (await DialogueAudio.instance.playTurn(d, t, rate: rate)) return;
   await TtsService.instance.speakAs(s, gender: d.voiceGender(t.speaker), rate: rate * 0.45);
   await Future.delayed(Duration(milliseconds: 900 + s.length * 75));
 }

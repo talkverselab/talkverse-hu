@@ -8,6 +8,7 @@ import '../core/pane.dart';
 import '../core/theme.dart';
 import '../data/entitlement.dart';
 import '../services/curriculum_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
@@ -223,7 +224,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -330,7 +331,10 @@ class _Bubble extends StatelessWidget {
                   Text(name, style: const TextStyle(fontSize: 10, color: AppColors.muted)),
                   const SizedBox(width: 6),
                   InkWell(
-                    onTap: () => TtsService.instance.speakAs(t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), ''), gender: d.voiceGender(t.speaker)),
+                    onTap: () async {
+                      if (await DialogueAudio.instance.playTurn(d, t)) return;
+                      await TtsService.instance.speakAs(t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), ''), gender: d.voiceGender(t.speaker));
+                    },
                     child: const Icon(Icons.volume_up, size: 16, color: AppColors.beni),
                   ),
                   const SizedBox(width: 4),

@@ -747,10 +747,13 @@
 "ContentSync: 매니페스트 실패 {0}",
 "ContentSync: 받기 실패 {0} {1}",
 "ContentSync: 색인 읽기 실패 {0}",
+"ContentSync: 음성 매니페스트 없음 {0}",
+"ContentSync: 음성 매니페스트 해석 실패 {0}",
 "ContentSync: 장면 매니페스트 해석 실패 {0}",
 "CustomScript: {0} {1} 실패 {2}",
 "CustomScript: 보관 목록 파싱 실패 {0}",
 "CustomScript: 편 파싱 실패 {0}",
+"DialogueAudio: 재생 실패 {0}/{1} {2}",
 "IPA [{0}] · 한글 {1}",
 "ScriptSync: 받기 실패 {0}",
 "ScriptSync: 상태 읽기 실패 {0}"

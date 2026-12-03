@@ -10,6 +10,7 @@ import '../core/theme.dart';
 import '../screens/dialogue_card_screen.dart';
 import '../services/achievement_service.dart';
 import '../services/art_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
@@ -73,7 +74,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   void dispose() {
     KoReadingPrefs.show.removeListener(_onRd);
     _session++;
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -83,7 +84,10 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     while (mounted && my == _session && _i < d.turns.length) {
       final t = d.turns[_i];
       _scrollTo(_i);
-      await TtsService.instance.speakAs(_ttsText(t), gender: _gender(t.speaker), rate: _rate * 0.45);
+      // 녹음이 있으면 그것(끝까지 기다림), 없으면 기기 TTS
+      if (!await DialogueAudio.instance.playTurn(d, t, rate: _rate)) {
+        await TtsService.instance.speakAs(_ttsText(t), gender: _gender(t.speaker), rate: _rate * 0.45);
+      }
       if (!mounted || my != _session) return;
       await Future.delayed(Duration(milliseconds: (650 / _rate).round())); // 턴 사이 숨
       if (!mounted || my != _session) return;
@@ -100,14 +104,14 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
 
   void _pause() {
     _session++;
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     setState(() => _playing = false);
   }
 
   void _goto(int n, {bool play = false}) {
     n = n.clamp(0, d.turns.length - 1);
     _session++;
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     setState(() {
       _i = n;
       _playing = false;
@@ -116,7 +120,11 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     if (play) _play();
   }
 
-  void _speakOne(DialogueTurn t) => TtsService.instance.speakAs(_ttsText(t), gender: _gender(t.speaker), rate: _rate * 0.45);
+  Future<void> _speakOne(DialogueTurn t) async {
+    final rate = _rate;
+    if (await DialogueAudio.instance.playTurn(d, t, rate: rate)) return;
+    await TtsService.instance.speakAs(_ttsText(t), gender: _gender(t.speaker), rate: rate * 0.45);
+  }
 
   void _scrollTo(int i) {
     final ctx = _keys[i].currentContext;
