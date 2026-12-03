@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""새 회화(Gemini 작성) 리뷰 페이지 → data/review/gem_new/review.html (아티팩트로 올린다. 리뷰는 페이지의 db 에 저장: reviews/<편 id>).
+"""새 회화(Gemini 작성) 리뷰 페이지 → data/review/gem_shadow/review.html (아티팩트로 올린다. 리뷰는 페이지의 db 에 저장: reviews/<편 id>).
   <venv>/bin/python tools/review_gem_new.py"""
 import glob, html, json, os, re, subprocess, sys, datetime
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); G = f'{R}/data/review/gem_new'; sys.path.insert(0, f'{R}/tools')
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); G = f'{R}/data/review/gem_shadow'; sys.path.insert(0, f'{R}/tools')
 import rd_hu  # noqa: E402
 eps = []
 try: NOTES = json.load(open(f'{G}/claude_notes.json', encoding='utf-8'))
@@ -14,7 +14,7 @@ for f in sorted(glob.glob(f'{G}/l[12]_*_[0-9][0-9].md')):
     turns = [[x.strip() for x in l.split('|')] for l in t.split('\n') if re.match(r'^[AB] \|', l)]
     m = re.search(r'· (\d+)% · 밖 (\d+)종 (\[.*\])', chk)
     eps.append({'id': eid, 'lv': lv, 'title': g('title'), 'scene': g('scene'), 'ok': chk.startswith('통과'), 'pct': int(m[1]) if m else 0,
-                'out': [w.lstrip('?') for w in eval(m[3])] if m else [], 'cn': NOTES.get(eid, ''), 'turns': [[x[0], x[1], rd_hu.rd(x[1]), x[2] if len(x) > 2 else '', x[3] if len(x) > 3 else ''] for x in turns]})
+                'out': [w.lstrip('?') for w in eval(m[3])] if m else [], 'cn': NOTES.get(eid, ''), 'key': [[c.strip() for c in l[4:].split('|')] for l in t.split('\n') if l.startswith('key:')], 'dict': [l[5:].strip() for l in t.split('\n') if l.startswith('dict:')], 'turns': [[x[0], x[1], rd_hu.rd(x[1]), x[2] if len(x) > 2 else '', x[3] if len(x) > 3 else ''] for x in turns]})
 now = datetime.datetime.now().strftime('%m-%d %H:%M')
 data = json.dumps(eps, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 page = '''<!DOCTYPE html>
@@ -43,13 +43,14 @@ button:focus-visible,textarea:focus-visible{outline:2px solid var(--a);outline-o
 .t .s{font-weight:800;font-size:13px}.t .sA{color:var(--a)}.t .sB{color:var(--b)}
 .t .hu{font-family:var(--hu);font-weight:600;font-size:16px;overflow-wrap:anywhere}.t .rd{display:block;font-family:var(--kr);font-weight:400;font-size:12px;color:var(--mut)}
 .t .ko{overflow-wrap:anywhere}.t .nt{display:block;font-size:12px;color:var(--mut)}
+.kx{background:var(--soft);border-radius:8px;padding:8px 12px;font-size:14px;display:flex;flex-direction:column;gap:4px}.kx b{font-size:12.5px;color:var(--mut)}.kx .kh{font-family:var(--hu);font-weight:600}.kx .nt{display:block;font-size:12px;color:var(--mut)}
 .v{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 textarea{font:inherit;width:100%;box-sizing:border-box;min-height:54px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--fg);resize:vertical}
 .st{font-size:12px;color:var(--mut)}.save{background:var(--a);color:#fff;border-color:var(--a)}
 @media(max-width:560px){.t{grid-template-columns:20px minmax(0,1fr)}.t .ko{grid-column:2}}
 </style></head><body><main>
 <header><h1>헝가리어 새 회화 리뷰</h1>
-<p class="mut">__NOW__ 기준. Gemini 가 한 편씩 쓴 초안입니다(L1 = 채팅 8턴, L2 = 연애 위주 12턴). 앱에는 아직 넣지 않았습니다. 낱말은 레벨 폭을 벗어나도 되고 자연스러움을 먼저 봅니다(낱말 비율은 참고 값). 편마다 판정을 고르고 메모를 적으면 저장되고, 그 내용을 보고 고칩니다.</p></header>
+<p class="mut">__NOW__ 기준. 섀도잉 훈련용 구성으로 요청문을 새로 써서 Gemini 가 한 편씩 다시 쓴 초안입니다(L1 = 채팅 8턴, L2 = 연애 위주 12턴). 편마다 대화 · 핵심 표현 · 받아쓰기 문장이 있습니다. 앞서 올렸던 초안 50편은 내렸습니다. 앱에는 아직 넣지 않았습니다. 낱말은 레벨 폭을 벗어나도 되고 자연스러움을 먼저 봅니다. 편마다 판정을 고르고 메모를 적으면 저장되고, 그 내용을 보고 고칩니다.</p></header>
 <div class="sum" id="sum"></div>
 <div class="tabs" id="tabs" role="group" aria-label="보기"></div>
 <p class="st" id="dbst">저장소에 연결하는 중…</p>
@@ -72,6 +73,8 @@ function render(){sum();tabs();const L=E.filter(show);
  <p class="mut">${esc(e.scene)}${e.out.length?' · 레벨 밖: '+esc(e.out.join(', ')):''}</p>
  ${e.cn?`<p class="mut" style="color:var(--warn)">Claude 검토: ${esc(e.cn)}</p>`:''}
  <div>${e.turns.map(t=>`<div class="t"><span class="s s${t[0]}">${t[0]}</span><span class="hu" lang="hu">${esc(t[1])}<span class="rd">${esc(t[2])}</span></span><span class="ko">${esc(t[3])}<span class="nt">${esc(t[4])}</span></span></div>`).join('')}</div>
+ ${e.key.length?`<div class="kx"><b>핵심 표현</b>${e.key.map(k=>`<div><span lang="hu" class="kh">${esc(k[0])}</span> — ${esc(k[1]||'')}<span class="nt">${esc(k[2]||'')}</span></div>`).join('')}</div>`:''}
+ ${e.dict.length?`<div class="kx"><b>받아쓰기 문장</b>${e.dict.map(d=>`<div lang="hu" class="kh">${esc(d)}</div>`).join('')}</div>`:''}
  <div class="v" role="group" aria-label="판정">${VS.map(([k,n])=>`<button data-v="${k}" aria-pressed="${r.verdict===k}">${n}</button>`).join('')}<span class="st" data-st></span></div>
  <textarea id="note-${e.id}" placeholder="메모 — 어색한 줄, 바꿀 말, 턴 번호 등">${esc(r.note||'')}</textarea>
  <div><button class="save" data-save>메모 저장</button></div></section>`}).join(''):'<p class="mut">이 보기에 해당하는 편이 없습니다.</p>'}

@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 20대 헝가리어 원어민이고, 외국인을 위한 회화 교재의 대본 작가입니다. **섀도잉 훈련용 헝가리어 대화 한 편**을 써 주세요.
+
+[이 대본이 쓰이는 법]
+학습자는 이 한 편으로 다섯 단계를 밟습니다: ① 글 없이 듣기 ② 읽으며 핵심 표현 익히기 ③ 글을 보며 원어민 음성과 동시에 따라 말하기 ④ 글 없이 따라 말하기 ⑤ 자기 목소리 녹음해 견주기.
+그래서 대본은 **소리 내어 따라 말하기 좋아야** 합니다.
+- 원어민이 실제로 입으로 하는 말. 글말·교과서 문장·번역투는 안 됩니다.
+- 한 줄은 한 문장, 3~8낱말. 짧은 맞장구 줄(1~3낱말)이 두세 번 섞입니다. 한 줄은 한숨에 말할 수 있어야 합니다.
+- 맞장구·되묻기·감탄(예: Tényleg? / Na ne! / Aha. / Komolyan?)이 살아 있어야 합니다. 설명하는 줄만 이어지면 안 됩니다.
+- 음성으로 녹음하므로 이모지·줄임 표기·괄호·말줄임표 남용 없이, 읽으면 그대로 말이 되게 씁니다.
+- 통째로 외워 다른 자리에서도 쓸 수 있는 덩어리 표현이 줄마다 하나씩 들어가면 좋습니다.
+
+[이 편]
+- 레벨: L1 — 채팅으로 갈 수 있는 교두보
+- 묶음: 말 배우기
+- 상황: 이 말 무슨 뜻이야? — A 가 길에서 본 낱말을 묻는다 — B 도 설명이 어려워 예를 들어 준다
+- 형식: 언어교류 앱·SNS·친구 문자로 주고받는 채팅. 정확히 **8턴**(A 와 B 가 번갈아, A 로 시작).
+- A = 헝가리어를 배우는 외국인 **John**, B = **Bence**(헝가리 사람). 친구 사이 반말(te).
+- 처음·가운데·끝이 있는 한 장면입니다. 상황에 적힌 「걸리는 것」이 대화 안에서 드러나고, 마지막 줄은 여운이나 웃음으로 끝납니다. 앞뒤가 맞아야 합니다.
+
+[지킬 것]
+- A 의 나라·국적·모국어를 말하지 않습니다(특정 나라의 음식·도시·말도 없이 — 전 세계 학습자가 씁니다). 이름 자리표시(중괄호)는 쓰지 않습니다. 이름은 자연스러운 곳에서만 부릅니다.
+- 12세 이용가: 술·욕·성적인 말·데이트 앱 없음(앱은 「언어교류 앱」). 연애는 설렘·다정한 말까지.
+- 낱말: **자연스러움이 먼저**입니다. 아래 권장 낱말(기본형)과 그 활용·접미사 꼴을 되도록 쓰되, 자연스러운 말에 필요하면 목록 밖 낱말도 씁니다. 어렵고 드문 낱말만 피하세요.
+- 권장 낱말: a az nem van hogy ez és egy mi tud én is de meg ő te csak kell ha lesz mond jó igen vagy akar maga el itt ki már még ne ami fog most megy jön minden lát úgy miért valami akkor mint sem szeret aki ember néz tesz nincs jól csinál igaz semmi ők nagyon beszél hisz mert lehet gondol szó rend olyan be így sok fel ért le vár nekem ott oké vele ad úr dolog köszön kér hagy szerint hát mindig idő nagy majd talán több biztos hol vég nap történik kis más talál valaki áll hall ó amikor vissza segít éle elég ilyen hé kicsi hív ide ma tényleg sajnál milyen marad hoz egész rossz kap gyerünk figyel év lány érez ön apa tart mindenki baj volt új túl tűnik nos persze hely t keres két senki anya nő miatt barát dolgoz után pedig ahogy szép annyi ismer vesz szól szia aztán sohasem ti gyerek ezért na ugye próbál találkozik kezd él este név jár munka pénz e perc kérem fél teljes egyik szem éppen pár első át ér visz hit való szükség elmegy együtt ennyi másik soha komoly elmond világ ír rész mintha bármi hogyan fej út család ház újra fi mennyi használ gyors három enged férfi emlékszik oda kész fiú innen előtt srác megvan kor ja megye kerül nélkül néhány közel ügy szív aggódik amíg mind hova inkább rajta megtalál saját tessék hét köz érdekel alatt kapcsolat örül egyetlen helyzet remél nehéz megtesz elnézés kéz óra pont reggel ok tehet küld halál egyed fene feleség fontos mielőtt kérdez segítség egymás város számít tovább pontos haver jut honnan remek micsoda tetszik kérdés holnap gond mutat fickó végez ment képes össze hallgat apám hadd száj mégis szabad haza egyszerű oh eszik tehát követ jelent pillanat
+
+[출력 형식 — 이 형식 그대로. 설명·인사 없이, 표로 만들지 말고 줄글로]
+=== l1_chat_14
+title: <한국어 제목, 짧고 상황이 보이게>
+scene: <한국어 한 줄 장면 설명>
+A | <헝가리어> | <자연스러운 한국어 번역(반말)> | <그 줄의 덩어리 표현 = 한국어 뜻>
+B | ...
+(대화는 정확히 8줄)
+key: <핵심 표현(대화에 나온 꼴 그대로)> | <한국어 뜻> | <언제 쓰는 말인지 한국어 한 줄>
+(key 는 정확히 5줄 — 이 편에서 꼭 가져갈 덩어리 표현. 낱말 하나보다 두세 낱말짜리 덩어리를 먼저)
+dict: <받아쓰기 문장 — 대화에 나온 줄을 글자 그대로>
+(dict 는 정확히 3줄 — 듣고 받아쓰기 좋은, 대화의 중심이 되는 줄)

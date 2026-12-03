@@ -76,8 +76,8 @@ for l in LV:
     WS[l] = dict(total=len(ws), learn=len(learn), ex=len(ws) - len(learn), upto=sum(w in cum for w in learn), any=sum(w in anyseen for w in learn))
 # 새 회화(Gemini 가 쓴 초안 — 앱에는 아직 안 들어감)와 사용자 리뷰 진행(리뷰 페이지의 db 를 받아 둔 reviews.json: {편 id: {verdict, note}})
 REVIEW_URL = 'https://claude.ai/artifact/JN5MoYz1yiGPmkxpxVXQdG'
-NEWD = {l: sorted(os.path.basename(f)[:-3] for f in glob.glob(f'{R}/data/review/gem_new/{l.lower()}_*_[0-9][0-9].md')) for l in ('L1', 'L2')}
-try: RV = json.load(open(f'{R}/data/review/gem_new/reviews.json', encoding='utf-8'))
+NEWD = {l: sorted(os.path.basename(f)[:-3] for f in glob.glob(f'{R}/data/review/gem_shadow/{l.lower()}_*_[0-9][0-9].md')) for l in ('L1', 'L2')}
+try: RV = json.load(open(f'{R}/data/review/gem_shadow/reviews.json', encoding='utf-8'))
 except Exception: RV = {}
 rv = lambda l, *v: sum(1 for i in NEWD[l] if (RV.get(i) or {}).get('verdict') in (v or ('ok', 'fix', 'redo')))
 GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8턴)', 20),
