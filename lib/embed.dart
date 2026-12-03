@@ -10,6 +10,7 @@ import 'data/db/seed_loader.dart';
 import 'data/purchase.dart';
 import 'screens/l0_course_screen.dart' show L0Data;
 import 'screens/main_screen.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'screens/sense_course_screen.dart' show SenseCourse;
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
@@ -41,7 +42,7 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
+  await UiLang.init(); // 화면 언어(설명 언어) 22개 — 번역 묶음은 서버 원고로도 받는다
   await LearnerPrefs.load();
   await HuSuffixes.load();
   await AchievementService.instance.load();
@@ -92,10 +93,10 @@ class HungarianUniverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
-        key: ValueKey(lang),
+        key: ValueKey('app-$lang'),
         title: tr('헝가리어유니버스'),
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
@@ -110,8 +111,23 @@ class HungarianUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03) → 홈
+        home: syncFirst ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );
   }
+}
+
+/// 처음 켰을 때 화면 언어를 한 번 고르게 하고 홈으로 넘긴다. 고른 적이 있으면 바로 홈.
+class _FirstLang extends StatefulWidget {
+  const _FirstLang();
+
+  @override
+  State<_FirstLang> createState() => _FirstLangState();
+}
+
+class _FirstLangState extends State<_FirstLang> {
+  @override
+  Widget build(BuildContext context) =>
+      UiLang.chosen ? const MainScreen() : UiLangSelectScreen(onDone: () => setState(() {}));
 }

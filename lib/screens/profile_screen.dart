@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import '../widgets/usage_rate_tile.dart';
 
 import '../core/pane.dart';
@@ -8,6 +9,7 @@ import '../widgets/spanish_decor.dart';
 import '../widgets/account_section.dart';
 import '../widgets/learner_section.dart';
 import '../core/l10n.dart';
+import 'ui_lang_select_screen.dart';
 import 'about_screen.dart';
 import '../embed.dart' show switchLanguage;
 
@@ -84,9 +86,9 @@ class ProfileScreen extends StatelessWidget {
                 _SettingItem(icon: Icons.swap_horiz, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 의 다른 언어로 이동'), onTap: switchLanguage!),
               _SettingItem(
                   icon: Icons.language,
-                  title: tr('언어 / Language'),
-                  subtitle: '${AppLangPrefs.lang.value.label}  →  ${AppLangPrefs.peekNext().label}',
-                  onTap: AppLangPrefs.next),
+                  title: tr('화면 언어'),
+                  subtitle: '${UiLang.nameOf(UiLang.code)} — ${tr('탭해서 변경')}',
+                  onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const UiLangSelectScreen()))),
               _SettingItem(
                   icon: Icons.subtitles_outlined,
                   title: tr('한글독음'),

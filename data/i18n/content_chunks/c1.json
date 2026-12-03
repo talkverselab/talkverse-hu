@@ -1,0 +1,2262 @@
+[
+{
+"ko": "자주 쓰는 문장 1 — L0 낱말만"
+},
+{
+"ko": "네.",
+"vi": "Igen."
+},
+{
+"ko": "아니요.",
+"vi": "Nem."
+},
+{
+"ko": "좋아.",
+"vi": "Jó."
+},
+{
+"ko": "됐어. · 알겠어.",
+"vi": "Jól van."
+},
+{
+"ko": "몰라.",
+"vi": "Nem tudom."
+},
+{
+"ko": "알아.",
+"vi": "Tudom."
+},
+{
+"ko": "이해가 안 돼.",
+"vi": "Nem értem."
+},
+{
+"ko": "알겠어. · 이해했어.",
+"vi": "Értem."
+},
+{
+"ko": "이게 뭐야?",
+"vi": "Mi ez?"
+},
+{
+"ko": "무슨 일이야? · 뭐야?",
+"vi": "Mi van?"
+},
+{
+"ko": "그게 뭐야?",
+"vi": "Mi az?"
+},
+{
+"ko": "아무것도 아니야.",
+"vi": "Nincs semmi."
+},
+{
+"ko": "아무것도.",
+"vi": "Semmi."
+},
+{
+"ko": "나 여기 있어.",
+"vi": "Itt vagyok."
+},
+{
+"ko": "여기 있어.",
+"vi": "Itt van."
+},
+{
+"ko": "여기 없어.",
+"vi": "Nincs itt."
+},
+{
+"ko": "누구야?",
+"vi": "Ki az?"
+},
+{
+"ko": "이 사람 누구야?",
+"vi": "Ki ez?"
+},
+{
+"ko": "왜?",
+"vi": "Miért?"
+},
+{
+"ko": "왜 안 돼?",
+"vi": "Miért nem?"
+},
+{
+"ko": "하기 싫으니까.",
+"vi": "Mert nem akarom."
+},
+{
+"ko": "하고 싶지 않아.",
+"vi": "Nem akarom."
+},
+{
+"ko": "뭐 해?",
+"vi": "Mit csinálsz?"
+},
+{
+"ko": "뭐라고 했어?",
+"vi": "Mit mondtál?"
+},
+{
+"ko": "난 아무 말도 안 했어.",
+"vi": "Nem mondtam semmit."
+},
+{
+"ko": "어떻게 생각해?",
+"vi": "Mit gondolsz?"
+},
+{
+"ko": "그럴 것 같지 않아. · 안 믿어.",
+"vi": "Nem hiszem."
+},
+{
+"ko": "그런 것 같아.",
+"vi": "Azt hiszem, igen."
+},
+{
+"ko": "아닌 것 같아.",
+"vi": "Azt hiszem, nem."
+},
+{
+"ko": "맞아.",
+"vi": "Igaz."
+},
+{
+"ko": "그건 사실이야.",
+"vi": "Ez igaz."
+},
+{
+"ko": "그럴 리 없어! · 거짓말!",
+"vi": "Ez nem igaz!"
+},
+{
+"ko": "아주 좋아.",
+"vi": "Nagyon jó."
+},
+{
+"ko": "정말 좋았어.",
+"vi": "Nagyon jó volt."
+},
+{
+"ko": "다 괜찮아.",
+"vi": "Minden rendben."
+},
+{
+"ko": "다 괜찮아?",
+"vi": "Minden rendben van?"
+},
+{
+"ko": "알겠어. · 좋아.",
+"vi": "Rendben."
+},
+{
+"ko": "괜찮아. · 됐어.",
+"vi": "Rendben van."
+},
+{
+"ko": "난 잘 지내. · 괜찮아.",
+"vi": "Jól vagyok."
+},
+{
+"ko": "괜찮아?",
+"vi": "Jól vagy?"
+},
+{
+"ko": "몸이 안 좋아.",
+"vi": "Nem vagyok jól."
+},
+{
+"ko": "지금은 안 돼.",
+"vi": "Most nem."
+},
+{
+"ko": "갈게. · 가고 있어.",
+"vi": "Jövök."
+},
+{
+"ko": "금방 가.",
+"vi": "Már jövök."
+},
+{
+"ko": "가 버려!",
+"vi": "Menj el!"
+},
+{
+"ko": "가자!",
+"vi": "Menjünk!"
+},
+{
+"ko": "기다려!",
+"vi": "Várj!"
+},
+{
+"ko": "나 좀 기다려!",
+"vi": "Várj meg!"
+},
+{
+"ko": "기다릴게.",
+"vi": "Várok."
+},
+{
+"ko": "봐!",
+"vi": "Nézd!"
+},
+{
+"ko": "한번 봐!",
+"vi": "Nézd meg!"
+},
+{
+"ko": "보여. · 알겠어.",
+"vi": "Látom."
+},
+{
+"ko": "안 보여.",
+"vi": "Nem látom."
+},
+{
+"ko": "보여? · 봤지?",
+"vi": "Látod?"
+},
+{
+"ko": "말해!",
+"vi": "Mondd!"
+},
+{
+"ko": "다 말해 봐!",
+"vi": "Mondd el!"
+},
+{
+"ko": "설마! · 말도 안 돼!",
+"vi": "Ne mondd!"
+},
+{
+"ko": "하지 마!",
+"vi": "Ne csináld!"
+},
+{
+"ko": "가지 마!",
+"vi": "Ne menj el!"
+},
+{
+"ko": "필요해.",
+"vi": "Kell."
+},
+{
+"ko": "필요 없어. · 됐어.",
+"vi": "Nem kell."
+},
+{
+"ko": "나 가야 해.",
+"vi": "Mennem kell."
+},
+{
+"ko": "가 봐야 해.",
+"vi": "El kell mennem."
+},
+{
+"ko": "해야 해.",
+"vi": "Meg kell csinálni."
+},
+{
+"ko": "그럴 수도 있어.",
+"vi": "Lehet."
+},
+{
+"ko": "안 돼. · 그럴 리 없어.",
+"vi": "Nem lehet."
+},
+{
+"ko": "그럴지도 몰라.",
+"vi": "Lehet, hogy igen."
+},
+{
+"ko": "안 올지도 몰라.",
+"vi": "Lehet, hogy nem jön."
+},
+{
+"ko": "아직 아니야.",
+"vi": "Még nem."
+},
+{
+"ko": "아직 몰라.",
+"vi": "Még nem tudom."
+},
+{
+"ko": "이제 알아.",
+"vi": "Már tudom."
+},
+{
+"ko": "벌써 왔어.",
+"vi": "Már itt van."
+},
+{
+"ko": "아직 여기 있어?",
+"vi": "Még itt vagy?"
+},
+{
+"ko": "이렇게 하면 돼?",
+"vi": "Így jó?"
+},
+{
+"ko": "이러면 되겠다.",
+"vi": "Így jó lesz."
+},
+{
+"ko": "맞아. · 그렇지.",
+"vi": "Úgy van."
+},
+{
+"ko": "내 생각엔 그래.",
+"vi": "Úgy gondolom, igen."
+},
+{
+"ko": "네가 원하면.",
+"vi": "Ha akarod."
+},
+{
+"ko": "싫으면 안 해도 돼.",
+"vi": "Ha nem akarod, nem kell."
+},
+{
+"ko": "그럼 됐어.",
+"vi": "Akkor jó."
+},
+{
+"ko": "너는?",
+"vi": "És te?"
+},
+{
+"ko": "나도.",
+"vi": "Én is."
+},
+{
+"ko": "나도 아니야.",
+"vi": "Én sem."
+},
+{
+"ko": "너도?",
+"vi": "Te is?"
+},
+{
+"ko": "그 사람도 와.",
+"vi": "Ő is jön."
+},
+{
+"ko": "그 사람들은 안 와.",
+"vi": "Ők nem jönnek."
+},
+{
+"ko": "바로 그거야!",
+"vi": "Ez az!"
+},
+{
+"ko": "이거 좋다.",
+"vi": "Ez jó."
+},
+{
+"ko": "이건 안 좋아.",
+"vi": "Ez nem jó."
+},
+{
+"ko": "이거 진짜 좋다!",
+"vi": "Ez nagyon jó!"
+},
+{
+"ko": "이건 뭐야?",
+"vi": "Ez mi?"
+},
+{
+"ko": "저건 뭐야?",
+"vi": "Az mi?"
+},
+{
+"ko": "뭐 있어?",
+"vi": "Van valami?"
+},
+{
+"ko": "좋아해.",
+"vi": "Szeretem."
+},
+{
+"ko": "안 좋아해.",
+"vi": "Nem szeretem."
+},
+{
+"ko": "이거 정말 좋아해.",
+"vi": "Nagyon szeretem ezt."
+},
+{
+"ko": "어떻게 지내?",
+"vi": "Hogy vagy?"
+},
+{
+"ko": "어떻게 지내세요?",
+"vi": "Hogy van?"
+},
+{
+"ko": "누가 그랬어?",
+"vi": "Ki mondta?"
+},
+{
+"ko": "누가 알겠어?",
+"vi": "Ki tudja?"
+},
+{
+"ko": "너 뭐 했어?",
+"vi": "Mit csináltál?"
+},
+{
+"ko": "난 아무것도 안 했어.",
+"vi": "Nem csináltam semmit."
+},
+{
+"ko": "뭐 할 거야?",
+"vi": "Mit fogsz csinálni?"
+},
+{
+"ko": "내가 해낼 거야.",
+"vi": "Meg fogom csinálni."
+},
+{
+"ko": "좋을 거야. · 괜찮을 거야.",
+"vi": "Jó lesz."
+},
+{
+"ko": "다 잘될 거야.",
+"vi": "Minden jó lesz."
+},
+{
+"ko": "이제 어떻게 되는 거야?",
+"vi": "Mi lesz most?"
+},
+{
+"ko": "방금 뭐였어?",
+"vi": "Mi volt ez?"
+},
+{
+"ko": "있잖아?",
+"vi": "Tudod, mit?"
+},
+{
+"ko": "몰랐어.",
+"vi": "Nem tudtam."
+},
+{
+"ko": "사실인 거 알아.",
+"vi": "Tudom, hogy igaz."
+},
+{
+"ko": "온다고 했어.",
+"vi": "Azt mondta, hogy jön."
+},
+{
+"ko": "안 된다고 했잖아!",
+"vi": "Azt mondtam, hogy nem!"
+},
+{
+"ko": "너무 좋다!",
+"vi": "Olyan jó!"
+},
+{
+"ko": "너 같아.",
+"vi": "Olyan, mint te."
+},
+{
+"ko": "여기 사람 많다.",
+"vi": "Sok ember van itt."
+},
+{
+"ko": "엄청 많아.",
+"vi": "Nagyon sok."
+},
+{
+"ko": "이건 많아. · 너무하다.",
+"vi": "Ez sok."
+},
+{
+"ko": "네 말이 맞아.",
+"vi": "Igazad van."
+},
+{
+"ko": "네 말은 틀렸어.",
+"vi": "Nincs igazad."
+},
+{
+"ko": "널 믿어.",
+"vi": "Hiszek neked."
+},
+{
+"ko": "널 못 믿어.",
+"vi": "Nem hiszek neked."
+},
+{
+"ko": "나를 생각해 줘!",
+"vi": "Gondolj rám!"
+},
+{
+"ko": "네 생각 했어.",
+"vi": "Rád gondoltam."
+},
+{
+"ko": "그건 생각 못 했어.",
+"vi": "Erre nem gondoltam."
+},
+{
+"ko": "내가 말한 게 이거야.",
+"vi": "Erről beszéltem."
+},
+{
+"ko": "무슨 소리야?",
+"vi": "Miről beszélsz?"
+},
+{
+"ko": "들어와!",
+"vi": "Gyere be!"
+},
+{
+"ko": "나가!",
+"vi": "Menj ki!"
+},
+{
+"ko": "올라와!",
+"vi": "Gyere fel!"
+},
+{
+"ko": "내려놔!",
+"vi": "Tedd le!"
+},
+{
+"ko": "이게 바로 필요한 거야.",
+"vi": "Ez az, ami kell."
+},
+{
+"ko": "되든 안 되든 둘 중 하나야.",
+"vi": "Vagy igen, vagy nem."
+},
+{
+"ko": "너야?",
+"vi": "Te vagy az?"
+},
+{
+"ko": "나야.",
+"vi": "Én vagyok az."
+},
+{
+"ko": "넌 누구야?",
+"vi": "Ki vagy te?"
+},
+{
+"ko": "넌 좋은 사람이야.",
+"vi": "Jó ember vagy."
+},
+{
+"ko": "자주 쓰는 문장 2 — 조금 높은 낱말이 든 것"
+},
+{
+"ko": "뭘 원해?",
+"vi": "Mit akarsz?"
+},
+{
+"ko": "뭐라고?",
+"vi": "Mit mondasz?"
+},
+{
+"ko": "지금 가.",
+"vi": "Most megyek."
+},
+{
+"ko": "갈게.",
+"vi": "Megyek."
+},
+{
+"ko": "이제 가.",
+"vi": "Már megyek."
+},
+{
+"ko": "이리 와!",
+"vi": "Gyere ide!"
+},
+{
+"ko": "그럼 갈게.",
+"vi": "Akkor megyek."
+},
+{
+"ko": "괜찮아. · 별일 아니야.",
+"vi": "Semmi baj."
+},
+{
+"ko": "문제없어.",
+"vi": "Nincs baj."
+},
+{
+"ko": "무슨 문제야?",
+"vi": "Mi a baj?"
+},
+{
+"ko": "무슨 문제 있어?",
+"vi": "Van valami baj?"
+},
+{
+"ko": "여기 누구 있어요?",
+"vi": "Van itt valaki?"
+},
+{
+"ko": "여기 아무도 없어.",
+"vi": "Nincs itt senki."
+},
+{
+"ko": "사랑해.",
+"vi": "Szeretlek."
+},
+{
+"ko": "나도 사랑해.",
+"vi": "Én is szeretlek."
+},
+{
+"ko": "정말 사랑해.",
+"vi": "Nagyon szeretlek."
+},
+{
+"ko": "좋아해?",
+"vi": "Szereted?"
+},
+{
+"ko": "헝가리어 할 줄 알아?",
+"vi": "Beszélsz magyarul?"
+},
+{
+"ko": "헝가리어를 잘 못해요.",
+"vi": "Nem beszélek jól magyarul."
+},
+{
+"ko": "헝가리어는 조금밖에 못해요.",
+"vi": "Csak egy kicsit beszélek magyarul."
+},
+{
+"ko": "얘기 좀 하자!",
+"vi": "Beszéljünk!"
+},
+{
+"ko": "너랑 얘기하고 싶어.",
+"vi": "Beszélni akarok veled."
+},
+{
+"ko": "안녕!",
+"vi": "Szia!"
+},
+{
+"ko": "얘들아 안녕!",
+"vi": "Sziasztok!"
+},
+{
+"ko": "안녕하세요!",
+"vi": "Jó napot!"
+},
+{
+"ko": "좋은 아침!",
+"vi": "Jó reggelt!"
+},
+{
+"ko": "좋은 저녁입니다!",
+"vi": "Jó estét!"
+},
+{
+"ko": "잘 자!",
+"vi": "Jó éjszakát!"
+},
+{
+"ko": "안녕히 계세요!",
+"vi": "Viszlát!"
+},
+{
+"ko": "감사합니다.",
+"vi": "Köszönöm."
+},
+{
+"ko": "정말 감사합니다.",
+"vi": "Köszönöm szépen."
+},
+{
+"ko": "고마워!",
+"vi": "Köszi!"
+},
+{
+"ko": "천만에요.",
+"vi": "Szívesen."
+},
+{
+"ko": "부탁합니다. · 천만에요.",
+"vi": "Kérem."
+},
+{
+"ko": "커피 한 잔 주세요.",
+"vi": "Kérek egy kávét."
+},
+{
+"ko": "죄송합니다.",
+"vi": "Bocsánat."
+},
+{
+"ko": "미안!",
+"vi": "Bocsi!"
+},
+{
+"ko": "유감이야. · 미안해.",
+"vi": "Sajnálom."
+},
+{
+"ko": "정말 미안해.",
+"vi": "Nagyon sajnálom."
+},
+{
+"ko": "실례합니다!",
+"vi": "Elnézést!"
+},
+{
+"ko": "고마워요, 잘 지내요.",
+"vi": "Köszönöm, jól."
+},
+{
+"ko": "요즘 어때?",
+"vi": "Mi újság?"
+},
+{
+"ko": "별일 없어.",
+"vi": "Semmi különös."
+},
+{
+"ko": "이름이 뭐야?",
+"vi": "Hogy hívnak?"
+},
+{
+"ko": "어디야?",
+"vi": "Hol vagy?"
+},
+{
+"ko": "어디 있어?",
+"vi": "Hol van?"
+},
+{
+"ko": "어디 있었어?",
+"vi": "Hol voltál?"
+},
+{
+"ko": "여기 있었어.",
+"vi": "Itt voltam."
+},
+{
+"ko": "저기 있어.",
+"vi": "Ott van."
+},
+{
+"ko": "어디 가?",
+"vi": "Hova mész?"
+},
+{
+"ko": "언제 와?",
+"vi": "Mikor jössz?"
+},
+{
+"ko": "언제야?",
+"vi": "Mikor lesz?"
+},
+{
+"ko": "나 어떻게 해?",
+"vi": "Mit csináljak?"
+},
+{
+"ko": "뭐 하고 싶어?",
+"vi": "Mit akarsz csinálni?"
+},
+{
+"ko": "말 안 할 거야.",
+"vi": "Nem fogom elmondani."
+},
+{
+"ko": "아무 문제 없을 거야.",
+"vi": "Nem lesz semmi baj."
+},
+{
+"ko": "무슨 일 있었어?",
+"vi": "Mi történt?"
+},
+{
+"ko": "아무 일도 없었어.",
+"vi": "Nem történt semmi."
+},
+{
+"ko": "내가 사랑하는 거 알잖아.",
+"vi": "Tudod, hogy szeretlek."
+},
+{
+"ko": "어떻게 알아?",
+"vi": "Honnan tudod?"
+},
+{
+"ko": "네 마음대로 해.",
+"vi": "Ahogy akarod."
+},
+{
+"ko": "네 말대로야.",
+"vi": "Ahogy mondod."
+},
+{
+"ko": "다른 사람들이랑 달라.",
+"vi": "Nem olyan, mint a többi ember."
+},
+{
+"ko": "이게 다야.",
+"vi": "Ennyi."
+},
+{
+"ko": "그만!",
+"vi": "Elég!"
+},
+{
+"ko": "이제 그만해!",
+"vi": "Elég volt!"
+},
+{
+"ko": "내버려 둬!",
+"vi": "Hagyd!"
+},
+{
+"ko": "나 좀 내버려 둬!",
+"vi": "Hagyj!"
+},
+{
+"ko": "도와줘!",
+"vi": "Segíts!"
+},
+{
+"ko": "도와드릴까요?",
+"vi": "Segíthetek?"
+},
+{
+"ko": "나 좀 도와줄래?",
+"vi": "Segítesz nekem?"
+},
+{
+"ko": "이리 줘!",
+"vi": "Add ide!"
+},
+{
+"ko": "여기요. · 말씀하세요.",
+"vi": "Tessék."
+},
+{
+"ko": "네? 뭐라고요?",
+"vi": "Tessék?"
+},
+{
+"ko": "물론이지.",
+"vi": "Persze."
+},
+{
+"ko": "당연하지!",
+"vi": "Hát persze!"
+},
+{
+"ko": "아마도.",
+"vi": "Talán."
+},
+{
+"ko": "확실해?",
+"vi": "Biztos?"
+},
+{
+"ko": "확실하지 않아.",
+"vi": "Nem vagyok biztos benne."
+},
+{
+"ko": "정말?",
+"vi": "Tényleg?"
+},
+{
+"ko": "진짜로?",
+"vi": "Komolyan?"
+},
+{
+"ko": "괜찮아.",
+"vi": "Nem baj."
+},
+{
+"ko": "시간이 없어.",
+"vi": "Nincs időm."
+},
+{
+"ko": "시간 있어?",
+"vi": "Van időd?"
+},
+{
+"ko": "넌 맨날 그렇게 말해.",
+"vi": "Mindig ezt mondod."
+},
+{
+"ko": "동의해.",
+"vi": "Egyetértek."
+},
+{
+"ko": "날 믿어!",
+"vi": "Higgy nekem!"
+},
+{
+"ko": "그래서 온 거야.",
+"vi": "Ezért jöttem."
+},
+{
+"ko": "이제 됐어!",
+"vi": "Ebből elég!"
+},
+{
+"ko": "일어나!",
+"vi": "Állj fel!"
+},
+{
+"ko": "앉아!",
+"vi": "Ülj le!"
+},
+{
+"ko": "집어! · (전화) 받아!",
+"vi": "Vedd fel!"
+},
+{
+"ko": "한마디도 못 알아듣겠어.",
+"vi": "Egy szót sem értek."
+},
+{
+"ko": "그러니까, 계획이 뭐야?",
+"vi": "Szóval, mi a terv?"
+},
+{
+"ko": "이건 내 일이야.",
+"vi": "Ez az én dolgom."
+},
+{
+"ko": "그건 네 일이야.",
+"vi": "Ez a te dolgod."
+},
+{
+"ko": "여기가 우리 집이야.",
+"vi": "Ez a mi házunk."
+},
+{
+"ko": "이건 그 사람 책이야.",
+"vi": "Ez az ő könyve."
+},
+{
+"ko": "내 친구들이 여기 있어.",
+"vi": "A barátaim itt vannak."
+},
+{
+"ko": "친구랑 있어.",
+"vi": "A barátommal vagyok."
+},
+{
+"ko": "집 안에 있어.",
+"vi": "A házban van."
+},
+{
+"ko": "탁자 위에 있어.",
+"vi": "Az asztalon van."
+},
+{
+"ko": "집에 가.",
+"vi": "Haza megyek."
+},
+{
+"ko": "집이야.",
+"vi": "Otthon vagyok."
+},
+{
+"ko": "당신과 함께 갈게요.",
+"vi": "Magával megyek."
+},
+{
+"ko": "원하는 사람은 와도 돼.",
+"vi": "Aki akar, jöhet."
+},
+{
+"ko": "저는 외국인이에요.",
+"vi": "Külföldi vagyok."
+},
+{
+"ko": "저는 헝가리 사람이 아니에요.",
+"vi": "Nem vagyok magyar."
+},
+{
+"ko": "배고파.",
+"vi": "Éhes vagyok."
+},
+{
+"ko": "피곤해.",
+"vi": "Fáradt vagyok."
+},
+{
+"ko": "너 정말 예쁘다.",
+"vi": "Nagyon szép vagy."
+},
+{
+"ko": "건배! · (재채기에) 몸조심!",
+"vi": "Egészségedre!"
+},
+{
+"ko": "맛있게 드세요!",
+"vi": "Jó étvágyat!"
+},
+{
+"ko": "생일 축하해!",
+"vi": "Boldog születésnapot!"
+},
+{
+"ko": "행운을 빌어!",
+"vi": "Sok szerencsét!"
+},
+{
+"ko": "몸조심해!",
+"vi": "Vigyázz magadra!"
+},
+{
+"ko": "보충 — 앞에 안 나온 L0 낱말(접미사·어미)을 채움"
+},
+{
+"ko": "아니, 맞아!",
+"vi": "De igen!"
+},
+{
+"ko": "근데 왜?",
+"vi": "De miért?"
+},
+{
+"ko": "와, 좋다!",
+"vi": "De jó!"
+},
+{
+"ko": "하고 싶은데 못 해.",
+"vi": "Szeretnék, de nem tudok."
+},
+{
+"ko": "지금 가게에서 오는 길이야.",
+"vi": "Most jövök a boltból."
+},
+{
+"ko": "부다페스트에 가요.",
+"vi": "Budapestre megyek."
+},
+{
+"ko": "가게에 가.",
+"vi": "Megyek a boltba."
+},
+{
+"ko": "집 안으로 들어와!",
+"vi": "Gyere be a házba!"
+},
+{
+"ko": "네 친구한테 말해 줘!",
+"vi": "Mondd meg a barátodnak!"
+},
+{
+"ko": "이건 말이 안 돼.",
+"vi": "Ennek nincs értelme."
+},
+{
+"ko": "모두 안녕하세요!",
+"vi": "Jó napot kívánok mindenkinek!"
+},
+{
+"ko": "그 사람이 뭐라고 했어?",
+"vi": "Mit mondott?"
+},
+{
+"ko": "그 사람은 여기 살았어.",
+"vi": "Itt lakott."
+},
+{
+"ko": "그 사람은 널 정말 사랑했어.",
+"vi": "Nagyon szeretett téged."
+},
+{
+"ko": "그 사람은 아무것도 못 알아들었어.",
+"vi": "Nem értett semmit."
+},
+{
+"ko": "우린 잘 지내.",
+"vi": "Jól vagyunk."
+},
+{
+"ko": "우리 이제 뭐 해?",
+"vi": "Mit csinálunk most?"
+},
+{
+"ko": "우리 집에 가.",
+"vi": "Megyünk haza."
+},
+{
+"ko": "우리도 알아.",
+"vi": "Tudjuk."
+},
+{
+"ko": "우리가 해낼게.",
+"vi": "Megcsináljuk."
+},
+{
+"ko": "어떻게 될지 우리도 몰라.",
+"vi": "Nem tudjuk, mi lesz."
+},
+{
+"ko": "그 사람은 그걸 정말 좋아해.",
+"vi": "Nagyon szereti."
+},
+{
+"ko": "그 사람은 이해 못 해.",
+"vi": "Nem érti."
+},
+{
+"ko": "그 사람은 TV 를 보고 있어.",
+"vi": "Ő nézi a tévét."
+},
+{
+"ko": "이건 그 사람들 집이야.",
+"vi": "Ez az ő házuk."
+},
+{
+"ko": "친구를 위해서라면 뭐든 해.",
+"vi": "Mindent megteszek a barátomért."
+},
+{
+"ko": "모든 게 고마워요.",
+"vi": "Köszönöm mindenért."
+},
+{
+"ko": "그 뒤로 못 봤어.",
+"vi": "Azóta nem láttam."
+},
+{
+"ko": "오래 기다리고 있어.",
+"vi": "Régóta várok."
+},
+{
+"ko": "빨리!",
+"vi": "Gyorsan!"
+},
+{
+"ko": "천천히!",
+"vi": "Lassan!"
+},
+{
+"ko": "일찍 왔어.",
+"vi": "Korán jöttem."
+},
+{
+"ko": "정말이야?",
+"vi": "Igazán?"
+},
+{
+"ko": "틀림없이 올 거야.",
+"vi": "Biztosan jön."
+},
+{
+"ko": "마실 것 좀 있어?",
+"vi": "Van valami innivaló?"
+},
+{
+"ko": "좋은 해결책이야.",
+"vi": "Ez jó megoldás."
+},
+{
+"ko": "이거 파는 거예요?",
+"vi": "Ez eladó?"
+},
+{
+"ko": "헝가리어 기본 문형 1"
+},
+{
+"ko": "회화에 바로 쓰는 핵심 패턴 10개 × 예문 3"
+},
+{
+"ko": "인칭·소개·질문"
+},
+{
+"ko": "동사·시간·장소"
+},
+{
+"ko": "나는 ~이다"
+},
+{
+"ko": "van 동사 1인칭 vagyok."
+},
+{
+"ko": "나는 존이야.",
+"vi": "John vagyok."
+},
+{
+"ko": "나는 학생이야.",
+"vi": "Diák vagyok."
+},
+{
+"ko": "나는 피곤해.",
+"vi": "Fáradt vagyok."
+},
+{
+"ko": "내 이름은 ~"
+},
+{
+"ko": "nevem = 내 이름."
+},
+{
+"ko": "내 이름은 안나야.",
+"vi": "A nevem Anna."
+},
+{
+"ko": "네 이름이 뭐야?",
+"vi": "Hogy hívnak?"
+},
+{
+"ko": "그는 페테르라고 해.",
+"vi": "Őt Péternek hívják."
+},
+{
+"ko": "어디에서 왔어?"
+},
+{
+"ko": "-ból/-ből = ~에서."
+},
+{
+"ko": "다른 나라에서 왔어.",
+"vi": "Egy másik országból jövök."
+},
+{
+"ko": "그는 세게드에서 와.",
+"vi": "Ő Szegedről jön."
+},
+{
+"ko": "있다"
+},
+{
+"ko": "van = 있다, nincs = 없다."
+},
+{
+"ko": "나 시간 있어.",
+"vi": "Van időm."
+},
+{
+"ko": "형제 있어?",
+"vi": "Van testvéred?"
+},
+{
+"ko": "나 돈 없어.",
+"vi": "Nincs pénzem."
+},
+{
+"ko": "무엇을"
+},
+{
+"ko": "의문사 mit."
+},
+{
+"ko": "~ 주세요"
+},
+{
+"ko": "kérek = 부탁합니다."
+},
+{
+"ko": "물 주세요.",
+"vi": "Vizet kérek."
+},
+{
+"ko": "계산서 주세요.",
+"vi": "Számlát kérek."
+},
+{
+"ko": "나는 ~할 수 있다"
+},
+{
+"ko": "tud + 동사원형."
+},
+{
+"ko": "나 헝가리어 할 수 있어.",
+"vi": "Tudok magyarul."
+},
+{
+"ko": "우리 내일 갈 수 있어.",
+"vi": "Holnap tudunk menni."
+},
+{
+"ko": "~는 어디에 있어?"
+},
+{
+"ko": "장소 묻기."
+},
+{
+"ko": "역이 어디예요?",
+"vi": "Hol van az állomás?"
+},
+{
+"ko": "어디 살아?",
+"vi": "Hol laksz?"
+},
+{
+"ko": "우리 어디야?",
+"vi": "Hol vagyunk?"
+},
+{
+"ko": "~시에"
+},
+{
+"ko": "시각 + -kor."
+},
+{
+"ko": "7시에.",
+"vi": "Hétkor."
+},
+{
+"ko": "우리 8시에 만나.",
+"vi": "Nyolckor találkozunk."
+},
+{
+"ko": "몇 시에?",
+"vi": "Hány órakor?"
+},
+{
+"ko": "~였다"
+},
+{
+"ko": "van 의 과거 volt."
+},
+{
+"ko": "좋았어.",
+"vi": "Jó volt."
+},
+{
+"ko": "영화 좋았어.",
+"vi": "A film szép volt."
+},
+{
+"ko": "나 어제 피곤했어.",
+"vi": "Tegnap fáradt voltam."
+},
+{
+"ko": "언어감각 익히기"
+},
+{
+"ko": "L1 장소 어미부터 L10 존댓말까지 · 대화 통째로 외우기"
+},
+{
+"ko": "안쪽 장소 — -ban · -ba · -ból"
+},
+{
+"ko": "어디에 · 어디로 · 어디에서 (안쪽)"
+},
+{
+"ko": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 색칠한 어미가 저절로 익어요."
+},
+{
+"ko": "어디야? 난 벌써 카페{에|1} 앉아 있어.",
+"vi": "Hol vagy? Már a kávézó{ban|1} ülök."
+},
+{
+"ko": "나",
+"vi": "Bocsi, még a metró{ban|1} vagyok."
+},
+{
+"ko": "미안, 아직 지하철{에|1} 있어.",
+"vi": "Bocsi, még a metró{ban|1} vagyok."
+},
+{
+"ko": "여기 모퉁이 카페{로|2} 오는 거 맞지?",
+"vi": "Ugye ide jössz, a sarki kávézó{ba|2}?"
+},
+{
+"ko": "응. 5분 뒤에 지하철{에서|3} 내려.",
+"vi": "Igen. Öt perc múlva kiszállok a metró{ból|3}."
+},
+{
+"ko": "가방{에|1} 우산 있어? 비 와.",
+"vi": "Van esernyő a táskád{ban|1}? Esik."
+},
+{
+"ko": "없어. 집에, 내 방{에|1} 두고 왔어.",
+"vi": "Nincs. Otthon hagytam, a szobám{ban|1}."
+},
+{
+"ko": "그럼 가게{로|2} 뛰어 들어가, 거기서 하나 살 수 있어.",
+"vi": "Akkor fuss be az üzlet{be|2}, ott vehetsz egyet."
+},
+{
+"ko": "좋은 생각. 벌써 가게 안{에|1} 들어왔어.",
+"vi": "Jó ötlet. Már bent vagyok a bolt{ban|1}."
+},
+{
+"ko": "새 우산 들고 가게{에서|3} 나왔어.",
+"vi": "Kijöttem a bolt{ból|3} egy új esernyővel."
+},
+{
+"ko": "드디어! 카페{로|2} 들어와, 네 커피 벌써 식는다.",
+"vi": "Végre! Gyere be a kávézó{ba|2}, már kihűl a kávéd."
+},
+{
+"ko": "-ban·-ben — 「안에 있다」. 단어 모음이 a·o·u 쪽이면 -ban, e·i·ö·ü 쪽이면 -ben (모음조화)."
+},
+{
+"ko": "-ba·-be — 「안으로 간다」. 한국어는 「카페에 있어 / 카페에 가」 둘 다 「에」지만 헝가리어는 갈라요."
+},
+{
+"ko": "-ból·-ből — 「안에서 밖으로」. 지하철에서 내리다 = metróból kiszáll."
+},
+{
+"ko": "안쪽 장소 한눈에"
+},
+{
+"ko": "-ban / -ben  ~안에"
+},
+{
+"ko": "있는 곳(안쪽). 뒷모음(a·á·o·ó·u·ú) 단어는 -ban, 앞모음(e·é·i·í·ö·ő·ü·ű)은 -ben."
+},
+{
+"ko": "책은 가방 안에 있어요.",
+"vi": "A könyv a táskában van."
+},
+{
+"ko": "아이들이 정원에서 놀아요.",
+"vi": "A gyerekek a kertben játszanak."
+},
+{
+"ko": "-ba / -be  ~안으로"
+},
+{
+"ko": "들어가는 곳. 「어디로?」= Hová?"
+},
+{
+"ko": "가게에 들어가요.",
+"vi": "Bemegyek a boltba."
+},
+{
+"ko": "우유를 냉장고에 넣어!",
+"vi": "Tedd a tejet a hűtőbe!"
+},
+{
+"ko": "-ból / -ből  ~안에서 (밖으로) · ~로 만든"
+},
+{
+"ko": "나오는 곳. 재료에도 써요."
+},
+{
+"ko": "방금 영화관에서 나왔어요.",
+"vi": "Most jöttem ki a moziból."
+},
+{
+"ko": "이 컵은 유리로 돼 있어요.",
+"vi": "Ez a pohár üvegből van."
+},
+{
+"ko": "겉면·사람 곁 — -on · -ra · -ról · -nál · -hoz · -tól"
+},
+{
+"ko": "위에 · 위로 · 위에서 · 사람 곁"
+},
+{
+"ko": "열쇠 책상 위{에|1} 있어?",
+"vi": "A kulcs az asztal{on|1} van?"
+},
+{
+"ko": "아니, 선반 위{에|1}. 책상{에|2} 올려 둘래?",
+"vi": "Nem, a polc{on|1}. Tedd az asztal{ra|2}, jó?"
+},
+{
+"ko": "선반{에서|3} 내릴게... 찾았다!",
+"vi": "Leveszem a polc{ról|3}... megvan!"
+},
+{
+"ko": "오늘 저녁은 Anna {네서|4} 먹어.",
+"vi": "Ma este Anná{nál|4} vacsorázunk."
+},
+{
+"ko": "Anna {네로|5}? 언제 출발해?",
+"vi": "Anná{hoz|5}? Mikor indulunk?"
+},
+{
+"ko": "7시에. 그 전에 의사{한테|5} 다녀올게.",
+"vi": "Hétkor. Előtte elmegyek az orvos{hoz|5}."
+},
+{
+"ko": "나는 그동안 우체국{에|2} 갈게.",
+"vi": "Én addig a postá{ra|2} megyek."
+},
+{
+"ko": "의사{한테서|6} 곧장 Anna {네로|5} 갈게.",
+"vi": "Az orvos{tól|6} egyenesen Anná{hoz|5} megyek."
+},
+{
+"ko": "좋아. Anna 새 집{에 대해|3} 들었어?",
+"vi": "Rendben. Hallottál már Anna új lakásá{ról|3}?"
+},
+{
+"ko": "응, 10층{에|1} 있대. 전망이 끝내준대.",
+"vi": "Igen, a tizedik emelet{en|1} van, csodás a kilátás."
+},
+{
+"ko": "헝가리어의 「에」는 세 묶음 — 안(-ban), 위·겉(-on), 사람·가게 곁(-nál). 셋 다 「있다 / 가다 / 오다」로 또 갈려요."
+},
+{
+"ko": "-on 은 앞 소리에 맞춰 -n·-on·-en·-ön (asztalon, emeleten). 헝가리 도시도 대개 -on 쪽 (Budapesten)."
+},
+{
+"ko": "우체국·시장처럼 늘 -ra 를 쓰는 곳이 있어요 (postára, piacra) — 외워 두면 돼요."
+},
+{
+"ko": "사람한테 갈 때 -hoz·-hez·-höz (세 가지), 사람한테서 -tól·-től."
+},
+{
+"ko": "겉면·사람 곁 한눈에"
+},
+{
+"ko": "-n / -on / -en / -ön  ~위에 · 겉에"
+},
+{
+"ko": "붙어 있는 곳. 도시·층에도."
+},
+{
+"ko": "그림이 벽에 걸려 있어요.",
+"vi": "A kép a falon van."
+},
+{
+"ko": "부다페스트에 살아요.",
+"vi": "Budapesten lakom."
+},
+{
+"ko": "-ra / -re  ~위로 · ~에 (가다)"
+},
+{
+"ko": "올려놓는 곳, 가는 곳."
+},
+{
+"ko": "선반에 올려요.",
+"vi": "Felteszem a polcra."
+},
+{
+"ko": "내일 시장에 가요.",
+"vi": "Holnap a piacra megyek."
+},
+{
+"ko": "-ról / -ről  ~위에서 · ~에 대해"
+},
+{
+"ko": "떨어지는 곳, 이야기의 주제."
+},
+{
+"ko": "컵이 책상에서 떨어졌어요.",
+"vi": "Leesett a pohár az asztalról."
+},
+{
+"ko": "너희 뭐에 대해 얘기해?",
+"vi": "Miről beszéltek?"
+},
+{
+"ko": "-nál · -hoz · -tól  사람 곁"
+},
+{
+"ko": "~네 집에서 / ~한테 / ~한테서."
+},
+{
+"ko": "페테르네 집에서 자요.",
+"vi": "Péternél alszom."
+},
+{
+"ko": "내일 치과에 가요.",
+"vi": "Holnap megyek a fogorvoshoz."
+},
+{
+"ko": "목적어 -t 와 관사 a·az"
+},
+{
+"ko": "을/를 = -t"
+},
+{
+"ko": "점원",
+"vi": "Jó napot! Mit kér?"
+},
+{
+"ko": "안녕하세요! 뭐 드릴까요?",
+"vi": "Jó napot! Mit kér?"
+},
+{
+"ko": "빵{을|1} 하나, 키플리{를|1} 두 개 주세요.",
+"vi": "Egy kenyer{et|1} és két kifli{t|1} kérek."
+},
+{
+"ko": "사과{도|1} 드릴까요? 오늘 아주 달아요.",
+"vi": "Kér almá{t|1} is? Ma nagyon édes."
+},
+{
+"ko": "네, 1킬로{를|1}... 아니 반 킬로요.",
+"vi": "Igen, egy kiló{t|1}... vagyis fél kilót."
+},
+{
+"ko": "여기요. 다른 건요?",
+"vi": "Tessék. Mást?"
+},
+{
+"ko": "우유 있어요? 우유{가|1} 안 보여요.",
+"vi": "Van tej? Nem látom a tej{et|1}."
+},
+{
+"ko": "저기 냉장고 옆에 있어요.",
+"vi": "Ott van, a hűtő mellett."
+},
+{
+"ko": "찾았어요. 카드{도|1} 받으세요?",
+"vi": "Megvan. Elfogadnak kártyá{t|1}?"
+},
+{
+"ko": "그럼요. 봉투{를|1} 드릴까요?",
+"vi": "Persze. Kér szatyr{ot|1}?"
+},
+{
+"ko": "괜찮아요, 가방{을|1} 가져왔어요. 감사합니다!",
+"vi": "Nem kell, hoztam táská{t|1}. Köszönöm!"
+},
+{
+"ko": "목적어 끝에 -t. 한국어는 「을/를」을 자주 빼거나 「가·도」로 바꾸지만 헝가리어는 꼭 -t 를 붙여요 (우유가 안 보여요 = Nem látom a tejet)."
+},
+{
+"ko": "-t 앞에 모음이 끼거나 줄기가 바뀌어요: kenyér→kenyeret, szatyor→szatyrot. a·e 로 끝나면 길어져요: alma→almát."
+},
+{
+"ko": "관사는 자음 앞 a, 모음 앞 az (a tej / az alma)."
+},
+{
+"ko": "목적어 -t 와 관사 a·az 한눈에"
+},
+{
+"ko": "-t  ~을/를"
+},
+{
+"ko": "모음으로 끝나면 바로 -t, 자음 뒤에는 -ot·-et·-öt·-at 이 붙기도."
+},
+{
+"ko": "커피 주세요.",
+"vi": "Kávét kérek."
+},
+{
+"ko": "그 집 보여?",
+"vi": "Látod a házat?"
+},
+{
+"ko": "a / az  그 (정관사)"
+},
+{
+"ko": "자음 앞 a, 모음 앞 az. 「그」라고 옮기지 않아도 돼요."
+},
+{
+"ko": "버스가 늦어요.",
+"vi": "A busz késik."
+},
+{
+"ko": "식당이 문을 닫았어요.",
+"vi": "Az étterem zárva van."
+},
+{
+"ko": "egy  하나 · 어떤 (부정관사)"
+},
+{
+"ko": "「하나」이기도 하고 그냥 「어떤」이기도."
+},
+{
+"ko": "질문이 하나 있어요.",
+"vi": "Egy kérdésem van."
+},
+{
+"ko": "좋은 영화를 하나 봤어.",
+"vi": "Láttam egy jó filmet."
+},
+{
+"ko": "정·부정 활용 — látok / látom"
+},
+{
+"ko": "「그것」을 알면 다른 어미"
+},
+{
+"ko": "뭐{를|1} 봐?",
+"vi": "Mit néz{el|1}?"
+},
+{
+"ko": "옛날 영화{를|1} 하나 봐.",
+"vi": "Egy régi filmet néz{ek|1}."
+},
+{
+"ko": "어떤 거? 나도 {그거|2} 알아?",
+"vi": "Melyiket? Ismer{em|2}?"
+},
+{
+"ko": "분명 {그거|2} 알 거야, 아빠가 제일 좋아하는 거.",
+"vi": "Biztos ismer{ed|2}, apa kedvence."
+},
+{
+"ko": "아, {그거|2}! 나도 좋아해.",
+"vi": "Ja, azt! Én is szeret{em|2}."
+},
+{
+"ko": "팝콘 먹을래? 지금 {조금|1} 만들게.",
+"vi": "Kérsz popcornt? Most csinál{ok|1} egy kicsit."
+},
+{
+"ko": "{먹을래|1}! 콜라도 {두 개|1} 가져올게.",
+"vi": "Kér{ek|1}! És hoz{ok|1} két kólát."
+},
+{
+"ko": "{그 콜라|2}는 냉장고에 있어.",
+"vi": "A kólát a hűtőben talál{od|2}."
+},
+{
+"ko": "찾았어. {영화|2} 틀어 줄래?",
+"vi": "Megvan. Elindít{od|2} a filmet?"
+},
+{
+"ko": "{틀게|2}. 이제 조용!",
+"vi": "Elindít{om|2}. Csend legyen!"
+},
+{
+"ko": "목적어가 「정해진 것」(a·az 이 붙은 것, 그것·이름)이면 정활용 -om·-od·-ja, 아니면(뭔가·하나·없음) 부정활용 -ok·-sz."
+},
+{
+"ko": "한국어에는 없는 구분이라 처음엔 낯설어요. 빨강(아무거나)과 파랑(그것)을 견줘 보세요."
+},
+{
+"ko": "정·부정 활용 한눈에"
+},
+{
+"ko": "부정활용  nézek · nézel · néz"
+},
+{
+"ko": "목적어가 없거나 「하나·뭔가·무엇」일 때."
+},
+{
+"ko": "뭐 읽어?",
+"vi": "Mit olvasol?"
+},
+{
+"ko": "편지를 한 통 써.",
+"vi": "Egy levelet írok."
+},
+{
+"ko": "정활용  nézem · nézed · nézi"
+},
+{
+"ko": "목적어가 「그것」일 때 — a/az 이 붙은 말, 이름, azt."
+},
+{
+"ko": "그 편지 읽고 있어?",
+"vi": "Olvasod a levelet?"
+},
+{
+"ko": "페테르를 알아요.",
+"vi": "Ismerem Pétert."
+},
+{
+"ko": "-lak / -lek  나 → 너"
+},
+{
+"ko": "「내가 너를」만 따로 있는 꼴."
+},
+{
+"ko": "내일 전화할게.",
+"vi": "Holnap felhívlak."
+},
+{
+"ko": "소유 — 내·네·그의를 끝에"
+},
+{
+"ko": "családom = 내 가족"
+},
+{
+"ko": "이건 {우리|1} 가족이야.",
+"vi": "Ez a család{om|1}."
+},
+{
+"ko": "이 사람 누구야? {네|2} 형제야?",
+"vi": "Ki ez? A testvér{ed|2}?"
+},
+{
+"ko": "응, {우리|1} 형. 페테르야.",
+"vi": "Igen, a bátyá{m|1}. Ő Péter."
+},
+{
+"ko": "그럼 이건 {그 사람|3} 강아지야?",
+"vi": "És ez az ő kutyá{ja|3}?"
+},
+{
+"ko": "아니, {우리 집|4} 개야. 보드리.",
+"vi": "Nem, ez a mi kutyá{nk|4}, Bodri."
+},
+{
+"ko": "{난|1} 개는 없고 고양이만 한 마리 있어.",
+"vi": "Nekem nincs kutyá{m|1}, csak egy macská{m|1}."
+},
+{
+"ko": "{네|2} 고양이 이름이 뭐야?",
+"vi": "Hogy hívják a macská{d|2}at?"
+},
+{
+"ko": "치르미. {우리|5} 부모님이 주셨어.",
+"vi": "Cirmi. A szüle{im|5} adták nekem."
+},
+{
+"ko": "{너|2} 걔 사진 있어?",
+"vi": "Van fénykép{ed|2} róla?"
+},
+{
+"ko": "당연하지, {내|1} 폰에 백 장쯤 있어.",
+"vi": "Persze, a telefon{om|1}on van vagy száz."
+},
+{
+"ko": "헝가리어는 「내·네·그의」를 명사 끝에 붙여요 — családom 내 가족, testvéred 네 형제, kutyája 그의 개."
+},
+{
+"ko": "「~가 있다」= Van + 소유 어미 (Van kutyám = 나는 개가 있어), 없으면 Nincs."
+},
+{
+"ko": "소유 어미 뒤에 다른 어미가 또 붙어요: macskád + at → macskádat, telefonom + on → telefonomon."
+},
+{
+"ko": "소유 한눈에"
+},
+{
+"ko": "-m · -d · -a/-e  내 · 네 · 그의"
+},
+{
+"ko": "모음 뒤엔 바로, 자음 뒤엔 -om·-em·-öm 처럼 모음을 끼워요."
+},
+{
+"ko": "내 열쇠 어디 있지?",
+"vi": "Hol a kulcsom?"
+},
+{
+"ko": "네 집 예쁘다.",
+"vi": "Szép a lakásod."
+},
+{
+"ko": "-nk · -tok · -uk  우리 · 너희 · 그들의"
+},
+{
+"ko": "여럿이 가진 것."
+},
+{
+"ko": "이게 우리 집이에요.",
+"vi": "Ez a házunk."
+},
+{
+"ko": "너희 차 어디 있어?",
+"vi": "Hol van az autótok?"
+},
+{
+"ko": "Van … -m / Nincs … -m  가지고 있다 / 없다"
+},
+{
+"ko": "「갖다」 동사 대신 「있다」+소유 어미."
+},
+{
+"ko": "나한테 생각이 하나 있어.",
+"vi": "Van egy ötletem."
+},
+{
+"ko": "과거 — -t / -tt 하나로"
+},
+{
+"ko": "과거는 하나뿐"
+},
+{
+"ko": "주말에 뭐 {했어|1}?",
+"vi": "Mit csinál{tál|1} hétvégén?"
+},
+{
+"ko": "토요일엔 마트라 산에 하이킹 {갔어|1}.",
+"vi": "Szombaton kirándul{tam|1} a Mátrában."
+},
+{
+"ko": "혼자 {갔어|1}?",
+"vi": "Egyedül men{tél|1}?"
+},
+{
+"ko": "아니, 친구들이랑. 많이 {웃었어|1}.",
+"vi": "Nem, a barátaimmal. Sokat nevet{tünk|1}."
+},
+{
+"ko": "일요일은?",
+"vi": "És vasárnap?"
+},
+{
+"ko": "일요일엔 그냥 {잤고|1} 요리{했어|1}.",
+"vi": "Vasárnap csak alud{tam|1} és főz{tem|1}."
+},
+{
+"ko": "뭘 요리{했어|1}?",
+"vi": "Mit főz{tél|1}?"
+},
+{
+"ko": "굴라시. 이번에 처음 혼자 {만들었어|1}.",
+"vi": "Gulyást. Most főz{tem|1} először egyedül."
+},
+{
+"ko": "그래서 잘 {됐어|1}?",
+"vi": "És sikerül{t|1}?"
+},
+{
+"ko": "거의. 좀 짰는데 다 {먹었어|1}.",
+"vi": "Majdnem. Kicsit sós lett, de mindet megett{ük|1}."
+},
+{
+"ko": "헝가리어 과거는 하나 — -t- 나 -tt- 를 넣고 그 뒤에 인칭 어미 (csináltam, nevettünk)."
+},
+{
+"ko": "-t 인지 -tt 인지는 끝소리에 따라: kirándult·aludt / nevetett·főzött. 외운 문장으로 감을 잡으세요."
+},
+{
+"ko": "과거 한눈에"
+},
+{
+"ko": "-t-  (자음 l·r·n·j 뒤 등)"
+},
+{
+"ko": "대개 짧은 -t-."
+},
+{
+"ko": "어제 영화관에 갔어요.",
+"vi": "Tegnap moziba mentem."
+},
+{
+"ko": "커피 한 잔 시켰어요.",
+"vi": "Kértem egy kávét."
+},
+{
+"ko": "-tt-  (-t 로 끝나는 동사·두 자음 뒤 등)"
+},
+{
+"ko": "모음을 끼운 -ott·-ett·-ött."
+},
+{
+"ko": "많이 웃었어요.",
+"vi": "Sokat nevettünk."
+},
+{
+"ko": "오늘 누가 요리했어?",
+"vi": "Ki főzött ma?"
+},
+{
+"ko": "volt  있었다 · ~였다"
+},
+{
+"ko": "van 의 과거."
+},
+{
+"ko": "콘서트 좋았어.",
+"vi": "Jó volt a koncert."
+},
+{
+"ko": "집에 있었어요.",
+"vi": "Otthon voltam."
+},
+{
+"ko": "동사 접두사 — el- · be- · ki- · fel- · meg- · le-"
+},
+{
+"ko": "접두사가 뒤로 떨어질 때"
+},
+{
+"ko": "가게 {다녀|1}올게, 뭐 필요해?",
+"vi": "{El|1}megyek a boltba, kérsz valamit?"
+},
+{
+"ko": "응! 우유 사 오고, 편지 좀 우체통에 {넣어|2} 줄래?",
+"vi": "Igen! Vegyél tejet, és {be|2}dobnád a levelet a postaládába?"
+},
+{
+"ko": "그래. 편지 어디 있어?",
+"vi": "Persze. Hol van a levél?"
+},
+{
+"ko": "책상 위에. 아, 쓰레기도 {내다|3} 버려 줄래?",
+"vi": "Az asztalon. Ja, és {ki|3}vinnéd a szemetet is?"
+},
+{
+"ko": "알았어, 그럼 넌 부엌 바닥을 {닦아|4}.",
+"vi": "Jó, de akkor te {fel|4}mosod a konyhát."
+},
+{
+"ko": "좋아, 금방 {해 놓을|5}게.",
+"vi": "Rendben, mindjárt {meg|5}csinálom."
+},
+{
+"ko": "열쇠가 안 보이네... 아, {찾았다|5}!",
+"vi": "Nem találom a kulcsot... ja, {meg|5}van!"
+},
+{
+"ko": "우유 {잊지|1} 마!",
+"vi": "Ne felejtsd {el|1} a tejet!"
+},
+{
+"ko": "안 {잊어|1}. 30분 뒤에 올게.",
+"vi": "Nem felejtem {el|1}. Fél óra múlva jövök."
+},
+{
+"ko": "{내려|6}가면 우편함도 {봐|5} 줘!",
+"vi": "Ha {le|6}mész, nézd {meg|5} a postaládát is!"
+},
+{
+"ko": "접두사는 방향·끝맺음을 더해요: el- 떠나다, be- 안으로, ki- 밖으로, fel- 위로, le- 아래로, meg- 끝까지."
+},
+{
+"ko": "부정(nem·ne)·명령·강조가 오면 접두사가 동사 뒤로 떨어져요: elfelejt → Ne felejtsd el! / megnéz → Nézd meg!"
+},
+{
+"ko": "동사 접두사 한눈에"
+},
+{
+"ko": "el-  떠나 · 다 해 버리다"
+},
+{
+"ko": "멀어지는 쪽. 끝까지 해 버리는 느낌도."
+},
+{
+"ko": "나 갈게.",
+"vi": "Elmegyek."
+},
+{
+"ko": "이름을 잊어버렸어.",
+"vi": "Elfelejtettem a nevét."
+},
+{
+"ko": "be- / ki-  안으로 / 밖으로"
+},
+{
+"ko": "-ba·-ból 과 짝을 이뤄요."
+},
+{
+"ko": "테라스로 나갈게.",
+"vi": "Kimegyek a teraszra."
+},
+{
+"ko": "meg-  끝까지 · 해냈다"
+},
+{
+"ko": "완료. 뜻을 「다」로 옮기면 쉬워요."
+},
+{
+"ko": "수프를 다 먹었어.",
+"vi": "Megettem a levest."
+},
+{
+"ko": "숙제 다 했어?",
+"vi": "Megírtad a házit?"
+},
+{
+"ko": "떨어지는 자리"
+},
+{
+"ko": "nem·ne, 명령, 초점(L8) 다음엔 「동사 + 접두사」."
+},
+{
+"ko": "안 갈래.",
+"vi": "Nem megyek el."
+},
+{
+"ko": "내일 전화해!",
+"vi": "Hívj fel holnap!"
+},
+{
+"ko": "어순·초점 — 강조는 동사 바로 앞"
+},
+{
+"ko": "누가 먹었어?"
+},
+{
+"ko": "{누가|1} 케이크 먹었어?",
+"vi": "{Ki|1} ette meg a tortát?"
+},
+{
+"ko": "{내가|1} 먹은 거 아니야! {페테르가|1} 먹었어.",
+"vi": "Nem {én|1} ettem meg! {Péter|1} ette meg."
+},
+{
+"ko": "페테르? 걔는 {어제|1} 왔었지, 오늘이 아니라.",
+"vi": "Péter? Ő {tegnap|1} volt itt, nem ma."
+},
+{
+"ko": "그럼 {개가|1} 먹었나 봐.",
+"vi": "Akkor {a kutya|1} ette meg."
+},
+{
+"ko": "개는 케이크 {안|2} 먹어.",
+"vi": "A kutya {nem|2} eszik tortát."
+},
+{
+"ko": "나는 {한 조각만|1} 먹었어.",
+"vi": "Én csak {egy szeletet|1} ettem."
+},
+{
+"ko": "한 조각? 케이크가 통째로 사라졌는데!",
+"vi": "Egy szeletet? Az egész torta eltűnt!"
+},
+{
+"ko": "알았어, 알았어... {두 조각|1} 먹었어.",
+"vi": "Jó, jó... {kettőt|1} ettem."
+},
+{
+"ko": "그럼 나머지는?",
+"vi": "És a maradékot?"
+},
+{
+"ko": "나머지는 {내가|1} 아니라 우리 형이 먹었어.",
+"vi": "A maradékot {nem én|1} ettem meg, hanem a bátyám."
+},
+{
+"ko": "헝가리어는 강조하고 싶은 말(새 정보·대답)을 동사 바로 앞에 둬요. 의문사(ki, mit, hol)도 그 자리."
+},
+{
+"ko": "그 자리에 무엇이 오면 접두사가 동사 뒤로: Megette. → Péter ette meg."
+},
+{
+"ko": "「A가 아니라 B」= nem A …, hanem B."
+},
+{
+"ko": "어순·초점 한눈에"
+},
+{
+"ko": "초점 자리  [강조할 말] + 동사"
+},
+{
+"ko": "대답이 되는 말을 동사 앞에."
+},
+{
+"ko": "(오늘 말고) 내일 와요.",
+"vi": "Holnap jövök."
+},
+{
+"ko": "전화한 건 페테르가 아니라 안나야.",
+"vi": "Anna hívott, nem Péter."
+},
+{
+"ko": "의문사 + 동사 + 접두사"
+},
+{
+"ko": "의문사도 초점 자리라 접두사가 떨어져요."
+},
+{
+"ko": "언제 집에 와?",
+"vi": "Mikor jössz haza?"
+},
+{
+"ko": "누가 전화했어?",
+"vi": "Ki hívott fel?"
+},
+{
+"ko": "nem 의 자리"
+},
+{
+"ko": "부정하는 말 바로 앞. 동사를 부정하면 동사 앞."
+},
+{
+"ko": "이해가 안 돼요.",
+"vi": "Nem értem."
+},
+{
+"ko": "오늘이 아니라 내일.",
+"vi": "Nem ma, hanem holnap."
+},
+{
+"ko": "가능·조건 — -hat/-het · -na/-ne"
+},
+{
+"ko": "~해도 돼 · ~할 텐데"
+},
+{
+"ko": "들어가도 {돼|1}?",
+"vi": "Bejö{het|1}ek?"
+},
+{
+"ko": "그럼. 여기 앉아도 {돼|1}.",
+"vi": "Persze. Leül{het|1}sz ide."
+},
+{
+"ko": "시간 {있으면|2} 나 좀 도와{줄래|2}?",
+"vi": "Ha len{ne|2} időd, segíte{nél|2} nekem?"
+},
+{
+"ko": "기꺼이 도와{주고 싶은데|2}, 지금 일하는 중이야.",
+"vi": "Szívesen segíte{nék|2}, de most dolgozom."
+},
+{
+"ko": "그럼 내일은 시간 {될까|2}?",
+"vi": "És holnap ráér{nél|2}?"
+},
+{
+"ko": "내일은 돼. 뭘 해야 돼?",
+"vi": "Holnap igen. Mit kell csinálni?"
+},
+{
+"ko": "방을 칠해야 {할 텐데|2}.",
+"vi": "Ki ké{ne|2} festeni a szobát."
+},
+{
+"ko": "페인트도 가져올 {수 있어|1}.",
+"vi": "Hoz{hat|1}ok festéket is."
+},
+{
+"ko": "그럼 정말 좋{겠다|2}!",
+"vi": "Az nagyszerű len{ne|2}!"
+},
+{
+"ko": "근데 피자는 네가 사는 거다, 알았지?",
+"vi": "De a pizzát te fizeted, rendben?"
+},
+{
+"ko": "-hat·-het = 「~해도 돼 / ~할 수 있어」 (허락·가능). Bejöhetek? 들어가도 돼요?"
+},
+{
+"ko": "-na·-ne = 「~할 텐데 / ~하겠다」 (조건·공손한 부탁). Ha … -na = 만약 ~라면."
+},
+{
+"ko": "kéne = kellene(해야 할 텐데)의 입말."
+},
+{
+"ko": "가능·조건 한눈에"
+},
+{
+"ko": "-hat / -het  ~해도 된다 · ~할 수 있다"
+},
+{
+"ko": "동사 줄기 뒤, 인칭 어미 앞."
+},
+{
+"ko": "여기서 카드로 계산해도 돼요?",
+"vi": "Itt fizethetek kártyával?"
+},
+{
+"ko": "너 가면 안 돼.",
+"vi": "Nem mehetsz el."
+},
+{
+"ko": "-na / -ne  ~할 텐데"
+},
+{
+"ko": "바람·조건. 부탁을 부드럽게."
+},
+{
+"ko": "커피 한 잔 마시고 싶다.",
+"vi": "Innék egy kávét."
+},
+{
+"ko": "도와줄래?",
+"vi": "Segítenél?"
+},
+{
+"ko": "Ha … -na  만약 ~라면"
+},
+{
+"ko": "두 쪽 다 -na/-ne."
+},
+{
+"ko": "부자라면 여행 다닐 텐데.",
+"vi": "Ha gazdag lennék, utaznék."
+}
+]

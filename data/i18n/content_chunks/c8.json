@@ -1,0 +1,2343 @@
+[
+{
+"ko": "죄송해요! 뭘 드릴까요?",
+"vi": "Bocsánat! Mit adhatok?"
+},
+{
+"ko": "bocsánat = 죄송합니다",
+"vi": "Bocsánat! Mit adhatok?"
+},
+{
+"ko": "롱 커피 하나요. 미소는 공짜였어요.",
+"vi": "Egy hosszú kávét kérek. A mosoly ingyen volt."
+},
+{
+"ko": "hosszú kávé = 롱 커피",
+"vi": "Egy hosszú kávét kérek. A mosoly ingyen volt."
+},
+{
+"ko": "동료와 점심"
+},
+{
+"ko": "점심시간. Bence 가 모퉁이 푀젤레크 집에 데려간다. 주인 아주머니가 Bence 를 너무 잘 안다"
+},
+{
+"ko": "점심 제안하기(ebédeljünk)와 메뉴 주문하기(…-t kérek, …-val)"
+},
+{
+"ko": "배고파? 가자, 어디 가서 점심 먹자!",
+"vi": "Éhes vagy már? Gyere, ebédeljünk valahol!"
+},
+{
+"ko": "ebédeljünk = 점심 먹자",
+"vi": "Éhes vagy már? Gyere, ebédeljünk valahol!"
+},
+{
+"ko": "좋아! 어디 가?",
+"vi": "Szívesen! Hova viszel?"
+},
+{
+"ko": "모퉁이 푀젤레크 집이야. 싸고 빠르고 맛있어.",
+"vi": "A sarki főzelékezőbe. Olcsó, gyors, és finom."
+},
+{
+"ko": "sarki = 모퉁이의",
+"vi": "A sarki főzelékezőbe. Olcsó, gyors, és finom."
+},
+{
+"ko": "푀젤레크? 그게 뭐야?",
+"vi": "Főzelék? Az meg mi az?"
+},
+{
+"ko": "az meg mi = 그건 또 뭐야",
+"vi": "Főzelék? Az meg mi az?"
+},
+{
+"ko": "걸쭉한 채소 죽 같은 거야. 호박, 완두, 그런 거.",
+"vi": "Sűrű zöldségpüré. Tök, borsó, ilyesmi."
+},
+{
+"ko": "뭐 드릴까, 얘들아?",
+"vi": "Mit kértek, fiúk?"
+},
+{
+"ko": "kértek = 너희가 주문한다",
+"vi": "Mit kértek, fiúk?"
+},
+{
+"ko": "호박 푀젤레크 하나 주세요, 완자랑요.",
+"vi": "Egy tökfőzeléket kérek, fasírttal."
+},
+{
+"ko": "fasírt = 다진 고기 완자",
+"vi": "Egy tökfőzeléket kérek, fasírttal."
+},
+{
+"ko": "너는 벤체? 또 고기 없이 감자?",
+"vi": "És te, Bence? Megint krumpli, hús nélkül?"
+},
+{
+"ko": "hús nélkül = 고기 없이",
+"vi": "És te, Bence? Megint krumpli, hús nélkül?"
+},
+{
+"ko": "와, 너 아는 분이야?",
+"vi": "Hű, ismer téged?"
+},
+{
+"ko": "ismer = 안다",
+"vi": "Hű, ismer téged?"
+},
+{
+"ko": "음, 우리 엄마야. 그래서 싼 거지.",
+"vi": "Hát, ő az anyukám. Ezért olcsó itt."
+},
+{
+"ko": "anyukám = 우리 엄마",
+"vi": "Hát, ő az anyukám. Ezért olcsó itt."
+},
+{
+"ko": "너도 케이크 조금 줄게, 응? 벤체 친구잖니.",
+"vi": "Neked is adok egy kis süteményt, jó? Bence barátja vagy."
+},
+{
+"ko": "barátja = 그의 친구",
+"vi": "Neked is adok egy kis süteményt, jó? Bence barátja vagy."
+},
+{
+"ko": "감사합니다! 벤체, 내일도 여기 오자.",
+"vi": "Köszönöm! Bence, holnap is ide jövünk."
+},
+{
+"ko": "휴가 한 방"
+},
+{
+"ko": "사장님 사무실 문을 살짝 두드린다. 다음 주 금요일 하루만 빠지고 싶다"
+},
+{
+"ko": "상사에게 휴가 신청하기(Szabadságot szeretnék kérni · Van egy perce?)"
+},
+{
+"ko": "실례합니다, 잠깐 방해해도 될까요?",
+"vi": "Elnézést, zavarhatom egy percre?"
+},
+{
+"ko": "zavarhatom = 방해해도 되나요",
+"vi": "Elnézést, zavarhatom egy percre?"
+},
+{
+"ko": "그럼요, 편하게 들어오세요. 무슨 일이에요?",
+"vi": "Persze, jöjjön be nyugodtan. Mi történt?"
+},
+{
+"ko": "Persze = 그럼요",
+"vi": "Persze, jöjjön be nyugodtan. Mi történt?"
+},
+{
+"ko": "휴가를 하루만 신청하고 싶어요.",
+"vi": "Szeretnék egy szabadnapot kérni. Csak egyet."
+},
+{
+"ko": "어느 날이요?",
+"vi": "Melyik napra?"
+},
+{
+"ko": "다음 주 금요일이요. 친구들이 페스트에 와요.",
+"vi": "Jövő péntekre. A barátaim jönnek Pestre."
+},
+{
+"ko": "jövő péntek = 다음 주 금요일",
+"vi": "Jövő péntekre. A barátaim jönnek Pestre."
+},
+{
+"ko": "다음 주 금요일이라... 잠깐만요, 달력 볼게요.",
+"vi": "Jövő péntek... Egy pillanat, megnézem a naptárt."
+},
+{
+"ko": "Egy pillanat = 잠깐",
+"vi": "Jövő péntek... Egy pillanat, megnézem a naptárt."
+},
+{
+"ko": "일 많은 거 알아요. 대신 토요일에 나올게요.",
+"vi": "Sok a munka, tudom. Szombaton bejövök helyette."
+},
+{
+"ko": "helyette = 대신",
+"vi": "Sok a munka, tudom. Szombaton bejövök helyette."
+},
+{
+"ko": "에이, 걱정 마세요. 다음 주 금요일은 8월 20일이요.",
+"vi": "Ugyan, ne aggódjon. Jövő péntek augusztus huszadika."
+},
+{
+"ko": "ugyan = 에이",
+"vi": "Ugyan, ne aggódjon. Jövő péntek augusztus huszadika."
+},
+{
+"ko": "그래서요? 뭐가 문제예요?",
+"vi": "És? Akkor mi a baj?"
+},
+{
+"ko": "mi a baj = 뭐가 문제",
+"vi": "És? Akkor mi a baj?"
+},
+{
+"ko": "국경일이요. 온 나라가 쉬는 날이라 우리도 문 닫아요.",
+"vi": "Nemzeti ünnep. Az egész ország szabadnapos, mi is bezárunk."
+},
+{
+"ko": "nemzeti ünnep = 국경일",
+"vi": "Nemzeti ünnep. Az egész ország szabadnapos, mi is bezárunk."
+},
+{
+"ko": "정말요? 그럼 취소할게요.",
+"vi": "Tényleg? Akkor visszavonom."
+},
+{
+"ko": "Tényleg = 정말",
+"vi": "Tényleg? Akkor visszavonom."
+},
+{
+"ko": "취소하지 마세요. 대신 월요일로 신청하세요.",
+"vi": "Ne vonja vissza. Kérjen inkább egy hétfőt."
+},
+{
+"ko": "「fél nyolc」 함정"
+},
+{
+"ko": "내일 아침 카페 재고 조사. Bence와 메신저로 몇 시에 만날지 정한다"
+},
+{
+"ko": "채팅으로 시간 정하기(Mikor érsz rá? · fél nyolc = 7시 반)"
+},
+{
+"ko": "안녕! 내일 카페 재고 조사야. 언제 돼?",
+"vi": "Szia! Holnap leltár a kávézóban. Mikor érsz rá?"
+},
+{
+"ko": "leltár = 재고 조사",
+"vi": "Szia! Holnap leltár a kávézóban. Mikor érsz rá?"
+},
+{
+"ko": "아침 괜찮아. 7시 반?",
+"vi": "Reggel oké. Fél nyolc jó?"
+},
+{
+"ko": "fél nyolc = 7시 반",
+"vi": "Reggel oké. Fél nyolc jó?"
+},
+{
+"ko": "7시 반? 와, 이르네. 그래도 좋아.",
+"vi": "Fél nyolc? Hú, korán van. De jó, legyen."
+},
+{
+"ko": "korán = 일찍",
+"vi": "Fél nyolc? Hú, korán van. De jó, legyen."
+},
+{
+"ko": "포가차도 사 갈게.",
+"vi": "Hozok pogácsát is."
+},
+{
+"ko": "pogácsa = 작은 짭짤빵",
+"vi": "Hozok pogácsát is."
+},
+{
+"ko": "당연하지! 그럼 내일. 👍",
+"vi": "Naná! Akkor holnap. 👍"
+},
+{
+"ko": "Naná = 당연하지",
+"vi": "Naná! Akkor holnap. 👍"
+},
+{
+"ko": "나 도착했어. 너 어디야?",
+"vi": "Megjöttem. Te hol vagy?"
+},
+{
+"ko": "hol vagy? = 어디야?",
+"vi": "Megjöttem. Te hol vagy?"
+},
+{
+"ko": "아직 침대야. 아직 7시 반밖에!",
+"vi": "Még ágyban. Még csak hét harminc!"
+},
+{
+"ko": "még csak = 아직 겨우",
+"vi": "Még ágyban. Még csak hét harminc!"
+},
+{
+"ko": "바로 그거. 네가 7시 반이라고 했잖아.",
+"vi": "Pont. Fél nyolcat mondtál."
+},
+{
+"ko": "pont = 바로",
+"vi": "Pont. Fél nyolcat mondtál."
+},
+{
+"ko": "잠깐, 7시 반이 8시 반 아니야?",
+"vi": "Várj, a fél nyolc nem nyolc harminc?"
+},
+{
+"ko": "nyolc harminc = 8시 30분",
+"vi": "Várj, a fél nyolc nem nyolc harminc?"
+},
+{
+"ko": "아니! 7시 반은 7시 30분이야. 😂",
+"vi": "Nem! A fél nyolc az hét harminc. 😂"
+},
+{
+"ko": "세상에. 20분이면 갈게!",
+"vi": "Úristen. Húsz perc, és ott vagyok!"
+},
+{
+"ko": "Úristen = 세상에",
+"vi": "Úristen. Húsz perc, és ott vagyok!"
+},
+{
+"ko": "그럼 포가차 세 개. 서둘러!",
+"vi": "Akkor három pogácsa. Siess!"
+},
+{
+"ko": "토요일 근무 스왑"
+},
+{
+"ko": "토요일에 병원 가야 한다. Bence에게 근무 바꿔 달라고 했는데 읽기만 하고 답이 없다"
+},
+{
+"ko": "근무 바꿔 달라고 부탁하기(cserélnél? · Légyszi!)"
+},
+{
+"ko": "안녕! 뭐 좀 물어봐도 돼?",
+"vi": "Szia! Kérdezhetek valamit?"
+},
+{
+"ko": "kérdezhetek = 물어봐도 될까",
+"vi": "Szia! Kérdezhetek valamit?"
+},
+{
+"ko": "토요일에 나랑 근무 바꿔 줄래? 병원 가야 해서.",
+"vi": "Szombaton cserélnél velem? Orvoshoz kell mennem."
+},
+{
+"ko": "cserélnél = 바꿔 줄래",
+"vi": "Szombaton cserélnél velem? Orvoshoz kell mennem."
+},
+{
+"ko": "벤체? 읽은 거 보이는데. 👀",
+"vi": "Bence? Látom, hogy olvastad. 👀"
+},
+{
+"ko": "olvastad = 읽었어",
+"vi": "Bence? Látom, hogy olvastad. 👀"
+},
+{
+"ko": "제발! 레테시도 사 갈게.",
+"vi": "Légyszi! Hozok rétest is."
+},
+{
+"ko": "Légyszi = 제발",
+"vi": "Légyszi! Hozok rétest is."
+},
+{
+"ko": "알았어, 레테시 두 개. 마지막 제안.",
+"vi": "Na jó, két rétest. Utolsó ajánlat."
+},
+{
+"ko": "Na jó = 알았어",
+"vi": "Na jó, két rétest. Utolsó ajánlat."
+},
+{
+"ko": "미안! 읽긴 했는데 오전 내내 손님 왔었어.",
+"vi": "Bocsi! Olvastam, de egész délelőtt jöttek a vendégek."
+},
+{
+"ko": "egész délelőtt = 오전 내내",
+"vi": "Bocsi! Olvastam, de egész délelőtt jöttek a vendégek."
+},
+{
+"ko": "괜찮아. 그래서 바꿔 줄 거야?",
+"vi": "Semmi gond. Szóval cserélünk?"
+},
+{
+"ko": "물론. 근데 토요일엔 나 어차피 나가 있어.",
+"vi": "Persze. De szombaton én amúgy is bent vagyok."
+},
+{
+"ko": "amúgy is = 어차피",
+"vi": "Persze. De szombaton én amúgy is bent vagyok."
+},
+{
+"ko": "어째서?",
+"vi": "Hogyhogy?"
+},
+{
+"ko": "Hogyhogy = 어째서",
+"vi": "Hogyhogy?"
+},
+{
+"ko": "토요일엔 우리 둘이야. 맘 편히 가, 혼자서도 돼.",
+"vi": "Szombaton ketten vagyunk. Nyugodtan menj, egyedül is megy."
+},
+{
+"ko": "egyedül = 혼자",
+"vi": "Szombaton ketten vagyunk. Nyugodtan menj, egyedül is megy."
+},
+{
+"ko": "너 최고야! 레테시 세 개 쏜다.",
+"vi": "Te vagy a legjobb! Három rétes jár."
+},
+{
+"ko": "jár = 줘야 한다",
+"vi": "Te vagy a legjobb! Három rétes jár."
+},
+{
+"ko": "두 개 약속했잖아. 두 개면 충분. 😇",
+"vi": "Kettőt ígértél. Kettő elég. 😇"
+},
+{
+"ko": "ígértél = 약속했어",
+"vi": "Kettőt ígértél. Kettő elég. 😇"
+},
+{
+"ko": "사과 장수 할머니"
+},
+{
+"ko": "Réka 와 동네 시장에서 사과를 산다. 가게 할머니가 헝가리어를 칭찬한다"
+},
+{
+"ko": "시장에서 사기와 헝가리어 배우는 이야기(látok/látom)"
+},
+{
+"ko": "좋은 하루 되세요! 뭘 드릴까요?",
+"vi": "Szép napot! Mit adhatok Önnek?"
+},
+{
+"ko": "Mit adhatok? = 뭘 드릴까요?",
+"vi": "Szép napot! Mit adhatok Önnek?"
+},
+{
+"ko": "안녕하세요! 사과 1킬로 주세요.",
+"vi": "Jó napot! Egy kiló almát szeretnék, kérem."
+},
+{
+"ko": "egy kiló = 1킬로",
+"vi": "Jó napot! Egy kiló almát szeretnék, kérem."
+},
+{
+"ko": "와, 헝가리어를 참 잘하시네요!",
+"vi": "Hű, de szépen beszél magyarul!"
+},
+{
+"ko": "Hű = 와",
+"vi": "Hű, de szépen beszél magyarul!"
+},
+{
+"ko": "감사해요, 근데 아직 배우는 중이에요. 반년 전에 시작했어요.",
+"vi": "Köszönöm, de még csak tanulok. Fél éve kezdtem."
+},
+{
+"ko": "fél éve = 반년 전부터",
+"vi": "Köszönöm, de még csak tanulok. Fél éve kezdtem."
+},
+{
+"ko": "제가 보기엔 아주 잘해요. 저도 도와줘요.",
+"vi": "Szerintem nagyon jól megy neki. Én is segítek neki."
+},
+{
+"ko": "Szerintem = 내가 보기에",
+"vi": "Szerintem nagyon jól megy neki. Én is segítek neki."
+},
+{
+"ko": "그럼 뭐가 제일 어려워요?",
+"vi": "És mi a legnehezebb magának?"
+},
+{
+"ko": "활용이요. látok, látom… 맨날 헷갈려요.",
+"vi": "A ragozás. Látok, látom... mindig keverem."
+},
+{
+"ko": "ragozás = 동사 활용",
+"vi": "A ragozás. Látok, látom... mindig keverem."
+},
+{
+"ko": "그건 그렇게 심각하지 않아요. 지금 뭐가 보여요?",
+"vi": "Az nem olyan vészes. Mit lát most?"
+},
+{
+"ko": "Mit lát? = 뭐가 보이세요?",
+"vi": "Az nem olyan vészes. Mit lát most?"
+},
+{
+"ko": "예쁜 사과 하나가 보여요.",
+"vi": "Látok egy szép almát."
+},
+{
+"ko": "látok = (무언가) 보인다",
+"vi": "Látok egy szép almát."
+},
+{
+"ko": "좋아요! 그럼 이 사과는?",
+"vi": "Jó van! És ezt az almát?"
+},
+{
+"ko": "ezt az almát = 이 사과를",
+"vi": "Jó van! És ezt az almát?"
+},
+{
+"ko": "이 사과를… 봐요(látom)!",
+"vi": "Ezt az almát... látom!"
+},
+{
+"ko": "látom = (그것을) 본다",
+"vi": "Ezt az almát... látom!"
+},
+{
+"ko": "완벽해요! 5점이에요.",
+"vi": "Tökéletes! Ötös jár."
+},
+{
+"ko": "ötös = 5점(헝가리 학교 만점)",
+"vi": "Tökéletes! Ötös jár."
+},
+{
+"ko": "5점이요? 할머니, 선생님이셨어요?",
+"vi": "Ötös? Néni, tanár tetszett lenni?"
+},
+{
+"ko": "tetszett lenni = ~이셨어요(어른께)",
+"vi": "Ötös? Néni, tanár tetszett lenni?"
+},
+{
+"ko": "40년 동안 국어를 가르쳤어. 자, 대답 잘했으니 사과 하나는 선물.",
+"vi": "Negyven évig tanítottam a magyart. Na, a szép válaszért egy alma ajándék."
+},
+{
+"ko": "Na = 자",
+"vi": "Negyven évig tanítottam a magyart. Na, a szép válaszért egy alma ajándék."
+},
+{
+"ko": "정말 감사합니다! 내일도 연습하러 올게요.",
+"vi": "Köszönöm szépen! Holnap is jövök gyakorolni."
+},
+{
+"ko": "gyakorolni = 연습하러",
+"vi": "Köszönöm szépen! Holnap is jövök gyakorolni."
+},
+{
+"ko": "공원 콘서트"
+},
+{
+"ko": "여름 저녁 공원 야외 콘서트. 세 사람 표는 전부 내 폰에 있다"
+},
+{
+"ko": "공연장 입구에서 표 보여 주기와 곤란할 때 말(Egy pillanat · Sajnos)"
+},
+{
+"ko": "자, 다 왔어? 곧 콘서트 시작해!",
+"vi": "Na, mindenki itt van már? Mindjárt kezdődik!"
+},
+{
+"ko": "나 왔어! 물이랑 돗자리 가져왔어.",
+"vi": "Itt vagyok! Hoztam vizet meg egy pokrócot."
+},
+{
+"ko": "pokróc = 담요, 돗자리",
+"vi": "Itt vagyok! Hoztam vizet meg egy pokrócot."
+},
+{
+"ko": "늦어서 미안. 트램이 엄청 느렸어.",
+"vi": "Bocsi a késésért. A villamos nagyon lassú volt."
+},
+{
+"ko": "괜찮아. 표는 너한테 있지, 맞지?",
+"vi": "Semmi baj. A jegyek nálad vannak, ugye?"
+},
+{
+"ko": "nálad = 너한테",
+"vi": "Semmi baj. A jegyek nálad vannak, ugye?"
+},
+{
+"ko": "물론, 내 폰에. 세 장 다.",
+"vi": "Persze, a telefonomon. Mindhárom jegy."
+},
+{
+"ko": "mindhárom = 셋 다",
+"vi": "Persze, a telefonomon. Mindhárom jegy."
+},
+{
+"ko": "안녕하세요! 표를 보여 주세요.",
+"vi": "Jó estét! Kérem a jegyeket."
+},
+{
+"ko": "a jegyeket kérem = 표 주세요",
+"vi": "Jó estét! Kérem a jegyeket."
+},
+{
+"ko": "잠시만요… 아, 안 돼. 폰 배터리가 나갔어.",
+"vi": "Egy pillanat... Jaj, ne. A telefonom lemerült."
+},
+{
+"ko": "lemerült = 배터리가 다 됐다",
+"vi": "Egy pillanat... Jaj, ne. A telefonom lemerült."
+},
+{
+"ko": "진짜? 하필 지금이야?",
+"vi": "Komolyan? Pont most?"
+},
+{
+"ko": "pont most = 하필 지금",
+"vi": "Komolyan? Pont most?"
+},
+{
+"ko": "진정해. 레카, 충전기 있어?",
+"vi": "Nyugi. Réka, van nálad töltő?"
+},
+{
+"ko": "있어, 근데 콘센트가 없잖아. 여긴 공원이야.",
+"vi": "Van, de konnektor nincs itt. Ez egy park."
+},
+{
+"ko": "죄송하지만 표 없이는 들여보내 드릴 수 없습니다.",
+"vi": "Sajnos jegy nélkül nem engedhetem be önöket."
+},
+{
+"ko": "잠깐만요! 어제 표를 찍어 뒀어요. 여기 있어요.",
+"vi": "Várjon! Tegnap lefényképeztem a jegyeket. Itt vannak."
+},
+{
+"ko": "lefényképez = 사진 찍어 두다",
+"vi": "Várjon! Tegnap lefényképeztem a jegyeket. Itt vannak."
+},
+{
+"ko": "좋습니다, 들어가세요. 즐거운 시간 되세요!",
+"vi": "Rendben, mehetnek. Jó szórakozást!"
+},
+{
+"ko": "Jó szórakozást! = 즐거운 시간 되세요",
+"vi": "Rendben, mehetnek. Jó szórakozást!"
+},
+{
+"ko": "안나, 왜 그걸 찍어 둔 거야?",
+"vi": "Anna, miért fényképezted le a jegyeket?"
+},
+{
+"ko": "miért = 왜",
+"vi": "Anna, miért fényképezted le a jegyeket?"
+},
+{
+"ko": "너를 아니까. 네 폰은 늘 배터리가 나가잖아. 😊",
+"vi": "Mert ismerlek. A telefonod mindig lemerül. 😊"
+},
+{
+"ko": "ismerlek = 너를 안다",
+"vi": "Mert ismerlek. A telefonod mindig lemerül. 😊"
+},
+{
+"ko": "아빠의 이름의 날"
+},
+{
+"ko": "Réka 아빠의 이름의 날 저녁에 초대받았다. 가기 전에 축하 인사를 배운다"
+},
+{
+"ko": "이름의 날 축하(Isten éltesse!)와 존댓말·반말 실수 수습"
+},
+{
+"ko": "오늘 아빠 이름의 날이야. 저녁에 우리 집에서 먹어.",
+"vi": "Ma van apu névnapja. Este nálunk vacsorázunk."
+},
+{
+"ko": "nálunk = 우리 집에서",
+"vi": "Ma van apu névnapja. Este nálunk vacsorázunk."
+},
+{
+"ko": "뭐 가져갈까? 꽃, 아니면 와인?",
+"vi": "Hozzak valamit? Virágot vagy bort?"
+},
+{
+"ko": "hoz zak = 가져갈까",
+"vi": "Hozzak valamit? Virágot vagy bort?"
+},
+{
+"ko": "와인 한 병이면 돼. 아빠는 레드를 좋아해.",
+"vi": "Egy üveg bor elég lesz. Apa a vöröset szereti."
+},
+{
+"ko": "vörös = 레드 와인",
+"vi": "Egy üveg bor elég lesz. Apa a vöröset szereti."
+},
+{
+"ko": "그리고 뭐라고 해야 해? 이름의 날 축하해요?",
+"vi": "És mit mondjak neki? Boldog névnapot?"
+},
+{
+"ko": "mit kell mondani? = 뭐라고 해야 해?",
+"vi": "És mit mondjak neki? Boldog névnapot?"
+},
+{
+"ko": "그것도 좋고, 아니면 존댓말로 \"Isten éltesse\".",
+"vi": "Az is jó, vagy „Isten éltesse”, magázva."
+},
+{
+"ko": "Isten éltesse = 만수무강하세요(존댓말)",
+"vi": "Az is jó, vagy „Isten éltesse”, magázva."
+},
+{
+"ko": "Isten éltesse. 오케이, 외웠어.",
+"vi": "Isten éltesse. Oké, megjegyeztem."
+},
+{
+"ko": "megjegyez = 외워 두다",
+"vi": "Isten éltesse. Oké, megjegyeztem."
+},
+{
+"ko": "얘들아, 들어와! 밖에 춥지.",
+"vi": "Sziasztok, gyertek be! Hideg van kint."
+},
+{
+"ko": "gyertek be = 들어와",
+"vi": "Sziasztok, gyertek be! Hideg van kint."
+},
+{
+"ko": "오, 레드 와인! 고맙구나, 정말 고마워.",
+"vi": "Ó, vörösbor! Köszönöm, nagyon kedves tőled."
+},
+{
+"ko": "천만에요. 그리고… Isten éltessen!",
+"vi": "Szívesen. És... Isten éltessen!"
+},
+{
+"ko": "éltessen = 만수무강해(반말)",
+"vi": "Szívesen. És... Isten éltessen!"
+},
+{
+"ko": "오, 벌써 말 놓는 거야? 좋아, 나 라슬로다! 😄",
+"vi": "Hű, már tegeződünk? Jól van, László vagyok! 😄"
+},
+{
+"ko": "tegeződünk = 서로 반말한다",
+"vi": "Hű, már tegeződünk? Jól van, László vagyok! 😄"
+},
+{
+"ko": "아, 죄송해요! \"éltesse\" 라고 하려던 거예요.",
+"vi": "Jaj, bocsánat! „Éltesse”, azt akartam mondani."
+},
+{
+"ko": "너무 늦었어. 아빠 벌써 엄청 좋아하셔. 😂",
+"vi": "Túl késő. Apa már nagyon örül neki. 😂"
+},
+{
+"ko": "örül = 기뻐하다",
+"vi": "Túl késő. Apa már nagyon örül neki. 😂"
+},
+{
+"ko": "진짜로, 편하게 말 놔. 팔린카 좀 할래?",
+"vi": "Komolyan, nyugodtan tegezz. Kérsz egy kis pálinkát?"
+},
+{
+"ko": "pálinka = 과일 증류주",
+"vi": "Komolyan, nyugodtan tegezz. Kérsz egy kis pálinkát?"
+},
+{
+"ko": "조금만요. 건배!(존댓말)",
+"vi": "Csak egy kicsit. Egészségére!"
+},
+{
+"ko": "Egészségére! = 건배(존댓말)",
+"vi": "Csak egy kicsit. Egészségére!"
+},
+{
+"ko": "건배! 말 놓으라고 했지!",
+"vi": "Egészségedre! Ugye mondtam: tegezz!"
+},
+{
+"ko": "Egészségedre! = 건배(반말)",
+"vi": "Egészségedre! Ugye mondtam: tegezz!"
+},
+{
+"ko": "오늘만 벌써 두 번. 내일이면 배울 거야, 아빠.",
+"vi": "Ma már kétszer. Holnapra megtanulja, apa."
+},
+{
+"ko": "holnapra = 내일까지",
+"vi": "Ma már kétszer. Holnapra megtanulja, apa."
+},
+{
+"ko": "자막 없이"
+},
+{
+"ko": "Anna 네 소파에서 헝가리 드라마를 처음으로 자막 없이 보기로 했다"
+},
+{
+"ko": "드라마 보며 묻고 답하기(Mit mondott? · Túl gyorsan beszélt)"
+},
+{
+"ko": "자, 오늘은 자막 없이 드라마 볼까?",
+"vi": "Na, ma felirat nélkül nézzük a sorozatot?"
+},
+{
+"ko": "felirat = 자막",
+"vi": "Na, ma felirat nélkül nézzük a sorozatot?"
+},
+{
+"ko": "자막 없이? 와, 진심이야?",
+"vi": "Felirat nélkül? Hű, te komolyan?"
+},
+{
+"ko": "komolyan = 진심",
+"vi": "Felirat nélkül? Hű, te komolyan?"
+},
+{
+"ko": "내 생각엔 쉽게 될 거야. 많이 늘었잖아.",
+"vi": "Szerintem simán megy. Sokat fejlődtél már."
+},
+{
+"ko": "fejlődtél = 늘었다",
+"vi": "Szerintem simán megy. Sokat fejlődtél már."
+},
+{
+"ko": "좋아, 근데 막히면 멈추자.",
+"vi": "Jó, de ha elakadok, állítsuk meg."
+},
+{
+"ko": "elakadok = 막히다",
+"vi": "Jó, de ha elakadok, állítsuk meg."
+},
+{
+"ko": "오케이. 차랑 포가차 가져왔어.",
+"vi": "Oké. Hoztam teát meg pogácsát."
+},
+{
+"ko": "pogácsa = 짭짤한 작은 빵",
+"vi": "Oké. Hoztam teát meg pogácsát."
+},
+{
+"ko": "잠깐, 이 남자 누구야? 아빠야?",
+"vi": "Várj, ki ez a csávó? Az apja?"
+},
+{
+"ko": "csávó = 남자",
+"vi": "Várj, ki ez a csávó? Az apja?"
+},
+{
+"ko": "아니, 삼촌. 그 사람도 거짓말하는 거야.",
+"vi": "Nem, a nagybátyja. És ő is hazudik ám."
+},
+{
+"ko": "hazudik = 거짓말하다",
+"vi": "Nem, a nagybátyja. És ő is hazudik ám."
+},
+{
+"ko": "방금 뭐라고 했어? 너무 빨리 말했어.",
+"vi": "Mit mondott az előbb? Túl gyorsan hadart."
+},
+{
+"ko": "hadart = 빨리 말하다",
+"vi": "Mit mondott az előbb? Túl gyorsan hadart."
+},
+{
+"ko": "내일 다 말한다고.",
+"vi": "Azt, hogy holnap mindent elmond."
+},
+{
+"ko": "elmond = 말하다",
+"vi": "Azt, hogy holnap mindent elmond."
+},
+{
+"ko": "아하, 그러니까 그 사람이 돈이 어디 있는지 아는 거네.",
+"vi": "Aha, szóval ő tudja, hol a pénz."
+},
+{
+"ko": "szóval = 그러니까",
+"vi": "Aha, szóval ő tudja, hol a pénz."
+},
+{
+"ko": "세상에, 진짜 다 알아듣네!",
+"vi": "Te jó ég, tényleg érted az egészet!"
+},
+{
+"ko": "다는 아니고. 핵심만. 😄",
+"vi": "Nem az egészet. Csak a lényeget. 😄"
+},
+{
+"ko": "lényeg = 핵심",
+"vi": "Nem az egészet. Csak a lényeget. 😄"
+},
+{
+"ko": "기억나? 1년 전엔 \"szia\"도 어려웠잖아.",
+"vi": "Emlékszel? Egy éve a „szia” is nehéz volt."
+},
+{
+"ko": "emlékszel = 기억나?",
+"vi": "Emlékszel? Egy éve a „szia” is nehéz volt."
+},
+{
+"ko": "기억해. 내 첫 헝가리어가 네 이름이었지.",
+"vi": "Emlékszem. Az első magyar szavam a te neved volt."
+},
+{
+"ko": "szavam = 내 단어",
+"vi": "Emlékszem. Az első magyar szavam a te neved volt."
+},
+{
+"ko": "첫 레초"
+},
+{
+"ko": "처음 만든 레초(lecsó) 사진을 올렸다. 친구들과 옆집 할머니가 댓글을 단다"
+},
+{
+"ko": "음식 사진 댓글 주고받기(Jól néz ki · Kolbásszal vagy anélkül?)"
+},
+{
+"ko": "자, 내 첫 레초 완성! 🍅🌶️",
+"vi": "Na, megvan az első lecsóm! 🍅🌶️"
+},
+{
+"ko": "lecsó = 파프리카 토마토 스튜",
+"vi": "Na, megvan az első lecsóm! 🍅🌶️"
+},
+{
+"ko": "와! 소시지 들어갔어, 안 들어갔어?",
+"vi": "Hű! Kolbász benne van vagy nincs?"
+},
+{
+"ko": "anélkül = 그것 없이",
+"vi": "Hű! Kolbász benne van vagy nincs?"
+},
+{
+"ko": "없어. 집에 소시지가 없었어.",
+"vi": "Nincs. Nem volt itthon kolbász."
+},
+{
+"ko": "그럼 그냥 파프리카 토마토네. 😏",
+"vi": "Akkor ez csak paprikás paradicsom. 😏"
+},
+{
+"ko": "paradicsom = 토마토",
+"vi": "Akkor ez csak paprikás paradicsom. 😏"
+},
+{
+"ko": "저거 무시해! 정말 맛있어 보여. 😍",
+"vi": "Hagyd őt! Nagyon jól néz ki. 😍"
+},
+{
+"ko": "jól néz ki = 좋아 보인다",
+"vi": "Hagyd őt! Nagyon jól néz ki. 😍"
+},
+{
+"ko": "고마워, 안나! 나중에 초대할게.",
+"vi": "Köszi, Anna! Majd meghívlak."
+},
+{
+"ko": "meghívlak = 너를 초대한다",
+"vi": "Köszi, Anna! Majd meghívlak."
+},
+{
+"ko": "아주 멋진 레초구나, 얘야!!!",
+"vi": "NAGYON SZÉP EZ A LECSÓ, KEDVESEM!!!"
+},
+{
+"ko": "kedvesem = 얘야(다정하게)",
+"vi": "NAGYON SZÉP EZ A LECSÓ, KEDVESEM!!!"
+},
+{
+"ko": "정말 감사합니다, 머르기트 할머니! 😊",
+"vi": "Köszönöm szépen, Margit néni! 😊"
+},
+{
+"ko": "왜 이렇게 소리 질러? 😂",
+"vi": "Miért kiabálsz így? 😂"
+},
+{
+"ko": "kiabál = 소리 지르다",
+"vi": "Miért kiabálsz így? 😂"
+},
+{
+"ko": "내가 소리 지르는 거 아냐. 폰이야.",
+"vi": "Nem én kiabálok. A telefon az."
+},
+{
+"ko": "csinálja = (그것을) 한다",
+"vi": "Nem én kiabálok. A telefon az."
+},
+{
+"ko": "레카, 너 머르기트 할머니 알아?",
+"vi": "Réka, ismered te Margit nénit?"
+},
+{
+"ko": "ismered = (그 사람을) 아니",
+"vi": "Réka, ismered te Margit nénit?"
+},
+{
+"ko": "음… 우리 할머니야. 🙈",
+"vi": "Hát... ő a nagymamám. 🙈"
+},
+{
+"ko": "nagymama = 할머니",
+"vi": "Hát... ő a nagymamám. 🙈"
+},
+{
+"ko": "뭐?! 우리 옆집 분인데!",
+"vi": "Mi?! Ő a szomszédom!"
+},
+{
+"ko": "알지, 얘야. 내일 소시지 가져갈게.",
+"vi": "Tudom, kedvesem. Holnap viszek kolbászt."
+},
+{
+"ko": "átvisz = 건너가 갖다주다",
+"vi": "Tudom, kedvesem. Holnap viszek kolbászt."
+},
+{
+"ko": "그럼 내일 진짜 레초야? 나 갈게! 🙋",
+"vi": "Akkor holnap igazi lecsó? Megyek! 🙋"
+},
+{
+"ko": "igazi = 진짜",
+"vi": "Akkor holnap igazi lecsó? Megyek! 🙋"
+},
+{
+"ko": "아 좀! 그럼 나도 가. 벤체도 온대. 😂",
+"vi": "Ne már! Akkor én is megyek, Bence is jön. 😂"
+},
+{
+"ko": "meg … is = ~도 또",
+"vi": "Ne már! Akkor én is megyek, Bence is jön. 😂"
+},
+{
+"ko": "아래층 할머니"
+},
+{
+"ko": "Réka 의 이사를 돕는 날. 무거운 상자를 나르다 계단에서 아래층 할머니와 마주친다"
+},
+{
+"ko": "이웃에게 정중히 사과·인사하기(Elnézést a zajért · Csókolom), 친구와는 반말"
+},
+{
+"ko": "자, 상자 세 개만 더 하면 끝이야.",
+"vi": "Na, még három doboz van, aztán kész."
+},
+{
+"ko": "kész = 끝난",
+"vi": "Na, még három doboz van, aztán kész."
+},
+{
+"ko": "좋아, 근데 여기 뭐가 들었어? 진짜 무거워!",
+"vi": "Jó, de mi van ebben? Annyira nehéz!"
+},
+{
+"ko": "ebben = 이 안에",
+"vi": "Jó, de mi van ebben? Annyira nehéz!"
+},
+{
+"ko": "오래된 접시랑 냄비야. 조심해!",
+"vi": "Régi tányérok meg lábasok. Vigyázz!"
+},
+{
+"ko": "vigyázz = 조심해",
+"vi": "Régi tányérok meg lábasok. Vigyázz!"
+},
+{
+"ko": "조심할게. 누구 안 깨우면 좋겠다.",
+"vi": "Vigyázok. Remélem, nem ébresztünk fel senkit."
+},
+{
+"ko": "오전 내내 이게 무슨 소음이야?",
+"vi": "Mi ez a zaj egész délelőtt?"
+},
+{
+"ko": "zaj = 소음",
+"vi": "Mi ez a zaj egész délelőtt?"
+},
+{
+"ko": "안녕하세요! 죄송해요, 오늘 여기로 이사 와요.",
+"vi": "Csókolom! Elnézést, ma költözöm ide."
+},
+{
+"ko": "csókolom = (어르신께) 안녕하세요",
+"vi": "Csókolom! Elnézést, ma költözöm ide."
+},
+{
+"ko": "시끄럽게 해서 죄송합니다. 곧 끝나요.",
+"vi": "Elnézést a zajért. Mindjárt végzünk."
+},
+{
+"ko": "a zajért = 소음에 대해",
+"vi": "Elnézést a zajért. Mindjárt végzünk."
+},
+{
+"ko": "여기로 이사 오신다고요? 어느 집으로요?",
+"vi": "Ide költözik? Melyik lakásba?"
+},
+{
+"ko": "költözöl = 이사한다",
+"vi": "Ide költözik? Melyik lakásba?"
+},
+{
+"ko": "4층, 12호로요.",
+"vi": "A negyedikre, a tizenkettesbe."
+},
+{
+"ko": "tizenkettes = 12호",
+"vi": "A negyedikre, a tizenkettesbe."
+},
+{
+"ko": "12호요? 거기 내 친구가 40년 살았는데.",
+"vi": "A tizenkettesbe? Ott lakott a barátnőm negyven évig."
+},
+{
+"ko": "negyven évig = 40년 동안",
+"vi": "A tizenkettesbe? Ott lakott a barátnőm negyven évig."
+},
+{
+"ko": "일로너 할머니 말씀이세요? 우리 할머니예요!",
+"vi": "Ilona nénire gondol? Ő a nagymamám!"
+},
+{
+"ko": "gondol = 생각하다(존댓말 3인칭)",
+"vi": "Ilona nénire gondol? Ő a nagymamám!"
+},
+{
+"ko": "네가 꼬마 레카구나?! 세상에, 이렇게 컸네!",
+"vi": "Te vagy a kis Réka?! Úristen, mekkora lettél!"
+},
+{
+"ko": "mekkora = 얼마나 큰",
+"vi": "Te vagy a kis Réka?! Úristen, mekkora lettél!"
+},
+{
+"ko": "그러니까 너희 할머니 집이야? 그런 말 안 했잖아!",
+"vi": "Szóval a nagymamád lakása? Ezt nem mondtad!"
+},
+{
+"ko": "안 물어봤잖아. 이 접시들도 할머니 거야.",
+"vi": "Nem kérdezted. Ezek a tányérok is az övéi."
+},
+{
+"ko": "az övéi = 그분의 것들",
+"vi": "Nem kérdezted. Ezek a tányérok is az övéi."
+},
+{
+"ko": "자, 우리 집으로 내려와. 갓 구운 포가차 있어.",
+"vi": "Na, gyertek le. Van friss pogácsa."
+},
+{
+"ko": "gyertek = 너희 와(명령)",
+"vi": "Na, gyertek le. Van friss pogácsa."
+},
+{
+"ko": "감사합니다! 상자는 좀 기다려도 되지, 그치?",
+"vi": "Köszönjük! A dobozok várhatnak, ugye?"
+},
+{
+"ko": "várhatnak = 기다릴 수 있다",
+"vi": "Köszönjük! A dobozok várhatnak, ugye?"
+},
+{
+"ko": "오늘은 Réka 의 이름의 날(névnap). 꽃을 들고 Réka 네 집에 가니 가족이 다 모여 있다"
+},
+{
+"ko": "이름의 날 축하(Boldog névnapot)와 상대에 맞는 인사(Csókolom · Szia)"
+},
+{
+"ko": "이름의 날 축하해, 레카! 이거 너 주려고 가져왔어.",
+"vi": "Boldog névnapot, Réka! Na, ezt neked hoztam."
+},
+{
+"ko": "어머, 귀엽다! 고마워, 들어와.",
+"vi": "Jaj, de cuki! Kösz, gyere csak be."
+},
+{
+"ko": "왜 사람이 이렇게 많아? 파티야 뭐야?",
+"vi": "Hogyhogy ennyi ember? Ez buli vagy mi?"
+},
+{
+"ko": "ennyi = 이만큼",
+"vi": "Hogyhogy ennyi ember? Ez buli vagy mi?"
+},
+{
+"ko": "있잖아, 우리한텐 이름의 날이 생일만큼 중요해.",
+"vi": "Figyelj, nálunk a névnap szinte olyan fontos, mint a szülinap."
+},
+{
+"ko": "olyan … mint = ~만큼",
+"vi": "Figyelj, nálunk a névnap szinte olyan fontos, mint a szülinap."
+},
+{
+"ko": "진짜? 누구 언제인지 어떻게 알아?",
+"vi": "Tényleg? Honnan tudjátok, mikor kinek van?"
+},
+{
+"ko": "달력에 날마다 이름이 있어. 봐, 오늘은 레카.",
+"vi": "A naptárban minden napnak van neve. Nézd, ma Réka."
+},
+{
+"ko": "안녕! 네가 {name}구나? 레카가 네 얘기 많이 했어.",
+"vi": "Szervusz! Te vagy {name}? Réka sokat mesélt rólad."
+},
+{
+"ko": "szervusz = 안녕",
+"vi": "Szervusz! Te vagy {name}? Réka sokat mesélt rólad."
+},
+{
+"ko": "안녕하세요! 뵙게 되어 반가워요.",
+"vi": "Csókolom! Örülök, hogy megismerhetem."
+},
+{
+"ko": "megismerhetem = 알게 되다",
+"vi": "Csókolom! Örülök, hogy megismerhetem."
+},
+{
+"ko": "정말 착하네! 케이크 좀 먹을래?",
+"vi": "Milyen kedves! Kérsz egy kis süteményt?"
+},
+{
+"ko": "kedves = 착한",
+"vi": "Milyen kedves! Kérsz egy kis süteményt?"
+},
+{
+"ko": "네, 정말 감사합니다.",
+"vi": "Igen, köszönöm szépen."
+},
+{
+"ko": "안녕! 나 페티야, 레카 사촌.",
+"vi": "Szia! Peti vagyok, Réka unokatestvére."
+},
+{
+"ko": "unokatestvér = 사촌",
+"vi": "Szia! Peti vagyok, Réka unokatestvére."
+},
+{
+"ko": "csókolom = 어른 인사",
+"vi": "Csókolom! Örülök, hogy megismerhetem."
+},
+{
+"ko": "Csókolom? 나 스물둘이야, 여든 아니거든!",
+"vi": "Csókolom? Huszonkét éves vagyok, nem nyolcvan!"
+},
+{
+"ko": "csókolom = 어르신 인사",
+"vi": "Csókolom? Huszonkét éves vagyok, nem nyolcvan!"
+},
+{
+"ko": "세상에! Csókolom은 어른한테만 해, 얘한텐 안녕이면 돼.",
+"vi": "Te jó ég! A csókolom csak az idősebbeknek jár, neki elég egy szia."
+},
+{
+"ko": "idősebb = 더 나이 많은",
+"vi": "Te jó ég! A csókolom csak az idősebbeknek jár, neki elég egy szia."
+},
+{
+"ko": "미안, 페티! 그럼 안녕, 너도 이름의 날 축하해?",
+"vi": "Bocsi, Peti! Akkor szia, és boldog névnapot neked is?"
+},
+{
+"ko": "neked is = 너에게도",
+"vi": "Bocsi, Peti! Akkor szia, és boldog névnapot neked is?"
+},
+{
+"ko": "내 건 6월에야. 그래도 고마워!",
+"vi": "Az enyém csak júniusban lesz. De köszi!"
+},
+{
+"ko": "júniusban = 6월에",
+"vi": "Az enyém csak júniusban lesz. De köszi!"
+},
+{
+"ko": "정상에서"
+},
+{
+"ko": "일요일, Réka 와 부다 언덕에 오른다. 오늘따라 Réka 의 배낭이 유난히 무겁다"
+},
+{
+"ko": "경치·기분 말하기(Gyönyörű · Emlékszel?)와 기념일 축하"
+},
+{
+"ko": "아직 할 만해? 전망대까지 10분이야.",
+"vi": "Bírod még? Már csak tíz perc a kilátóig."
+},
+{
+"ko": "bírod még? = 아직 버틸 만해?",
+"vi": "Bírod még? Már csak tíz perc a kilátóig."
+},
+{
+"ko": "버틸 만해. 근데 네 가방 왜 이렇게 무거워?",
+"vi": "Bírom, bírom. De miért ilyen nehéz a táskád?"
+},
+{
+"ko": "nehéz = 무거운",
+"vi": "Bírom, bírom. De miért ilyen nehéz a táskád?"
+},
+{
+"ko": "그냥 물이랑 샌드위치. 별거 없어.",
+"vi": "Csak víz meg szendvics. Semmi extra."
+},
+{
+"ko": "extra = 특별한",
+"vi": "Csak víz meg szendvics. Semmi extra."
+},
+{
+"ko": "너 오늘 수상해. 아침부터 계속 웃고 있잖아.",
+"vi": "Gyanús vagy ma. Egész reggel mosolyogsz."
+},
+{
+"ko": "gyanús = 수상한",
+"vi": "Gyanús vagy ma. Egész reggel mosolyogsz."
+},
+{
+"ko": "내가? 저기 봐, 도나우강이야!",
+"vi": "Én? Nézd inkább, ott a Duna!"
+},
+{
+"ko": "와, 진짜 멋지다! 여기서 도시 전체가 보여.",
+"vi": "Hű, Gyönyörű! Innen az egész város látszik."
+},
+{
+"ko": "látszik = 보인다",
+"vi": "Hű, Gyönyörű! Innen az egész város látszik."
+},
+{
+"ko": "기억나? 작년 이맘땐 아직도 지도만 봤잖아.",
+"vi": "Emlékszel? Tavaly ilyenkor még mindig a térképet nézted."
+},
+{
+"ko": "응, 그리고 트램마다 길을 잃었지.",
+"vi": "Igen, és minden villamoson eltévedtem."
+},
+{
+"ko": "eltévedtem = 길을 잃었다",
+"vi": "Igen, és minden villamoson eltévedtem."
+},
+{
+"ko": "근데 지금은 네가 길을 알려 주잖아.",
+"vi": "Most meg te mutatod az utat."
+},
+{
+"ko": "mutatod = 보여 준다",
+"vi": "Most meg te mutatod az utat."
+},
+{
+"ko": "뭐, 가끔. 좀 앉을까?",
+"vi": "Na jó, néha. Leülünk egy kicsit?"
+},
+{
+"ko": "leülünk = 우리 앉을까",
+"vi": "Na jó, néha. Leülünk egy kicsit?"
+},
+{
+"ko": "그럼. 잠깐, 눈 감아!",
+"vi": "Persze. Várj, csukd be a szemed!"
+},
+{
+"ko": "왜? 뭐 하는데?",
+"vi": "Miért? Mit csinálsz?"
+},
+{
+"ko": "csinálsz = 하다",
+"vi": "Miért? Mit csinálsz?"
+},
+{
+"ko": "이제 떠! 오늘이 너 부다페스트 온 지 딱 1년이야.",
+"vi": "Most nyisd ki! Ma pont Egy éve vagy Budapesten."
+},
+{
+"ko": "egy éve = 1년째",
+"vi": "Most nyisd ki! Ma pont Egy éve vagy Budapesten."
+},
+{
+"ko": "케이크?! 이걸 내내 들고 올라온 거야?",
+"vi": "Torta?! Ezt cipelted fel egész úton?"
+},
+{
+"ko": "cipelted = 들고 왔다",
+"vi": "Torta?! Ezt cipelted fel egész úton?"
+},
+{
+"ko": "당연하지! 자, 바람이 끄기 전에 촛불 불어.",
+"vi": "Naná! Na, fújd el a gyertyát, mielőtt elfújja a szél."
+},
+{
+"ko": "fújd el = 불어서 꺼",
+"vi": "Naná! Na, fújd el a gyertyát, mielőtt elfújja a szél."
+},
+{
+"ko": "레카, 오늘이 올해 최고의 날이야.",
+"vi": "Réka, ez a legjobb nap egész évben."
+},
+{
+"ko": "a legjobb = 최고의",
+"vi": "Réka, ez a legjobb nap egész évben."
+},
+{
+"ko": "헝가리어로 주문하기"
+},
+{
+"ko": "Bence 의 카페. Réka 가 지켜보는 가운데 처음부터 끝까지 헝가리어로만 주문해 보기로 했다"
+},
+{
+"ko": "카페 주문 전 과정(… kérek · Mennyi lesz? · Kártyával)과 「헝가리어로 해 줘」"
+},
+{
+"ko": "자, 오늘은 헝가리어로만 주문해. 영어 한 마디도 안 돼!",
+"vi": "Na, ma csak magyarul rendelsz. Egy szó angolul se!"
+},
+{
+"ko": "se = ~도 안",
+"vi": "Na, ma csak magyarul rendelsz. Egy szó angolul se!"
+},
+{
+"ko": "좋아, 할 수 있어. 집에서 연습했어.",
+"vi": "Oké, menni fog. Otthon gyakoroltam."
+},
+{
+"ko": "gyakoroltam = 연습했다",
+"vi": "Oké, menni fog. Otthon gyakoroltam."
+},
+{
+"ko": "안녕! 뭐 줄까?(영어로)",
+"vi": "Hello! What can I get you?"
+},
+{
+"ko": "외국인이면 영어로 바꿔 말하는 가게가 많다",
+"vi": "Hello! What can I get you?"
+},
+{
+"ko": "안녕, 벤체! 큰 라테 하나, 귀리 우유로.",
+"vi": "Szia, Bence! Egy nagy tejeskávét kérek zabtejjel."
+},
+{
+"ko": "zabtej = 귀리 우유",
+"vi": "Szia, Bence! Egy nagy tejeskávét kérek zabtejjel."
+},
+{
+"ko": "오케이, 귀리 라테 큰 거. 또?(또 영어)",
+"vi": "Okay, large oat latte. Anything else?"
+},
+{
+"ko": "끝까지 영어",
+"vi": "Okay, large oat latte. Anything else?"
+},
+{
+"ko": "벤체, 제발 헝가리어로! 연습하고 싶어.",
+"vi": "Bence, kérlek, magyarul! Gyakorolni akarok."
+},
+{
+"ko": "미안, 미안. 다른 것도 줄까?",
+"vi": "Bocsi, bocsi. Mást is kérsz?"
+},
+{
+"ko": "mást is = 다른 것도",
+"vi": "Bocsi, bocsi. Mást is kérsz?"
+},
+{
+"ko": "응, 포가차도 하나. 얼마야?",
+"vi": "Igen, egy pogácsát is. Mennyi lesz?"
+},
+{
+"ko": "mennyi lesz? = 얼마야?",
+"vi": "Igen, egy pogácsát is. Mennyi lesz?"
+},
+{
+"ko": "2300. 카드야, 현금이야?",
+"vi": "Kétezer-háromszáz. Kártyával vagy készpénzzel?"
+},
+{
+"ko": "카드로, 여기. 봤지, 레카, 영어 한 마디도 없어!",
+"vi": "Kártyával, tessék. Látod, Réka, egy angol szó se!"
+},
+{
+"ko": "látod = 봤지",
+"vi": "Kártyával, tessék. Látod, Réka, egy angol szó se!"
+},
+{
+"ko": "잘했어! 근데 벤체, 너는 왜 맨날 영어로 바꿔?",
+"vi": "Ügyes! De Bence, te miért váltasz mindig angolra?"
+},
+{
+"ko": "váltasz = 바꾼다",
+"vi": "Ügyes! De Bence, te miért váltasz mindig angolra?"
+},
+{
+"ko": "사실 다음 주에 영어 시험이 있어.",
+"vi": "Igazából jövő héten angol vizsgám van."
+},
+{
+"ko": "vizsga = 시험",
+"vi": "Igazából jövő héten angol vizsgám van."
+},
+{
+"ko": "그러니까 나를 상대로 연습한 거야?!",
+"vi": "Szóval rajtam gyakoroltál?!"
+},
+{
+"ko": "rajtam = 나에게",
+"vi": "Szóval rajtam gyakoroltál?!"
+},
+{
+"ko": "바로 그거. 너는 헝가리어, 나는 영어. 괜찮은 거래지?",
+"vi": "Pontosan. Te magyarul, én angolul. Jó üzlet, nem?"
+},
+{
+"ko": "üzlet = 거래",
+"vi": "Pontosan. Te magyarul, én angolul. Jó üzlet, nem?"
+},
+{
+"ko": "좋아. 대신 포가차는 공짜다.",
+"vi": "Rendben. De akkor a pogácsa ingyen."
+},
+{
+"ko": "ingyen = 공짜로",
+"vi": "Rendben. De akkor a pogácsa ingyen."
+},
+{
+"ko": "너한텐 내일도 공짜야. 또 와.",
+"vi": "Neked holnap is ingyen. Gyere vissza."
+},
+{
+"ko": "gyere vissza = 다시 와",
+"vi": "Neked holnap is ingyen. Gyere vissza."
+},
+{
+"ko": "읽씹만 뜨네"
+},
+{
+"ko": "집 구하다 Réka한테 징징댔는데 읽음만 뜨고 답이 없다"
+},
+{
+"ko": "집 구하기 표현(rezsi · kaució · főbérlő)과 걱정 표현(Haragszol?)"
+},
+{
+"ko": "있잖아, 또 집 안 됐어. 😩",
+"vi": "Figyelj, na megint nem jött össze a lakás. 😩"
+},
+{
+"ko": "nem jött össze = 안 됐어",
+"vi": "Figyelj, na megint nem jött össze a lakás. 😩"
+},
+{
+"ko": "아이고, 또? 뭐가 문제야?",
+"vi": "Jaj, ne már! Mi a baj?"
+},
+{
+"ko": "Mi a baj = 뭐가 문제야",
+"vi": "Jaj, ne már! Mi a baj?"
+},
+{
+"ko": "완전 비싸. 공과금도, 보증금도.",
+"vi": "Durván drága. A rezsi is, a kaució is."
+},
+{
+"ko": "rezsi = 공과금, kaució = 보증금",
+"vi": "Durván drága. A rezsi is, a kaució is."
+},
+{
+"ko": "게다가 집주인이 헝가리어만 엄청 빨리 해.",
+"vi": "Plusz a főbérlő csak magyarul beszél, nagyon gyorsan."
+},
+{
+"ko": "főbérlő = 집주인",
+"vi": "Plusz a főbérlő csak magyarul beszél, nagyon gyorsan."
+},
+{
+"ko": "몇 제곱미터 필요해? 어느 구에서?",
+"vi": "Mennyi m2 kéne? Melyik kerületben?"
+},
+{
+"ko": "kerület = 구",
+"vi": "Mennyi m2 kéne? Melyik kerületben?"
+},
+{
+"ko": "작은 방이어도 돼. 상관없어, 학원만 안 멀면.",
+"vi": "Kis szoba is elég. Mindegy, csak ne legyen messze az iskolától."
+},
+{
+"ko": "mindegy = 상관없다",
+"vi": "Kis szoba is elég. Mindegy, csak ne legyen messze az iskolától."
+},
+{
+"ko": "레카?",
+"vi": "Réka?"
+},
+{
+"ko": "(읽음, 답 없음)",
+"vi": "Réka?"
+},
+{
+"ko": "화났어? 맨날 징징대서 미안.",
+"vi": "Haragszol? Bocsi, hogy mindig panaszkodom."
+},
+{
+"ko": "Haragszol = 너 화났어",
+"vi": "Haragszol? Bocsi, hogy mindig panaszkodom."
+},
+{
+"ko": "알았어. 잘 자. 😔",
+"vi": "Oké, értem. Jó éjt. 😔"
+},
+{
+"ko": "jó éjt = 잘 자",
+"vi": "Oké, értem. Jó éjt. 😔"
+},
+{
+"ko": "미안, 화 안 났어! 전화하고 있었어.",
+"vi": "Bocsi, nem haragszom! Telefonáltam."
+},
+{
+"ko": "telefonáltam = 전화했다",
+"vi": "Bocsi, nem haragszom! Telefonáltam."
+},
+{
+"ko": "옆집이 이사 가서 우리 쪽에 빈 방 생겨.",
+"vi": "A szomszéd elköltözik, szabad lesz egy szoba nálunk."
+},
+{
+"ko": "szabad = 빈",
+"vi": "A szomszéd elköltözik, szabad lesz egy szoba nálunk."
+},
+{
+"ko": "진짜?! 월세 얼마야?",
+"vi": "Komolyan?! Mennyi a bérleti díj?"
+},
+{
+"ko": "bérleti díj = 월세",
+"vi": "Komolyan?! Mennyi a bérleti díj?"
+},
+{
+"ko": "이미 집주인이랑 얘기했어. 싸게 되고 천천히 말해. 😄",
+"vi": "Már megbeszéltem a főbérlővel. Olcsó lesz, és lassan beszél. 😄"
+},
+{
+"ko": "megbeszéltem = 얘기를 나눴다",
+"vi": "Már megbeszéltem a főbérlővel. Olcsó lesz, és lassan beszél. 😄"
+},
+{
+"ko": "레카, 너 최고야. 벌써부터!",
+"vi": "Réka, te vagy a legjobb. Már most is!"
+},
+{
+"ko": "legjobb = 최고",
+"vi": "Réka, te vagy a legjobb. Már most is!"
+},
+{
+"ko": "새벽 3시의 삑 소리"
+},
+{
+"ko": "며칠째 새벽마다 「삑」 소리가 난다. Dávid와 범인을 찾다가 아래층 아주머니한테 물어본다"
+},
+{
+"ko": "소리·원인 말하기(Hallod? · Honnan jön?) · 추측(Lehet, hogy …)"
+},
+{
+"ko": "있잖아 다비드, 깨 있어? 들려?",
+"vi": "Na, Dávid, ébren vagy? Hallod?"
+},
+{
+"ko": "ébren = 깨어 있는",
+"vi": "Na, Dávid, ébren vagy? Hallod?"
+},
+{
+"ko": "뭘? 새벽 3시야.",
+"vi": "Hát mit? Hajnali három van."
+},
+{
+"ko": "hajnal = 새벽",
+"vi": "Hát mit? Hajnali három van."
+},
+{
+"ko": "이 삑삑 소리. 매일 밤 나.",
+"vi": "Ezt a csipogást. Minden éjjel szól."
+},
+{
+"ko": "csipogás = 삑삑 소리",
+"vi": "Ezt a csipogást. Minden éjjel szól."
+},
+{
+"ko": "진짜네. 어디서 나는 거야?",
+"vi": "Tényleg. Honnan jön?"
+},
+{
+"ko": "내 생각엔 벽 너머. 옆집 시계일 수도 있어.",
+"vi": "Szerintem a fal mögül. Lehet, hogy a szomszéd órája."
+},
+{
+"ko": "lehet, hogy = ~일 수도 있다",
+"vi": "Szerintem a fal mögül. Lehet, hogy a szomszéd órája."
+},
+{
+"ko": "아니면 마리카 아주머니 세탁기. 내일 물어보자.",
+"vi": "Vagy Marika néni mosógépe. Holnap megkérdezzük."
+},
+{
+"ko": "megkérdezzük = 우리가 물어본다",
+"vi": "Vagy Marika néni mosógépe. Holnap megkérdezzük."
+},
+{
+"ko": "안녕하세요, 아주머니! 밤에 삑 소리 들리세요?",
+"vi": "Csókolom, Marika néni! Hallja éjjel a csipogást?"
+},
+{
+"ko": "hallja = 들리세요(Ön)",
+"vi": "Csókolom, Marika néni! Hallja éjjel a csipogást?"
+},
+{
+"ko": "무슨 삑 소리요? 난 잘 자요.",
+"vi": "Milyen csipogást? Én jól alszom."
+},
+{
+"ko": "jól alszom = 잘 잔다",
+"vi": "Milyen csipogást? Én jól alszom."
+},
+{
+"ko": "그래도 우리 벽이 아주머니 벽이랑 붙어 있는데요.",
+"vi": "Pedig a falunk közös a magáéval."
+},
+{
+"ko": "a magáé = 당신의 것",
+"vi": "Pedig a falunk közös a magáéval."
+},
+{
+"ko": "우리 집엔 아무것도 안 삐요. 그 집 화재경보기는요?",
+"vi": "Nálam semmi nem csipog. És a maguk füstjelzője?"
+},
+{
+"ko": "füstjelző = 화재경보기",
+"vi": "Nálam semmi nem csipog. És a maguk füstjelzője?"
+},
+{
+"ko": "화재경보기요? 우리 집에 그런 거 있어요?",
+"vi": "Füstjelző? Van nálunk ilyen?"
+},
+{
+"ko": "ilyen = 이런 것",
+"vi": "Füstjelző? Van nálunk ilyen?"
+},
+{
+"ko": "그럼요, 현관에 있어요. 건전지 닳으면 삐요.",
+"vi": "Persze, az előszobában. Ha lemerül az elem, csipog."
+},
+{
+"ko": "elem = 건전지",
+"vi": "Persze, az előszobában. Ha lemerül az elem, csipog."
+},
+{
+"ko": "세상에. 천장에 있는 그 하얀 거?",
+"vi": "Úristen. Az a kis fehér izé a plafonon?"
+},
+{
+"ko": "izé = 그거",
+"vi": "Úristen. Az a kis fehér izé a plafonon?"
+},
+{
+"ko": "그거요. 다비드, 3주 전에 이미 말했잖아요.",
+"vi": "Az. Már három hete szóltam magának, Dávid."
+},
+{
+"ko": "szóltam = 알려 줬다",
+"vi": "Az. Már három hete szóltam magának, Dávid."
+},
+{
+"ko": "다비드! 3주 전이라고?",
+"vi": "Dávid! Három hete már?"
+},
+{
+"ko": "három hete = 3주 전에",
+"vi": "Dávid! Három hete már?"
+},
+{
+"ko": "우체국 쪽지"
+},
+{
+"ko": "우편함에 부재중 쪽지(értesítő)가 꽂혀 있다. 계단에서 Marika 아주머니한테 어떻게 하는지 물어본다"
+},
+{
+"ko": "우체국에서 소포 찾는 법(értesítő · útlevél · nyitvatartás) 묻고 알아듣기"
+},
+{
+"ko": "안녕하세요, 아주머니! 뭐 좀 여쭤봐도 될까요?",
+"vi": "Csókolom, Marika néni! Megkérdezhetek valamit?"
+},
+{
+"ko": "megkérdezhetek = 물어봐도 된다",
+"vi": "Csókolom, Marika néni! Megkérdezhetek valamit?"
+},
+{
+"ko": "그럼요, 얘야. 무슨 일이에요?",
+"vi": "Persze, kedves. Mi a baj?"
+},
+{
+"ko": "mi a baj = 무슨 일이에요",
+"vi": "Persze, kedves. Mi a baj?"
+},
+{
+"ko": "우편함에서 이 종이를 찾았어요. 무슨 뜻이에요?",
+"vi": "Ezt a papírt találtam a postaládában. Mit jelent?"
+},
+{
+"ko": "postaláda = 우편함",
+"vi": "Ezt a papírt találtam a postaládában. Mit jelent?"
+},
+{
+"ko": "부재중 쪽지예요. 집배원이 소포를 가져왔는데 집에 아무도 없었던 거예요.",
+"vi": "Ez értesítő. A postás hozott egy csomagot, de nem volt otthon senki."
+},
+{
+"ko": "értesítő = 통지서",
+"vi": "Ez értesítő. A postás hozott egy csomagot, de nem volt otthon senki."
+},
+{
+"ko": "그럼 이제 어떻게 해야 해요?",
+"vi": "És most mit csináljak?"
+},
+{
+"ko": "csináljak = 내가 해야 할까",
+"vi": "És most mit csináljak?"
+},
+{
+"ko": "이걸 우체국에 가져가세요, 페퇴피 거리요. 닷새 동안 거기 있어요.",
+"vi": "Vigye el ezt a postára, a Petőfi utcába. Öt napig ott van."
+},
+{
+"ko": "vigye el = 가져가세요(Ön)",
+"vi": "Vigye el ezt a postára, a Petőfi utcába. Öt napig ott van."
+},
+{
+"ko": "그 밖에 뭘 가져가야 해요? 여권?",
+"vi": "Mit vigyek még? Az útlevelet?"
+},
+{
+"ko": "vigyek = 가져가야 할까",
+"vi": "Mit vigyek még? Az útlevelet?"
+},
+{
+"ko": "네, 여권이나 주소 카드요.",
+"vi": "Igen, az útlevelét vagy a lakcímkártyáját."
+},
+{
+"ko": "알겠어요. 언제 열어요?",
+"vi": "Értem. Mikor van nyitva?"
+},
+{
+"ko": "nyitva = 열려 있는",
+"vi": "Értem. Mikor van nyitva?"
+},
+{
+"ko": "평일 8시부터 6시까지, 토요일은 정오까지요.",
+"vi": "Hétköznap nyolctól hatig, szombaton délig."
+},
+{
+"ko": "-tól … -ig = ~부터 ~까지",
+"vi": "Hétköznap nyolctól hatig, szombaton délig."
+},
+{
+"ko": "정말 고맙습니다. 우체국은 오래 기다려야 하죠?",
+"vi": "Köszönöm szépen. Ugye a postán sokat kell várni?"
+},
+{
+"ko": "ugye = ~죠",
+"vi": "Köszönöm szépen. Ugye a postán sokat kell várni?"
+},
+{
+"ko": "글쎄요, 가끔은 한 시간도요. 책 한 권 가져가세요.",
+"vi": "Hát, néha egy órát is. Vigyen egy könyvet."
+},
+{
+"ko": "vigyen = 가져가세요",
+"vi": "Hát, néha egy órát is. Vigyen egy könyvet."
+},
+{
+"ko": "잠깐만요, 이 이름 제 게 아니에요!",
+"vi": "Várjon, ez a név nem az enyém!"
+},
+{
+"ko": "보여 줘요! 어머, 코바치 마리아, 이거 내 거네!",
+"vi": "Mutassa! Jaj, Kovács Mária, ez az enyém!"
+},
+{
+"ko": "Mária = 마리카의 본이름",
+"vi": "Mutassa! Jaj, Kovács Mária, ez az enyém!"
+},
+{
+"ko": "그럼 책은 아주머니가 우체국에 가져가셔야겠네요.",
+"vi": "Akkor a könyvet Ön viszi a postára."
+},
+{
+"ko": "viszi = 가져간다",
+"vi": "Akkor a könyvet Ön viszi a postára."
+},
+{
+"ko": "축구가 더 멋있잖아"
+},
+{
+"ko": "Dávid 가 발목을 다쳐 같이 야간 진료소에 왔다. Dávid 는 의사에게 축구하다 다쳤다고 말하고 싶다"
+},
+{
+"ko": "병원에서 다친 경위 말하기(Hogy történt? · Megrándult)"
+},
+{
+"ko": "안녕하세요! 환자분이 누구고, 무슨 일이세요?",
+"vi": "Jó estét! Ki a páciens, és mi a probléma?"
+},
+{
+"ko": "páciens = 환자",
+"vi": "Jó estét! Ki a páciens, és mi a probléma?"
+},
+{
+"ko": "저요. 발목이 아파서 디딜 수가 없어요.",
+"vi": "Én. A bokám fáj, nem bírok rálépni."
+},
+{
+"ko": "rálépni = 위에 디디다",
+"vi": "Én. A bokám fáj, nem bírok rálépni."
+},
+{
+"ko": "어제 저녁에 계단에서 미끄러졌어요. 여기 보험 카드요.",
+"vi": "Tegnap este elcsúszott a lépcsőn. Itt a TAJ-kártyája."
+},
+{
+"ko": "elcsúszott = 미끄러졌다",
+"vi": "Tegnap este elcsúszott a lépcsőn. Itt a TAJ-kártyája."
+},
+{
+"ko": "알겠습니다, 적어 뒀어요. 앉으세요, 곧 불러요.",
+"vi": "Rendben, feljegyeztem. Üljenek le, mindjárt szólítják."
+},
+{
+"ko": "üljenek le = 앉으세요(여럿, Ön)",
+"vi": "Rendben, feljegyeztem. Üljenek le, mindjárt szólítják."
+},
+{
+"ko": "많이 아파? 뭐 좀 갖다줄까?",
+"vi": "Nagyon fáj? Hozzak valamit inni?"
+},
+{
+"ko": "hozzak = 내가 가져올까",
+"vi": "Nagyon fáj? Hozzak valamit inni?"
+},
+{
+"ko": "괜찮아, 고마워. 근데 의사한테는 축구하다 다쳤다고 하자.",
+"vi": "Nem kell, köszi. De az orvosnak azt mondjuk, hogy foci közben történt."
+},
+{
+"ko": "foci közben = 축구하는 도중",
+"vi": "Nem kell, köszi. De az orvosnak azt mondjuk, hogy foci közben történt."
+},
+{
+"ko": "왜? 계단은 별로야?",
+"vi": "Miért? A lépcső nem elég menő?"
+},
+{
+"ko": "menő = 멋진",
+"vi": "Miért? A lépcső nem elég menő?"
+},
+{
+"ko": "쉿! 계단은 창피하고, 축구가 더 멋있잖아.",
+"vi": "Psszt! A lépcső ciki, a foci meg menő, na."
+},
+{
+"ko": "ciki = 창피한",
+"vi": "Psszt! A lépcső ciki, a foci meg menő, na."
+},
+{
+"ko": "다비드 씨, 들어오세요! 그래서, 어떻게 된 거예요?",
+"vi": "Dávid, jöjjön be! Szóval, hogy történt?"
+},
+{
+"ko": "hogy történt? = 어떻게 일어났어요",
+"vi": "Dávid, jöjjön be! Szóval, hogy történt?"
+},
+{
+"ko": "경기 중에, 골문 앞에서요. 강한 태클이 들어왔어요.",
+"vi": "Meccsen, a kapu előtt. Durva szerelés jött."
+},
+{
+"ko": "szerelés = 태클",
+"vi": "Meccsen, a kapu előtt. Durva szerelés jött."
+},
+{
+"ko": "알겠어요. 다행히 부러지진 않았고, 발목만 삔 거예요.",
+"vi": "Értem. Szerencsére nem tört el, csak megrándult a bokája."
+},
+{
+"ko": "megrándult = 삐었다",
+"vi": "Értem. Szerencsére nem tört el, csak megrándult a bokája."
+},
+{
+"ko": "봐? 별거 아니라고 했잖아.",
+"vi": "Na látod? Mondtam, hogy nem vészes."
+},
+{
+"ko": "vészes = 심각한",
+"vi": "Na látod? Mondtam, hogy nem vészes."
+},
+{
+"ko": "일주일 쉬세요. 근데 차트엔 「계단」이라고 적혀 있네요.",
+"vi": "Egy hétig pihenjen. De a papíron az áll: lépcső."
+},
+{
+"ko": "az áll = 그렇게 적혀 있다",
+"vi": "Egy hétig pihenjen. De a papíron az áll: lépcső."
+},
+{
+"ko": "누가 그런 말을 했어요?! 진짜?",
+"vi": "Ki mondta ezt?! Komolyan?"
+},
+{
+"ko": "음, 나. 미안, 축구가 더 멋있는 줄 몰랐지.",
+"vi": "Hát, én voltam. Bocsi, nem gondoltam, hogy a foci menőbb."
+},
+{
+"ko": "menőbb = 더 멋진",
+"vi": "Hát, én voltam. Bocsi, nem gondoltam, hogy a foci menőbb."
+},
+{
+"ko": "수프 더 먹어야 말 놓아줘"
+},
+{
+"ko": "일요일 점심, Dávid 와 함께 Marika 아주머니 댁에 초대받았다. 수프를 자꾸 더 권하신다"
+},
+{
+"ko": "식사 자리 표현(Nagyon finom · Még egy kicsit? · Tegeződjünk)"
+},
+{
+"ko": "자, 앉아요! 고기 수프 있고, 다음엔 슈니첼이에요.",
+"vi": "Tessék, üljenek le! Van húsleves, aztán rántott hús."
+},
+{
+"ko": "húsleves = 고기 수프",
+"vi": "Tessék, üljenek le! Van húsleves, aztán rántott hús."
+},
+{
+"ko": "초대해 주셔서 정말 감사해요, 아주머니!",
+"vi": "Köszönjük szépen a meghívást, Marika néni!"
+},
+{
+"ko": "meghívás = 초대",
+"vi": "Köszönjük szépen a meghívást, Marika néni!"
+},
+{
+"ko": "마리카 아주머니 수프가 이 건물에서 제일 맛있어.",
+"vi": "Marika néni levese a legfinomabb az egész házban."
+},
+{
+"ko": "legfinomabb = 가장 맛있는",
+"vi": "Marika néni levese a legfinomabb az egész házban."
+},
+{
+"ko": "진짜요! 정말 맛있어요.",
+"vi": "Tényleg! Nagyon finom."
+},
+{
+"ko": "조금 더 줄까요? 너무 말랐어요.",
+"vi": "Még egy kicsit? Maga túl sovány."
+},
+{
+"ko": "sovány = 마른",
+"vi": "Még egy kicsit? Maga túl sovány."
+},
+{
+"ko": "아이고, 고맙지만 벌써 두 그릇째예요.",
+"vi": "Jaj, köszönöm, de már a másodikat eszem."
+},
+{
+"ko": "másodikat = 두 번째 것을",
+"vi": "Jaj, köszönöm, de már a másodikat eszem."
+},
+{
+"ko": "거절은 생각도 하지 마. 여기선 「아니요」가 없어.",
+"vi": "Ne is próbáld visszautasítani. Itt nincs nem."
+},
+{
+"ko": "visszautasítani = 거절하다",
+"vi": "Ne is próbáld visszautasítani. Itt nincs nem."
+},
+{
+"ko": "자, 반 그릇만.",
+"vi": "Na, tessék, csak egy fél tányért."
+},
+{
+"ko": "tányér = 접시",
+"vi": "Na, tessék, csak egy fél tányért."
+},
+{
+"ko": "좋아요, 근데 진짜 반만요!",
+"vi": "Jól van, de tényleg csak felet!"
+},
+{
+"ko": "felet = 반(목적격)",
+"vi": "Jól van, de tényleg csak felet!"
+},
+{
+"ko": "여기 산 지 반년 됐죠?",
+"vi": "Maga már fél éve itt lakik, ugye?"
+},
+{
+"ko": "네, 봄부터요.",
+"vi": "Igen, tavasz óta."
+},
+{
+"ko": "tavasz óta = 봄부터",
+"vi": "Igen, tavasz óta."
+},
+{
+"ko": "그럼 존댓말은 그만해요. 우리 말 놓자! 나는 마리카야.",
+"vi": "Akkor elég a magázásból: tegeződjünk! Marika vagyok."
+},
+{
+"ko": "magázás = 존댓말 쓰기",
+"vi": "Akkor elég a magázásból: tegeződjünk! Marika vagyok."
+},
+{
+"ko": "진짜요? 그럼… 안녕, 마리카!",
+"vi": "Komolyan? Akkor szia, Marika!"
+},
+{
+"ko": "szia = 안녕(반말)",
+"vi": "Komolyan? Akkor szia, Marika!"
+},
+{
+"ko": "야! 난 3년 걸려서 받은 건데!",
+"vi": "Hé! Én három év után kaptam meg!"
+},
+{
+"ko": "kaptam meg = 받았다",
+"vi": "Hé! Én három év után kaptam meg!"
+},
+{
+"ko": "너는 수프를 더 달라고 한 적이 없잖아. 그게 비결이야.",
+"vi": "Mert te sose kérsz még levest. Ez a titok."
+},
+{
+"ko": "titok = 비밀",
+"vi": "Mert te sose kérsz még levest. Ez a titok."
+},
+{
+"ko": "물 없는 아침의 대참사"
+},
+{
+"ko": "건물 단톡방. 어제 Feri 아저씨가 올린 단수 공지를 깜빡하고 아침에 샤워를 시작했다"
+},
+{
+"ko": "단톡방 공지 읽기(Nem lesz víz · …-tól …-ig) · 이웃에게 부탁하기"
+},
+{
+"ko": "주민 여러분! 내일 9시부터 1시까지 건물에 물이 안 나옵니다.",
+"vi": "Kedves lakók! Holnap kilenctől egyig nem lesz víz a házban."
+},
+{
+"ko": "정말 고마워요, 페리 씨!",
+"vi": "Köszönjük szépen, Feri!"
+},
+{
+"ko": "köszönjük = 우리가 고마워한다",
+"vi": "Köszönjük szépen, Feri!"
+},
+{
+"ko": "알려 주셔서 고마워요! 👍",
+"vi": "Köszönjük az infót! 👍"
+},
+{
+"ko": "infó = 정보",
+"vi": "Köszönjük az infót! 👍"
+},
+{
+"ko": "다비드, 집이야? 😰",
+"vi": "Dávid, otthon vagy? 😰"
+},
+{
+"ko": "otthon = 집에",
+"vi": "Dávid, otthon vagy? 😰"
+},
+{
+"ko": "아니, 운동 중이야. 왜?",
+"vi": "Nem, edzésen vagyok. Mi van?"
+},
+{
+"ko": "edzés = 운동",
+"vi": "Nem, edzésen vagyok. Mi van?"
+},
+{
+"ko": "물이 안 나와! 머리가 샴푸 범벅이야.",
+"vi": "Nincs víz! És a hajam tele van samponnal."
+},
+{
+"ko": "samponnal = 샴푸로",
+"vi": "Nincs víz! És a hajam tele van samponnal."
+},
+{
+"ko": "페리 아저씨가 어제 썼잖아. 9시부터 1시까지 물 안 나온다고.",
+"vi": "Feri bácsi tegnap írta: kilenctől egyig nincs víz."
+},
+{
+"ko": "írta = 그걸 썼다",
+"vi": "Feri bácsi tegnap írta: kilenctől egyig nincs víz."
+},
+{
+"ko": "어제? 아무것도 못 봤는데.",
+"vi": "Tegnap? Semmit se láttam."
+},
+{
+"ko": "semmit = 아무것도",
+"vi": "Tegnap? Semmit se láttam."
+},
+{
+"ko": "네가 답장했잖아. 「알려 주셔서 고마워요!」 😂",
+"vi": "Te válaszoltál rá: „Köszönjük az infót!” 😂"
+},
+{
+"ko": "válaszoltál rá = 거기에 답했다",
+"vi": "Te válaszoltál rá: „Köszönjük az infót!” 😂"
+},
+{
+"ko": "아, 맞다! 누가 물 좀 주실 수 있나요?",
+"vi": "Jaj, tényleg! Valaki tud adni egy kis vizet?"
+},
+{
+"ko": "tud adni = 줄 수 있다",
+"vi": "Jaj, tényleg! Valaki tud adni egy kis vizet?"
+},
+{
+"ko": "물 한 냄비 갖다줄게요!",
+"vi": "Viszek egy fazék vizet, kedves!"
+},
+{
+"ko": "fazék = 냄비",
+"vi": "Viszek egy fazék vizet, kedves!"
+},
+{
+"ko": "나는 지하실에서 양동이 두 개 갖다줄게요.",
+"vi": "Én két vödröt hozok a pincéből."
+},
+{
+"ko": "vödör = 양동이",
+"vi": "Én két vödröt hozok a pincéből."
+},
+{
+"ko": "고맙습니다! 한 컵이면 충분해요!",
+"vi": "Köszönöm! Egy pohár is elég!"
+},
+{
+"ko": "elég = 충분한",
+"vi": "Köszönöm! Egy pohár is elég!"
+},
+{
+"ko": "벌써 가는 중이에요. 4층 사람들도 와요.",
+"vi": "Már úton vagyunk. A negyedikről is jönnek."
+},
+{
+"ko": "úton = 가는 길에",
+"vi": "Már úton vagyunk. A negyedikről is jönnek."
+},
+{
+"ko": "문 앞에 냄비 여섯 개가 서 있어요. 그리고 방금 물이 다시 나와요. 🚿",
+"vi": "Hat fazék víz áll az ajtóm előtt. És most jött vissza a víz. 🚿"
+},
+{
+"ko": "visszajött = 돌아왔다",
+"vi": "Hat fazék víz áll az ajtóm előtt. És most jött vissza a víz. 🚿"
+},
+{
+"ko": "이제 냄비 다 돌려드려야겠네. 😂",
+"vi": "Most mindenkinek vissza kell vinni a fazekát. 😂"
+},
+{
+"ko": "visszavinni = 돌려 가져가다",
+"vi": "Most mindenkinek vissza kell vinni a fazekát. 😂"
+},
+{
+"ko": "건강을 위하여?"
+},
+{
+"ko": "Anna 가 아끼는 동네 식당에 데려갔다. A 는 처음부터 끝까지 헝가리어로 주문해 보겠다고 한다"
+},
+{
+"ko": "식당 주문(…-t kérek · szénsavas/mentes)과 답례 인사(Jó étvágyat! — Köszönöm, viszont)"
+},
+{
+"ko": "나, 여기가 내 최애 식당이야. 고급스럽진 않은데, 이 도시에서 제일 맛있게 해.",
+"vi": "Na, ez a kedvenc helyem. Nem elegáns, de itt főznek a legjobban a városban."
+},
+{
+"ko": "a legjobban = 가장 잘",
+"vi": "Na, ez a kedvenc helyem. Nem elegáns, de itt főznek a legjobban a városban."
+},
+{
+"ko": "진짜 마음에 들어. 할머니 부엌 같아. 뭐 추천해?",
+"vi": "Tetszik, tényleg. Olyan, mint egy nagymama konyhája. Mit ajánlasz?"
+},
+{
+"ko": "ajánlasz = 네가 추천한다",
+"vi": "Tetszik, tényleg. Olyan, mint egy nagymama konyhája. Mit ajánlasz?"
+},
+{
+"ko": "여기 양배추 롤이 진짜 최고야, 그거 먹어 봐.",
+"vi": "A töltött káposzta itt durván jó, azt kóstold meg."
+},
+{
+"ko": "durván jó = 진짜 좋다",
+"vi": "A töltött káposzta itt durván jó, azt kóstold meg."
+},
+{
+"ko": "안녕하세요! 고르셨어요?",
+"vi": "Jó estét! Már választottak?"
+},
+{
+"ko": "választottak = (두 분이) 고르셨다",
+"vi": "Jó estét! Már választottak?"
+},
+{
+"ko": "네. 양배추 롤 하나랑 생수 하나 주세요.",
+"vi": "Igen. Egy töltött káposztát kérek, meg egy ásványvizet."
+},
+{
+"ko": "ásványvíz = 생수",
+"vi": "Igen. Egy töltött káposztát kérek, meg egy ásványvizet."
+},
+{
+"ko": "탄산이요, 무탄산이요?",
+"vi": "Szénsavasat vagy mentest?"
+},
+{
+"ko": "szénsavas = 탄산이 든",
+"vi": "Szénsavasat vagy mentest?"
+},
+{
+"ko": "어… 거품 있는 걸로요.",
+"vi": "Izé... a buborékosat kérem."
+},
+{
+"ko": "buborékos = 거품 있는",
+"vi": "Izé... a buborékosat kérem."
+},
+{
+"ko": "알겠어요, 탄산수네요. 그리고 숙녀분은요?",
+"vi": "Értem, szénsavasat. És a hölgy?"
+},
+{
+"ko": "a hölgy = 숙녀분",
+"vi": "Értem, szénsavasat. És a hölgy?"
+},
+{
+"ko": "저는 파프리카 치킨 스튜요, 갈루슈카랑.",
+"vi": "Én egy paprikás csirkét kérek, galuskával."
+},
+{
+"ko": "galuska = 갈루슈카",
+"vi": "Én egy paprikás csirkét kérek, galuskával."
+},
+{
+"ko": "여기요, 양배추 롤이랑 파프리카 치킨요. 맛있게 드세요!",
+"vi": "Tessék, a töltött káposzta meg a paprikás csirke. Jó étvágyat!"
+},
+{
+"ko": "jó étvágyat = 맛있게 드세요",
+"vi": "Tessék, a töltött káposzta meg a paprikás csirke. Jó étvágyat!"
+},
+{
+"ko": "감사합니다, 건강을 위하여!",
+"vi": "Köszönöm szépen, egészségére!"
+},
+{
+"ko": "egészségére = 건강을 위하여",
+"vi": "Köszönöm szépen, egészségére!"
+}
+]
