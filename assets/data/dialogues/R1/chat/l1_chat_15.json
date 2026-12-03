@@ -1,0 +1,319 @@
+{
+ "id": "l1_chat_15",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "제일 어려운 건 인사",
+ "emoji": "💬",
+ "scene": "Réka가 왜 헝가리어를 배우는지 묻고, John은 가장 어려운 것이 뜻밖에 사소하다고 말한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "ügyes vagy",
+  "miért tanulsz magyarul",
+  "nehéz, nem",
+  "tudod, mi a legnehezebb",
+  "ezen még sosem gondolkodtam"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Ma is két órát tanultam.",
+   "rd": "머 이시 케트 오라트 터눌텀.",
+   "ko": "오늘도 두 시간 공부했어.",
+   "note": "két órát tanultam = 두 시간 공부했어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Ma",
+     "ma",
+     "머"
+    ],
+    [
+     "órát",
+     "óra",
+     "오러"
+    ],
+    [
+     "tanultam",
+     "tanult",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Nagyon ügyes vagy! Miért tanulsz magyarul?",
+   "rd": "너죤 위제시 버지! 미에르트 터눌쓰 머져룰?",
+   "ko": "정말 잘한다! 왜 헝가리어를 배워?",
+   "note": "ügyes vagy = 잘한다",
+   "tags": [
+    "expr:ügyes vagy",
+    "expr:miért tanulsz magyarul"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "ügyes",
+     "ügyes",
+     "위계시"
+    ],
+    [
+     "tanulsz",
+     "tanul",
+     "타눌"
+    ],
+    [
+     "magyarul",
+     "magyar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Szép nyelv, és a barátaim is itt vannak.",
+   "rd": "쎄프 넬브, 에시 어 버라터임 이시 이트 번넉.",
+   "ko": "예쁜 말이고, 친구들도 여기 있거든.",
+   "note": "szép nyelv = 예쁜 말",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szép",
+     "szép",
+     "쎕"
+    ],
+    [
+     "nyelv",
+     "nyelv",
+     ""
+    ],
+    [
+     "barátaim",
+     "barát",
+     "버랏"
+    ],
+    [
+     "itt",
+     "itt",
+     "이트"
+    ],
+    [
+     "vannak",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "De durván nehéz, nem?",
+   "rd": "데 두르반 네헤즈, 넴?",
+   "ko": "근데 엄청 어렵지, 안 그래?",
+   "note": "nehéz, nem = 어렵지, 안 그래",
+   "tags": [
+    "expr:nehéz, nem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "durván",
+     "durva",
+     "두르버"
+    ],
+    [
+     "nehéz",
+     "nehéz",
+     "네헤즈"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Az. De tudod, mi a legnehezebb benne?",
+   "rd": "어즈. 데 투도드, 미 어 렉네헤제브 벤네?",
+   "ko": "맞아. 근데 그중에 뭐가 제일 어려운지 알아?",
+   "note": "tudod, mi a legnehezebb = 뭐가 제일 어려운지 알아",
+   "tags": [
+    "expr:tudod, mi a legnehezebb"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "tudod",
+     "tud",
+     "투드"
+    ],
+    [
+     "legnehezebb",
+     "nehéz",
+     "네헤즈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Na, mi? A rengeteg rag?",
+   "rd": "너, 미? 어 렌게텍 럭?",
+   "ko": "뭔데? 그 수많은 어미?",
+   "note": "na, mi = 뭔데",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "rengeteg",
+     "rengeteg",
+     "렌게테그"
+    ],
+    [
+     "rag",
+     "rag",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Nem. Az, hogy a szia egyszerre köszönés és búcsú.",
+   "rd": "넴. 어즈, 호지 어 씨어 에지쎄레 쾨쐬네시 에시 부추.",
+   "ko": "아니. 「szia」가 만날 때 인사이면서 헤어질 때 인사라는 거.",
+   "note": "köszönés és búcsú = 만날 때와 헤어질 때 인사",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "egyszerre",
+     "egyszerre",
+     ""
+    ],
+    [
+     "köszönés",
+     "köszönés",
+     ""
+    ],
+    [
+     "búcsú",
+     "búcsú",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Ez tényleg így van! Ezen még sosem gondolkodtam.",
+   "rd": "에즈 테닐렉 이지 번! 에젠 멕 쇼셈 곤돌코드텀.",
+   "ko": "진짜 그러네! 그건 한 번도 생각 안 해 봤어.",
+   "note": "ezen még sosem gondolkodtam = 그건 한 번도 생각 안 해 봤어",
+   "tags": [
+    "expr:ezen még sosem gondolkodtam"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "így",
+     "így",
+     "이지"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "sosem",
+     "sohasem",
+     "쇼허셈"
+    ],
+    [
+     "gondolkodtam",
+     "gondolkodik",
+     "곤돌코지크"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "ügyes vagy",
+   "ko": "잘한다",
+   "note": "상대를 칭찬할 때 쓴다."
+  },
+  {
+   "hu": "miért tanulsz magyarul",
+   "ko": "왜 헝가리어를 배워",
+   "note": "배우는 이유를 물을 때 쓴다."
+  },
+  {
+   "hu": "nehéz, nem",
+   "ko": "어렵지, 안 그래",
+   "note": "동의를 구하며 물을 때 쓴다."
+  },
+  {
+   "hu": "tudod, mi a legnehezebb",
+   "ko": "뭐가 제일 어려운지 알아",
+   "note": "중요한 말을 꺼내기 전에 쓴다."
+  },
+  {
+   "hu": "ezen még sosem gondolkodtam",
+   "ko": "그건 한 번도 생각 안 해 봤어",
+   "note": "새로운 얘기를 들었을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Nagyon ügyes vagy! Miért tanulsz magyarul?",
+  "De durván nehéz, nem?",
+  "Ez tényleg így van! Ezen még sosem gondolkodtam."
+ ],
+ "new": true
+}

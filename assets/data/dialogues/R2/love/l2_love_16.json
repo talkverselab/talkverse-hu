@@ -1,0 +1,451 @@
+{
+ "id": "l2_love_16",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "내가 잘못했어",
+ "emoji": "💞",
+ "scene": "다툰 다음 날 John이 먼저 사과하고, Anna도 자기 잘못을 말한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "ráérsz egy percre",
+  "bocsánatot szeretnék kérni",
+  "hallgatlak",
+  "nem kellett volna",
+  "ezen gondolkodtam",
+  "én sem voltam jobb",
+  "ezt sajnálom"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Anna, ráérsz egy percre?",
+   "rd": "언너, 라에르쓰 에지 페르츠레?",
+   "ko": "안나, 잠깐 시간 돼?",
+   "note": "ráérsz egy percre = 잠깐 시간 돼",
+   "tags": [
+    "expr:ráérsz egy percre"
+   ],
+   "lemmas": [
+    [
+     "Anna",
+     "anna",
+     ""
+    ],
+    [
+     "ráérsz",
+     "ráérik",
+     ""
+    ],
+    [
+     "percre",
+     "perc",
+     "페르츠"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Igen, csak mondd.",
+   "rd": "이겐, 척 몬드.",
+   "ko": "응. 말해.",
+   "note": "mondd = 말해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "mondd",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Bocsánatot szeretnék kérni azért, ahogy tegnap viselkedtem.",
+   "rd": "보차너토트 쎄레트넥 케르니 어제르트, 어호지 텍너프 비셀케드템.",
+   "ko": "어제 내가 한 행동, 사과하고 싶어.",
+   "note": "bocsánatot szeretnék kérni = 사과하고 싶어",
+   "tags": [
+    "expr:bocsánatot szeretnék kérni"
+   ],
+   "lemmas": [
+    [
+     "Bocsánatot",
+     "bocsánat",
+     "버치너트"
+    ],
+    [
+     "szeretnék",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "kérni",
+     "kér",
+     "께르"
+    ],
+    [
+     "tegnap",
+     "tegnap",
+     "테그너프"
+    ],
+    [
+     "viselkedtem",
+     "viselkedik",
+     "비셀레드크"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Hallgatlak.",
+   "rd": "헐거틀럭.",
+   "ko": "듣고 있어.",
+   "note": "hallgatlak = 듣고 있어",
+   "tags": [
+    "expr:hallgatlak"
+   ],
+   "lemmas": [
+    [
+     "Hallgatlak",
+     "hallgat",
+     "헐르거트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Nem kellett volna kiabálnom, hülye voltam.",
+   "rd": "넴 켈레트 볼너 키어발놈, 휘예 볼텀.",
+   "ko": "소리 지르는 게 아니었어. 내가 바보였어.",
+   "note": "nem kellett volna = ~하지 말았어야 했어",
+   "tags": [
+    "expr:nem kellett volna"
+   ],
+   "lemmas": [
+    [
+     "kellett",
+     "kell",
+     "켈"
+    ],
+    [
+     "volna",
+     "van",
+     "번"
+    ],
+    [
+     "kiabálnom",
+     "kiabál",
+     ""
+    ],
+    [
+     "hülye",
+     "hülye",
+     "휘예"
+    ],
+    [
+     "voltam",
+     "volt",
+     "볼트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Hát, nem voltál éppen nagyon kedves.",
+   "rd": "하트, 넴 볼탈 에뻰 너죤 케드베시.",
+   "ko": "음, 그다지 다정하진 않았지.",
+   "note": "nem voltál éppen nagyon kedves = 그다지 다정하진 않았어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "voltál",
+     "van",
+     "번"
+    ],
+    [
+     "éppen",
+     "éppen",
+     "에펜"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "kedves",
+     "kedves",
+     "케드베슈"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Tudom. Egész éjjel ezen gondolkodtam, ez járt a fejemben.",
+   "rd": "투돔. 에게쓰 에옐 에젠 곤돌코드텀, 에즈 야르트 어 페옘벤.",
+   "ko": "알아. 밤새 이 생각만 했어, 머릿속에서 떠나질 않더라.",
+   "note": "ezen gondolkodtam = 이 생각을 했어",
+   "tags": [
+    "expr:ezen gondolkodtam"
+   ],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "éjjel",
+     "éj",
+     "에이"
+    ],
+    [
+     "gondolkodtam",
+     "gondolkodik",
+     "곤돌코지크"
+    ],
+    [
+     "járt",
+     "jár",
+     "야르"
+    ],
+    [
+     "fejemben",
+     "fej",
+     "페이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Én is. Sőt, én sem voltam jobb.",
+   "rd": "엔 이시. 쇠트, 엔 셈 볼텀 요브.",
+   "ko": "나도. 오히려 나도 나을 게 없었어.",
+   "note": "én sem voltam jobb = 나도 나을 게 없었어",
+   "tags": [
+    "expr:én sem voltam jobb"
+   ],
+   "lemmas": [
+    [
+     "voltam",
+     "volt",
+     "볼트"
+    ],
+    [
+     "jobb",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Te? Te csak az igazat mondtad.",
+   "rd": "테? 테 척 어즈 이거저트 몬드터드.",
+   "ko": "네가? 넌 맞는 말만 했잖아.",
+   "note": "az igazat mondtad = 사실을 말했어",
+   "tags": [],
+   "lemmas": [
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "igazat",
+     "igaza",
+     ""
+    ],
+    [
+     "mondtad",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "De nagyon csúnyán fogalmaztam. Ezt sajnálom.",
+   "rd": "데 너죤 추냔 포걸머즈텀. 에즈트 셔이날롬.",
+   "ko": "근데 말을 너무 못되게 했어. 그건 미안해.",
+   "note": "ezt sajnálom = 이건 미안해",
+   "tags": [
+    "expr:ezt sajnálom"
+   ],
+   "lemmas": [
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "csúnyán",
+     "csúnya",
+     ""
+    ],
+    [
+     "fogalmaztam",
+     "fogalmaz",
+     ""
+    ],
+    [
+     "sajnálom",
+     "sajnál",
+     "셔이날"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Szóval most már mind a ketten bocsánatot kértünk.",
+   "rd": "쏘벌 모슈트 마르 민드 어 케뗀 보차너토트 케르튄크.",
+   "ko": "그러니까 이제 우리 둘 다 사과했네.",
+   "note": "mind a ketten = 우리 둘 다",
+   "tags": [],
+   "lemmas": [
+    [
+     "Szóval",
+     "szó",
+     "쏘"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "bocsánatot",
+     "bocsánat",
+     "버치너트"
+    ],
+    [
+     "kértünk",
+     "kér",
+     "께르"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Igen. Na, ölelj meg már végre!",
+   "rd": "이겐. 너, 욀렐이 멕 마르 벡레!",
+   "ko": "응. 자, 이제 좀 안아 줘!",
+   "note": "ölelj meg = 안아 줘",
+   "tags": [],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "ölelj",
+     "ölelj",
+     ""
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "végre",
+     "vég",
+     "베그"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "ráérsz egy percre",
+   "ko": "잠깐 시간 돼",
+   "note": "얘기할 틈을 청할 때 쓴다."
+  },
+  {
+   "hu": "bocsánatot szeretnék kérni",
+   "ko": "사과하고 싶어",
+   "note": "정식으로 사과를 꺼낼 때 쓴다."
+  },
+  {
+   "hu": "hallgatlak",
+   "ko": "듣고 있어",
+   "note": "상대 말을 들을 준비가 됐을 때 쓴다."
+  },
+  {
+   "hu": "nem kellett volna",
+   "ko": "~하는 게 아니었어",
+   "note": "한 일을 후회할 때 쓴다."
+  },
+  {
+   "hu": "ezen gondolkodtam",
+   "ko": "그 생각을 했어",
+   "note": "계속 마음에 걸렸다고 할 때 쓴다."
+  },
+  {
+   "hu": "én sem voltam jobb",
+   "ko": "나도 나을 게 없었어",
+   "note": "나도 잘못했다고 인정할 때 쓴다."
+  },
+  {
+   "hu": "ezt sajnálom",
+   "ko": "그건 미안해",
+   "note": "어떤 한 가지를 짚어 사과할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Bocsánatot szeretnék kérni azért, ahogy tegnap viselkedtem.",
+  "Nem kellett volna kiabálnom, hülye voltam.",
+  "Én is. Sőt, én sem voltam jobb."
+ ],
+ "new": true
+}

@@ -1,0 +1,406 @@
+{
+ "id": "l2_love_05",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "우리 무슨 사이야?",
+ "emoji": "💞",
+ "scene": "John이 둘의 사이를 묻고, Réka는 말을 돌리다가 솔직해진다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "beszélhetünk valamiről",
+  "baj van",
+  "mik vagyunk mi",
+  "tudom, mire gondolsz",
+  "te mit gondolsz",
+  "félek kimondani",
+  "valami több"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Réka, beszélhetünk valamiről?",
+   "rd": "레커, 베쎌헤튄크 벌러미뢸?",
+   "ko": "레카, 우리 얘기 좀 할 수 있을까?",
+   "note": "beszélhetünk valamiről = 얘기 좀 할 수 있을까",
+   "tags": [
+    "expr:beszélhetünk valamiről"
+   ],
+   "lemmas": [
+    [
+     "Réka",
+     "réka",
+     ""
+    ],
+    [
+     "beszélhetünk",
+     "beszél",
+     "베쎌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Ez elég komolyan hangzik. Baj van?",
+   "rd": "에즈 엘렉 코모연 헌그직. 버이 번?",
+   "ko": "꽤 심각하게 들리는데. 무슨 문제 있어?",
+   "note": "baj van = 문제 있어",
+   "tags": [
+    "expr:baj van"
+   ],
+   "lemmas": [
+    [
+     "elég",
+     "elég",
+     "엘렉"
+    ],
+    [
+     "komolyan",
+     "komoly",
+     "코모이"
+    ],
+    [
+     "hangzik",
+     "hangzik",
+     "항조크"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Semmi baj nincs. Csak nem tudom, mik vagyunk mi.",
+   "rd": "셈미 버이 닌치. 척 넴 투돔, 믹 버쥰크 미.",
+   "ko": "아무 문제 없어. 그냥 우리가 뭔지 모르겠어서.",
+   "note": "mik vagyunk mi = 우리가 무슨 사이야",
+   "tags": [
+    "expr:mik vagyunk mi"
+   ],
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "nincs",
+     "nincs",
+     "닌치"
+    ],
+    [
+     "tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "vagyunk",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Szerintem jó barátok. Nem?",
+   "rd": "쎄린템 요 버라톡. 넴?",
+   "ko": "내 생각엔 좋은 친구. 아니야?",
+   "note": "jó barátok = 좋은 친구",
+   "tags": [],
+   "lemmas": [
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "barátok",
+     "barát",
+     "버랏"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "A barátok nem írnak egymásnak minden egyes este.",
+   "rd": "어 버라톡 넴 이르넉 에지마슈넉 민덴 에제시 에슈테.",
+   "ko": "친구는 매일 저녁마다 서로 연락하지 않아.",
+   "note": "minden egyes este = 매일 저녁마다",
+   "tags": [],
+   "lemmas": [
+    [
+     "barátok",
+     "barát",
+     "버랏"
+    ],
+    [
+     "írnak",
+     "ír",
+     "이르"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Hát, nagyon jó barátok vagyunk.",
+   "rd": "하트, 너죤 요 버라톡 버쥰크.",
+   "ko": "음, 우린 아주 좋은 친구잖아.",
+   "note": "nagyon jó barátok = 아주 좋은 친구",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "barátok",
+     "barát",
+     "버랏"
+    ],
+    [
+     "vagyunk",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Réka, figyelj.",
+   "rd": "레커, 피젤이.",
+   "ko": "레카, 들어 봐.",
+   "note": "figyelj = 들어 봐",
+   "tags": [],
+   "lemmas": [
+    [
+     "Réka",
+     "réka",
+     ""
+    ],
+    [
+     "figyelj",
+     "figyel",
+     "피겔"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Oké, na. Tudom, mire gondolsz.",
+   "rd": "오케, 너. 투돔, 미레 곤돌쓰.",
+   "ko": "그래, 알았어. 무슨 말인지 알아.",
+   "note": "tudom, mire gondolsz = 무슨 말인지 알아",
+   "tags": [
+    "expr:tudom, mire gondolsz"
+   ],
+   "lemmas": [
+    [
+     "Oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "na",
+     "na",
+     "너"
+    ],
+    [
+     "gondolsz",
+     "gondol",
+     "곤돌"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "És? Te mit gondolsz erről?",
+   "rd": "에시? 테 미트 곤돌쓰 에뢸?",
+   "ko": "그래서? 넌 이걸 어떻게 생각해?",
+   "note": "te mit gondolsz = 넌 어떻게 생각해",
+   "tags": [
+    "expr:te mit gondolsz"
+   ],
+   "lemmas": [
+    [
+     "gondolsz",
+     "gondol",
+     "곤돌"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Azt, hogy félek kimondani.",
+   "rd": "어즈트, 호지 펠렉 키몬더니.",
+   "ko": "입 밖에 내기가 겁난다고 생각해.",
+   "note": "félek kimondani = 말하기가 겁나",
+   "tags": [
+    "expr:félek kimondani"
+   ],
+   "lemmas": [
+    [
+     "félek",
+     "fél",
+     "펠"
+    ],
+    [
+     "kimondani",
+     "kimond",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Én is féltem, de mégis megkérdeztem.",
+   "rd": "엔 이시 펠템, 데 메기시 멕케르데즈템.",
+   "ko": "나도 겁났어. 그래도 물어봤잖아.",
+   "note": "mégis = 그래도",
+   "tags": [],
+   "lemmas": [
+    [
+     "féltem",
+     "félt",
+     "펠트"
+    ],
+    [
+     "mégis",
+     "mégis",
+     "메기슈"
+    ],
+    [
+     "megkérdeztem",
+     "megkérdez",
+     "메그케르데즈"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Akkor nem csak barátok vagyunk, hanem valami több.",
+   "rd": "어꼬르 넴 척 버라톡 버쥰크, 허넴 벌러미 퇴브.",
+   "ko": "그럼 우린 그냥 친구가 아니라 그보다 더한 거야.",
+   "note": "valami több = 그 이상의 무언가",
+   "tags": [
+    "expr:valami több"
+   ],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "barátok",
+     "barát",
+     "버랏"
+    ],
+    [
+     "vagyunk",
+     "van",
+     "번"
+    ],
+    [
+     "több",
+     "több",
+     "퇴그"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "beszélhetünk valamiről",
+   "ko": "얘기 좀 할 수 있을까",
+   "note": "진지한 얘기를 꺼낼 때 쓴다."
+  },
+  {
+   "hu": "baj van",
+   "ko": "문제 있어",
+   "note": "무슨 일이 있는지 물을 때 쓴다."
+  },
+  {
+   "hu": "mik vagyunk mi",
+   "ko": "우리가 무슨 사이야",
+   "note": "둘의 관계를 물을 때 쓴다."
+  },
+  {
+   "hu": "tudom, mire gondolsz",
+   "ko": "무슨 말인지 알아",
+   "note": "상대의 속뜻을 안다고 할 때 쓴다."
+  },
+  {
+   "hu": "te mit gondolsz",
+   "ko": "넌 어떻게 생각해",
+   "note": "상대의 생각을 물을 때 쓴다."
+  },
+  {
+   "hu": "félek kimondani",
+   "ko": "말하기가 겁나",
+   "note": "속마음을 말하기 어려울 때 쓴다."
+  },
+  {
+   "hu": "valami több",
+   "ko": "그 이상의 무언가",
+   "note": "친구보다 가까운 사이를 말할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Semmi baj nincs. Csak nem tudom, mik vagyunk mi.",
+  "Oké, na. Tudom, mire gondolsz.",
+  "Akkor nem csak barátok vagyunk, hanem valami több."
+ ],
+ "new": true
+}

@@ -1,0 +1,430 @@
+{
+ "id": "l2_love_11",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "막차가 오는데",
+ "emoji": "💞",
+ "scene": "역 앞에서 막차 시간이 다가오지만 John과 Réka 둘 다 가지 않는다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "mennem kellene",
+  "nem engeded el",
+  "nincs kedvem",
+  "nekem sincs",
+  "még öt perc",
+  "honnan tudod",
+  "most tényleg"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Mikor indul az utolsó vonatod?",
+   "rd": "미코르 인둘 어즈 우톨쇼 보너토드?",
+   "ko": "네 막차 언제 출발해?",
+   "note": "mikor indul = 언제 출발해",
+   "tags": [],
+   "lemmas": [
+    [
+     "indul",
+     "indul",
+     "인둘"
+    ],
+    [
+     "utolsó",
+     "utolsó",
+     "우톨쇼"
+    ],
+    [
+     "vonatod",
+     "vonatod",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Tíz perc múlva. Már mennem kellene.",
+   "rd": "티즈 페르츠 물버. 마르 멘넴 켈레네.",
+   "ko": "십 분 뒤에. 가야 하는데.",
+   "note": "mennem kellene = 가야 하는데",
+   "tags": [
+    "expr:mennem kellene"
+   ],
+   "lemmas": [
+    [
+     "perc",
+     "perc",
+     "페르츠"
+    ],
+    [
+     "mennem",
+     "megy",
+     "메지"
+    ],
+    [
+     "kellene",
+     "kell",
+     "켈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Igaz, már tényleg kellene menned.",
+   "rd": "이거즈, 마르 테닐렉 켈레네 멘네드.",
+   "ko": "맞아, 이제 정말 가야지.",
+   "note": "menned = 네가 가는 것",
+   "tags": [],
+   "lemmas": [
+    [
+     "Igaz",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "kellene",
+     "kell",
+     "켈"
+    ],
+    [
+     "menned",
+     "menni",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Akkor miért nem engeded el a kezem?",
+   "rd": "어꼬르 미에르트 넴 엔게데드 엘 어 케젬?",
+   "ko": "그럼 왜 내 손을 안 놓아?",
+   "note": "nem engeded el = 안 놓아",
+   "tags": [
+    "expr:nem engeded el"
+   ],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "engeded",
+     "enged",
+     "엔게드"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "kezem",
+     "kéz",
+     "케즈"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Te sem engeded el az enyémet.",
+   "rd": "테 셈 엔게데드 엘 어즈 에네메트.",
+   "ko": "너도 내 손 안 놓잖아.",
+   "note": "te sem = 너도 안",
+   "tags": [],
+   "lemmas": [
+    [
+     "engeded",
+     "enged",
+     "엔게드"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Igaz. De nincs kedvem hazamenni.",
+   "rd": "이거즈. 데 닌치 케드벰 허저멘니.",
+   "ko": "맞아. 집에 가기 싫어.",
+   "note": "nincs kedvem = ~하기 싫어",
+   "tags": [
+    "expr:nincs kedvem"
+   ],
+   "lemmas": [
+    [
+     "Igaz",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "nincs",
+     "nincs",
+     "닌치"
+    ],
+    [
+     "kedvem",
+     "kedv",
+     "케드브"
+    ],
+    [
+     "hazamenni",
+     "hazamegy",
+     "허저메지"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Nekem sincs. Még öt perc? Maradjunk még!",
+   "rd": "네켐 신치. 멕 외트 페르츠? 머러드윤크 멕!",
+   "ko": "나도 그래. 오 분만 더? 조금만 더 있자!",
+   "note": "még öt perc = 오 분만 더",
+   "tags": [
+    "expr:nekem sincs",
+    "expr:még öt perc"
+   ],
+   "lemmas": [
+    [
+     "sincs",
+     "sincs",
+     "신치"
+    ],
+    [
+     "perc",
+     "perc",
+     "페르츠"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Szerintem öt perc múlva is ezt fogod mondani.",
+   "rd": "쎄린템 외트 페르츠 물버 이시 에즈트 포고드 몬더니.",
+   "ko": "오 분 뒤에도 너 그 말 할 거잖아.",
+   "note": "ezt fogod mondani = 넌 그 말을 할 거야",
+   "tags": [],
+   "lemmas": [
+    [
+     "perc",
+     "perc",
+     "페르츠"
+    ],
+    [
+     "fogod",
+     "fog",
+     "포그"
+    ],
+    [
+     "mondani",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Valószínűleg. Honnan tudod ezt?",
+   "rd": "벌로씨뉠렉. 혼넌 투도드 에즈트?",
+   "ko": "아마도. 어떻게 알아?",
+   "note": "honnan tudod = 어떻게 알아",
+   "tags": [
+    "expr:honnan tudod"
+   ],
+   "lemmas": [
+    [
+     "Valószínűleg",
+     "valószínűleg",
+     "버로씨뉘레그"
+    ],
+    [
+     "tudod",
+     "tud",
+     "투드"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Mert én is ugyanezt mondanám.",
+   "rd": "메르트 엔 이시 우져네즈트 몬더남.",
+   "ko": "나라도 똑같이 말할 테니까.",
+   "note": "ugyanezt = 똑같은 것",
+   "tags": [],
+   "lemmas": [
+    [
+     "mondanám",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Na, jön már a vonat. Most tényleg menj!",
+   "rd": "너, 욘 마르 어 보너트. 모슈트 테닐렉 멘이!",
+   "ko": "자, 기차 온다. 이제 진짜 가!",
+   "note": "most tényleg = 이제 진짜",
+   "tags": [
+    "expr:most tényleg"
+   ],
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "jön",
+     "jön",
+     "왼"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "vonat",
+     "vonat",
+     ""
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "menj",
+     "megy",
+     "메지"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Megyek már. De írj, mire hazaérek!",
+   "rd": "메젝 마르. 데 이르이, 미레 허저에렉!",
+   "ko": "갈게. 근데 내가 집에 도착할 때쯤 문자 해!",
+   "note": "írj = 문자 해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Megyek",
+     "megye",
+     "메예"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "írj",
+     "írj",
+     ""
+    ],
+    [
+     "hazaérek",
+     "hazaér",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "mennem kellene",
+   "ko": "가야 하는데",
+   "note": "가야 하지만 내키지 않을 때 쓴다."
+  },
+  {
+   "hu": "nem engeded el",
+   "ko": "안 놓아",
+   "note": "붙잡고 놓지 않을 때 쓴다."
+  },
+  {
+   "hu": "nincs kedvem",
+   "ko": "~하기 싫어",
+   "note": "무엇을 할 마음이 없을 때 쓴다."
+  },
+  {
+   "hu": "nekem sincs",
+   "ko": "나도 없어",
+   "note": "상대의 부정에 나도 그렇다고 할 때 쓴다."
+  },
+  {
+   "hu": "még öt perc",
+   "ko": "오 분만 더",
+   "note": "조금만 더 있자고 할 때 쓴다."
+  },
+  {
+   "hu": "honnan tudod",
+   "ko": "어떻게 알아",
+   "note": "어떻게 알았는지 물을 때 쓴다."
+  },
+  {
+   "hu": "most tényleg",
+   "ko": "이제 진짜",
+   "note": "이번엔 정말이라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Tíz perc múlva. Már mennem kellene.",
+  "Igaz. De nincs kedvem hazamenni.",
+  "Megyek már. De írj, mire hazaérek!"
+ ],
+ "new": true
+}

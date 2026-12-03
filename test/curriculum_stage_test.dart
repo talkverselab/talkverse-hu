@@ -20,7 +20,7 @@ void main() {
   test('묶음 JSON 의 편 id 가 앱 편과 모두 맞음(단계 1~3, 150편)', () {
     final m = json.decode(File('assets/curriculum_hu.json').readAsStringSync()) as Map<String, dynamic>;
     final ids = [for (final s in m['stages'] as List) ...(s['dialogueIds'] as List).cast<String>()];
-    expect(ids.length, 150);
+    expect(ids.length, 189); // 옛 150 + 새 회화 39(12-03)
     expect(ids.where((id) => DialogueService.instance.byId(id) == null), isEmpty);
   });
 

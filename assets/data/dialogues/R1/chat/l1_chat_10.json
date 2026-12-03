@@ -1,0 +1,295 @@
+{
+ "id": "l1_chat_10",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "아무 때나 괜찮다는 두 사람",
+ "emoji": "💬",
+ "scene": "내일 만나기로 했는데 둘 다 「아무 때나 괜찮아」만 해서 결국 John이 시간과 장소를 정한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "neked mikor jó",
+  "nekem mindegy",
+  "bármikor jó",
+  "igazad van",
+  "ott leszek"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Akkor holnap összejövünk?",
+   "rd": "어꼬르 홀너프 외쎄요뷘크?",
+   "ko": "그럼 내일 만나는 거지?",
+   "note": "holnap összejövünk = 내일 만나",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "holnap",
+     "holnap",
+     "홀넙"
+    ],
+    [
+     "összejövünk",
+     "összejön",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Hát persze! Neked mikor jó?",
+   "rd": "하트 페르쎄! 네케드 미코르 요?",
+   "ko": "당연하지! 너 언제가 좋아?",
+   "note": "neked mikor jó = 넌 언제가 좋아",
+   "tags": [
+    "expr:neked mikor jó"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Nekem mindegy, neked mikor?",
+   "rd": "네켐 민데지, 네케드 미코르?",
+   "ko": "난 상관없어. 너는?",
+   "note": "nekem mindegy = 난 상관없어",
+   "tags": [
+    "expr:nekem mindegy"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "mindegy",
+     "mindegy",
+     "민데지"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Nekem is megfelel, bármikor jó.",
+   "rd": "네켐 이시 멕펠렐, 바르미코르 요.",
+   "ko": "나도 괜찮아, 아무 때나 좋아.",
+   "note": "bármikor jó = 아무 때나 좋아",
+   "tags": [
+    "expr:bármikor jó"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "megfelel",
+     "megfelel",
+     ""
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Így ez sosem fog összejönni.",
+   "rd": "이지 에즈 쇼셈 폭 외쎄욘니.",
+   "ko": "이러다 영영 못 만나겠다.",
+   "note": "sosem fog összejönni = 영영 못 만나겠다",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Így",
+     "így",
+     "이지"
+    ],
+    [
+     "sosem",
+     "sohasem",
+     "쇼허셈"
+    ],
+    [
+     "fog",
+     "fog",
+     "포그"
+    ],
+    [
+     "összejönni",
+     "összejön",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Igazad van, akkor dönts te!",
+   "rd": "이거저드 번, 어꼬르 된트시 테!",
+   "ko": "네 말이 맞아. 그럼 네가 정해!",
+   "note": "dönts te = 네가 정해",
+   "tags": [
+    "expr:igazad van"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Igazad",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "dönts",
+     "dönt",
+     "된트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Oké, hatkor a kávézó előtt.",
+   "rd": "오케, 허트코르 어 카베조 엘뢰트.",
+   "ko": "좋아, 여섯 시에 카페 앞에서.",
+   "note": "hatkor a kávézó előtt = 여섯 시에 카페 앞에서",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "kávézó",
+     "kávézik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Na látod, megy a dolog! Ott leszek.",
+   "rd": "너 라토드, 메지 어 돌록! 오트 레쎅.",
+   "ko": "거봐, 되잖아! 갈게.",
+   "note": "ott leszek = 거기 가 있을게",
+   "tags": [
+    "expr:ott leszek"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "látod",
+     "lát",
+     "라트"
+    ],
+    [
+     "megy",
+     "megy",
+     "메지"
+    ],
+    [
+     "dolog",
+     "dolog",
+     "돌록"
+    ],
+    [
+     "leszek",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "neked mikor jó",
+   "ko": "넌 언제가 좋아",
+   "note": "약속 시간을 상대에게 물을 때 쓴다."
+  },
+  {
+   "hu": "nekem mindegy",
+   "ko": "난 상관없어",
+   "note": "어느 쪽이든 괜찮다고 할 때 쓴다."
+  },
+  {
+   "hu": "bármikor jó",
+   "ko": "아무 때나 좋아",
+   "note": "시간이 언제든 괜찮다고 할 때 쓴다."
+  },
+  {
+   "hu": "igazad van",
+   "ko": "네 말이 맞아",
+   "note": "상대 말에 동의할 때 쓴다."
+  },
+  {
+   "hu": "ott leszek",
+   "ko": "거기 가 있을게",
+   "note": "약속 장소에 가 있겠다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Hát persze! Neked mikor jó?",
+  "Nekem is megfelel, bármikor jó.",
+  "Oké, hatkor a kávézó előtt."
+ ],
+ "new": true
+}

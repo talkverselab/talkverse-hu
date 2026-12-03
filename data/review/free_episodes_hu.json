@@ -1,5 +1,10 @@
 {
  "L1": [
+  "l1_chat_10",
+  "l1_chat_12",
+  "l1_chat_13",
+  "l1_chat_14",
+  "l1_chat_15",
   "r1_culture_a1",
   "r1_culture_a2",
   "r1_culture_a3",
@@ -28,15 +33,15 @@
   "r1_love_a5",
   "r1_love_b1",
   "r1_love_b2",
+  "r1_survival_s1",
+  "r1_survival_s2",
   "r1_travel_a1",
   "r1_travel_a2",
   "r1_travel_a3",
   "r1_travel_a4",
   "r1_travel_a5",
   "r1_travel_b1",
-  "r1_travel_b2",
-  "r1_survival_s1",
-  "r1_survival_s2"
+  "r1_travel_b2"
  ],
  "L2": [
   "r2_travel_b1",

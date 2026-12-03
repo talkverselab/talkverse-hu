@@ -1,0 +1,442 @@
+{
+ "id": "l2_love_22",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "꿈이 뭐야?",
+ "emoji": "💞",
+ "scene": "Anna의 꿈이 뜻밖이어서 John이 놀라고, 응원한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "mi az álmod",
+  "tényleg érdekel",
+  "szeretnék egyszer",
+  "ezért mondtam",
+  "miért nem csinálod",
+  "mi lesz, ha",
+  "én leszek az első"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Anna, neked mi az álmod?",
+   "rd": "언너, 네케드 미 어즈 알모드?",
+   "ko": "안나, 넌 꿈이 뭐야?",
+   "note": "mi az álmod = 꿈이 뭐야",
+   "tags": [
+    "expr:mi az álmod"
+   ],
+   "lemmas": [
+    [
+     "Anna",
+     "anna",
+     ""
+    ],
+    [
+     "álmod",
+     "álmod",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Hú, ez komoly kérdés. Nem fogsz rajtam nevetni?",
+   "rd": "후, 에즈 코모이 케르데시. 넴 폭쓰 러이텀 네베트니?",
+   "ko": "와, 진지한 질문이네. 나 보고 안 웃을 거지?",
+   "note": "nem fogsz rajtam nevetni = 나 보고 안 웃을 거지",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hú",
+     "hú",
+     ""
+    ],
+    [
+     "komoly",
+     "komoly",
+     "코모이"
+    ],
+    [
+     "kérdés",
+     "kérdés",
+     "케르데시"
+    ],
+    [
+     "fogsz",
+     "fog",
+     "포그"
+    ],
+    [
+     "nevetni",
+     "nevet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Nem fogok. Komolyan, tényleg érdekel.",
+   "rd": "넴 포곡. 코모연, 테닐렉 에르데켈.",
+   "ko": "안 웃어. 진심으로, 정말 궁금해.",
+   "note": "tényleg érdekel = 정말 궁금해",
+   "tags": [
+    "expr:tényleg érdekel"
+   ],
+   "lemmas": [
+    [
+     "fogok",
+     "fog",
+     "포그"
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "érdekel",
+     "érdekel",
+     "에르데켈"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Szeretnék egyszer egy pici pékséget nyitni.",
+   "rd": "쎄레트넥 에지쎄르 에지 피치 펙세게트 니트니.",
+   "ko": "언젠가 아주 작은 빵집을 열고 싶어.",
+   "note": "szeretnék egyszer = 언젠가 ~하고 싶어",
+   "tags": [
+    "expr:szeretnék egyszer"
+   ],
+   "lemmas": [
+    [
+     "Szeretnék",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "pici",
+     "pici",
+     ""
+    ],
+    [
+     "pékséget",
+     "pékség",
+     ""
+    ],
+    [
+     "nyitni",
+     "nyit",
+     "니트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Pékséget? De hiszen te banki alkalmazott vagy!",
+   "rd": "펙세게트? 데 히쎈 테 번키 얼컬머조트 버지!",
+   "ko": "빵집? 아니, 너 은행원이잖아!",
+   "note": "de hiszen = 아니, ~잖아",
+   "tags": [],
+   "lemmas": [
+    [
+     "Pékséget",
+     "pékség",
+     ""
+    ],
+    [
+     "banki",
+     "banki",
+     ""
+    ],
+    [
+     "alkalmazott",
+     "alkalmaz",
+     "얼컬머즈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Én is tudom. Ezért mondtam, hogy ne nevess rajtam.",
+   "rd": "엔 이시 투돔. 에제르트 몬드텀, 호지 네 네베시 러이텀.",
+   "ko": "나도 알아. 그래서 나 보고 웃지 말라고 했잖아.",
+   "note": "ezért mondtam = 그래서 말했잖아",
+   "tags": [
+    "expr:ezért mondtam"
+   ],
+   "lemmas": [
+    [
+     "tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "mondtam",
+     "mond",
+     "몬드"
+    ],
+    [
+     "nevess",
+     "nevess",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Nem nevetek, csak meglepődtem. Értesz a sütéshez?",
+   "rd": "넴 네베텍, 척 멕레푀드템. 에르테쓰 어 쉬테슈헤즈?",
+   "ko": "안 웃어, 그냥 놀랐어. 빵 구울 줄 알아?",
+   "note": "értesz a sütéshez = 빵 구울 줄 알아",
+   "tags": [],
+   "lemmas": [
+    [
+     "nevetek",
+     "nevet",
+     ""
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "meglepődtem",
+     "meglepődik",
+     ""
+    ],
+    [
+     "sütéshez",
+     "sütés",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Minden vasárnap sütök valamit. Még kicsi voltam, amikor a nagymamám megtanított.",
+   "rd": "민덴 버샤르너프 쉬퇵 벌러미트. 멕 키치 볼텀, 어미코르 어 너지머맘 멕터니토트.",
+   "ko": "일요일마다 뭔가를 구워. 아주 어릴 때 할머니가 가르쳐 주셨어.",
+   "note": "minden vasárnap = 일요일마다",
+   "tags": [],
+   "lemmas": [
+    [
+     "vasárnap",
+     "vasárnap",
+     ""
+    ],
+    [
+     "sütök",
+     "süt",
+     "슈트"
+    ],
+    [
+     "kicsi",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "voltam",
+     "volt",
+     "볼트"
+    ],
+    [
+     "nagymamám",
+     "nagy",
+     "너지"
+    ],
+    [
+     "megtanított",
+     "megtanít",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "És miért nem csinálod?",
+   "rd": "에시 미에르트 넴 치날로드?",
+   "ko": "그런데 왜 안 해?",
+   "note": "miért nem csinálod = 왜 안 해",
+   "tags": [
+    "expr:miért nem csinálod"
+   ],
+   "lemmas": [
+    [
+     "miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "csinálod",
+     "csinál",
+     "치날"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Mert aggódom. Mi lesz, ha nem sikerül?",
+   "rd": "메르트 억고돔. 미 레쓰, 허 넴 시케륄?",
+   "ko": "걱정되니까. 잘 안 되면 어떡해?",
+   "note": "mi lesz, ha = ~하면 어떡해",
+   "tags": [
+    "expr:mi lesz, ha"
+   ],
+   "lemmas": [
+    [
+     "aggódom",
+     "aggódik",
+     "어거도지크"
+    ],
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "sikerül",
+     "siker",
+     "시케르"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "És mi lesz, ha sikerül? Én leszek az első vendéged!",
+   "rd": "에시 미 레쓰, 허 시케륄? 엔 레쎅 어즈 엘쇠 벤데게드!",
+   "ko": "잘되면 어떡할 건데? 내가 첫 손님이 될게.",
+   "note": "az első vendéged = 네 첫 손님",
+   "tags": [
+    "expr:mi lesz, ha",
+    "expr:én leszek az első"
+   ],
+   "lemmas": [
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "sikerül",
+     "siker",
+     "시케르"
+    ],
+    [
+     "vendéged",
+     "vendéged",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Akkor neked mindig jár egy ingyen kifli.",
+   "rd": "어꼬르 네케드 민딕 야르 에지 인젠 키플리.",
+   "ko": "그럼 넌 언제나 빵 하나는 공짜야.",
+   "note": "neked mindig jár = 너한테는 언제나 줄게",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "mindig",
+     "mindig",
+     "민딕"
+    ],
+    [
+     "jár",
+     "jár",
+     "야르"
+    ],
+    [
+     "ingyen",
+     "ingyen",
+     ""
+    ],
+    [
+     "kifli",
+     "kifli",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "mi az álmod",
+   "ko": "꿈이 뭐야",
+   "note": "상대의 꿈을 물을 때 쓴다."
+  },
+  {
+   "hu": "tényleg érdekel",
+   "ko": "정말 궁금해",
+   "note": "진심으로 알고 싶다고 할 때 쓴다."
+  },
+  {
+   "hu": "szeretnék egyszer",
+   "ko": "언젠가 ~하고 싶어",
+   "note": "앞으로 하고 싶은 일을 말할 때 쓴다."
+  },
+  {
+   "hu": "ezért mondtam",
+   "ko": "그래서 말한 거야",
+   "note": "앞서 한 말의 이유를 밝힐 때 쓴다."
+  },
+  {
+   "hu": "miért nem csinálod",
+   "ko": "왜 안 해",
+   "note": "하지 않는 이유를 물을 때 쓴다."
+  },
+  {
+   "hu": "mi lesz, ha",
+   "ko": "~하면 어떡해",
+   "note": "걱정되는 일을 말할 때 쓴다."
+  },
+  {
+   "hu": "én leszek az első",
+   "ko": "내가 첫 번째가 될게",
+   "note": "가장 먼저 응원하겠다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szeretnék egyszer egy pici pékséget nyitni.",
+  "Mert aggódom. Mi lesz, ha nem sikerül?",
+  "És mi lesz, ha sikerül? Én leszek az első vendéged!"
+ ],
+ "new": true
+}

@@ -1,0 +1,426 @@
+{
+ "id": "l2_love_03",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "갑자기 온 문자",
+ "emoji": "💞",
+ "scene": "Zsófi가 갑자기 「네 생각 하고 있었어」라고 보내고, John은 좋으면서도 무슨 일인지 묻는다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "minden rendben",
+  "rád gondoltam",
+  "meglepődtem",
+  "dehogy",
+  "te jutottál eszembe",
+  "jó tudni",
+  "majd máskor"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia Zsófi! Minden rendben?",
+   "rd": "씨어 죠피! 민덴 렌드벤?",
+   "ko": "안녕 조피! 별일 없지?",
+   "note": "minden rendben = 별일 없어",
+   "tags": [
+    "expr:minden rendben"
+   ],
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "rendben",
+     "rend",
+     "렌드"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Igen, pont rád gondoltam.",
+   "rd": "이겐, 폰트 라드 곤돌텀.",
+   "ko": "응, 마침 네 생각을 하고 있었어.",
+   "note": "rád gondoltam = 네 생각을 했어",
+   "tags": [
+    "expr:rád gondoltam"
+   ],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "pont",
+     "pont",
+     "폰트"
+    ],
+    [
+     "gondoltam",
+     "gondolt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Én? Miért, történt valami?",
+   "rd": "엔? 미에르트, 퇴르텐트 벌러미?",
+   "ko": "나? 왜, 무슨 일 있었어?",
+   "note": "történt valami = 무슨 일 있었어",
+   "tags": [],
+   "lemmas": [
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Semmi, csak úgy gondoltam rád.",
+   "rd": "셈미, 척 우지 곤돌텀 라드.",
+   "ko": "아니, 그냥 네 생각이 났어.",
+   "note": "csak úgy = 그냥",
+   "tags": [],
+   "lemmas": [
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "úgy",
+     "úgy",
+     "우지"
+    ],
+    [
+     "gondoltam",
+     "gondolt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Igaz, csak kicsit meglepődtem.",
+   "rd": "이거즈, 척 키치트 멕레푀드템.",
+   "ko": "맞아, 그냥 조금 놀랐어.",
+   "note": "meglepődtem = 놀랐어",
+   "tags": [
+    "expr:meglepődtem"
+   ],
+   "lemmas": [
+    [
+     "Igaz",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "meglepődtem",
+     "meglepődik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Rossz értelemben?",
+   "rd": "로쓰 에르텔렘벤?",
+   "ko": "나쁜 쪽으로?",
+   "note": "rossz értelemben = 나쁜 뜻으로",
+   "tags": [],
+   "lemmas": [
+    [
+     "Rossz",
+     "rossz",
+     "로쓰"
+    ],
+    [
+     "értelemben",
+     "értelem",
+     "에르텔름"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Dehogy! Sőt, nagyon is jó értelemben.",
+   "rd": "데호지! 쇠트, 너죤 이시 요 에르텔렘벤.",
+   "ko": "무슨 소리! 오히려 아주 좋은 쪽으로.",
+   "note": "dehogy = 전혀 아니야",
+   "tags": [
+    "expr:dehogy"
+   ],
+   "lemmas": [
+    [
+     "Dehogy",
+     "dehogy",
+     "데허고"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "értelemben",
+     "értelem",
+     "에르텔름"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Egy piros bringát láttam, és rögtön te jutottál eszembe.",
+   "rd": "에지 피로시 브린가트 라떰, 에시 뢱퇸 테 유토딸 에쎔베.",
+   "ko": "빨간 자전거를 봤는데 바로 네가 떠올랐어.",
+   "note": "te jutottál eszembe = 네가 떠올랐어",
+   "tags": [
+    "expr:te jutottál eszembe"
+   ],
+   "lemmas": [
+    [
+     "piros",
+     "piros",
+     ""
+    ],
+    [
+     "bringát",
+     "bringa",
+     ""
+    ],
+    [
+     "láttam",
+     "lát",
+     "라트"
+    ],
+    [
+     "rögtön",
+     "rögtön",
+     "뢰그퇸"
+    ],
+    [
+     "jutottál",
+     "jut",
+     "유트"
+    ],
+    [
+     "eszembe",
+     "ész",
+     "에스"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Azért, mert múltkor leestem róla?",
+   "rd": "어제르트, 메르트 물트코르 레에슈템 롤러?",
+   "ko": "내가 저번에 거기서 떨어져서?",
+   "note": "leestem róla = 거기서 떨어졌어",
+   "tags": [],
+   "lemmas": [
+    [
+     "múltkor",
+     "múlt",
+     "물트"
+    ],
+    [
+     "leestem",
+     "leesik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Igen, és mert utána is tudtál nevetni.",
+   "rd": "이겐, 에시 메르트 우타너 이시 투드탈 네베트니.",
+   "ko": "응. 그리고 넘어지고 나서도 웃을 수 있었잖아.",
+   "note": "utána is = 그러고 나서도",
+   "tags": [],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "tudtál",
+     "tud",
+     "투드"
+    ],
+    [
+     "nevetni",
+     "nevet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Hát, jó tudni, hogy erről jutok eszedbe.",
+   "rd": "하트, 요 투드니, 호지 에뢸 유톡 에쎄드베.",
+   "ko": "음, 그걸로 내가 생각난다니 알아 둬야겠네.",
+   "note": "jó tudni = 알아 두면 좋네",
+   "tags": [
+    "expr:jó tudni"
+   ],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "tudni",
+     "tud",
+     "투드"
+    ],
+    [
+     "jutok",
+     "jut",
+     "유트"
+    ],
+    [
+     "eszedbe",
+     "ész",
+     "에스"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Nem csak erről. De azt majd máskor mesélem el.",
+   "rd": "넴 척 에뢸. 데 어즈트 머이드 마슈코르 메셀렘 엘.",
+   "ko": "그것만은 아니야. 그건 다음에 얘기해 줄게.",
+   "note": "majd máskor = 다음에",
+   "tags": [
+    "expr:majd máskor"
+   ],
+   "lemmas": [
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "majd",
+     "majd",
+     "머이드"
+    ],
+    [
+     "máskor",
+     "más",
+     "마시"
+    ],
+    [
+     "mesélem",
+     "mesél",
+     "메셸"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "minden rendben",
+   "ko": "별일 없어",
+   "note": "괜찮은지 안부를 물을 때 쓴다."
+  },
+  {
+   "hu": "rád gondoltam",
+   "ko": "네 생각을 했어",
+   "note": "상대가 생각났다고 할 때 쓴다."
+  },
+  {
+   "hu": "meglepődtem",
+   "ko": "놀랐어",
+   "note": "뜻밖이라 놀랐을 때 쓴다."
+  },
+  {
+   "hu": "dehogy",
+   "ko": "전혀 아니야",
+   "note": "상대의 걱정을 강하게 부정할 때 쓴다."
+  },
+  {
+   "hu": "te jutottál eszembe",
+   "ko": "네가 떠올랐어",
+   "note": "무엇을 보고 상대가 생각났을 때 쓴다."
+  },
+  {
+   "hu": "jó tudni",
+   "ko": "알아 두면 좋네",
+   "note": "새로 알게 된 것에 가볍게 답할 때 쓴다."
+  },
+  {
+   "hu": "majd máskor",
+   "ko": "다음에",
+   "note": "지금 말고 나중으로 미룰 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Igen, pont rád gondoltam.",
+  "Egy piros bringát láttam, és rögtön te jutottál eszembe.",
+  "Nem csak erről. De azt majd máskor mesélem el."
+ ],
+ "new": true
+}

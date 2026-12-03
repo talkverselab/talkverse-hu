@@ -1,0 +1,441 @@
+{
+ "id": "l2_love_28",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "늦어도 기다릴게",
+ "emoji": "💞",
+ "scene": "John은 목소리가 듣고 싶고 Anna는 일이 늦게 끝나지만, John은 그래도 기다리겠다고 한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "felhívhatlak",
+  "későn végzek",
+  "megvárlak",
+  "korán kell kelned",
+  "szeretném hallani a hangodat",
+  "öt perc is elég",
+  "örülök neki"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Felhívhatlak ma este?",
+   "rd": "펠히브허틀럭 머 에슈테?",
+   "ko": "오늘 밤에 전화해도 돼?",
+   "note": "felhívhatlak = 전화해도 돼",
+   "tags": [
+    "expr:felhívhatlak"
+   ],
+   "lemmas": [
+    [
+     "Felhívhatlak",
+     "felhív",
+     "펠히브"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Bocs, ma csak későn végzek, talán tizenegykor.",
+   "rd": "보치, 머 척 케쇤 벡젝, 털란 티제네지코르.",
+   "ko": "미안, 오늘은 늦게야 끝나, 아마 열한 시쯤.",
+   "note": "későn végzek = 늦게 끝나",
+   "tags": [
+    "expr:későn végzek"
+   ],
+   "lemmas": [
+    [
+     "Bocs",
+     "bocs",
+     "버치"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "későn",
+     "késő",
+     "께쇠"
+    ],
+    [
+     "végzek",
+     "végez",
+     "베게즈"
+    ],
+    [
+     "talán",
+     "talán",
+     "털란"
+    ],
+    [
+     "tizenegykor",
+     "tizenegy",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Semmi baj, megvárlak.",
+   "rd": "셈미 버이, 멕바를럭.",
+   "ko": "괜찮아, 기다릴게.",
+   "note": "megvárlak = 기다릴게",
+   "tags": [
+    "expr:megvárlak"
+   ],
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "megvárlak",
+     "megvár",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "De neked reggel korán kell kelned.",
+   "rd": "데 네케드 렉겔 코란 켈 켈네드.",
+   "ko": "근데 넌 아침에 일찍 일어나야 하잖아.",
+   "note": "korán kell kelned = 일찍 일어나야 하잖아",
+   "tags": [
+    "expr:korán kell kelned"
+   ],
+   "lemmas": [
+    [
+     "reggel",
+     "reggel",
+     "렉겔"
+    ],
+    [
+     "korán",
+     "kor",
+     "코르"
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ],
+    [
+     "kelned",
+     "kel",
+     "켈"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Tudom, de mégis szeretném hallani a hangodat.",
+   "rd": "투돔, 데 메기시 쎄레트넴 헐러니 어 헌고더트.",
+   "ko": "알아, 그래도 네 목소리 듣고 싶어.",
+   "note": "szeretném hallani a hangodat = 네 목소리 듣고 싶어",
+   "tags": [
+    "expr:szeretném hallani a hangodat"
+   ],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "mégis",
+     "mégis",
+     "메기슈"
+    ],
+    [
+     "szeretném",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "hallani",
+     "hall",
+     "헐"
+    ],
+    [
+     "hangodat",
+     "hangodat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Csak öt percem lesz, mert nagyon fáradt leszek.",
+   "rd": "척 외트 페르쳄 레쓰, 메르트 너죤 파러드트 레쎅.",
+   "ko": "오 분밖에 못 할 거야, 엄청 피곤할 테니까.",
+   "note": "öt percem lesz = 오 분밖에 없을 거야",
+   "tags": [],
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "percem",
+     "percem",
+     ""
+    ],
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "fáradt",
+     "fárad",
+     "파러드"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Öt perc is elég lesz.",
+   "rd": "외트 페르츠 이시 엘렉 레쓰.",
+   "ko": "오 분이면 충분할 거야.",
+   "note": "öt perc is elég = 오 분이면 충분해",
+   "tags": [
+    "expr:öt perc is elég"
+   ],
+   "lemmas": [
+    [
+     "perc",
+     "perc",
+     "페르츠"
+    ],
+    [
+     "elég",
+     "elég",
+     "엘렉"
+    ],
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Biztos? Nem fogsz elaludni közben?",
+   "rd": "비즈토시? 넴 폭쓰 엘럴루드니 쾨즈벤?",
+   "ko": "정말? 그사이에 안 잠들 거야?",
+   "note": "nem fogsz elaludni = 안 잠들 거야",
+   "tags": [],
+   "lemmas": [
+    [
+     "Biztos",
+     "biztos",
+     "비즈토슈"
+    ],
+    [
+     "fogsz",
+     "fog",
+     "포그"
+    ],
+    [
+     "elaludni",
+     "elalszik",
+     ""
+    ],
+    [
+     "közben",
+     "köz",
+     "쾨즈"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Iszom egy kávét. Vagy inkább kettőt.",
+   "rd": "이쏨 에지 카베트. 버지 인카브 케뙤트.",
+   "ko": "커피 한 잔 마실게. 아니면 차라리 두 잔.",
+   "note": "vagy inkább = 아니면 차라리",
+   "tags": [],
+   "lemmas": [
+    [
+     "Iszom",
+     "iszom",
+     ""
+    ],
+    [
+     "kávét",
+     "kávé",
+     "카베"
+    ],
+    [
+     "inkább",
+     "inkább",
+     "인깝"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Bolond vagy, de örülök neki.",
+   "rd": "볼론드 버지, 데 외륄뢱 네키.",
+   "ko": "바보야. 근데 기분 좋다.",
+   "note": "örülök neki = 그래서 기뻐",
+   "tags": [
+    "expr:örülök neki"
+   ],
+   "lemmas": [
+    [
+     "Bolond",
+     "bolond",
+     "볼론드"
+    ],
+    [
+     "örülök",
+     "örül",
+     "외뢰"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Akkor tizenegykor. Én hívjalak, vagy te?",
+   "rd": "어꼬르 티제네지코르. 엔 히브열럭, 버지 테?",
+   "ko": "그럼 열한 시에. 내가 걸까, 네가 걸래?",
+   "note": "én hívjalak = 내가 걸까",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "tizenegykor",
+     "tizenegy",
+     ""
+    ],
+    [
+     "hívjalak",
+     "hívjalak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Én hívlak, amint kilépek.",
+   "rd": "엔 히블럭, 어민트 킬레펙.",
+   "ko": "내가 걸게, 나서자마자.",
+   "note": "amint kilépek = 나서자마자",
+   "tags": [],
+   "lemmas": [
+    [
+     "hívlak",
+     "hívlak",
+     ""
+    ],
+    [
+     "kilépek",
+     "kilép",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "felhívhatlak",
+   "ko": "전화해도 돼",
+   "note": "전화해도 되는지 물을 때 쓴다."
+  },
+  {
+   "hu": "későn végzek",
+   "ko": "늦게 끝나",
+   "note": "일이 늦게 끝난다고 할 때 쓴다."
+  },
+  {
+   "hu": "megvárlak",
+   "ko": "기다릴게",
+   "note": "상대를 기다리겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "korán kell kelned",
+   "ko": "일찍 일어나야 해",
+   "note": "상대의 내일을 걱정할 때 쓴다."
+  },
+  {
+   "hu": "szeretném hallani a hangodat",
+   "ko": "네 목소리가 듣고 싶어",
+   "note": "통화하고 싶은 마음을 말할 때 쓴다."
+  },
+  {
+   "hu": "öt perc is elég",
+   "ko": "오 분이면 충분해",
+   "note": "조금이라도 좋다고 할 때 쓴다."
+  },
+  {
+   "hu": "örülök neki",
+   "ko": "그게 기뻐",
+   "note": "상대의 마음이 반가울 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Bocs, ma csak későn végzek, talán tizenegykor.",
+  "Tudom, de mégis szeretném hallani a hangodat.",
+  "Én hívlak, amint kilépek."
+ ],
+ "new": true
+}

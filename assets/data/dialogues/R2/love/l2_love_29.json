@@ -1,0 +1,511 @@
+{
+ "id": "l2_love_29",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "산이냐 바다냐",
+ "emoji": "💞",
+ "scene": "같이 여행을 가기로 했는데 가고 싶은 곳이 달라서 하나씩 양보한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "menjünk el valahova",
+  "jó ötlet",
+  "sok az ember",
+  "az a jó benne",
+  "pihenni szeretnék",
+  "mi legyen",
+  "megegyeztünk"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Réka, menjünk el valahova nyáron!",
+   "rd": "레커, 멘윈크 엘 벌러호버 냐론!",
+   "ko": "레카, 여름에 어디 가자!",
+   "note": "menjünk el valahova = 어디 가자",
+   "tags": [
+    "expr:menjünk el valahova"
+   ],
+   "lemmas": [
+    [
+     "Réka",
+     "réka",
+     ""
+    ],
+    [
+     "menjünk",
+     "megy",
+     "메지"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "valahova",
+     "valahova",
+     ""
+    ],
+    [
+     "nyáron",
+     "nyár",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Szuper, jó ötlet! Én inkább a hegyekbe mennék.",
+   "rd": "쑤페르, 요 외틀레트! 엔 인카브 어 헤젝베 멘넥.",
+   "ko": "와, 좋은 생각이야! 난 차라리 산에 가고 싶어.",
+   "note": "jó ötlet = 좋은 생각이야",
+   "tags": [
+    "expr:jó ötlet"
+   ],
+   "lemmas": [
+    [
+     "Szuper",
+     "szuper",
+     "쑤페르"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "ötlet",
+     "ötlet",
+     "외틀레트"
+    ],
+    [
+     "inkább",
+     "inkább",
+     "인깝"
+    ],
+    [
+     "hegyekbe",
+     "hegy",
+     ""
+    ],
+    [
+     "mennék",
+     "megy",
+     "메지"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Hegyekbe? Én inkább a tengerre gondoltam.",
+   "rd": "헤젝베? 엔 인카브 어 텐게레 곤돌텀.",
+   "ko": "산? 난 오히려 바다를 생각했는데.",
+   "note": "a tengerre gondoltam = 바다를 생각했어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hegyekbe",
+     "hegy",
+     ""
+    ],
+    [
+     "inkább",
+     "inkább",
+     "인깝"
+    ],
+    [
+     "tengerre",
+     "tenger",
+     "텐게르"
+    ],
+    [
+     "gondoltam",
+     "gondolt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Túl meleg van a tengernél, és sok az ember.",
+   "rd": "툴 멜렉 번 어 텐게르넬, 에시 쇽 어즈 엠베르.",
+   "ko": "바다는 너무 덥고 사람도 많아.",
+   "note": "sok az ember = 사람이 많아",
+   "tags": [
+    "expr:sok az ember"
+   ],
+   "lemmas": [
+    [
+     "Túl",
+     "túl",
+     "툴"
+    ],
+    [
+     "meleg",
+     "meleg",
+     "멜레그"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "tengernél",
+     "tenger",
+     "텐게르"
+    ],
+    [
+     "ember",
+     "ember",
+     "엠베르"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "De a hegyekben egész nap gyalogolni kell.",
+   "rd": "데 어 헤젝벤 에게쓰 너프 졀로골니 켈.",
+   "ko": "근데 산에서는 하루 종일 걸어야 하잖아.",
+   "note": "gyalogolni kell = 걸어야 해",
+   "tags": [],
+   "lemmas": [
+    [
+     "hegyekben",
+     "hegy",
+     ""
+    ],
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "gyalogolni",
+     "gyalogol",
+     ""
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Pont az a jó benne! Friss levegő, nyugalom.",
+   "rd": "폰트 어즈 어 요 벤네! 프리시 레베괴, 뉴걸롬.",
+   "ko": "바로 그게 좋은 점이지! 맑은 공기, 평온함.",
+   "note": "az a jó benne = 그게 좋은 점이야",
+   "tags": [
+    "expr:az a jó benne"
+   ],
+   "lemmas": [
+    [
+     "Pont",
+     "pont",
+     "폰트"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "levegő",
+     "levegő",
+     "레베괴"
+    ],
+    [
+     "nyugalom",
+     "nyugalom",
+     "뉴걸롬"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Én inkább pihenni szeretnék, nem hegyet mászni.",
+   "rd": "엔 인카브 피헨니 쎄레트넥, 넴 헤제트 마쓰니.",
+   "ko": "난 차라리 쉬고 싶어, 등산 말고.",
+   "note": "pihenni szeretnék = 쉬고 싶어",
+   "tags": [
+    "expr:pihenni szeretnék"
+   ],
+   "lemmas": [
+    [
+     "inkább",
+     "inkább",
+     "인깝"
+    ],
+    [
+     "pihenni",
+     "pihen",
+     "피헨"
+    ],
+    [
+     "szeretnék",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "hegyet",
+     "hegy",
+     ""
+    ],
+    [
+     "mászni",
+     "mászik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Akkor mi legyen? Maradunk otthon?",
+   "rd": "어꼬르 미 레젠? 머러둔크 오트혼?",
+   "ko": "그럼 어떻게 할까? 집에 있을까?",
+   "note": "mi legyen = 어떻게 할까",
+   "tags": [
+    "expr:mi legyen"
+   ],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "legyen",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "otthon",
+     "otthon",
+     "오트혼"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Várj csak. Van olyan hely, ahol tenger is meg hegy is van?",
+   "rd": "바르이 척. 번 오연 헤이, 어홀 텐게르 이시 멕 헤지 이시 번?",
+   "ko": "잠깐만. 바다도 산도 있는 곳이 있나?",
+   "note": "van olyan hely, ahol = ~한 곳이 있어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Várj",
+     "vár",
+     "바르"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "hely",
+     "hely",
+     "헤이"
+    ],
+    [
+     "tenger",
+     "tenger",
+     "텐게르"
+    ],
+    [
+     "hegy",
+     "hegy",
+     ""
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Persze, hogy van. Ez elég okos ötlet.",
+   "rd": "페르쎄, 호지 번. 에즈 엘렉 오코시 외틀레트.",
+   "ko": "당연히 있지. 그거 꽤 똑똑한 생각이네.",
+   "note": "okos ötlet = 똑똑한 생각",
+   "tags": [],
+   "lemmas": [
+    [
+     "Persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "elég",
+     "elég",
+     "엘렉"
+    ],
+    [
+     "okos",
+     "okos",
+     "오코시"
+    ],
+    [
+     "ötlet",
+     "ötlet",
+     "외틀레트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Akkor reggel te mászol, én meg alszom a parton.",
+   "rd": "어꼬르 렉겔 테 마쏠, 엔 멕 얼쏨 어 퍼르톤.",
+   "ko": "그럼 아침엔 넌 산에 오르고, 난 해변에서 잘게.",
+   "note": "én meg = 나는",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "reggel",
+     "reggel",
+     "렉겔"
+    ],
+    [
+     "mászol",
+     "mászik",
+     ""
+    ],
+    [
+     "alszom",
+     "alszik",
+     "얼루시크"
+    ],
+    [
+     "parton",
+     "part",
+     "퍼르트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Délután meg együtt megyünk úszni. Megegyeztünk!",
+   "rd": "델루탄 멕 에쥐트 메쥔크 우쓰니. 메게제즈튄크!",
+   "ko": "그리고 오후엔 같이 수영하러 가자. 합의했어!",
+   "note": "megegyeztünk = 합의했어",
+   "tags": [
+    "expr:megegyeztünk"
+   ],
+   "lemmas": [
+    [
+     "Délután",
+     "délután",
+     "델우탄"
+    ],
+    [
+     "együtt",
+     "együtt",
+     "에듀트"
+    ],
+    [
+     "megyünk",
+     "megy",
+     "메지"
+    ],
+    [
+     "úszni",
+     "úszni",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "menjünk el valahova",
+   "ko": "어디 가자",
+   "note": "함께 떠나자고 청할 때 쓴다."
+  },
+  {
+   "hu": "jó ötlet",
+   "ko": "좋은 생각",
+   "note": "제안이 마음에 들 때 쓴다."
+  },
+  {
+   "hu": "sok az ember",
+   "ko": "사람이 많아",
+   "note": "붐빈다고 할 때 쓴다."
+  },
+  {
+   "hu": "az a jó benne",
+   "ko": "그게 좋은 점이야",
+   "note": "상대가 단점이라 한 것을 장점이라 할 때 쓴다."
+  },
+  {
+   "hu": "pihenni szeretnék",
+   "ko": "쉬고 싶어",
+   "note": "쉬고 싶은 마음을 말할 때 쓴다."
+  },
+  {
+   "hu": "mi legyen",
+   "ko": "어떡할까",
+   "note": "어떻게 정할지 물을 때 쓴다."
+  },
+  {
+   "hu": "megegyeztünk",
+   "ko": "합의했어",
+   "note": "서로 뜻을 맞췄을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szuper, jó ötlet! Én inkább a hegyekbe mennék.",
+  "Én inkább pihenni szeretnék, nem hegyet mászni.",
+  "Délután meg együtt megyünk úszni. Megegyeztünk!"
+ ],
+ "new": true
+}

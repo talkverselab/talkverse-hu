@@ -1,0 +1,320 @@
+{
+ "id": "l1_chat_13",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "버스를 반대로 탔어",
+ "emoji": "💬",
+ "scene": "헤어진 뒤 John이 집에 잘 갔는지 묻자, Anna는 버스를 반대 방향으로 탔다고 털어놓는다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "hazaértél már",
+  "mi történt",
+  "rossz buszra szálltam",
+  "fogalmam sincs",
+  "jó ötlet"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Hazaértél már?",
+   "rd": "허저에르텔 마르?",
+   "ko": "집에 도착했어?",
+   "note": "hazaértél már = 벌써 집에 도착했어",
+   "tags": [
+    "expr:hazaértél már"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Hazaértél",
+     "hazaér",
+     ""
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Még nem. Akadt egy kis gond.",
+   "rd": "멕 넴. 어커드트 에지 키시 곤드.",
+   "ko": "아직. 문제가 좀 생겼어.",
+   "note": "akadt egy kis gond = 문제가 좀 생겼어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Még",
+     "még",
+     "메그"
+    ],
+    [
+     "kis",
+     "kis",
+     "키시"
+    ],
+    [
+     "gond",
+     "gond",
+     "곤드"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Mi történt? Jól vagy?",
+   "rd": "미 퇴르텐트? 욜 버지?",
+   "ko": "무슨 일이야? 괜찮아?",
+   "note": "mi történt = 무슨 일이야",
+   "tags": [
+    "expr:mi történt"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Jól vagyok, csak rossz buszra szálltam fel.",
+   "rd": "욜 버죡, 척 로쓰 부쓰러 쌀텀 펠.",
+   "ko": "괜찮아, 그냥 버스를 잘못 탔어.",
+   "note": "rossz buszra szálltam = 버스를 잘못 탔어",
+   "tags": [
+    "expr:rossz buszra szálltam"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "rossz",
+     "rossz",
+     "로쓰"
+    ],
+    [
+     "buszra",
+     "busz",
+     ""
+    ],
+    [
+     "szálltam",
+     "száll",
+     "쌀"
+    ],
+    [
+     "fel",
+     "fel",
+     "펠"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Komolyan? És most hol vagy?",
+   "rd": "코모연? 에시 모슈트 홀 버지?",
+   "ko": "정말? 그래서 지금 어디야?",
+   "note": "komolyan = 정말이야",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Komolyan",
+     "komoly",
+     "코모이"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "hol",
+     "hol",
+     "홀"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Fogalmam sincs. Csak fákat látok magam körül.",
+   "rd": "포걸멈 신치. 척 파커트 라톡 머검 쾨륄.",
+   "ko": "전혀 모르겠어. 주변에 나무만 보여.",
+   "note": "fogalmam sincs = 전혀 모르겠어",
+   "tags": [
+    "expr:fogalmam sincs"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Fogalmam",
+     "fogalom",
+     "포걸롬"
+    ],
+    [
+     "sincs",
+     "sincs",
+     "신치"
+    ],
+    [
+     "fákat",
+     "fa",
+     "퍼"
+    ],
+    [
+     "látok",
+     "lát",
+     "라트"
+    ],
+    [
+     "körül",
+     "kör",
+     "쾨르"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Szállj le, és írd meg, hol tartasz!",
+   "rd": "쌀이 레, 에시 이르드 멕, 홀 터르터쓰!",
+   "ko": "내려서 어디쯤인지 문자 보내!",
+   "note": "szállj le = 내려",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szállj",
+     "száll",
+     "쌀"
+    ],
+    [
+     "le",
+     "le",
+     "레"
+    ],
+    [
+     "írd",
+     "ír",
+     "이르"
+    ],
+    [
+     "hol",
+     "hol",
+     "홀"
+    ],
+    [
+     "tartasz",
+     "tart",
+     "터르트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Jó ötlet. De ne nevess rajtam!",
+   "rd": "요 외틀레트. 데 네 네베시 러이텀!",
+   "ko": "좋은 생각이야. 근데 나 보고 웃지 마!",
+   "note": "ne nevess rajtam = 나 보고 웃지 마",
+   "tags": [
+    "expr:jó ötlet"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "ötlet",
+     "ötlet",
+     "외틀레트"
+    ],
+    [
+     "nevess",
+     "nevess",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "hazaértél már",
+   "ko": "집에 도착했어",
+   "note": "헤어진 뒤 잘 들어갔는지 물을 때 쓴다."
+  },
+  {
+   "hu": "mi történt",
+   "ko": "무슨 일이야",
+   "note": "무슨 일이 있었는지 물을 때 쓴다."
+  },
+  {
+   "hu": "rossz buszra szálltam",
+   "ko": "버스를 잘못 탔어",
+   "note": "다른 버스를 탔다고 말할 때 쓴다."
+  },
+  {
+   "hu": "fogalmam sincs",
+   "ko": "전혀 모르겠어",
+   "note": "아무것도 모르겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "jó ötlet",
+   "ko": "좋은 생각이야",
+   "note": "상대의 제안이 마음에 들 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Hazaértél már?",
+  "Jól vagyok, csak rossz buszra szálltam fel.",
+  "Fogalmam sincs. Csak fákat látok magam körül."
+ ],
+ "new": true
+}

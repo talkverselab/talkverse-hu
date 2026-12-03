@@ -1,0 +1,487 @@
+{
+ "id": "l2_love_24",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "부모님이 너 보고 싶대",
+ "emoji": "💞",
+ "scene": "Zsófi가 집에 초대하자 John은 부모님께 헝가리어로 뭐라고 인사할지 걱정한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "meg akarnak ismerni",
+  "ebédre várnak minket",
+  "nyugi",
+  "hogy köszönjek",
+  "jó napot kívánok",
+  "jól mondtam",
+  "ne félj"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Hogy mondtad? A szüleid meg akarnak ismerni?",
+   "rd": "호지 몬드터드? 어 쓀레이드 멕 어커르넉 이슈메르니?",
+   "ko": "뭐라고 했어? 너희 부모님이 날 만나 보고 싶어 하신다고?",
+   "note": "meg akarnak ismerni = 나를 만나 보고 싶어 해",
+   "tags": [
+    "expr:meg akarnak ismerni"
+   ],
+   "lemmas": [
+    [
+     "mondtad",
+     "mond",
+     "몬드"
+    ],
+    [
+     "szüleid",
+     "szüleid",
+     ""
+    ],
+    [
+     "akarnak",
+     "akar",
+     "어커르"
+    ],
+    [
+     "ismerni",
+     "ismer",
+     "이슈메르"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Igen, vasárnap ebédre várnak minket.",
+   "rd": "이겐, 버샤르너프 에베드레 바르넉 민케트.",
+   "ko": "응. 일요일 점심에 우릴 기다리셔.",
+   "note": "ebédre várnak minket = 점심에 우리를 기다리셔",
+   "tags": [
+    "expr:ebédre várnak minket"
+   ],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "vasárnap",
+     "vasárnap",
+     ""
+    ],
+    [
+     "ebédre",
+     "ebéd",
+     ""
+    ],
+    [
+     "várnak",
+     "vár",
+     "바르"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Vasárnap? De az már csak három nap múlva van!",
+   "rd": "버샤르너프? 데 어즈 마르 척 하롬 너프 물버 번!",
+   "ko": "일요일? 그건 겨우 사흘 뒤잖아!",
+   "note": "három nap múlva = 사흘 뒤",
+   "tags": [],
+   "lemmas": [
+    [
+     "Vasárnap",
+     "vasárnap",
+     ""
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Nyugi. Anya már kérdezte, mit eszel szívesen.",
+   "rd": "뉴기. 어녀 마르 케르데즈테, 미트 에쎌 씨베센.",
+   "ko": "진정해. 엄마가 벌써 네가 뭘 즐겨 먹는지 물어보셨어.",
+   "note": "nyugi = 진정해",
+   "tags": [
+    "expr:nyugi"
+   ],
+   "lemmas": [
+    [
+     "Nyugi",
+     "nyugi",
+     "니우기"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "kérdezte",
+     "kérdez",
+     "케르데즈"
+    ],
+    [
+     "eszel",
+     "eszel",
+     ""
+    ],
+    [
+     "szívesen",
+     "szíves",
+     "시베시"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "De hogy köszönjek nekik? Mondjam csak, hogy szia?",
+   "rd": "데 호지 쾨쐰옉 네킥? 몬드염 척, 호지 씨어?",
+   "ko": "근데 어떻게 인사하지? 그냥 '안녕'이라고 해?",
+   "note": "hogy köszönjek = 어떻게 인사하지",
+   "tags": [
+    "expr:hogy köszönjek"
+   ],
+   "lemmas": [
+    [
+     "köszönjek",
+     "köszön",
+     "쾨쇠니"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "szia",
+     "szia",
+     "씨어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Jaj, ne! Mondd inkább, hogy jó napot kívánok.",
+   "rd": "여이, 네! 몬드 인카브, 호지 요 너포트 키바녹.",
+   "ko": "아이고, 안 돼! 차라리 '안녕하세요'라고 해.",
+   "note": "jó napot kívánok = 안녕하세요",
+   "tags": [
+    "expr:jó napot kívánok"
+   ],
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "inkább",
+     "inkább",
+     "인깝"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "napot",
+     "nap",
+     "넙"
+    ],
+    [
+     "kívánok",
+     "kíván",
+     "키반"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Jó napot kívánok. Jól mondtam ezt?",
+   "rd": "요 너포트 키바녹. 욜 몬드텀 에즈트?",
+   "ko": "Jó napot kívánok. 맞게 했어?",
+   "note": "jól mondtam = 맞게 말했어",
+   "tags": [
+    "expr:jó napot kívánok",
+    "expr:jól mondtam"
+   ],
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "napot",
+     "nap",
+     "넙"
+    ],
+    [
+     "kívánok",
+     "kíván",
+     "키반"
+    ],
+    [
+     "mondtam",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Tökéletes. Apával pedig fogj kezet!",
+   "rd": "퇴켈레테시. 어파벌 페딕 폭이 케제트!",
+   "ko": "완벽해. 그리고 아빠랑은 악수해!",
+   "note": "fogj kezet = 악수해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Tökéletes",
+     "tökéletes",
+     "퇴켈레시"
+    ],
+    [
+     "fogj",
+     "fog",
+     "포그"
+    ],
+    [
+     "kezet",
+     "keze",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "És tegeznem kell, vagy inkább magáznom őket?",
+   "rd": "에시 테게즈넴 켈, 버지 인카브 머가즈놈 외케트?",
+   "ko": "반말해야 해, 아니면 존댓말을 써야 해?",
+   "note": "tegeznem kell = 반말해야 해",
+   "tags": [],
+   "lemmas": [
+    [
+     "tegeznem",
+     "tegez",
+     ""
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ],
+    [
+     "inkább",
+     "inkább",
+     "인깝"
+    ],
+    [
+     "magáznom",
+     "magáz",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Magázd őket, amíg nem mondják, hogy tegezd őket. De úgyis mondani fogják.",
+   "rd": "머가즈드 외케트, 어믹 넴 몬드약, 호지 테게즈드 외케트. 데 우지시 몬더니 폭약.",
+   "ko": "말 놓으라고 하실 때까지는 존댓말을 써. 어차피 그러라고 하실 거야.",
+   "note": "magázd őket = 존댓말을 써",
+   "tags": [],
+   "lemmas": [
+    [
+     "Magázd",
+     "magázd",
+     ""
+    ],
+    [
+     "mondják",
+     "mond",
+     "몬드"
+    ],
+    [
+     "tegezd",
+     "tegezd",
+     ""
+    ],
+    [
+     "úgyis",
+     "úgyis",
+     "우지시"
+    ],
+    [
+     "fogják",
+     "fog",
+     "포그"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Ez nagyon fontos. Le kell írnom.",
+   "rd": "에즈 너죤 폰토시. 레 켈 이르놈.",
+   "ko": "이거 정말 중요하네. 적어 둬야겠어.",
+   "note": "le kell írnom = 적어 둬야겠어",
+   "tags": [],
+   "lemmas": [
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "fontos",
+     "fontos",
+     "폰토슈"
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ],
+    [
+     "írnom",
+     "írni",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Ne félj, már most imádnak, mert miattad mosolygok.",
+   "rd": "네 펠이, 마르 모슈트 이마드넉, 메르트 미어떠드 모쇼이곡.",
+   "ko": "걱정 마, 벌써 널 아주 좋아하셔, 너 때문에 내가 웃으니까.",
+   "note": "ne félj = 걱정 마",
+   "tags": [
+    "expr:ne félj"
+   ],
+   "lemmas": [
+    [
+     "félj",
+     "fél",
+     "펠"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "imádnak",
+     "imád",
+     "이마드"
+    ],
+    [
+     "miattad",
+     "miatta",
+     ""
+    ],
+    [
+     "mosolygok",
+     "mosolyog",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "meg akarnak ismerni",
+   "ko": "만나 보고 싶어 해",
+   "note": "누가 상대를 만나고 싶어 할 때 쓴다."
+  },
+  {
+   "hu": "ebédre várnak minket",
+   "ko": "점심에 우리를 기다려",
+   "note": "식사에 초대받았다고 할 때 쓴다."
+  },
+  {
+   "hu": "nyugi",
+   "ko": "진정해",
+   "note": "당황한 사람을 가볍게 달랠 때 쓴다."
+  },
+  {
+   "hu": "hogy köszönjek",
+   "ko": "뭐라고 인사해",
+   "note": "인사하는 법을 물을 때 쓴다."
+  },
+  {
+   "hu": "jó napot kívánok",
+   "ko": "안녕하세요",
+   "note": "어른이나 처음 뵙는 분께 인사할 때 쓴다."
+  },
+  {
+   "hu": "jól mondtam",
+   "ko": "맞게 말했어",
+   "note": "내 말이 맞는지 확인할 때 쓴다."
+  },
+  {
+   "hu": "ne félj",
+   "ko": "겁내지 마",
+   "note": "걱정하는 사람을 다독일 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Igen, vasárnap ebédre várnak minket.",
+  "De hogy köszönjek nekik? Mondjam csak, hogy szia?",
+  "Jó napot kívánok. Jól mondtam ezt?"
+ ],
+ "new": true
+}

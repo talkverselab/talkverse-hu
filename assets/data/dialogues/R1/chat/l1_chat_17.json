@@ -1,0 +1,323 @@
+{
+ "id": "l1_chat_17",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "글 좀 봐 줄래?",
+ "emoji": "💬",
+ "scene": "John이 짧은 글을 봐 달라고 부탁하고, Dávid는 지금은 안 되지만 저녁에 보겠다고 한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Dávid"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "segítenél nekem",
+  "megnéznéd",
+  "most éppen dolgozom",
+  "este jó lesz",
+  "nem sürgős"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Dávid, segítenél nekem egy picit?",
+   "rd": "다비드, 세기테넬 네켐 에지 피치트?",
+   "ko": "다비드, 나 좀 도와줄래?",
+   "note": "segítenél nekem = 나 좀 도와줄래",
+   "tags": [
+    "expr:segítenél nekem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Dávid",
+     "dávid",
+     ""
+    ],
+    [
+     "segítenél",
+     "segít",
+     "셰기트"
+    ],
+    [
+     "picit",
+     "pici",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Persze, miről van szó?",
+   "rd": "페르쎄, 미뢸 번 쏘?",
+   "ko": "그럼, 무슨 일인데?",
+   "note": "miről van szó = 무슨 일이야",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "szó",
+     "szó",
+     "쏘"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Írtam egy rövid levelet magyarul, megnéznéd?",
+   "rd": "이르텀 에지 뢰비드 레벨레트 머져룰, 멕네즈네드?",
+   "ko": "헝가리어로 짧은 편지를 썼어. 봐 줄래?",
+   "note": "megnéznéd = 봐 줄래",
+   "tags": [
+    "expr:megnéznéd"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Írtam",
+     "írt",
+     ""
+    ],
+    [
+     "rövid",
+     "rövid",
+     "뢰비드"
+    ],
+    [
+     "levelet",
+     "levele",
+     ""
+    ],
+    [
+     "magyarul",
+     "magyar",
+     ""
+    ],
+    [
+     "megnéznéd",
+     "megnéz",
+     "메그네즈"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Most éppen dolgozom, este jó lesz?",
+   "rd": "모슈트 에뻰 돌고좀, 에슈테 요 레쓰?",
+   "ko": "지금은 일하는 중이야. 저녁이면 괜찮아?",
+   "note": "most éppen dolgozom = 지금 일하는 중이야",
+   "tags": [
+    "expr:most éppen dolgozom",
+    "expr:este jó lesz"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "éppen",
+     "éppen",
+     "에펜"
+    ],
+    [
+     "dolgozom",
+     "dolgoz",
+     "돌고즈"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Rendben, nem sürgős.",
+   "rd": "렌드벤, 넴 쉬르괴시.",
+   "ko": "알았어, 급한 거 아니야.",
+   "note": "nem sürgős = 급하지 않아",
+   "tags": [
+    "expr:nem sürgős"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Rendben",
+     "rend",
+     "렌드"
+    ],
+    [
+     "sürgős",
+     "sürgős",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Kinek írtad egyébként?",
+   "rd": "키넥 이르터드 에제브켄트?",
+   "ko": "근데 누구한테 쓴 거야?",
+   "note": "kinek írtad = 누구한테 썼어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Kinek",
+     "ki",
+     "키"
+    ],
+    [
+     "írtad",
+     "írt",
+     ""
+    ],
+    [
+     "egyébként",
+     "egyébként",
+     "에제브켄트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "A szomszédomnak. Túl hangosan szól a zenéje.",
+   "rd": "어 쏨쎄돔넉. 툴 헌고션 쏠 어 제네예.",
+   "ko": "옆집 사람한테. 음악 소리가 너무 커.",
+   "note": "túl hangosan szól = 너무 크게 울려",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "szomszédomnak",
+     "szomszéd",
+     "쏨세드"
+    ],
+    [
+     "hangosan",
+     "hangos",
+     ""
+    ],
+    [
+     "szól",
+     "szól",
+     "쏠"
+    ],
+    [
+     "zenéje",
+     "zenéje",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Na, ezt mindenképp meg kell néznem! Küldd már!",
+   "rd": "너, 에즈트 민덴케프 멕 켈 네즈넴! 퀼드 마르!",
+   "ko": "오, 이건 꼭 봐야겠다! 얼른 보내!",
+   "note": "meg kell néznem = 꼭 봐야겠어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ],
+    [
+     "néznem",
+     "nézni",
+     ""
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "male"
+ },
+ "keys": [
+  {
+   "hu": "segítenél nekem",
+   "ko": "나 좀 도와줄래",
+   "note": "정중하게 도움을 청할 때 쓴다."
+  },
+  {
+   "hu": "megnéznéd",
+   "ko": "봐 줄래",
+   "note": "무엇을 봐 달라고 부탁할 때 쓴다."
+  },
+  {
+   "hu": "most éppen dolgozom",
+   "ko": "지금 일하는 중이야",
+   "note": "지금 일하는 중이라 바쁘다고 할 때 쓴다."
+  },
+  {
+   "hu": "este jó lesz",
+   "ko": "저녁이면 괜찮아",
+   "note": "다른 시간을 제안할 때 쓴다."
+  },
+  {
+   "hu": "nem sürgős",
+   "ko": "급하지 않아",
+   "note": "천천히 해도 된다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Dávid, segítenél nekem egy picit?",
+  "Most éppen dolgozom, este jó lesz?",
+  "Rendben, nem sürgős."
+ ],
+ "new": true
+}

@@ -135,6 +135,7 @@ class DialogueService {
     'culture': '문화',
     'work': '일',
     'study': '학업',
+    'chat': '문자 대화',
   };
   static const topicEmoji = {
     'survival': '🆘',
@@ -145,6 +146,7 @@ class DialogueService {
     'culture': '🎬',
     'work': '💼',
     'study': '🎓',
+    'chat': '💬',
   };
   static const levels = ['R0', 'R1', 'R2', 'R3', 'R4', 'R5']; // 커리큘럼 레벨 순서(일본어앱과 같게)
   static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};

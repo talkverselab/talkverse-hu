@@ -1,0 +1,471 @@
+{
+ "id": "l2_love_17",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "맨날 늦는 사람",
+ "emoji": "💞",
+ "scene": "Réka가 John의 늦는 버릇을 따지고, John은 변명하다가 약속을 한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "megint késtem",
+  "nem én tehetek róla",
+  "na, halljuk",
+  "az más volt",
+  "nem az a baj, hogy",
+  "ennyit kérek",
+  "örülök, hogy itt vagy"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia! Bocsánat, megint késtem egy kicsit.",
+   "rd": "씨어! 보차너트, 메긴트 케슈템 에지 키치트.",
+   "ko": "안녕! 미안, 또 조금 늦었어.",
+   "note": "megint késtem = 또 늦었어",
+   "tags": [
+    "expr:megint késtem"
+   ],
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "megint",
+     "megint",
+     "메긴트"
+    ],
+    [
+     "késtem",
+     "késik",
+     "케시크"
+    ],
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Kicsit? John, ez már a harmadik alkalom ezen a héten.",
+   "rd": "키치트? 요흔, 에즈 마르 어 허르머딕 얼컬롬 에젠 어 헤텐.",
+   "ko": "조금? 존, 이번 주만 벌써 세 번째야.",
+   "note": "a harmadik alkalom = 세 번째",
+   "tags": [],
+   "lemmas": [
+    [
+     "Kicsit",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "alkalom",
+     "alkalom",
+     "얼컬롬"
+    ],
+    [
+     "héten",
+     "hét",
+     "헤트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Tisztában vagyok vele, de most tényleg nem én tehetek róla.",
+   "rd": "티쓰타번 버죡 벨레, 데 모슈트 테닐렉 넴 엔 테헤텍 롤러.",
+   "ko": "나도 잘 알아, 근데 이번엔 진짜 내 탓이 아니야.",
+   "note": "nem én tehetek róla = 내 탓이 아니야",
+   "tags": [
+    "expr:nem én tehetek róla"
+   ],
+   "lemmas": [
+    [
+     "Tisztában",
+     "tiszta",
+     "티스터"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "tehetek",
+     "tehet",
+     "테헤트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Na, halljuk! Most mi történt?",
+   "rd": "너, 헐육! 모슈트 미 퇴르텐트?",
+   "ko": "어디 들어 보자! 이번엔 무슨 일이었어?",
+   "note": "na, halljuk = 어디 들어 보자",
+   "tags": [
+    "expr:na, halljuk"
+   ],
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "halljuk",
+     "halljuk",
+     ""
+    ],
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Nem találtam a kulcsomat, pedig biztos voltam benne, hogy a helyén van.",
+   "rd": "넴 털랄텀 어 쿨초머트, 페딕 비즈토시 볼텀 벤네, 호지 어 헤옌 번.",
+   "ko": "열쇠를 못 찾았어, 제자리에 있다고 확신했는데.",
+   "note": "nem találtam = 못 찾았어",
+   "tags": [],
+   "lemmas": [
+    [
+     "találtam",
+     "talált",
+     ""
+    ],
+    [
+     "kulcsomat",
+     "kulcs",
+     "쿨치"
+    ],
+    [
+     "biztos",
+     "biztos",
+     "비즈토슈"
+    ],
+    [
+     "voltam",
+     "volt",
+     "볼트"
+    ],
+    [
+     "helyén",
+     "hely",
+     "헤이"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Legutóbb meg a pénzedet nem találtad meg.",
+   "rd": "레구토브 멕 어 펜제데트 넴 털랄터드 멕.",
+   "ko": "지난번엔 돈을 못 찾았잖아.",
+   "note": "legutóbb = 지난번에",
+   "tags": [],
+   "lemmas": [
+    [
+     "Legutóbb",
+     "utóbb",
+     "우토브"
+    ],
+    [
+     "pénzedet",
+     "pénzedet",
+     ""
+    ],
+    [
+     "találtad",
+     "talált",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Az más volt. Az végül a kabátomban volt.",
+   "rd": "어즈 마시 볼트. 어즈 베귈 어 커바톰번 볼트.",
+   "ko": "그건 달랐어. 그건 결국 외투 안에 있었어.",
+   "note": "az más volt = 그건 달랐어",
+   "tags": [
+    "expr:az más volt"
+   ],
+   "lemmas": [
+    [
+     "más",
+     "más",
+     "마시"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "végül",
+     "vég",
+     "베그"
+    ],
+    [
+     "kabátomban",
+     "kabát",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Nem az a baj, hogy késel, hanem az, hogy nem szólsz.",
+   "rd": "넴 어즈 어 버이, 호지 케셀, 허넴 어즈, 호지 넴 쏠쓰.",
+   "ko": "문제는 늦는 게 아니라 말을 안 한다는 거야.",
+   "note": "nem az a baj, hogy = 문제는 ~이 아니야",
+   "tags": [
+    "expr:nem az a baj, hogy"
+   ],
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "késel",
+     "késel",
+     ""
+    ],
+    [
+     "szólsz",
+     "szól",
+     "쏠"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Ebben teljesen igazad van. Írnom kellett volna.",
+   "rd": "에벤 텔예센 이거저드 번. 이르놈 켈레트 볼너.",
+   "ko": "그건 전적으로 네 말이 맞아. 문자를 보냈어야 했어.",
+   "note": "írnom kellett volna = 문자를 보냈어야 했어",
+   "tags": [],
+   "lemmas": [
+    [
+     "teljesen",
+     "teljes",
+     "텔예슈"
+    ],
+    [
+     "igazad",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "kellett",
+     "kell",
+     "켈"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Csak egy gyors üzenet. Ennyit kérek tőled.",
+   "rd": "척 에지 죠르시 위제네트. 에니트 케렉 퇼레드.",
+   "ko": "짧은 문자 하나면 돼. 너한테 그것만 부탁해.",
+   "note": "ennyit kérek = 그것만 부탁해",
+   "tags": [
+    "expr:ennyit kérek"
+   ],
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "gyors",
+     "gyors",
+     "죠르시"
+    ],
+    [
+     "üzenet",
+     "üzenet",
+     "위제네트"
+    ],
+    [
+     "kérek",
+     "kér",
+     "께르"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Megígérem. Legközelebb szólok, vagy pontosan érkezem.",
+   "rd": "메기게렘. 렉쾨젤레브 쏠록, 버지 폰토션 에르케젬.",
+   "ko": "약속할게. 다음엔 말하거나 제시간에 올게.",
+   "note": "legközelebb szólok = 다음엔 말할게",
+   "tags": [],
+   "lemmas": [
+    [
+     "Megígérem",
+     "megígér",
+     "메그이게르"
+    ],
+    [
+     "szólok",
+     "szól",
+     "쏠"
+    ],
+    [
+     "pontosan",
+     "pontos",
+     "폰토시"
+    ],
+    [
+     "érkezem",
+     "érkezem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Szerintem mindkettő lenne a legjobb. De örülök, hogy itt vagy.",
+   "rd": "쎄린템 민드케뙤 렌네 어 렉요브. 데 외륄뢱, 호지 이트 버지.",
+   "ko": "둘 다 하는 게 제일 좋겠어. 그래도 네가 와서 기뻐.",
+   "note": "örülök, hogy itt vagy = 네가 와서 기뻐",
+   "tags": [
+    "expr:örülök, hogy itt vagy"
+   ],
+   "lemmas": [
+    [
+     "mindkettő",
+     "mindkettő",
+     ""
+    ],
+    [
+     "lenne",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "legjobb",
+     "jó",
+     "요"
+    ],
+    [
+     "örülök",
+     "örül",
+     "외뢰"
+    ],
+    [
+     "itt",
+     "itt",
+     "이트"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "megint késtem",
+   "ko": "또 늦었어",
+   "note": "거듭 늦어 사과할 때 쓴다."
+  },
+  {
+   "hu": "nem én tehetek róla",
+   "ko": "내 탓이 아니야",
+   "note": "어쩔 수 없었다고 변명할 때 쓴다."
+  },
+  {
+   "hu": "na, halljuk",
+   "ko": "자, 들어 보자",
+   "note": "변명을 들어 주겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "az más volt",
+   "ko": "그건 달랐어",
+   "note": "같은 경우가 아니라고 할 때 쓴다."
+  },
+  {
+   "hu": "nem az a baj, hogy",
+   "ko": "~가 문제가 아니야",
+   "note": "진짜 문제를 짚을 때 쓴다."
+  },
+  {
+   "hu": "ennyit kérek",
+   "ko": "그것만 부탁해",
+   "note": "바라는 것이 그것뿐이라고 할 때 쓴다."
+  },
+  {
+   "hu": "örülök, hogy itt vagy",
+   "ko": "네가 와서 좋아",
+   "note": "상대가 와 줘서 반가울 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Tisztában vagyok vele, de most tényleg nem én tehetek róla.",
+  "Nem az a baj, hogy késel, hanem az, hogy nem szólsz.",
+  "Csak egy gyors üzenet. Ennyit kérek tőled."
+ ],
+ "new": true
+}

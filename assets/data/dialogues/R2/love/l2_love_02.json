@@ -1,0 +1,441 @@
+{
+ "id": "l2_love_02",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "또 보고 싶어서",
+ "emoji": "💞",
+ "scene": "John이 두 번째 만남을 청하고, Réka는 뜸을 들이다가 먼저 날짜를 말해 버린다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "szeretnélek újra látni",
+  "nem is tudom",
+  "túl korán",
+  "nem sürgős",
+  "péntek jó neked",
+  "azt hiszem, igen",
+  "ne késs el"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Réka, kérdezhetek valamit?",
+   "rd": "레커, 케르데즈헤텍 벌러미트?",
+   "ko": "레카, 뭐 하나 물어봐도 돼?",
+   "note": "kérdezhetek valamit = 뭐 물어봐도 돼",
+   "tags": [],
+   "lemmas": [
+    [
+     "Réka",
+     "réka",
+     ""
+    ],
+    [
+     "kérdezhetek",
+     "kérdezhet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Persze, mi a kérdés?",
+   "rd": "페르쎄, 미 어 케르데시?",
+   "ko": "그럼, 뭔데?",
+   "note": "mi a kérdés = 뭐가 궁금해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "kérdés",
+     "kérdés",
+     "케르데시"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Jól éreztem magam veled múltkor. Szeretnélek újra látni.",
+   "rd": "욜 에레즈템 머검 벨레드 물트코르. 쎄레트넬렉 우이러 라트니.",
+   "ko": "저번에 너랑 있어서 즐거웠어. 다시 보고 싶어.",
+   "note": "szeretnélek újra látni = 널 다시 보고 싶어",
+   "tags": [
+    "expr:szeretnélek újra látni"
+   ],
+   "lemmas": [
+    [
+     "Jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "éreztem",
+     "érez",
+     "에레즈"
+    ],
+    [
+     "múltkor",
+     "múlt",
+     "물트"
+    ],
+    [
+     "újra",
+     "újra",
+     "우이러"
+    ],
+    [
+     "látni",
+     "lát",
+     "라트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Hmm. Nem is tudom, nem vagyok biztos benne.",
+   "rd": "흠. 넴 이시 투돔, 넴 버죡 비즈토시 벤네.",
+   "ko": "음. 글쎄, 잘 모르겠어.",
+   "note": "nem is tudom = 글쎄, 모르겠어",
+   "tags": [
+    "expr:nem is tudom"
+   ],
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     "흠"
+    ],
+    [
+     "tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ],
+    [
+     "biztos",
+     "biztos",
+     "비즈토슈"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Á. Túl korán kérdeztem?",
+   "rd": "아. 툴 코란 케르데즈템?",
+   "ko": "아. 내가 너무 빨리 물어봤나?",
+   "note": "túl korán = 너무 일찍",
+   "tags": [
+    "expr:túl korán"
+   ],
+   "lemmas": [
+    [
+     "korán",
+     "kor",
+     "코르"
+    ],
+    [
+     "kérdeztem",
+     "kérdez",
+     "케르데즈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Nem, csak éppen nézem a naptáramat.",
+   "rd": "넴, 척 에뻰 네젬 어 너프타러머트.",
+   "ko": "아니, 그냥 마침 달력 보는 중이야.",
+   "note": "nézem a naptáramat = 달력을 보고 있어",
+   "tags": [],
+   "lemmas": [
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "éppen",
+     "éppen",
+     "에펜"
+    ],
+    [
+     "nézem",
+     "néz",
+     "네즈"
+    ],
+    [
+     "naptáramat",
+     "naptár",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Nem sürgős, gondolkodj rajta nyugodtan.",
+   "rd": "넴 쉬르괴시, 곤돌코드이 러이터 뉴고드턴.",
+   "ko": "급한 거 아니야, 천천히 생각해 봐.",
+   "note": "gondolkodj rajta nyugodtan = 천천히 생각해 봐",
+   "tags": [
+    "expr:nem sürgős"
+   ],
+   "lemmas": [
+    [
+     "sürgős",
+     "sürgős",
+     ""
+    ],
+    [
+     "gondolkodj",
+     "gondol",
+     "곤돌"
+    ],
+    [
+     "nyugodtan",
+     "nyugodt",
+     "뉴고트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Péntek jó neked? Hétkor?",
+   "rd": "펜텍 요 네케드? 헤트코르?",
+   "ko": "금요일 괜찮아? 일곱 시?",
+   "note": "péntek jó neked = 금요일 괜찮아",
+   "tags": [
+    "expr:péntek jó neked"
+   ],
+   "lemmas": [
+    [
+     "Péntek",
+     "péntek",
+     ""
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Várj egy pillanatot, ezt most tényleg te mondtad?",
+   "rd": "바르이 에지 필러너토트, 에즈트 모슈트 테닐렉 테 몬드터드?",
+   "ko": "잠깐만, 그거 지금 진짜 네가 말한 거야?",
+   "note": "ezt most tényleg te mondtad = 그거 지금 진짜 네가 말했어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Várj",
+     "vár",
+     "바르"
+    ],
+    [
+     "pillanatot",
+     "pillanat",
+     "필러넛"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "mondtad",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Jaj. Azt hiszem, igen.",
+   "rd": "여이. 어즈트 히쎔, 이겐.",
+   "ko": "아이고. 그런 것 같아.",
+   "note": "azt hiszem, igen = 그런 것 같아",
+   "tags": [
+    "expr:azt hiszem, igen"
+   ],
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "hiszem",
+     "hisz",
+     "히쓰"
+    ],
+    [
+     "igen",
+     "igen",
+     "이겐"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Oké, péntek lesz akkor. Már nem vonhatod vissza!",
+   "rd": "오케, 펜텍 레쓰 어꼬르. 마르 넴 본허토드 비써!",
+   "ko": "좋아, 그럼 금요일이야. 이제 못 물러!",
+   "note": "nem vonhatod vissza = 못 무른다",
+   "tags": [],
+   "lemmas": [
+    [
+     "Oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "péntek",
+     "péntek",
+     ""
+    ],
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "vonhatod",
+     "von",
+     ""
+    ],
+    [
+     "vissza",
+     "vissza",
+     "비써"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Nem is akarom. De ne késs el, legyél pontos!",
+   "rd": "넴 이시 어커롬. 데 네 케시 엘, 레젤 폰토시!",
+   "ko": "무를 생각도 없어. 대신 늦지 말고 제시간에 와!",
+   "note": "ne késs el = 늦지 마",
+   "tags": [
+    "expr:ne késs el"
+   ],
+   "lemmas": [
+    [
+     "akarom",
+     "akar",
+     "어커르"
+    ],
+    [
+     "késs",
+     "késs",
+     ""
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "legyél",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "pontos",
+     "pontos",
+     "폰토시"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "szeretnélek újra látni",
+   "ko": "널 다시 보고 싶어",
+   "note": "다시 만나자고 청할 때 쓴다."
+  },
+  {
+   "hu": "nem is tudom",
+   "ko": "글쎄, 모르겠어",
+   "note": "바로 답하기 어려울 때 쓴다."
+  },
+  {
+   "hu": "túl korán",
+   "ko": "너무 일찍",
+   "note": "때가 이르다고 할 때 쓴다."
+  },
+  {
+   "hu": "nem sürgős",
+   "ko": "급하지 않아",
+   "note": "서두르지 않아도 된다고 할 때 쓴다."
+  },
+  {
+   "hu": "péntek jó neked",
+   "ko": "금요일 괜찮아",
+   "note": "날짜를 제안하며 물을 때 쓴다."
+  },
+  {
+   "hu": "azt hiszem, igen",
+   "ko": "그런 것 같아",
+   "note": "조심스럽게 그렇다고 할 때 쓴다."
+  },
+  {
+   "hu": "ne késs el",
+   "ko": "늦지 마",
+   "note": "시간을 지키라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Jól éreztem magam veled múltkor. Szeretnélek újra látni.",
+  "Péntek jó neked? Hétkor?",
+  "Nem is akarom. De ne késs el, legyél pontos!"
+ ],
+ "new": true
+}

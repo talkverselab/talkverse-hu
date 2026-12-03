@@ -1,0 +1,471 @@
+{
+ "id": "l2_love_09",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "오늘 예뻤어",
+ "emoji": "💞",
+ "scene": "데이트가 끝난 뒤 John이 칭찬하자 Zsófi는 쑥스러워 말을 돌린다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "köszönöm a mai estét",
+  "jól éreztem magam",
+  "nem mertem",
+  "nagyon szép voltál",
+  "amúgy",
+  "zavarba jöttem",
+  "jó érzés volt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Hazaértél már? Köszönöm a mai estét!",
+   "rd": "허저에르텔 마르? 쾨쐬뇜 어 머이 에슈테트!",
+   "ko": "벌써 집에 도착했어? 오늘 저녁 고마워!",
+   "note": "köszönöm a mai estét = 오늘 저녁 고마워",
+   "tags": [
+    "expr:köszönöm a mai estét"
+   ],
+   "lemmas": [
+    [
+     "Hazaértél",
+     "hazaér",
+     ""
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "mai",
+     "mai",
+     "머이"
+    ],
+    [
+     "estét",
+     "este",
+     "에슈테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Én köszönöm, nagyon jól éreztem magam.",
+   "rd": "엔 쾨쐬뇜, 너죤 욜 에레즈템 머검.",
+   "ko": "내가 고맙지. 정말 즐거웠어.",
+   "note": "jól éreztem magam = 즐거웠어",
+   "tags": [
+    "expr:jól éreztem magam"
+   ],
+   "lemmas": [
+    [
+     "köszönöm",
+     "köszön",
+     "쾨쇠니"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "éreztem",
+     "érez",
+     "에레즈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Akartam valamit mondani, csak nem mertem.",
+   "rd": "어커르텀 벌러미트 몬더니, 척 넴 메르템.",
+   "ko": "하고 싶은 말이 있었는데 용기가 안 났어.",
+   "note": "nem mertem = 용기가 안 났어",
+   "tags": [
+    "expr:nem mertem"
+   ],
+   "lemmas": [
+    [
+     "Akartam",
+     "akart",
+     ""
+    ],
+    [
+     "mondani",
+     "mond",
+     "몬드"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Mi az? Csak mondd már!",
+   "rd": "미 어즈? 척 몬드 마르!",
+   "ko": "뭔데? 얼른 말해 봐!",
+   "note": "mondd már = 얼른 말해",
+   "tags": [],
+   "lemmas": [
+    [
+     "mondd",
+     "mond",
+     "몬드"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Hogy nagyon szép voltál ma este.",
+   "rd": "호지 너죤 쎄프 볼탈 머 에슈테.",
+   "ko": "오늘 저녁에 정말 예뻤다고.",
+   "note": "nagyon szép voltál = 정말 예뻤어",
+   "tags": [
+    "expr:nagyon szép voltál"
+   ],
+   "lemmas": [
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "szép",
+     "szép",
+     "쎕"
+    ],
+    [
+     "voltál",
+     "van",
+     "번"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Jaj, köszi. Amúgy egész jó volt a leves, szerinted is?",
+   "rd": "여이, 쾨씨. 어무지 에게쓰 요 볼트 어 레베시, 쎄린테드 이시?",
+   "ko": "아, 고마워. 그건 그렇고 수프 꽤 맛있었지, 너도 그렇게 생각해?",
+   "note": "amúgy = 그건 그렇고",
+   "tags": [
+    "expr:amúgy"
+   ],
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "köszi",
+     "köszi",
+     "쾨씨"
+    ],
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "leves",
+     "leves",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Igen, finom volt. De most nem a levesre gondolok.",
+   "rd": "이겐, 피놈 볼트. 데 모슈트 넴 어 레베슈레 곤돌록.",
+   "ko": "응, 맛있었어. 근데 지금 수프 얘기가 아니야.",
+   "note": "nem a levesre gondolok = 수프 얘기가 아니야",
+   "tags": [],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "finom",
+     "finom",
+     "피놈"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "levesre",
+     "leves",
+     ""
+    ],
+    [
+     "gondolok",
+     "gondol",
+     "곤돌"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Tudom. Csak kicsit zavarba jöttem.",
+   "rd": "투돔. 척 키치트 저버르버 요뗌.",
+   "ko": "알아. 그냥 조금 쑥스러워서.",
+   "note": "zavarba jöttem = 쑥스러워졌어",
+   "tags": [
+    "expr:zavarba jöttem"
+   ],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "zavarba",
+     "zavar",
+     "저버르"
+    ],
+    [
+     "jöttem",
+     "jön",
+     "왼"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Ne haragudj, nem ez volt a szándékom.",
+   "rd": "네 허러구드이, 넴 에즈 볼트 어 싼데콤.",
+   "ko": "미안, 그럴 뜻은 아니었어.",
+   "note": "nem ez volt a szándékom = 그럴 뜻은 아니었어",
+   "tags": [],
+   "lemmas": [
+    [
+     "haragudj",
+     "haragudj",
+     ""
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "szándékom",
+     "szándék",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Semmi baj. Jó érzés volt hallani.",
+   "rd": "셈미 버이. 요 에르제시 볼트 헐러니.",
+   "ko": "괜찮아. 듣기 좋았어.",
+   "note": "jó érzés volt = 기분 좋았어",
+   "tags": [
+    "expr:jó érzés volt"
+   ],
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "érzés",
+     "érzés",
+     "에르제시"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "hallani",
+     "hall",
+     "헐"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Akkor legközelebb is mondhatom?",
+   "rd": "어꼬르 렉쾨젤레브 이시 몬드허톰?",
+   "ko": "그럼 다음번에도 말해도 돼?",
+   "note": "legközelebb = 다음번에",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "legközelebb",
+     "közel",
+     "쾨젤"
+    ],
+    [
+     "mondhatom",
+     "mondhat",
+     "몬드허트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Mondhatod. De akkor is a levesről fogok beszélni.",
+   "rd": "몬드허토드. 데 어꼬르 이시 어 레베슈뢸 포곡 베쎌니.",
+   "ko": "해도 돼. 근데 그때도 난 수프 얘기 할 거야.",
+   "note": "akkor is = 그때도",
+   "tags": [],
+   "lemmas": [
+    [
+     "Mondhatod",
+     "mond",
+     "몬드"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "levesről",
+     "leves",
+     ""
+    ],
+    [
+     "fogok",
+     "fog",
+     "포그"
+    ],
+    [
+     "beszélni",
+     "beszél",
+     "베쎌"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "köszönöm a mai estét",
+   "ko": "오늘 저녁 고마워",
+   "note": "데이트가 끝난 뒤 인사할 때 쓴다."
+  },
+  {
+   "hu": "jól éreztem magam",
+   "ko": "즐거웠어",
+   "note": "좋은 시간을 보냈다고 할 때 쓴다."
+  },
+  {
+   "hu": "nem mertem",
+   "ko": "용기가 안 났어",
+   "note": "하고 싶었지만 못 했다고 할 때 쓴다."
+  },
+  {
+   "hu": "nagyon szép voltál",
+   "ko": "정말 예뻤어",
+   "note": "상대의 모습을 칭찬할 때 쓴다."
+  },
+  {
+   "hu": "amúgy",
+   "ko": "그건 그렇고",
+   "note": "말을 돌릴 때 쓴다."
+  },
+  {
+   "hu": "zavarba jöttem",
+   "ko": "쑥스러웠어",
+   "note": "민망하거나 부끄러웠을 때 쓴다."
+  },
+  {
+   "hu": "jó érzés volt",
+   "ko": "기분 좋았어",
+   "note": "들어서 좋았다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Én köszönöm, nagyon jól éreztem magam.",
+  "Hogy nagyon szép voltál ma este.",
+  "Tudom. Csak kicsit zavarba jöttem."
+ ],
+ "new": true
+}

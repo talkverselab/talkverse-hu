@@ -1,0 +1,320 @@
+{
+ "id": "l1_chat_14",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "이 말 무슨 뜻이야?",
+ "emoji": "💬",
+ "scene": "John이 가게 문에서 본 낱말을 묻고, Bence는 설명이 어려워 예를 들어 준다.",
+ "speakers": {
+  "A": "John",
+  "B": "Bence"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "kérdezhetek valamit",
+  "mondd csak",
+  "mit jelent az, hogy",
+  "hogy is mondjam",
+  "pontosan"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Bence, kérdezhetek valamit?",
+   "rd": "벤체, 케르데즈헤텍 벌러미트?",
+   "ko": "벤체, 뭐 하나 물어봐도 돼?",
+   "note": "kérdezhetek valamit = 뭐 물어봐도 돼",
+   "tags": [
+    "expr:kérdezhetek valamit"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Bence",
+     "bence",
+     ""
+    ],
+    [
+     "kérdezhetek",
+     "kérdezhet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Nyugodtan, mondd csak!",
+   "rd": "뉴고드턴, 몬드 척!",
+   "ko": "편하게 말해 봐!",
+   "note": "mondd csak = 말해 봐",
+   "tags": [
+    "expr:mondd csak"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Nyugodtan",
+     "nyugodt",
+     "뉴고트"
+    ],
+    [
+     "mondd",
+     "mond",
+     "몬드"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Mit jelent az, hogy „zárva”?",
+   "rd": "미트 옐렌트 어즈, 호지 „자르버”?",
+   "ko": "「zárva」가 무슨 뜻이야?",
+   "note": "mit jelent az, hogy = ~가 무슨 뜻이야",
+   "tags": [
+    "expr:mit jelent az, hogy"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "jelent",
+     "jelen",
+     ""
+    ],
+    [
+     "zárva",
+     "zár",
+     "자르"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Hát, hogy is mondjam. Hol volt ez kiírva?",
+   "rd": "하트, 호지 이시 몬드염. 홀 볼트 에즈 키이르버?",
+   "ko": "음, 뭐라고 해야 하나. 그게 어디 쓰여 있었어?",
+   "note": "hogy is mondjam = 뭐라고 말해야 하나",
+   "tags": [
+    "expr:hogy is mondjam"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "mondjam",
+     "mond",
+     "몬드"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "kiírva",
+     "kiír",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Egy bolt ajtaján volt. Nem tudtam bemenni.",
+   "rd": "에지 볼트 어이터얀 볼트. 넴 투드텀 베멘니.",
+   "ko": "가게 문에 있었어. 들어갈 수가 없었어.",
+   "note": "nem tudtam bemenni = 들어갈 수 없었어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "bolt",
+     "bolt",
+     "볼트"
+    ],
+    [
+     "ajtaján",
+     "ajtó",
+     "어이토"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "tudtam",
+     "tud",
+     "투드"
+    ],
+    [
+     "bemenni",
+     "bemegy",
+     "베메지"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Na, akkor már érted is a lényeget. Zárva van.",
+   "rd": "너, 어꼬르 마르 에르테드 이시 어 레네게트. 자르버 번.",
+   "ko": "자, 그럼 벌써 핵심은 이해했네! 닫혀 있다는 거야.",
+   "note": "érted is a lényeget = 핵심을 이해했네",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "érted",
+     "ért",
+     "에르트"
+    ],
+    [
+     "lényeget",
+     "lényege",
+     ""
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Aha! Szóval nem lehet bemenni.",
+   "rd": "어허! 쏘벌 넴 레헤트 베멘니.",
+   "ko": "아하! 그러니까 못 들어간다는 거구나.",
+   "note": "szóval = 그러니까",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Aha",
+     "aha",
+     "어허"
+    ],
+    [
+     "lehet",
+     "lehet",
+     "레헤트"
+    ],
+    [
+     "bemenni",
+     "bemegy",
+     "베메지"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Pontosan. Te tanulás közben is vásárolsz?",
+   "rd": "폰토션. 테 터눌라시 쾨즈벤 이시 바샤롤쓰?",
+   "ko": "바로 그거야. 넌 공부하면서 쇼핑도 해?",
+   "note": "pontosan = 바로 그거야",
+   "tags": [
+    "expr:pontosan"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Pontosan",
+     "pontos",
+     "폰토시"
+    ],
+    [
+     "tanulás",
+     "tanulás",
+     ""
+    ],
+    [
+     "közben",
+     "köz",
+     "쾨즈"
+    ],
+    [
+     "vásárolsz",
+     "vásárol",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "male"
+ },
+ "keys": [
+  {
+   "hu": "kérdezhetek valamit",
+   "ko": "뭐 물어봐도 돼",
+   "note": "질문을 꺼낼 때 쓴다."
+  },
+  {
+   "hu": "mondd csak",
+   "ko": "말해 봐",
+   "note": "편하게 말하라고 할 때 쓴다."
+  },
+  {
+   "hu": "mit jelent az, hogy",
+   "ko": "~가 무슨 뜻이야",
+   "note": "모르는 말의 뜻을 물을 때 쓴다."
+  },
+  {
+   "hu": "hogy is mondjam",
+   "ko": "뭐라고 해야 하나",
+   "note": "말을 고를 때 쓴다."
+  },
+  {
+   "hu": "pontosan",
+   "ko": "바로 그거야",
+   "note": "상대 말이 딱 맞을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Bence, kérdezhetek valamit?",
+  "Egy bolt ajtaján volt. Nem tudtam bemenni.",
+  "Aha! Szóval nem lehet bemenni."
+ ],
+ "new": true
+}

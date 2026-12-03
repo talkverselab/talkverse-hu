@@ -1,0 +1,436 @@
+{
+ "id": "l2_love_21",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "비밀 하나씩",
+ "emoji": "💞",
+ "scene": "Zsófi가 작은 비밀을 털어놓고, John도 하나를 털어놓는다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "min gondolkodsz",
+  "elmondjak neked egy titkot",
+  "nem mondom el senkinek",
+  "ígérd meg",
+  "ez nagyon aranyos",
+  "még mindig",
+  "ez megnyugtat"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Min gondolkodsz? Nagyon csendes lettél.",
+   "rd": "민 곤돌코드쓰? 너죤 첸데시 레뗄.",
+   "ko": "무슨 생각 해? 엄청 조용해졌네.",
+   "note": "min gondolkodsz = 무슨 생각 해",
+   "tags": [
+    "expr:min gondolkodsz"
+   ],
+   "lemmas": [
+    [
+     "gondolkodsz",
+     "gondolkodik",
+     "곤돌코지크"
+    ],
+    [
+     "csendes",
+     "csendes",
+     ""
+    ],
+    [
+     "lettél",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Elmondjak neked egy titkot?",
+   "rd": "엘몬드역 네케드 에지 티트코트?",
+   "ko": "비밀 하나 말해 줄까?",
+   "note": "elmondjak neked egy titkot = 비밀 하나 말해 줄까",
+   "tags": [
+    "expr:elmondjak neked egy titkot"
+   ],
+   "lemmas": [
+    [
+     "Elmondjak",
+     "elmond",
+     "엘몬드"
+    ],
+    [
+     "titkot",
+     "titok",
+     "티트코"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Persze! Nem mondom el senkinek, egy szót sem.",
+   "rd": "페르쎄! 넴 몬돔 엘 센키넥, 에지 쏘트 셈.",
+   "ko": "그럼! 아무한테도 말 안 해, 한마디도.",
+   "note": "nem mondom el senkinek = 아무한테도 말 안 해",
+   "tags": [
+    "expr:nem mondom el senkinek"
+   ],
+   "lemmas": [
+    [
+     "Persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "mondom",
+     "mond",
+     "몬드"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "szót",
+     "szó",
+     "쏘"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "De tényleg ne! Ígérd meg!",
+   "rd": "데 테닐렉 네! 이게르드 멕!",
+   "ko": "진짜 하지 마! 약속해!",
+   "note": "ígérd meg = 약속해",
+   "tags": [
+    "expr:ígérd meg"
+   ],
+   "lemmas": [
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Megígérem. Na, mi a titok?",
+   "rd": "메기게렘. 너, 미 어 티톡?",
+   "ko": "약속할게. 자, 비밀이 뭐야?",
+   "note": "mi a titok = 비밀이 뭐야",
+   "tags": [],
+   "lemmas": [
+    [
+     "Megígérem",
+     "megígér",
+     "메그이게르"
+    ],
+    [
+     "titok",
+     "titok",
+     "티트코"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Félek a sötéttől. Még most is égve hagyom a lámpát.",
+   "rd": "펠렉 어 쇠테뙬. 멕 모슈트 이시 엑베 허죰 어 람파트.",
+   "ko": "난 어둠이 무서워. 지금도 불을 켜 놔.",
+   "note": "félek a sötéttől = 어둠이 무서워",
+   "tags": [],
+   "lemmas": [
+    [
+     "Félek",
+     "fél",
+     "펠"
+    ],
+    [
+     "sötéttől",
+     "sötét",
+     "쇠테트"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "égve",
+     "ég",
+     "에그"
+    ],
+    [
+     "hagyom",
+     "hagy",
+     "허지"
+    ],
+    [
+     "lámpát",
+     "lámpa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Tényleg? Ez nagyon aranyos.",
+   "rd": "테닐렉? 에즈 너죤 어러뇨시.",
+   "ko": "정말? 그거 되게 귀엽다.",
+   "note": "ez nagyon aranyos = 그거 정말 귀엽다",
+   "tags": [
+    "expr:ez nagyon aranyos"
+   ],
+   "lemmas": [
+    [
+     "Tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "aranyos",
+     "aranyos",
+     "어러뇨시"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Nem aranyos, hanem ciki! Már felnőtt vagyok.",
+   "rd": "넴 어러뇨시, 허넴 치키! 마르 펠뇌트 버죡.",
+   "ko": "귀여운 게 아니라 창피한 거야! 나 어른인데.",
+   "note": "ciki = 창피한",
+   "tags": [],
+   "lemmas": [
+    [
+     "aranyos",
+     "aranyos",
+     "어러뇨시"
+    ],
+    [
+     "ciki",
+     "ciki",
+     ""
+    ],
+    [
+     "felnőtt",
+     "felnő",
+     "펠뇌"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Akkor én is mondok egyet, hogy ne legyél egyedül.",
+   "rd": "어꼬르 엔 이시 몬독 에제트, 호지 네 레젤 에제뒬.",
+   "ko": "그럼 나도 하나 말할게, 너 혼자가 아니게.",
+   "note": "mondok egyet = 하나 말할게",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "mondok",
+     "mond",
+     "몬드"
+    ],
+    [
+     "legyél",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "egyedül",
+     "egyed",
+     "에제드"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Hát, csak mondd már!",
+   "rd": "하트, 척 몬드 마르!",
+   "ko": "자, 얼른 말해 봐!",
+   "note": "mondd már = 얼른 말해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "mondd",
+     "mond",
+     "몬드"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Én még mindig a plüssmacimmal alszom.",
+   "rd": "엔 멕 민딕 어 플뤼슈머침멀 얼쏨.",
+   "ko": "난 아직도 곰 인형이랑 자.",
+   "note": "még mindig = 아직도",
+   "tags": [
+    "expr:még mindig"
+   ],
+   "lemmas": [
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "mindig",
+     "mindig",
+     "민딕"
+    ],
+    [
+     "plüssmacimmal",
+     "plüssmacimmal",
+     ""
+    ],
+    [
+     "alszom",
+     "alszik",
+     "얼루시크"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Jó, akkor mindketten cikik vagyunk. Ez megnyugtat.",
+   "rd": "요, 어꼬르 민드케뗀 치킥 버쥰크. 에즈 멕뉵터트.",
+   "ko": "좋아, 그럼 우리 둘 다 창피하네. 그게 위로가 돼.",
+   "note": "ez megnyugtat = 그게 위로가 돼",
+   "tags": [
+    "expr:ez megnyugtat"
+   ],
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "cikik",
+     "ciki",
+     ""
+    ],
+    [
+     "vagyunk",
+     "van",
+     "번"
+    ],
+    [
+     "megnyugtat",
+     "megnyugtat",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "min gondolkodsz",
+   "ko": "무슨 생각 해",
+   "note": "상대가 생각에 잠겨 있을 때 쓴다."
+  },
+  {
+   "hu": "elmondjak neked egy titkot",
+   "ko": "비밀 하나 말해 줄까",
+   "note": "비밀을 꺼내기 전에 쓴다."
+  },
+  {
+   "hu": "nem mondom el senkinek",
+   "ko": "아무한테도 말 안 해",
+   "note": "비밀을 지키겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "ígérd meg",
+   "ko": "약속해",
+   "note": "약속을 받아낼 때 쓴다."
+  },
+  {
+   "hu": "ez nagyon aranyos",
+   "ko": "그거 정말 귀엽다",
+   "note": "상대의 말이나 행동이 귀여울 때 쓴다."
+  },
+  {
+   "hu": "még mindig",
+   "ko": "아직도",
+   "note": "지금까지 계속 그렇다고 할 때 쓴다."
+  },
+  {
+   "hu": "ez megnyugtat",
+   "ko": "마음이 놓여",
+   "note": "걱정이 풀렸을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Elmondjak neked egy titkot?",
+  "Tényleg? Ez nagyon aranyos.",
+  "Én még mindig a plüssmacimmal alszom."
+ ],
+ "new": true
+}

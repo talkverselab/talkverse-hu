@@ -1,0 +1,339 @@
+{
+ "id": "l1_chat_12",
+ "region": "R1",
+ "free": true,
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "오늘 못 가, 미안",
+ "emoji": "💬",
+ "scene": "Zsófi가 저녁 약속을 미루고, John은 괜찮다고 하지만 아쉬운 마음을 들킨다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "ne haragudj",
+  "nem tudok menni",
+  "semmi baj",
+  "holnap ráérsz",
+  "én fizetem"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia! Akkor hétkor találkozunk?",
+   "rd": "씨어! 어꼬르 헤트코르 털랄코준크?",
+   "ko": "안녕! 그럼 일곱 시에 만나는 거지?",
+   "note": "hétkor találkozunk = 일곱 시에 만나",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "hétkor",
+     "hétkor",
+     ""
+    ],
+    [
+     "találkozunk",
+     "találkozik",
+     "털랄코지크"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Jaj, ne haragudj, de ma sajnos nem tudok menni.",
+   "rd": "여이, 네 허러구드이, 데 머 셔이노시 넴 투독 멘니.",
+   "ko": "아, 미안해, 근데 오늘은 아쉽게도 못 가.",
+   "note": "ne haragudj = 미안해(화내지 마)",
+   "tags": [
+    "expr:ne haragudj",
+    "expr:nem tudok menni"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "haragudj",
+     "haragudj",
+     ""
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "sajnos",
+     "sajnos",
+     "셔이노시"
+    ],
+    [
+     "tudok",
+     "tud",
+     "투드"
+    ],
+    [
+     "menni",
+     "megy",
+     "메지"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Semmi baj, ne aggódj.",
+   "rd": "셈미 버이, 네 억고드이.",
+   "ko": "괜찮아, 걱정 마.",
+   "note": "semmi baj = 괜찮아",
+   "tags": [
+    "expr:semmi baj"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "aggódj",
+     "aggódik",
+     "어거도지크"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Biztos? Úgy írsz, mintha megbántottalak volna.",
+   "rd": "비즈토시? 우지 이르쓰, 민트허 멕반토떨럭 볼너.",
+   "ko": "정말? 내가 서운하게 한 것처럼 쓰는데.",
+   "note": "mintha megbántottalak volna = 내가 서운하게 한 것처럼",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Biztos",
+     "biztos",
+     "비즈토슈"
+    ],
+    [
+     "írsz",
+     "ír",
+     "이르"
+    ],
+    [
+     "megbántottalak",
+     "megbánt",
+     ""
+    ],
+    [
+     "volna",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Nem, tényleg nem gond. Csak nagyon vártam már.",
+   "rd": "넴, 테닐렉 넴 곤드. 척 너죤 바르텀 마르.",
+   "ko": "아니야, 정말 괜찮아. 그냥 많이 기다렸거든.",
+   "note": "vártam már = 기다리고 있었어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "gond",
+     "gond",
+     "곤드"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "vártam",
+     "várt",
+     ""
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Tudom, tudom. Holnap ráérsz esetleg?",
+   "rd": "투돔, 투돔. 홀너프 라에르쓰 에세틀렉?",
+   "ko": "알아, 알아. 혹시 내일 시간 돼?",
+   "note": "holnap ráérsz = 내일 시간 돼",
+   "tags": [
+    "expr:holnap ráérsz"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "ráérsz",
+     "ráérik",
+     ""
+    ],
+    [
+     "esetleg",
+     "esetleg",
+     "에셰틀렉"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Holnap egész nap szabad vagyok.",
+   "rd": "홀너프 에게쓰 너프 써버드 버죡.",
+   "ko": "내일은 하루 종일 돼.",
+   "note": "egész nap szabad vagyok = 하루 종일 시간 돼",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Holnap",
+     "holnap",
+     "홀넙"
+    ],
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "szabad",
+     "szabad",
+     "써버드"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Oké, akkor holnap, és a kávét én fizetem!",
+   "rd": "오케, 어꼬르 홀너프, 에시 어 카베트 엔 피제템!",
+   "ko": "좋아, 그럼 내일 보자, 커피는 내가 살게!",
+   "note": "én fizetem = 내가 낼게",
+   "tags": [
+    "expr:én fizetem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "holnap",
+     "holnap",
+     "홀넙"
+    ],
+    [
+     "kávét",
+     "kávé",
+     "카베"
+    ],
+    [
+     "fizetem",
+     "fizet",
+     "피제트"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "ne haragudj",
+   "ko": "미안해",
+   "note": "가볍게 사과할 때 쓴다(글자 그대로는 「화내지 마」)."
+  },
+  {
+   "hu": "nem tudok menni",
+   "ko": "못 가",
+   "note": "약속에 갈 수 없다고 할 때 쓴다."
+  },
+  {
+   "hu": "semmi baj",
+   "ko": "괜찮아",
+   "note": "사과를 받아 줄 때 쓴다."
+  },
+  {
+   "hu": "holnap ráérsz",
+   "ko": "내일 시간 돼",
+   "note": "상대가 한가한지 물을 때 쓴다."
+  },
+  {
+   "hu": "én fizetem",
+   "ko": "내가 낼게",
+   "note": "내가 사겠다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Jaj, ne haragudj, de ma sajnos nem tudok menni.",
+  "Tudom, tudom. Holnap ráérsz esetleg?",
+  "Holnap egész nap szabad vagyok."
+ ],
+ "new": true
+}

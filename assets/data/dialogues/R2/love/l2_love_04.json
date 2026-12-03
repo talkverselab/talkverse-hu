@@ -1,0 +1,416 @@
+{
+ "id": "l2_love_04",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "취향이 정반대",
+ "emoji": "💞",
+ "scene": "John과 Anna가 좋아하는 음악을 묻다가 전혀 다르다는 걸 알게 되지만 그게 재미있다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "milyen zenét szeretsz",
+  "van ezzel valami baj",
+  "nem gondoltam volna",
+  "eltaláltad",
+  "miért ne",
+  "igazságosan hangzik",
+  "de legalább"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Te milyen zenét szeretsz?",
+   "rd": "테 미옌 제네트 쎄레트쓰?",
+   "ko": "넌 어떤 음악 좋아해?",
+   "note": "milyen zenét szeretsz = 어떤 음악 좋아해",
+   "tags": [
+    "expr:milyen zenét szeretsz"
+   ],
+   "lemmas": [
+    [
+     "zenét",
+     "zene",
+     "제네"
+    ],
+    [
+     "szeretsz",
+     "szeret",
+     "쎄레트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Mindenfélét, de a régi dalokat kedvelem a legjobban.",
+   "rd": "민덴펠레트, 데 어 레기 덜로커트 케드벨렘 어 렉요번.",
+   "ko": "이것저것 다, 근데 옛날 노래를 제일 좋아해.",
+   "note": "a legjobban = 제일",
+   "tags": [],
+   "lemmas": [
+    [
+     "Mindenfélét",
+     "mindenféle",
+     ""
+    ],
+    [
+     "régi",
+     "régi",
+     "레기"
+    ],
+    [
+     "dalokat",
+     "dal",
+     "덜"
+    ],
+    [
+     "kedvelem",
+     "kedvel",
+     "케드벨"
+    ],
+    [
+     "legjobban",
+     "nagyon",
+     "너존"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Régi dalokat? Olyasmit, amit a szüleid hallgatnak?",
+   "rd": "레기 덜로커트? 오여슈미트, 어미트 어 쓀레이드 헐거트넉?",
+   "ko": "옛날 노래? 너희 부모님이 듣는 그런 거?",
+   "note": "olyasmit, amit = ~하는 그런 것",
+   "tags": [],
+   "lemmas": [
+    [
+     "Régi",
+     "régi",
+     "레기"
+    ],
+    [
+     "dalokat",
+     "dal",
+     "덜"
+    ],
+    [
+     "szüleid",
+     "szüleid",
+     ""
+    ],
+    [
+     "hallgatnak",
+     "hallgat",
+     "헐르거트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Igen, pont olyanokat. Van ezzel valami baj?",
+   "rd": "이겐, 폰트 오여노커트. 번 에젤 벌러미 버이?",
+   "ko": "응, 딱 그런 거. 그게 뭐 문제 있어?",
+   "note": "van ezzel valami baj = 그게 문제 있어",
+   "tags": [
+    "expr:van ezzel valami baj"
+   ],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "pont",
+     "pont",
+     "폰트"
+    ],
+    [
+     "baj",
+     "baj",
+     "버이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Semmi, csak nem gondoltam volna.",
+   "rd": "셈미, 척 넴 곤돌텀 볼너.",
+   "ko": "아니, 그냥 생각도 못 했어.",
+   "note": "nem gondoltam volna = 생각도 못 했어",
+   "tags": [
+    "expr:nem gondoltam volna"
+   ],
+   "lemmas": [
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "gondoltam",
+     "gondolt",
+     ""
+    ],
+    [
+     "volna",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "És te? Szerintem valami hangosat szeretsz.",
+   "rd": "에시 테? 쎄린템 벌러미 헌고셔트 쎄레트쓰.",
+   "ko": "너는? 내 생각엔 뭔가 시끄러운 걸 좋아할 것 같아.",
+   "note": "szerintem = 내 생각엔",
+   "tags": [],
+   "lemmas": [
+    [
+     "hangosat",
+     "hangos",
+     ""
+    ],
+    [
+     "szeretsz",
+     "szeret",
+     "쎄레트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Eltaláltad. Minél hangosabb, annál szívesebben hallgatom.",
+   "rd": "엘털랄터드. 미넬 헌고셔브, 언날 씨베세벤 헐거톰.",
+   "ko": "맞혔어. 시끄러울수록 더 즐겨 들어.",
+   "note": "eltaláltad = 맞혔어",
+   "tags": [
+    "expr:eltaláltad"
+   ],
+   "lemmas": [
+    [
+     "Eltaláltad",
+     "eltalált",
+     ""
+    ],
+    [
+     "hangosabb",
+     "hangos",
+     ""
+    ],
+    [
+     "szívesebben",
+     "szívesen",
+     ""
+    ],
+    [
+     "hallgatom",
+     "hallgat",
+     "헐르거트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Ne már. Akkor sosem megyünk együtt koncertre.",
+   "rd": "네 마르. 어꼬르 쇼셈 메쥔크 에쥐트 콘체르트레.",
+   "ko": "말도 안 돼. 그럼 우린 콘서트는 영영 같이 못 가겠다.",
+   "note": "ne már = 말도 안 돼",
+   "tags": [],
+   "lemmas": [
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "sosem",
+     "sohasem",
+     "쇼허셈"
+    ],
+    [
+     "megyünk",
+     "megy",
+     "메지"
+    ],
+    [
+     "együtt",
+     "együtt",
+     "에듀트"
+    ],
+    [
+     "koncertre",
+     "koncert",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Miért ne? Egyszer te választasz, egyszer én.",
+   "rd": "미에르트 네? 에지쎄르 테 발러쓰터쓰, 에지쎄르 엔.",
+   "ko": "왜 못 가? 한 번은 네가 고르고 한 번은 내가.",
+   "note": "egyszer te választasz, egyszer én = 한 번은 네가 고르고 한 번은 내가",
+   "tags": [
+    "expr:miért ne"
+   ],
+   "lemmas": [
+    [
+     "Miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "választasz",
+     "választ",
+     "발라쓰트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Szerintem ez igazságosan hangzik.",
+   "rd": "쎄린템 에즈 이거자고션 헌그직.",
+   "ko": "내 생각엔 그거 공평하게 들려.",
+   "note": "igazságosan hangzik = 공평하게 들려",
+   "tags": [
+    "expr:igazságosan hangzik"
+   ],
+   "lemmas": [
+    [
+     "igazságosan",
+     "igazságos",
+     ""
+    ],
+    [
+     "hangzik",
+     "hangzik",
+     "항조크"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "És közben mindketten kicsit szenvedünk.",
+   "rd": "에시 쾨즈벤 민드케뗀 키치트 쎈베뒨크.",
+   "ko": "그러면서 둘 다 조금씩 괴롭고.",
+   "note": "mindketten = 둘 다",
+   "tags": [],
+   "lemmas": [
+    [
+     "közben",
+     "köz",
+     "쾨즈"
+    ],
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "szenvedünk",
+     "szenved",
+     "쎈베드"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "De legalább együtt szenvedünk.",
+   "rd": "데 레걸라브 에쥐트 쎈베뒨크.",
+   "ko": "그래도 같이 괴로운 거잖아.",
+   "note": "de legalább = 그래도 적어도",
+   "tags": [
+    "expr:de legalább"
+   ],
+   "lemmas": [
+    [
+     "legalább",
+     "legalább",
+     "레걸랍"
+    ],
+    [
+     "együtt",
+     "együtt",
+     "에듀트"
+    ],
+    [
+     "szenvedünk",
+     "szenved",
+     "쎈베드"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "milyen zenét szeretsz",
+   "ko": "어떤 음악 좋아해",
+   "note": "취향을 물을 때 쓴다."
+  },
+  {
+   "hu": "van ezzel valami baj",
+   "ko": "그게 문제 있어",
+   "note": "장난스럽게 따질 때 쓴다."
+  },
+  {
+   "hu": "nem gondoltam volna",
+   "ko": "생각도 못 했어",
+   "note": "뜻밖이라고 할 때 쓴다."
+  },
+  {
+   "hu": "eltaláltad",
+   "ko": "맞혔어",
+   "note": "상대의 짐작이 맞았을 때 쓴다."
+  },
+  {
+   "hu": "miért ne",
+   "ko": "왜 안 돼",
+   "note": "안 될 것 없다고 할 때 쓴다."
+  },
+  {
+   "hu": "igazságosan hangzik",
+   "ko": "공평하게 들려",
+   "note": "제안이 공평하다고 할 때 쓴다."
+  },
+  {
+   "hu": "de legalább",
+   "ko": "그래도 적어도",
+   "note": "나쁜 중에 좋은 점을 말할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Te milyen zenét szeretsz?",
+  "Eltaláltad. Minél hangosabb, annál szívesebben hallgatom.",
+  "De legalább együtt szenvedünk."
+ ],
+ "new": true
+}

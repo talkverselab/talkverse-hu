@@ -1,0 +1,406 @@
+{
+ "id": "l2_love_19",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "그냥 들어 줄게",
+ "emoji": "💞",
+ "scene": "Anna가 지친 하루를 말하고, John은 해결책을 내놓으려다 그냥 들어 주기로 한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "milyen napod volt",
+  "ne is kérdezd",
+  "mindent rám hagyott",
+  "nem tanácsot kérek",
+  "csak hallgatlak",
+  "fáradt lehetsz",
+  "még nem is ettem"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia! Milyen napod volt?",
+   "rd": "씨어! 미옌 너포드 볼트?",
+   "ko": "안녕! 오늘 하루 어땠어?",
+   "note": "milyen napod volt = 오늘 하루 어땠어",
+   "tags": [
+    "expr:milyen napod volt"
+   ],
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "napod",
+     "napod",
+     ""
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Borzasztó. Ne is kérdezd.",
+   "rd": "보르저쓰토. 네 이시 케르데즈드.",
+   "ko": "끔찍했어. 묻지도 마.",
+   "note": "ne is kérdezd = 묻지도 마",
+   "tags": [
+    "expr:ne is kérdezd"
+   ],
+   "lemmas": [
+    [
+     "Borzasztó",
+     "borzaszt",
+     ""
+    ],
+    [
+     "kérdezd",
+     "kérdez",
+     "케르데즈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Mi történt? Meséld el!",
+   "rd": "미 퇴르텐트? 메셀드 엘!",
+   "ko": "무슨 일이야? 얘기해 봐!",
+   "note": "meséld el = 얘기해 줘",
+   "tags": [],
+   "lemmas": [
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "A főnököm ismét mindent rám hagyott.",
+   "rd": "어 푀뇌쾸 이슈메트 민덴트 람 허죠트.",
+   "ko": "상사가 또 일을 전부 나한테 떠넘겼어.",
+   "note": "mindent rám hagyott = 다 나한테 떠넘겼어",
+   "tags": [
+    "expr:mindent rám hagyott"
+   ],
+   "lemmas": [
+    [
+     "főnököm",
+     "főnököm",
+     ""
+    ],
+    [
+     "ismét",
+     "ismét",
+     "이슈메트"
+    ],
+    [
+     "hagyott",
+     "hagy",
+     "허지"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Mondd meg neki holnap, hogy...",
+   "rd": "몬드 멕 네키 홀너프, 호지...",
+   "ko": "내일 그 사람한테 말해, 그러니까…",
+   "note": "mondd meg neki = 그 사람한테 말해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Mondd",
+     "mond",
+     "몬드"
+    ],
+    [
+     "holnap",
+     "holnap",
+     "홀넙"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "John, most nem tanácsot kérek.",
+   "rd": "요흔, 모슈트 넴 터나초트 케렉.",
+   "ko": "존, 지금 조언을 구하는 게 아니야.",
+   "note": "nem tanácsot kérek = 조언을 구하는 게 아니야",
+   "tags": [
+    "expr:nem tanácsot kérek"
+   ],
+   "lemmas": [
+    [
+     "John",
+     "john",
+     "존"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "tanácsot",
+     "tanács",
+     "터나치"
+    ],
+    [
+     "kérek",
+     "kér",
+     "께르"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Igazad van. Bocs. Csak hallgatlak.",
+   "rd": "이거저드 번. 보치. 척 헐거틀럭.",
+   "ko": "네 말이 맞아. 미안. 그냥 들을게.",
+   "note": "csak hallgatlak = 그냥 들을게",
+   "tags": [
+    "expr:csak hallgatlak"
+   ],
+   "lemmas": [
+    [
+     "Igazad",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "hallgatlak",
+     "hallgat",
+     "헐르거트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Köszi. Este nyolcig voltam bent.",
+   "rd": "쾨씨. 에슈테 뇰칙 볼텀 벤트.",
+   "ko": "고마워. 저녁 여덟 시까지 회사에 있었어.",
+   "note": "nyolcig = 여덟 시까지",
+   "tags": [],
+   "lemmas": [
+    [
+     "Köszi",
+     "köszi",
+     "쾨씨"
+    ],
+    [
+     "voltam",
+     "volt",
+     "볼트"
+    ],
+    [
+     "bent",
+     "bent",
+     "벤트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Nyolcig? Az brutális. Nagyon fáradt lehetsz.",
+   "rd": "뇰칙? 어즈 브루탈리시. 너죤 파러드트 레헤트쓰.",
+   "ko": "여덟 시까지? 너무하네. 정말 피곤하겠다.",
+   "note": "fáradt lehetsz = 피곤하겠다",
+   "tags": [
+    "expr:fáradt lehetsz"
+   ],
+   "lemmas": [
+    [
+     "brutális",
+     "brutális",
+     ""
+    ],
+    [
+     "fáradt",
+     "fárad",
+     "파러드"
+    ],
+    [
+     "lehetsz",
+     "lehet",
+     "레헤트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Az vagyok. Ráadásul még nem is ettem.",
+   "rd": "어즈 버죡. 라어다슐 멕 넴 이시 에뗌.",
+   "ko": "맞아. 게다가 아직 밥도 못 먹었어.",
+   "note": "még nem is ettem = 아직 먹지도 못했어",
+   "tags": [
+    "expr:még nem is ettem"
+   ],
+   "lemmas": [
+    [
+     "vagyok",
+     "van",
+     "번"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "ettem",
+     "esz",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Ez nem tanács, csak viszek neked vacsorát.",
+   "rd": "에즈 넴 터나치, 척 비쎅 네케드 버초라트.",
+   "ko": "이건 조언이 아니야, 그냥 저녁 가져갈게.",
+   "note": "viszek neked vacsorát = 저녁 가져갈게",
+   "tags": [],
+   "lemmas": [
+    [
+     "tanács",
+     "tanács",
+     "터나치"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "viszek",
+     "visz",
+     "비스"
+    ],
+    [
+     "vacsorát",
+     "vacsora",
+     "버초라"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Ez a legjobb dolog, amit ma hallottam.",
+   "rd": "에즈 어 렉요브 돌록, 어미트 머 헐로떰.",
+   "ko": "그게 오늘 들은 말 중에 제일 좋다.",
+   "note": "a legjobb dolog = 제일 좋은 것",
+   "tags": [],
+   "lemmas": [
+    [
+     "legjobb",
+     "jó",
+     "요"
+    ],
+    [
+     "dolog",
+     "dolog",
+     "돌록"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "hallottam",
+     "hallott",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "milyen napod volt",
+   "ko": "오늘 하루 어땠어",
+   "note": "하루가 어땠는지 물을 때 쓴다."
+  },
+  {
+   "hu": "ne is kérdezd",
+   "ko": "묻지도 마",
+   "note": "말하기 싫을 만큼 나빴을 때 쓴다."
+  },
+  {
+   "hu": "mindent rám hagyott",
+   "ko": "다 나한테 떠넘겼어",
+   "note": "일을 혼자 떠맡았을 때 쓴다."
+  },
+  {
+   "hu": "nem tanácsot kérek",
+   "ko": "조언을 구하는 게 아니야",
+   "note": "그냥 들어 주기를 바랄 때 쓴다."
+  },
+  {
+   "hu": "csak hallgatlak",
+   "ko": "그냥 들을게",
+   "note": "말없이 들어 주겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "fáradt lehetsz",
+   "ko": "피곤하겠다",
+   "note": "상대가 힘들겠다고 헤아릴 때 쓴다."
+  },
+  {
+   "hu": "még nem is ettem",
+   "ko": "아직 먹지도 못했어",
+   "note": "밥도 못 먹었다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Borzasztó. Ne is kérdezd.",
+  "John, most nem tanácsot kérek.",
+  "Ez a legjobb dolog, amit ma hallottam."
+ ],
+ "new": true
+}

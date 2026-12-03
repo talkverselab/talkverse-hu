@@ -1,0 +1,324 @@
+{
+ "id": "l1_chat_16",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "내 헝가리어 어때?",
+ "emoji": "💬",
+ "scene": "John이 자기 헝가리어가 괜찮은지 묻고, Máté는 칭찬하다가 방금 문장의 틀린 데를 하나 짚어 준다.",
+ "speakers": {
+  "A": "John",
+  "B": "Máté"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "mondd meg őszintén",
+  "mindent értek",
+  "ne félj",
+  "csak egy kicsi",
+  "majd este megmutatom"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Mondd meg őszintén, jó a magyarom?",
+   "rd": "몬드 멕 외씬텐, 요 어 머져롬?",
+   "ko": "솔직히 말해 줘. 내 헝가리어 괜찮아?",
+   "note": "mondd meg őszintén = 솔직히 말해 줘",
+   "tags": [
+    "expr:mondd meg őszintén"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Mondd",
+     "mond",
+     "몬드"
+    ],
+    [
+     "őszintén",
+     "őszinte",
+     "외세인테"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "magyarom",
+     "magyarom",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Szuper! Mindent értek, minden egyes szót.",
+   "rd": "쑤페르! 민덴트 에르텍, 민덴 에제시 쏘트.",
+   "ko": "최고야! 다 알아들어, 한 마디 한 마디 다.",
+   "note": "mindent értek = 다 알아들어",
+   "tags": [
+    "expr:mindent értek"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szuper",
+     "szuper",
+     "쑤페르"
+    ],
+    [
+     "értek",
+     "érik",
+     "에릭"
+    ],
+    [
+     "szót",
+     "szó",
+     "쏘"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Tényleg? Mindig aggódom, hogy elírok valamit.",
+   "rd": "테닐렉? 민딕 억고돔, 호지 엘리록 벌러미트.",
+   "ko": "진짜? 난 늘 뭔가 잘못 쓸까 봐 걱정돼.",
+   "note": "aggódom, hogy = ~할까 봐 걱정돼",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "aggódom",
+     "aggódik",
+     "어거도지크"
+    ],
+    [
+     "elírok",
+     "elír",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Ne félj, így lehet tanulni.",
+   "rd": "네 펠이, 이지 레헤트 터눌니.",
+   "ko": "겁내지 마! 그렇게 배우는 거야.",
+   "note": "ne félj = 겁내지 마",
+   "tags": [
+    "expr:ne félj"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "félj",
+     "fél",
+     "펠"
+    ],
+    [
+     "így",
+     "így",
+     "이지"
+    ],
+    [
+     "lehet",
+     "lehet",
+     "레헤트"
+    ],
+    [
+     "tanulni",
+     "tanul",
+     "타눌"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Köszi. Szóval ma egyáltalán nem hibáztam?",
+   "rd": "쾨씨. 쏘벌 머 에잘털란 넴 히바즈텀?",
+   "ko": "고마워. 그러니까 오늘은 하나도 안 틀렸어?",
+   "note": "nem hibáztam = 안 틀렸어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Köszi",
+     "köszi",
+     "쾨씨"
+    ],
+    [
+     "ma",
+     "ma",
+     "머"
+    ],
+    [
+     "egyáltalán",
+     "egyáltalán",
+     "에자알탈란"
+    ],
+    [
+     "hibáztam",
+     "hibázik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Hát, volt egy, de csak egy kicsi.",
+   "rd": "하트, 볼트 에지, 데 척 에지 키치.",
+   "ko": "음, 하나 있었어. 근데 아주 작은 거.",
+   "note": "csak egy kicsi = 아주 조금만",
+   "tags": [
+    "expr:csak egy kicsi"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "kicsi",
+     "kicsi",
+     "키치"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Sejtettem! Hol rontottam?",
+   "rd": "세이테뗌! 홀 론토떰?",
+   "ko": "그럴 것 같았어! 어디서 틀렸어?",
+   "note": "hol rontottam = 어디서 틀렸어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Sejtettem",
+     "sejtett",
+     ""
+    ],
+    [
+     "rontottam",
+     "ront",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Majd este megmutatom neked. De tényleg nagyon ügyes vagy!",
+   "rd": "머이드 에슈테 멕무터톰 네케드. 데 테닐렉 너죤 위제시 버지!",
+   "ko": "이따 저녁에 보여 줄게. 근데 진짜 정말 잘해!",
+   "note": "majd este megmutatom = 이따 저녁에 보여 줄게",
+   "tags": [
+    "expr:majd este megmutatom"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Majd",
+     "majd",
+     "머이드"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ],
+    [
+     "megmutatom",
+     "megmutat",
+     "메그무타트"
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "ügyes",
+     "ügyes",
+     "위계시"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "male"
+ },
+ "keys": [
+  {
+   "hu": "mondd meg őszintén",
+   "ko": "솔직히 말해 줘",
+   "note": "솔직한 대답을 바랄 때 쓴다."
+  },
+  {
+   "hu": "mindent értek",
+   "ko": "다 알아들어",
+   "note": "상대 말을 다 이해한다고 할 때 쓴다."
+  },
+  {
+   "hu": "ne félj",
+   "ko": "겁내지 마",
+   "note": "걱정하는 사람을 다독일 때 쓴다."
+  },
+  {
+   "hu": "csak egy kicsi",
+   "ko": "아주 조금만",
+   "note": "별것 아니라고 할 때 쓴다."
+  },
+  {
+   "hu": "majd este megmutatom",
+   "ko": "이따 저녁에 보여 줄게",
+   "note": "나중에 보여 주겠다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szuper! Mindent értek, minden egyes szót.",
+  "Ne félj, így lehet tanulni.",
+  "Hát, volt egy, de csak egy kicsi."
+ ],
+ "new": true
+}

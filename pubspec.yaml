@@ -65,6 +65,7 @@ flutter:
     - assets/data/script_rev.json
     - assets/curriculum_hu.json
     - assets/data/dialogues/
+    - assets/data/dialogues/R1/chat/
     - assets/data/dialogues/R1/culture/
     - assets/data/dialogues/R1/friends/
     - assets/data/dialogues/R1/life/

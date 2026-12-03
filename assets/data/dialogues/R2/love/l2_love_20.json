@@ -1,0 +1,421 @@
+{
+ "id": "l2_love_20",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "오지 말라면서",
+ "emoji": "💞",
+ "scene": "아픈 Réka는 John에게 오지 말라고 하지만 사실은 와 주길 바란다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "beteg vagy",
+  "fáj a torkom",
+  "mit vigyek",
+  "ne gyere",
+  "nem érdekel",
+  "nem kell jönnöd",
+  "siess, kérlek"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Réka, milyen furcsa a hangod. Beteg vagy?",
+   "rd": "레커, 미옌 푸르처 어 헌고드. 베텍 버지?",
+   "ko": "레카, 목소리가 이상한데. 아파?",
+   "note": "beteg vagy = 아파",
+   "tags": [
+    "expr:beteg vagy"
+   ],
+   "lemmas": [
+    [
+     "Réka",
+     "réka",
+     ""
+    ],
+    [
+     "furcsa",
+     "furcsa",
+     "푸르처"
+    ],
+    [
+     "hangod",
+     "hangod",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Hát egy picit. Fáj a torkom, és lázam van.",
+   "rd": "하트 에지 피치트. 파이 어 토르콤, 에시 라점 번.",
+   "ko": "음, 조금. 목이 아프고 열도 있어.",
+   "note": "fáj a torkom = 목이 아파",
+   "tags": [
+    "expr:fáj a torkom"
+   ],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "picit",
+     "pici",
+     ""
+    ],
+    [
+     "torkom",
+     "torok",
+     ""
+    ],
+    [
+     "lázam",
+     "lázam",
+     ""
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Átugrom hozzád. Mit vigyek?",
+   "rd": "아툭롬 호자드. 미트 비젝?",
+   "ko": "잠깐 들를게. 뭘 가져갈까?",
+   "note": "mit vigyek = 뭘 가져갈까",
+   "tags": [
+    "expr:mit vigyek"
+   ],
+   "lemmas": [
+    [
+     "Átugrom",
+     "átugrom",
+     ""
+    ],
+    [
+     "vigyek",
+     "visz",
+     "비스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Ne gyere, mert még elkapod.",
+   "rd": "네 제레, 메르트 멕 엘커포드.",
+   "ko": "오지 마, 옮을 수도 있어.",
+   "note": "ne gyere = 오지 마",
+   "tags": [
+    "expr:ne gyere"
+   ],
+   "lemmas": [
+    [
+     "gyere",
+     "jön",
+     "왼"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "elkapod",
+     "elkapod",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Nem érdekel. Van nálad tea?",
+   "rd": "넴 에르데켈. 번 날러드 테어?",
+   "ko": "상관없어. 집에 차 있어?",
+   "note": "nem érdekel = 상관없어",
+   "tags": [
+    "expr:nem érdekel"
+   ],
+   "lemmas": [
+    [
+     "érdekel",
+     "érdekel",
+     "에르데켈"
+    ],
+    [
+     "tea",
+     "tea",
+     "테아"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Nincs. De komolyan, nem kell jönnöd.",
+   "rd": "닌치. 데 코모연, 넴 켈 욘뇌드.",
+   "ko": "없어. 근데 진짜, 올 필요 없어.",
+   "note": "nem kell jönnöd = 올 필요 없어",
+   "tags": [
+    "expr:nem kell jönnöd"
+   ],
+   "lemmas": [
+    [
+     "Nincs",
+     "nincs",
+     "닌치"
+    ],
+    [
+     "komolyan",
+     "komoly",
+     "코모이"
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ],
+    [
+     "jönnöd",
+     "jön",
+     "왼"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Jól van. Akkor nem megyek.",
+   "rd": "욜 번. 어꼬르 넴 메젝.",
+   "ko": "알겠어. 그럼 안 갈게.",
+   "note": "akkor nem megyek = 그럼 안 갈게",
+   "tags": [],
+   "lemmas": [
+    [
+     "Jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "megyek",
+     "megye",
+     "메예"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Ó. Hát jó.",
+   "rd": "오. 하트 요.",
+   "ko": "아. 음, 그래.",
+   "note": "hát jó = 음, 그래",
+   "tags": [],
+   "lemmas": [
+    [
+     "jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "De most csalódott lettél, ugye?",
+   "rd": "데 모슈트 철로도트 레뗄, 우제?",
+   "ko": "근데 지금 실망했지, 그렇지?",
+   "note": "csalódott = 실망한",
+   "tags": [],
+   "lemmas": [
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "csalódott",
+     "csalódik",
+     ""
+    ],
+    [
+     "lettél",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Nem. Na jó, de. Egy picit.",
+   "rd": "넴. 너 요, 데. 에지 피치트.",
+   "ko": "아니. 그래, 맞아. 조금.",
+   "note": "na jó = 그래, 사실은",
+   "tags": [],
+   "lemmas": [
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "picit",
+     "pici",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Húsz perc múlva ott vagyok, hozok teát és levest.",
+   "rd": "후쓰 페르츠 물버 오트 버죡, 호족 테아트 에시 레베슈트.",
+   "ko": "이십 분 뒤에 도착해, 차랑 수프 가져갈게.",
+   "note": "húsz perc múlva = 이십 분 뒤에",
+   "tags": [],
+   "lemmas": [
+    [
+     "Húsz",
+     "húsz",
+     ""
+    ],
+    [
+     "perc",
+     "perc",
+     "페르츠"
+    ],
+    [
+     "ott",
+     "ott",
+     "오트"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ],
+    [
+     "hozok",
+     "hoz",
+     "호즈"
+    ],
+    [
+     "teát",
+     "tea",
+     "테아"
+    ],
+    [
+     "levest",
+     "leves",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Hozz citromot is, és siess, kérlek!",
+   "rd": "호즈 치트로모트 이시, 에시 시에시, 케를렉!",
+   "ko": "레몬도 가져와! 그리고 빨리 와 줘.",
+   "note": "siess, kérlek = 서둘러 줘",
+   "tags": [
+    "expr:siess, kérlek"
+   ],
+   "lemmas": [
+    [
+     "Hozz",
+     "hoz",
+     "호즈"
+    ],
+    [
+     "citromot",
+     "citrom",
+     ""
+    ],
+    [
+     "siess",
+     "siet",
+     "시에트"
+    ],
+    [
+     "kérlek",
+     "kér",
+     "께르"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "beteg vagy",
+   "ko": "아파",
+   "note": "상대가 아픈지 물을 때 쓴다."
+  },
+  {
+   "hu": "fáj a torkom",
+   "ko": "목이 아파",
+   "note": "아픈 곳을 말할 때 쓴다."
+  },
+  {
+   "hu": "mit vigyek",
+   "ko": "뭐 가져갈까",
+   "note": "무엇이 필요한지 물을 때 쓴다."
+  },
+  {
+   "hu": "ne gyere",
+   "ko": "오지 마",
+   "note": "오지 말라고 할 때 쓴다."
+  },
+  {
+   "hu": "nem érdekel",
+   "ko": "상관없어",
+   "note": "그런 건 신경 쓰지 않는다고 할 때 쓴다."
+  },
+  {
+   "hu": "nem kell jönnöd",
+   "ko": "안 와도 돼",
+   "note": "올 필요 없다고 사양할 때 쓴다."
+  },
+  {
+   "hu": "siess, kérlek",
+   "ko": "빨리 와 줘",
+   "note": "서둘러 달라고 부탁할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Hát egy picit. Fáj a torkom, és lázam van.",
+  "Ne gyere, mert még elkapod.",
+  "Húsz perc múlva ott vagyok, hozok teát és levest."
+ ],
+ "new": true
+}

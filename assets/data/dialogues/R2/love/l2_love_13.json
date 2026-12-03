@@ -1,0 +1,416 @@
+{
+ "id": "l2_love_13",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "화난 게 아니라 걱정한 거야",
+ "emoji": "💞",
+ "scene": "Anna가 하루 종일 답이 없었고, John은 화난 게 아니라 걱정했다고 말한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "végre",
+  "egész nap nem válaszoltál",
+  "otthon hagytam",
+  "haragszol rám",
+  "aggódtam érted",
+  "nem gondoltam rá",
+  "szólj előre"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Anna! Végre. Minden rendben?",
+   "rd": "언너! 벡레. 민덴 렌드벤?",
+   "ko": "안나! 드디어. 너 괜찮은 거야?",
+   "note": "végre = 드디어",
+   "tags": [
+    "expr:végre"
+   ],
+   "lemmas": [
+    [
+     "Anna",
+     "anna",
+     ""
+    ],
+    [
+     "rendben",
+     "rend",
+     "렌드"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Persze, igen. Miért kérdezed?",
+   "rd": "페르쎄, 이겐. 미에르트 케르데제드?",
+   "ko": "그럼, 당연하지. 왜 물어?",
+   "note": "miért kérdezed = 왜 물어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "kérdezed",
+     "kérdez",
+     "케르데즈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Egész nap nem válaszoltál semmire.",
+   "rd": "에게쓰 너프 넴 발러쏠탈 셈미레.",
+   "ko": "하루 종일 아무 답도 없었잖아.",
+   "note": "egész nap nem válaszoltál = 하루 종일 답이 없었어",
+   "tags": [
+    "expr:egész nap nem válaszoltál"
+   ],
+   "lemmas": [
+    [
+     "Egész",
+     "egész",
+     "에게쓰"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "válaszoltál",
+     "válaszol",
+     "발러졸"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Bocs, tényleg. Otthon hagytam a mobilomat.",
+   "rd": "보치, 테닐렉. 오트혼 허지텀 어 모빌로머트.",
+   "ko": "미안, 진짜네. 휴대폰을 집에 두고 왔어.",
+   "note": "otthon hagytam = 집에 두고 왔어",
+   "tags": [
+    "expr:otthon hagytam"
+   ],
+   "lemmas": [
+    [
+     "Bocs",
+     "bocs",
+     "버치"
+    ],
+    [
+     "tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "hagytam",
+     "hagy",
+     "허지"
+    ],
+    [
+     "mobilomat",
+     "mobil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Értem. Hát, rendben.",
+   "rd": "에르템. 하트, 렌드벤.",
+   "ko": "그렇구나. 음, 알겠어.",
+   "note": "hát, rendben = 음, 알겠어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Értem",
+     "ért",
+     "에르트"
+    ],
+    [
+     "rendben",
+     "rend",
+     "렌드"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Haragszol rám?",
+   "rd": "허럭쏠 람?",
+   "ko": "나한테 화났어?",
+   "note": "haragszol rám = 나한테 화났어",
+   "tags": [
+    "expr:haragszol rám"
+   ],
+   "lemmas": [
+    [
+     "Haragszol",
+     "haragszik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Nem haragszom, csak aggódtam érted.",
+   "rd": "넴 허럭쏨, 척 억고드텀 에르테드.",
+   "ko": "화난 거 아니야, 그냥 네 걱정을 했어.",
+   "note": "aggódtam érted = 네 걱정을 했어",
+   "tags": [
+    "expr:aggódtam érted"
+   ],
+   "lemmas": [
+    [
+     "haragszom",
+     "haragszik",
+     ""
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "aggódtam",
+     "aggódik",
+     "어거도지크"
+    ],
+    [
+     "érted",
+     "ért",
+     "에르트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Tényleg aggódtál? De csak egy nap volt.",
+   "rd": "테닐렉 억고드탈? 데 척 에지 너프 볼트.",
+   "ko": "정말 걱정했어? 겨우 하루였는데.",
+   "note": "csak egy nap volt = 하루뿐이었어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "aggódtál",
+     "aggódik",
+     "어거도지크"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Tudom, de te mindig azonnal válaszolsz.",
+   "rd": "투돔, 데 테 민딕 어존널 발러쏠쓰.",
+   "ko": "알아, 근데 넌 언제나 바로 답하잖아.",
+   "note": "azonnal válaszolsz = 바로 답해",
+   "tags": [],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "mindig",
+     "mindig",
+     "민딕"
+    ],
+    [
+     "azonnal",
+     "azonnal",
+     "어존널"
+    ],
+    [
+     "válaszolsz",
+     "válaszol",
+     "발러졸"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Igaz. Bocsi, nem gondoltam rá.",
+   "rd": "이거즈. 보치, 넴 곤돌텀 라.",
+   "ko": "맞아. 미안, 그 생각을 못 했어.",
+   "note": "nem gondoltam rá = 그 생각을 못 했어",
+   "tags": [
+    "expr:nem gondoltam rá"
+   ],
+   "lemmas": [
+    [
+     "Igaz",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "gondoltam",
+     "gondolt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Semmi baj, csak legközelebb szólj előre!",
+   "rd": "셈미 버이, 척 렉쾨젤레브 쏠이 엘뢰레!",
+   "ko": "괜찮아. 다음엔 미리 말만 해 줘!",
+   "note": "szólj előre = 미리 말해 줘",
+   "tags": [
+    "expr:szólj előre"
+   ],
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "legközelebb",
+     "közel",
+     "쾨젤"
+    ],
+    [
+     "szólj",
+     "szól",
+     "쏠"
+    ],
+    [
+     "előre",
+     "előre",
+     "엘뢰레"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Szólok. Jó érzés, hogy valaki törődik velem.",
+   "rd": "쏠록. 요 에르제시, 호지 벌러키 퇴뢰딕 벨렘.",
+   "ko": "말할게. 누가 나를 신경 써 준다는 게 기분 좋네.",
+   "note": "törődik velem = 나를 신경 써 줘",
+   "tags": [],
+   "lemmas": [
+    [
+     "Szólok",
+     "szól",
+     "쏠"
+    ],
+    [
+     "érzés",
+     "érzés",
+     "에르제시"
+    ],
+    [
+     "törődik",
+     "törődik",
+     "퇴뢰크"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "végre",
+   "ko": "드디어",
+   "note": "기다리던 일이 일어났을 때 쓴다."
+  },
+  {
+   "hu": "egész nap nem válaszoltál",
+   "ko": "하루 종일 답이 없었어",
+   "note": "연락이 없었다고 말할 때 쓴다."
+  },
+  {
+   "hu": "otthon hagytam",
+   "ko": "집에 두고 왔어",
+   "note": "물건을 두고 나왔을 때 쓴다."
+  },
+  {
+   "hu": "haragszol rám",
+   "ko": "나한테 화났어",
+   "note": "상대가 화났는지 물을 때 쓴다."
+  },
+  {
+   "hu": "aggódtam érted",
+   "ko": "네 걱정을 했어",
+   "note": "걱정했다는 마음을 전할 때 쓴다."
+  },
+  {
+   "hu": "nem gondoltam rá",
+   "ko": "그 생각을 못 했어",
+   "note": "미처 생각하지 못했다고 할 때 쓴다."
+  },
+  {
+   "hu": "szólj előre",
+   "ko": "미리 말해 줘",
+   "note": "다음엔 먼저 알려 달라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Egész nap nem válaszoltál semmire.",
+  "Nem haragszom, csak aggódtam érted.",
+  "Semmi baj, csak legközelebb szólj előre!"
+ ],
+ "new": true
+}

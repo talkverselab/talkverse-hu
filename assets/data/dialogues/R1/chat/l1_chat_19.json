@@ -1,0 +1,314 @@
+{
+ "id": "l1_chat_19",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "진짜야? 사진 보내 봐",
+ "emoji": "💬",
+ "scene": "Anna에게 놀라운 소식이 있는데 John이 믿지 않아서 사진을 보낸다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "mi újság",
+  "van egy nagy hírem",
+  "nem hiszem el",
+  "küldök képet",
+  "mi a neve"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia! Mi újság?",
+   "rd": "씨어! 미 우이샥?",
+   "ko": "안녕! 별일 없어?",
+   "note": "mi újság = 별일 없어",
+   "tags": [
+    "expr:mi újság"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "újság",
+     "újság",
+     "우이샤그"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Ülsz már? Van egy nagy hírem.",
+   "rd": "윌쓰 마르? 번 에지 너지 히렘.",
+   "ko": "이제 앉았어? 큰 소식이 있어.",
+   "note": "van egy nagy hírem = 큰 소식이 있어",
+   "tags": [
+    "expr:van egy nagy hírem"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Ülsz",
+     "ül",
+     "위일"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "nagy",
+     "nagy",
+     "너지"
+    ],
+    [
+     "hírem",
+     "hír",
+     "히르"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Igen, ülök. Mondd már!",
+   "rd": "이겐, 윌뢱. 몬드 마르!",
+   "ko": "응, 앉아 있어. 얼른 말해!",
+   "note": "mondd már = 얼른 말해",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "ülök",
+     "ül",
+     "위일"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Kutyám van! Ma hoztam haza.",
+   "rd": "쿠턈 번! 머 호즈텀 허저.",
+   "ko": "나 강아지 생겼어! 오늘 집에 데려왔어.",
+   "note": "ma hoztam haza = 오늘 집에 데려왔어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Kutyám",
+     "kutyám",
+     ""
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "hoztam",
+     "hoz",
+     "호즈"
+    ],
+    [
+     "haza",
+     "haza",
+     "허저"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Nem hiszem el. Hiszen félsz a kutyáktól!",
+   "rd": "넴 히쎔 엘. 히쎈 펠쓰 어 쿠탹톨!",
+   "ko": "못 믿겠어. 너 개 무서워하잖아!",
+   "note": "nem hiszem el = 못 믿겠어",
+   "tags": [
+    "expr:nem hiszem el"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "hiszem",
+     "hisz",
+     "히쓰"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "félsz",
+     "fél",
+     "펠"
+    ],
+    [
+     "kutyáktól",
+     "kutya",
+     "쿠티어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Ettől nem félek. Egy perc, küldök képet.",
+   "rd": "에뙬 넴 펠렉. 에지 페르츠, 퀼됙 케페트.",
+   "ko": "얘는 안 무서워. 잠깐만, 사진 보낼게.",
+   "note": "küldök képet = 사진 보낼게",
+   "tags": [
+    "expr:küldök képet"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "félek",
+     "fél",
+     "펠"
+    ],
+    [
+     "perc",
+     "perc",
+     "페르츠"
+    ],
+    [
+     "küldök",
+     "küld",
+     "퀼드"
+    ],
+    [
+     "képet",
+     "képe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Jaj, de apró! Mi a neve?",
+   "rd": "여이, 데 어프로! 미 어 네베?",
+   "ko": "어머, 진짜 조그맣다! 이름이 뭐야?",
+   "note": "mi a neve = 이름이 뭐야",
+   "tags": [
+    "expr:mi a neve"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "apró",
+     "apró",
+     "어프로"
+    ],
+    [
+     "neve",
+     "név",
+     "네브"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Még nincs neve. Tudnál segíteni?",
+   "rd": "멕 닌치 네베. 투드날 세기테니?",
+   "ko": "아직 이름이 없어. 도와줄 수 있어?",
+   "note": "még nincs neve = 아직 이름이 없어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Még",
+     "még",
+     "메그"
+    ],
+    [
+     "nincs",
+     "nincs",
+     "닌치"
+    ],
+    [
+     "neve",
+     "név",
+     "네브"
+    ],
+    [
+     "segíteni",
+     "segít",
+     "셰기트"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "mi újság",
+   "ko": "별일 없어",
+   "note": "안부를 가볍게 물을 때 쓴다."
+  },
+  {
+   "hu": "van egy nagy hírem",
+   "ko": "큰 소식이 있어",
+   "note": "중요한 소식을 꺼낼 때 쓴다."
+  },
+  {
+   "hu": "nem hiszem el",
+   "ko": "못 믿겠어",
+   "note": "놀라서 믿기지 않을 때 쓴다."
+  },
+  {
+   "hu": "küldök képet",
+   "ko": "사진 보낼게",
+   "note": "사진을 보내겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "mi a neve",
+   "ko": "이름이 뭐야",
+   "note": "사람이나 동물의 이름을 물을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Ülsz már? Van egy nagy hírem.",
+  "Nem hiszem el. Hiszen félsz a kutyáktól!",
+  "Jaj, de apró! Mi a neve?"
+ ],
+ "new": true
+}

@@ -1,0 +1,299 @@
+{
+ "id": "l1_chat_18",
+ "region": "R1",
+ "island": "chat",
+ "kind": "chat",
+ "purpose": [],
+ "domain": [
+  "chat"
+ ],
+ "title": "네 덕분에 통했어",
+ "emoji": "💬",
+ "scene": "John이 Zsófi가 알려 준 말을 빵집에서 실제로 써 봤고, 알아들어서 신이 났다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "nem fogod elhinni",
+  "mesélj",
+  "megértették",
+  "büszke vagyok rád",
+  "nélküled nem ment volna"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Zsófi, nem fogod elhinni!",
+   "rd": "죠피, 넴 포고드 엘힌니!",
+   "ko": "조피, 너 안 믿을걸!",
+   "note": "nem fogod elhinni = 너 안 믿을걸",
+   "tags": [
+    "expr:nem fogod elhinni"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Zsófi",
+     "zsófi",
+     ""
+    ],
+    [
+     "fogod",
+     "fog",
+     "포그"
+    ],
+    [
+     "elhinni",
+     "elhisz",
+     "엘히시"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Na, mi a helyzet? Mesélj!",
+   "rd": "너, 미 어 헤이제트? 메셀이!",
+   "ko": "왜, 무슨 일인데? 얘기해 봐!",
+   "note": "mesélj = 얘기해 봐",
+   "tags": [
+    "expr:mesélj"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "helyzet",
+     "helyzet",
+     "헤이젯"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Sikerült magyarul megvennem a kenyeret a pékségben.",
+   "rd": "시케륄트 머져룰 멕벤넴 어 케네레트 어 펙섹벤.",
+   "ko": "빵집에서 헝가리어로 빵 사는 데 성공했어.",
+   "note": "sikerült magyarul = 헝가리어로 해냈어",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Sikerült",
+     "sikerül",
+     "시께륄"
+    ],
+    [
+     "magyarul",
+     "magyar",
+     ""
+    ],
+    [
+     "megvennem",
+     "megvesz",
+     "메그베스"
+    ],
+    [
+     "kenyeret",
+     "kenyere",
+     ""
+    ],
+    [
+     "pékségben",
+     "pékség",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "És mi történt? Megértették?",
+   "rd": "에시 미 퇴르텐트? 메게르테떽?",
+   "ko": "그래서 어떻게 됐어? 알아들었어?",
+   "note": "megértették = 알아들었어",
+   "tags": [
+    "expr:megértették"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "történt",
+     "történik",
+     "퇴르텐닉"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Igen! Pont azt mondtam, amit tegnap tanítottál.",
+   "rd": "이겐! 폰트 어즈트 몬드텀, 어미트 텍너프 터니토딸.",
+   "ko": "응! 딱 어제 네가 가르쳐 준 말을 했어.",
+   "note": "amit tegnap tanítottál = 어제 네가 가르쳐 준 것",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "mondtam",
+     "mond",
+     "몬드"
+    ],
+    [
+     "tegnap",
+     "tegnap",
+     "테그너프"
+    ],
+    [
+     "tanítottál",
+     "tanít",
+     "터니트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "De jó! Gratulálok, büszke vagyok rád.",
+   "rd": "데 요! 그러툴랄록, 뷔쓰케 버죡 라드.",
+   "ko": "잘됐다! 축하해, 네가 자랑스러워.",
+   "note": "büszke vagyok rád = 네가 자랑스러워",
+   "tags": [
+    "expr:büszke vagyok rád"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "büszke",
+     "büszke",
+     "뷔스케"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Köszi, nélküled nem ment volna.",
+   "rd": "쾨씨, 넬퀼레드 넴 멘트 볼너.",
+   "ko": "고마워, 너 없었으면 못 했어.",
+   "note": "nélküled nem ment volna = 너 없었으면 못 했어",
+   "tags": [
+    "expr:nélküled nem ment volna"
+   ],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Köszi",
+     "köszi",
+     "쾨씨"
+    ],
+    [
+     "nélküled",
+     "nélküle",
+     ""
+    ],
+    [
+     "ment",
+     "megy",
+     "메지"
+    ],
+    [
+     "volna",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Ugyan már. Holnap tanulunk egy újat!",
+   "rd": "우젼 마르. 홀너프 터눌룬크 에지 우여트!",
+   "ko": "에이, 뭘. 내일은 새 거 하나 배우자!",
+   "note": "ugyan már = 에이, 뭘",
+   "tags": [],
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "tanulunk",
+     "tanul",
+     "타눌"
+    ],
+    [
+     "újat",
+     "új",
+     "우이"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "nem fogod elhinni",
+   "ko": "너 안 믿을걸",
+   "note": "놀라운 얘기를 꺼낼 때 쓴다."
+  },
+  {
+   "hu": "mesélj",
+   "ko": "얘기해 봐",
+   "note": "무슨 일인지 들려 달라고 할 때 쓴다."
+  },
+  {
+   "hu": "megértették",
+   "ko": "알아들었어",
+   "note": "상대방들이 이해했는지 말할 때 쓴다."
+  },
+  {
+   "hu": "büszke vagyok rád",
+   "ko": "네가 자랑스러워",
+   "note": "상대가 잘해냈을 때 쓴다."
+  },
+  {
+   "hu": "nélküled nem ment volna",
+   "ko": "너 없었으면 못 했어",
+   "note": "상대 덕분이라고 고마워할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Zsófi, nem fogod elhinni!",
+  "És mi történt? Megértették?",
+  "De jó! Gratulálok, büszke vagyok rád."
+ ],
+ "new": true
+}

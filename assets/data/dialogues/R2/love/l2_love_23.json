@@ -1,0 +1,431 @@
+{
+ "id": "l2_love_23",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "내 친구들 만나 볼래?",
+ "emoji": "💞",
+ "scene": "Réka가 친구들을 소개하려 하자 John은 떨리고, Réka가 괜찮다고 다독인다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "eljössz velem",
+  "kíváncsiak rád",
+  "és ha nem értem",
+  "túl gyorsan beszélnek",
+  "szólok nekik",
+  "mit mondtál nekik rólam",
+  "ne izgulj"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Mi a terved szombat estére?",
+   "rd": "미 어 테르베드 쏨버트 에슈테레?",
+   "ko": "토요일 저녁에 계획이 뭐야?",
+   "note": "mi a terved = 계획이 뭐야",
+   "tags": [],
+   "lemmas": [
+    [
+     "terved",
+     "terved",
+     ""
+    ],
+    [
+     "szombat",
+     "szombat",
+     "솜바트"
+    ],
+    [
+     "estére",
+     "este",
+     "에슈테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Találkozom a barátaimmal. Eljössz velem?",
+   "rd": "털랄코좀 어 버라터임멀. 엘요쓰 벨렘?",
+   "ko": "친구들 만나. 나랑 같이 갈래?",
+   "note": "eljössz velem = 나랑 같이 갈래",
+   "tags": [
+    "expr:eljössz velem"
+   ],
+   "lemmas": [
+    [
+     "Találkozom",
+     "talál",
+     "털랄"
+    ],
+    [
+     "barátaimmal",
+     "barátaim",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Én? A barátaid közé?",
+   "rd": "엔? 어 버라터이드 쾨제?",
+   "ko": "내가? 네 친구들 사이에?",
+   "note": "a barátaid közé = 네 친구들 사이에",
+   "tags": [],
+   "lemmas": [
+    [
+     "barátaid",
+     "barátaid",
+     ""
+    ],
+    [
+     "közé",
+     "közé",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Igen, már régóta kíváncsiak rád.",
+   "rd": "이겐, 마르 레고터 키반치억 라드.",
+   "ko": "응, 벌써 오래전부터 널 궁금해해.",
+   "note": "kíváncsiak rád = 널 궁금해해",
+   "tags": [
+    "expr:kíváncsiak rád"
+   ],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "régóta",
+     "régóta",
+     "레고터"
+    ],
+    [
+     "kíváncsiak",
+     "kíváncsi",
+     "키반치"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Jaj. És ha nem értem őket, mi lesz akkor?",
+   "rd": "여이. 에시 허 넴 에르템 외케트, 미 레쓰 어꼬르?",
+   "ko": "어쩌지. 내가 못 알아들으면 그땐 어떡해?",
+   "note": "és ha nem értem = 못 알아들으면",
+   "tags": [
+    "expr:és ha nem értem"
+   ],
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "értem",
+     "ért",
+     "에르트"
+    ],
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "akkor",
+     "akkor",
+     "어꼬르"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Akkor megkérdezed őket. Nem harapnak.",
+   "rd": "어꼬르 멕케르데제드 외케트. 넴 허러프넉.",
+   "ko": "그럼 걔들한테 물어보면 돼. 깨물진 않아.",
+   "note": "nem harapnak = 안 깨물어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "megkérdezed",
+     "megkérdez",
+     "메그케르데즈"
+    ],
+    [
+     "harapnak",
+     "harap",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "A magyarok egyszerűen túl gyorsan beszélnek.",
+   "rd": "어 머져록 에지쎄뤼엔 툴 죠르션 베쎌넥.",
+   "ko": "헝가리 사람들은 그냥 말이 너무 빨라.",
+   "note": "túl gyorsan beszélnek = 말이 너무 빨라",
+   "tags": [
+    "expr:túl gyorsan beszélnek"
+   ],
+   "lemmas": [
+    [
+     "magyarok",
+     "magyar",
+     ""
+    ],
+    [
+     "egyszerűen",
+     "egyszerű",
+     "에지세루"
+    ],
+    [
+     "túl",
+     "túl",
+     "툴"
+    ],
+    [
+     "gyorsan",
+     "gyors",
+     "죠르시"
+    ],
+    [
+     "beszélnek",
+     "beszél",
+     "베쎌"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Szólok nekik, hogy beszéljenek lassabban.",
+   "rd": "쏠록 네킥, 호지 베쎌예넥 러쎠번.",
+   "ko": "천천히 말하라고 내가 얘기해 둘게.",
+   "note": "szólok nekik = 내가 얘기해 둘게",
+   "tags": [
+    "expr:szólok nekik"
+   ],
+   "lemmas": [
+    [
+     "Szólok",
+     "szól",
+     "쏠"
+    ],
+    [
+     "beszéljenek",
+     "beszél",
+     "베쎌"
+    ],
+    [
+     "lassabban",
+     "lassabb",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "És mit mondtál nekik rólam?",
+   "rd": "에시 미트 몬드탈 네킥 롤럼?",
+   "ko": "그런데 나에 대해 뭐라고 했어?",
+   "note": "mit mondtál nekik rólam = 걔들한테 나에 대해 뭐라고 했어",
+   "tags": [
+    "expr:mit mondtál nekik rólam"
+   ],
+   "lemmas": [
+    [
+     "mondtál",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Csak jókat mondtam. Talán már túl sokat is.",
+   "rd": "척 요커트 몬드텀. 털란 마르 툴 쇼커트 이시.",
+   "ko": "좋은 얘기만 했어. 어쩌면 너무 많이 했을지도.",
+   "note": "csak jókat = 좋은 얘기만",
+   "tags": [],
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "jókat",
+     "jó",
+     "요"
+    ],
+    [
+     "mondtam",
+     "mond",
+     "몬드"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "túl",
+     "túl",
+     "툴"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Akkor most már nagyon izgulok.",
+   "rd": "어꼬르 모슈트 마르 너죤 이즈굴록.",
+   "ko": "그럼 이제 엄청 떨리네.",
+   "note": "izgulok = 떨려",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "izgulok",
+     "izgul",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Nyugodj meg, ne izgulj! Ha én szeretlek, ők is szeretni fognak.",
+   "rd": "뉴고드이 멕, 네 이즈굴이! 허 엔 쎄레틀렉, 왹 이시 쎄레트니 폭넉.",
+   "ko": "진정해, 긴장하지 마! 내가 널 좋아하면 걔들도 좋아할 거야.",
+   "note": "ne izgulj = 긴장하지 마",
+   "tags": [
+    "expr:ne izgulj"
+   ],
+   "lemmas": [
+    [
+     "Nyugodj",
+     "nyugodj",
+     "뉴고지"
+    ],
+    [
+     "izgulj",
+     "izgulj",
+     ""
+    ],
+    [
+     "szeretlek",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "fognak",
+     "fog",
+     "포그"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "eljössz velem",
+   "ko": "나랑 같이 갈래",
+   "note": "같이 가자고 청할 때 쓴다."
+  },
+  {
+   "hu": "kíváncsiak rád",
+   "ko": "널 궁금해해",
+   "note": "다른 사람들이 상대를 보고 싶어 할 때 쓴다."
+  },
+  {
+   "hu": "és ha nem értem",
+   "ko": "못 알아들으면",
+   "note": "걱정되는 경우를 물을 때 쓴다."
+  },
+  {
+   "hu": "túl gyorsan beszélnek",
+   "ko": "말이 너무 빨라",
+   "note": "말이 빨라 알아듣기 어려울 때 쓴다."
+  },
+  {
+   "hu": "szólok nekik",
+   "ko": "내가 얘기해 둘게",
+   "note": "미리 말해 두겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "mit mondtál nekik rólam",
+   "ko": "나에 대해 뭐라고 했어",
+   "note": "내 얘기를 어떻게 했는지 물을 때 쓴다."
+  },
+  {
+   "hu": "ne izgulj",
+   "ko": "떨지 마",
+   "note": "긴장한 사람을 다독일 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Találkozom a barátaimmal. Eljössz velem?",
+  "A magyarok egyszerűen túl gyorsan beszélnek.",
+  "Nyugodj meg, ne izgulj! Ha én szeretlek, ők is szeretni fognak."
+ ],
+ "new": true
+}

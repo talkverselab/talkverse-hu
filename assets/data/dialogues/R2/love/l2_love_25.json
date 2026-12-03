@@ -1,0 +1,425 @@
+{
+ "id": "l2_love_25",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "누가 먼저 말을 걸었지?",
+ "emoji": "💞",
+ "scene": "처음 만난 날을 떠올리는데 둘의 기억이 달라서 누가 먼저 말을 걸었는지 다툰다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "emlékszel",
+  "az ugyanaz",
+  "merre van",
+  "ez nem számít",
+  "dehogynem",
+  "te kezdted",
+  "jó, legyen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Emlékszel még az első napra, amikor összefutottunk?",
+   "rd": "엠렉쎌 멕 어즈 엘쇠 너프러, 어미코르 외쎄푸토뚠크?",
+   "ko": "우리가 마주쳤던 첫날 아직 기억나?",
+   "note": "emlékszel = 기억나",
+   "tags": [
+    "expr:emlékszel"
+   ],
+   "lemmas": [
+    [
+     "Emlékszel",
+     "emlékszik",
+     "에믈레크시크"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "napra",
+     "nap",
+     "넙"
+    ],
+    [
+     "összefutottunk",
+     "összefut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Persze. Esett az eső, és te teljesen eltévedtél.",
+   "rd": "페르쎄. 에세트 어즈 에쇠, 에시 테 텔예센 엘테베드텔.",
+   "ko": "그럼. 비가 왔고 넌 완전히 길을 잃었지.",
+   "note": "eltévedtél = 길을 잃었어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Persze",
+     "persze",
+     "페르쎄"
+    ],
+    [
+     "eső",
+     "esik",
+     "에시크"
+    ],
+    [
+     "teljesen",
+     "teljes",
+     "텔예슈"
+    ],
+    [
+     "eltévedtél",
+     "eltéved",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Nem tévedtem el. Csak nem találtam az utcát.",
+   "rd": "넴 테베드템 엘. 척 넴 털랄텀 어즈 우트차트.",
+   "ko": "길 잃은 거 아니야. 그냥 그 길을 못 찾은 거지.",
+   "note": "nem találtam = 못 찾았어",
+   "tags": [],
+   "lemmas": [
+    [
+     "tévedtem",
+     "tévedt",
+     ""
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "találtam",
+     "talált",
+     ""
+    ],
+    [
+     "utcát",
+     "utca",
+     "우트처"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Az ugyanaz, John.",
+   "rd": "어즈 우져너즈, 요흔.",
+   "ko": "그게 그거야, 존.",
+   "note": "az ugyanaz = 그게 그거야",
+   "tags": [
+    "expr:az ugyanaz"
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "És te voltál az, aki először megszólított.",
+   "rd": "에시 테 볼탈 어즈, 어키 엘뢰쐬르 멕쏠리토트.",
+   "ko": "그리고 먼저 말을 건 건 너였어.",
+   "note": "először megszólított = 먼저 말을 걸었어",
+   "tags": [],
+   "lemmas": [
+    [
+     "voltál",
+     "van",
+     "번"
+    ],
+    [
+     "először",
+     "először",
+     "엘쇠쐬르"
+    ],
+    [
+     "megszólított",
+     "megszólít",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Én? Te kérdezted, hogy merre van a metró!",
+   "rd": "엔? 테 케르데즈테드, 호지 메레 번 어 메트로!",
+   "ko": "내가? 네가 지하철이 어느 쪽이냐고 물었잖아!",
+   "note": "merre van = 어느 쪽이야",
+   "tags": [
+    "expr:merre van"
+   ],
+   "lemmas": [
+    [
+     "kérdezted",
+     "kérdez",
+     "케르데즈"
+    ],
+    [
+     "merre",
+     "merre",
+     "메레"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "metró",
+     "metró",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Csak azért, mert rám mosolyogtál.",
+   "rd": "척 어제르트, 메르트 람 모쇼욕탈.",
+   "ko": "그건 네가 나한테 웃어 줬으니까 그랬지.",
+   "note": "rám mosolyogtál = 나한테 웃어 줬어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "mosolyogtál",
+     "mosolyog",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Én mindenkire mosolygok, szóval ez nem számít.",
+   "rd": "엔 민덴키레 모쇼이곡, 쏘벌 에즈 넴 싸미트.",
+   "ko": "난 누구한테나 웃어, 그러니까 그건 상관없어.",
+   "note": "ez nem számít = 그건 상관없어",
+   "tags": [
+    "expr:ez nem számít"
+   ],
+   "lemmas": [
+    [
+     "mosolygok",
+     "mosolyog",
+     ""
+    ],
+    [
+     "szóval",
+     "szó",
+     "쏘"
+    ],
+    [
+     "számít",
+     "számít",
+     "싸미트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Dehogynem számít! Csak ezért mertem megszólalni.",
+   "rd": "데호지넴 싸미트! 척 에제르트 메르템 멕쏠럴니.",
+   "ko": "왜 상관없어! 그래서 용기 내서 말을 걸었는데.",
+   "note": "dehogynem = 왜 아니야",
+   "tags": [
+    "expr:dehogynem"
+   ],
+   "lemmas": [
+    [
+     "Dehogynem",
+     "dehogy",
+     "데허고"
+    ],
+    [
+     "számít",
+     "számít",
+     "싸미트"
+    ],
+    [
+     "megszólalni",
+     "megszólal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Szóval csak a mosolyom miatt vagyunk most együtt?",
+   "rd": "쏘벌 척 어 모쇼욤 미어트 버쥰크 모슈트 에쥐트?",
+   "ko": "그러니까 겨우 내 미소 때문에 우리가 지금 사귀는 거야?",
+   "note": "a mosolyom miatt = 내 미소 때문에",
+   "tags": [],
+   "lemmas": [
+    [
+     "Szóval",
+     "szó",
+     "쏘"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "mosolyom",
+     "mosolyom",
+     ""
+    ],
+    [
+     "vagyunk",
+     "van",
+     "번"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "együtt",
+     "együtt",
+     "에듀트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Pontosan. Szóval te kezdted.",
+   "rd": "폰토션. 쏘벌 테 케즈드테드.",
+   "ko": "바로 그거야. 그러니까 네가 시작한 거야.",
+   "note": "te kezdted = 네가 시작했어",
+   "tags": [
+    "expr:te kezdted"
+   ],
+   "lemmas": [
+    [
+     "Pontosan",
+     "pontos",
+     "폰토시"
+    ],
+    [
+     "kezdted",
+     "kezd",
+     "케즈드"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Jó, legyen. Akkor ez volt a világ legjobb mosolya.",
+   "rd": "요, 레젠. 어꼬르 에즈 볼트 어 빌락 렉요브 모쇼여.",
+   "ko": "좋아, 그렇다 치자. 그럼 그게 세상에서 제일 좋은 웃음이었네.",
+   "note": "jó, legyen = 좋아, 그렇다 치자",
+   "tags": [
+    "expr:jó, legyen"
+   ],
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "legyen",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "világ",
+     "világ",
+     "빌라그"
+    ],
+    [
+     "mosolya",
+     "mosoly",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "emlékszel",
+   "ko": "기억나",
+   "note": "지난 일을 기억하는지 물을 때 쓴다."
+  },
+  {
+   "hu": "az ugyanaz",
+   "ko": "그게 그거야",
+   "note": "둘이 다르지 않다고 할 때 쓴다."
+  },
+  {
+   "hu": "merre van",
+   "ko": "어느 쪽이야",
+   "note": "가는 방향을 물을 때 쓴다."
+  },
+  {
+   "hu": "ez nem számít",
+   "ko": "그건 상관없어",
+   "note": "그건 해당되지 않는다고 할 때 쓴다."
+  },
+  {
+   "hu": "dehogynem",
+   "ko": "왜 아니야, 당연하지",
+   "note": "상대의 부정을 강하게 뒤집을 때 쓴다."
+  },
+  {
+   "hu": "te kezdted",
+   "ko": "네가 시작했어",
+   "note": "먼저 한 쪽이 상대라고 할 때 쓴다."
+  },
+  {
+   "hu": "jó, legyen",
+   "ko": "좋아, 그렇다 치자",
+   "note": "져 주며 받아들일 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Emlékszel még az első napra, amikor összefutottunk?",
+  "Én? Te kérdezted, hogy merre van a metró!",
+  "Pontosan. Szóval te kezdted."
+ ],
+ "new": true
+}

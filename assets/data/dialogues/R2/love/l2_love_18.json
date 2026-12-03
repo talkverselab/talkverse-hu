@@ -1,0 +1,411 @@
+{
+ "id": "l2_love_18",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "생일을 기억한 사람",
+ "emoji": "💞",
+ "scene": "John이 작은 선물로 생일을 축하하고, Zsófi는 그걸 기억한 데 놀란다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "boldog születésnapot",
+  "honnan tudod",
+  "nem akartam elfelejteni",
+  "hoztam neked valamit",
+  "nem kellett volna",
+  "remélem, tetszik",
+  "figyelsz rám"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Boldog születésnapot, Zsófi!",
+   "rd": "볼독 쓀레테슈너포트, 죠피!",
+   "ko": "생일 축하해, 조피!",
+   "note": "boldog születésnapot = 생일 축하해",
+   "tags": [
+    "expr:boldog születésnapot"
+   ],
+   "lemmas": [
+    [
+     "Boldog",
+     "boldog",
+     "볼도그"
+    ],
+    [
+     "születésnapot",
+     "születésnap",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Hát te honnan tudod?",
+   "rd": "하트 테 혼넌 투도드?",
+   "ko": "아니, 네가 어떻게 알아?",
+   "note": "honnan tudod = 어떻게 알아",
+   "tags": [
+    "expr:honnan tudod"
+   ],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "honnan",
+     "honnan",
+     "혼넌"
+    ],
+    [
+     "tudod",
+     "tud",
+     "투드"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Mondtad egyszer, még tavasszal.",
+   "rd": "몬드터드 에지쎄르, 멕 터버썰.",
+   "ko": "네가 한 번 말했어, 봄에.",
+   "note": "mondtad egyszer = 한 번 말했잖아",
+   "tags": [],
+   "lemmas": [
+    [
+     "Mondtad",
+     "mond",
+     "몬드"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "tavasszal",
+     "tavasz",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "De az hónapokkal ezelőtt volt!",
+   "rd": "데 어즈 호너포껄 에젤뢰트 볼트!",
+   "ko": "그게 몇 달 전인데!",
+   "note": "hónapokkal ezelőtt = 몇 달 전에",
+   "tags": [],
+   "lemmas": [
+    [
+     "hónapokkal",
+     "hónap",
+     "호넙"
+    ],
+    [
+     "ezelőtt",
+     "ezelőtt",
+     "에젤뢰트"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Felírtam magamnak. Nem akartam elfelejteni.",
+   "rd": "펠리르텀 머검넉. 넴 어커르텀 엘펠레이테니.",
+   "ko": "적어 놨어. 잊고 싶지 않았거든.",
+   "note": "nem akartam elfelejteni = 잊고 싶지 않았어",
+   "tags": [
+    "expr:nem akartam elfelejteni"
+   ],
+   "lemmas": [
+    [
+     "Felírtam",
+     "felírt",
+     ""
+    ],
+    [
+     "magamnak",
+     "magam",
+     ""
+    ],
+    [
+     "akartam",
+     "akart",
+     ""
+    ],
+    [
+     "elfelejteni",
+     "elfelejt",
+     "엘펠레이트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Nem hiszem el. Még a családom is elfelejtette.",
+   "rd": "넴 히쎔 엘. 멕 어 철라돔 이시 엘펠레이테떼.",
+   "ko": "못 믿겠어. 우리 가족도 잊었는데.",
+   "note": "még a családom is = 우리 가족조차",
+   "tags": [],
+   "lemmas": [
+    [
+     "hiszem",
+     "hisz",
+     "히쓰"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "családom",
+     "család",
+     "처라드"
+    ],
+    [
+     "elfelejtette",
+     "elfelejt",
+     "엘펠레이트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Hoztam neked valamit, csak egy apróság.",
+   "rd": "호즈텀 네케드 벌러미트, 척 에지 어프로샥.",
+   "ko": "너 주려고 뭘 가져왔어, 그냥 작은 거야.",
+   "note": "hoztam neked valamit = 너 주려고 뭘 가져왔어",
+   "tags": [
+    "expr:hoztam neked valamit"
+   ],
+   "lemmas": [
+    [
+     "Hoztam",
+     "hoz",
+     "호즈"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "apróság",
+     "apróság",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Nem kellett volna! Mi ez?",
+   "rd": "넴 켈레트 볼너! 미 에즈?",
+   "ko": "안 그래도 되는데! 이게 뭐야?",
+   "note": "nem kellett volna = 안 그래도 되는데",
+   "tags": [
+    "expr:nem kellett volna"
+   ],
+   "lemmas": [
+    [
+     "kellett",
+     "kell",
+     "켈"
+    ],
+    [
+     "volna",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Bontsd ki! Remélem, tetszik.",
+   "rd": "본트슈드 키! 레멜렘, 테트씩.",
+   "ko": "풀어 봐! 마음에 들면 좋겠어.",
+   "note": "remélem, tetszik = 마음에 들면 좋겠어",
+   "tags": [
+    "expr:remélem, tetszik"
+   ],
+   "lemmas": [
+    [
+     "Bontsd",
+     "bont",
+     ""
+    ],
+    [
+     "ki",
+     "ki",
+     "키"
+    ],
+    [
+     "tetszik",
+     "tetszik",
+     "테트씨크"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Egy könyv! Éppen ezt szerettem volna megvenni.",
+   "rd": "에지 쾨니브! 에뻰 에즈트 쎄레뗌 볼너 멕벤니.",
+   "ko": "책이네! 딱 이걸 사고 싶었는데.",
+   "note": "éppen ezt = 딱 이걸",
+   "tags": [],
+   "lemmas": [
+    [
+     "könyv",
+     "könyv",
+     "쾨니브"
+    ],
+    [
+     "szerettem",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "volna",
+     "van",
+     "번"
+    ],
+    [
+     "megvenni",
+     "megvesz",
+     "메그베스"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Tudom, ezt is mondtad valamikor.",
+   "rd": "투돔, 에즈트 이시 몬드터드 벌러미코르.",
+   "ko": "알아, 그것도 언젠가 말했잖아.",
+   "note": "valamikor = 언젠가",
+   "tags": [],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "mondtad",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Tényleg figyelsz rám. Ez a legjobb ajándék.",
+   "rd": "테닐렉 피젤쓰 람. 에즈 어 렉요브 어얀덱.",
+   "ko": "넌 정말 내 말에 귀 기울이는구나. 이게 최고의 선물이야.",
+   "note": "figyelsz rám = 내 말에 귀 기울여",
+   "tags": [
+    "expr:figyelsz rám"
+   ],
+   "lemmas": [
+    [
+     "Tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "figyelsz",
+     "figyel",
+     "피겔"
+    ],
+    [
+     "legjobb",
+     "jó",
+     "요"
+    ],
+    [
+     "ajándék",
+     "ajándék",
+     "어얀데크"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "boldog születésnapot",
+   "ko": "생일 축하해",
+   "note": "생일을 축하할 때 쓴다."
+  },
+  {
+   "hu": "honnan tudod",
+   "ko": "어떻게 알아",
+   "note": "어떻게 알았는지 놀라며 물을 때 쓴다."
+  },
+  {
+   "hu": "nem akartam elfelejteni",
+   "ko": "잊고 싶지 않았어",
+   "note": "일부러 기억해 뒀다고 할 때 쓴다."
+  },
+  {
+   "hu": "hoztam neked valamit",
+   "ko": "너 주려고 뭘 가져왔어",
+   "note": "선물을 건넬 때 쓴다."
+  },
+  {
+   "hu": "nem kellett volna",
+   "ko": "안 그래도 되는데",
+   "note": "선물을 받으며 고마워할 때 쓴다."
+  },
+  {
+   "hu": "remélem, tetszik",
+   "ko": "마음에 들면 좋겠어",
+   "note": "선물이 마음에 들기를 바랄 때 쓴다."
+  },
+  {
+   "hu": "figyelsz rám",
+   "ko": "내 말을 귀담아들어",
+   "note": "상대가 내게 마음 쓴다고 느낄 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Felírtam magamnak. Nem akartam elfelejteni.",
+  "Bontsd ki! Remélem, tetszik.",
+  "Tényleg figyelsz rám. Ez a legjobb ajándék."
+ ],
+ "new": true
+}

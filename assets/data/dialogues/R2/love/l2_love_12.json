@@ -1,0 +1,440 @@
+{
+ "id": "l2_love_12",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "다음에 언제 봐?",
+ "emoji": "💞",
+ "scene": "Zsófi의 일정이 꽉 차 있어 John이 서운해하고, Zsófi가 시간을 만들어 낸다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "mikor látlak legközelebb",
+  "nehéz hetem lesz",
+  "értem",
+  "majd valamikor",
+  "szomorú vagy, ugye",
+  "este szabad vagy",
+  "találok időt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Mikor látlak legközelebb?",
+   "rd": "미코르 라틀럭 렉쾨젤레브?",
+   "ko": "다음에 언제 볼 수 있어?",
+   "note": "mikor látlak legközelebb = 다음에 언제 봐",
+   "tags": [
+    "expr:mikor látlak legközelebb"
+   ],
+   "lemmas": [
+    [
+     "látlak",
+     "látlak",
+     ""
+    ],
+    [
+     "legközelebb",
+     "közel",
+     "쾨젤"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Hát, nehéz hetem lesz. Hétfőn meg kedden is dolgozom.",
+   "rd": "하트, 네헤즈 헤템 레쓰. 헤트푄 멕 케덴 이시 돌고좀.",
+   "ko": "음, 힘든 한 주가 될 거야. 월요일도 화요일도 일해.",
+   "note": "nehéz hetem lesz = 힘든 한 주가 될 거야",
+   "tags": [
+    "expr:nehéz hetem lesz"
+   ],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "nehéz",
+     "nehéz",
+     "네헤즈"
+    ],
+    [
+     "hetem",
+     "hetem",
+     ""
+    ],
+    [
+     "lesz",
+     "lesz",
+     "레쓰"
+    ],
+    [
+     "kedden",
+     "kedd",
+     ""
+    ],
+    [
+     "dolgozom",
+     "dolgoz",
+     "돌고즈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "És a szerda?",
+   "rd": "에시 어 쎄르더?",
+   "ko": "그럼 수요일은?",
+   "note": "a szerda = 수요일",
+   "tags": [],
+   "lemmas": [
+    [
+     "szerda",
+     "szerda",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Szerdán az anyukámhoz megyek.",
+   "rd": "쎄르단 어즈 어뉴캄호즈 메젝.",
+   "ko": "수요일엔 엄마한테 가.",
+   "note": "anyukámhoz megyek = 엄마한테 가",
+   "tags": [],
+   "lemmas": [
+    [
+     "Szerdán",
+     "szerda",
+     ""
+    ],
+    [
+     "anyukámhoz",
+     "anyu",
+     "어뉴"
+    ],
+    [
+     "megyek",
+     "megye",
+     "메예"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Csütörtök? Vagy péntek?",
+   "rd": "취퇴르퇵? 버지 펜텍?",
+   "ko": "목요일? 금요일?",
+   "note": "— = (요일 이름)",
+   "tags": [],
+   "lemmas": [
+    [
+     "Csütörtök",
+     "csütörtök",
+     ""
+    ],
+    [
+     "péntek",
+     "péntek",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Csütörtökön edzésem van, pénteken pedig egy kolléganőm búcsúzik.",
+   "rd": "취퇴르퇴쾬 에제셈 번, 펜테켄 페딕 에지 콜레거뇜 부추직.",
+   "ko": "목요일엔 운동이 있고, 금요일엔 동료 한 명이 떠나.",
+   "note": "búcsúzik = 작별하다",
+   "tags": [],
+   "lemmas": [
+    [
+     "Csütörtökön",
+     "csütörtök",
+     ""
+    ],
+    [
+     "edzésem",
+     "edzés",
+     ""
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "pénteken",
+     "péntek",
+     ""
+    ],
+    [
+     "kolléganőm",
+     "kolléga",
+     ""
+    ],
+    [
+     "búcsúzik",
+     "búcsúzik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Értem. Akkor majd valamikor később.",
+   "rd": "에르템. 어꼬르 머이드 벌러미코르 케쇠브.",
+   "ko": "알겠어. 그럼 나중에 언젠가.",
+   "note": "majd valamikor = 언젠가 나중에",
+   "tags": [
+    "expr:értem",
+    "expr:majd valamikor"
+   ],
+   "lemmas": [
+    [
+     "Értem",
+     "ért",
+     "에르트"
+    ],
+    [
+     "majd",
+     "majd",
+     "머이드"
+    ],
+    [
+     "később",
+     "késő",
+     "께쇠"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Most már szomorú vagy, ugye?",
+   "rd": "모슈트 마르 쏘모루 버지, 우제?",
+   "ko": "이제 속상하지, 그렇지?",
+   "note": "szomorú vagy, ugye = 속상하지, 그렇지",
+   "tags": [
+    "expr:szomorú vagy, ugye"
+   ],
+   "lemmas": [
+    [
+     "Most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "szomorú",
+     "szomorú",
+     "쏘모루"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Dehogy. Na jó, egy picit.",
+   "rd": "데호지. 너 요, 에지 피치트.",
+   "ko": "아니야. 그래, 사실 조금.",
+   "note": "na jó = 그래, 사실은",
+   "tags": [],
+   "lemmas": [
+    [
+     "Dehogy",
+     "dehogy",
+     "데허고"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "picit",
+     "pici",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Várj csak. Szerdán csak ebédre megyek anyukámhoz.",
+   "rd": "바르이 척. 쎄르단 척 에베드레 메젝 어뉴캄호즈.",
+   "ko": "잠깐. 수요일엔 엄마한테 점심만 먹으러 가.",
+   "note": "várj = 잠깐",
+   "tags": [],
+   "lemmas": [
+    [
+     "Várj",
+     "vár",
+     "바르"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "ebédre",
+     "ebéd",
+     ""
+    ],
+    [
+     "megyek",
+     "megye",
+     "메예"
+    ],
+    [
+     "anyukámhoz",
+     "anyu",
+     "어뉴"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Szóval este szabad vagy?",
+   "rd": "쏘벌 에슈테 써버드 버지?",
+   "ko": "그러니까 저녁엔 시간 된다는 거지?",
+   "note": "este szabad vagy = 저녁에 시간 돼",
+   "tags": [
+    "expr:este szabad vagy"
+   ],
+   "lemmas": [
+    [
+     "Szóval",
+     "szó",
+     "쏘"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ],
+    [
+     "szabad",
+     "szabad",
+     "써버드"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Neked mindig találok időt, csak meg kell keresnem.",
+   "rd": "네케드 민딕 털랄록 이되트, 척 멕 켈 케레슈넴.",
+   "ko": "너한테는 언제나 시간을 내. 찾아보기만 하면 돼.",
+   "note": "találok időt = 시간을 내",
+   "tags": [
+    "expr:találok időt"
+   ],
+   "lemmas": [
+    [
+     "mindig",
+     "mindig",
+     "민딕"
+    ],
+    [
+     "találok",
+     "talál",
+     "털랄"
+    ],
+    [
+     "időt",
+     "idő",
+     "이뢰"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "kell",
+     "kell",
+     "켈"
+    ],
+    [
+     "keresnem",
+     "keres",
+     "케레시"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "mikor látlak legközelebb",
+   "ko": "다음에 언제 봐",
+   "note": "다음 만남을 물을 때 쓴다."
+  },
+  {
+   "hu": "nehéz hetem lesz",
+   "ko": "힘든 한 주가 될 거야",
+   "note": "힘들거나 바쁜 한 주가 될 거라고 말할 때 쓴다."
+  },
+  {
+   "hu": "értem",
+   "ko": "알겠어",
+   "note": "상대 말을 받아들일 때 쓴다."
+  },
+  {
+   "hu": "majd valamikor",
+   "ko": "언젠가",
+   "note": "날짜를 정하지 않고 미룰 때 쓴다."
+  },
+  {
+   "hu": "szomorú vagy, ugye",
+   "ko": "서운하지, 그치",
+   "note": "상대의 기분을 알아챘을 때 쓴다."
+  },
+  {
+   "hu": "este szabad vagy",
+   "ko": "저녁에 시간 있어",
+   "note": "저녁에 한가한지 물을 때 쓴다."
+  },
+  {
+   "hu": "találok időt",
+   "ko": "시간을 내",
+   "note": "바빠도 시간을 만들겠다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Mikor látlak legközelebb?",
+  "Most már szomorú vagy, ugye?",
+  "Neked mindig találok időt, csak meg kell keresnem."
+ ],
+ "new": true
+}

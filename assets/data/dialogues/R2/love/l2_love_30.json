@@ -1,0 +1,446 @@
+{
+ "id": "l2_love_30",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "별말 아닌데 끊기 싫어",
+ "emoji": "💞",
+ "scene": "하루 끝에 문자를 나누는 John과 Zsófi는 별말 아닌데도 끊기 싫다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "alszol már",
+  "miért vagy fent",
+  "unatkozom nélküled",
+  "pont ezért",
+  "mit csinálsz most",
+  "jó éjszakát",
+  "még ne tedd le"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Alszol már?",
+   "rd": "얼쏠 마르?",
+   "ko": "벌써 자?",
+   "note": "alszol már = 벌써 자",
+   "tags": [
+    "expr:alszol már"
+   ],
+   "lemmas": [
+    [
+     "Alszol",
+     "alszik",
+     "얼루시크"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Még nem. Te miért vagy fent, miért nem alszol?",
+   "rd": "멕 넴. 테 미에르트 버지 펜트, 미에르트 넴 얼쏠?",
+   "ko": "아직. 넌 왜 깨어 있어, 왜 안 자?",
+   "note": "miért vagy fent = 왜 깨어 있어",
+   "tags": [
+    "expr:miért vagy fent"
+   ],
+   "lemmas": [
+    [
+     "Még",
+     "még",
+     "메그"
+    ],
+    [
+     "miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "fent",
+     "fen",
+     ""
+    ],
+    [
+     "alszol",
+     "alszik",
+     "얼루시크"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Unatkozom nélküled. Túl csendes itt.",
+   "rd": "우너트코좀 넬퀼레드. 툴 첸데시 이트.",
+   "ko": "너 없으니 심심해. 여기 너무 조용해.",
+   "note": "unatkozom nélküled = 너 없으니 심심해",
+   "tags": [
+    "expr:unatkozom nélküled"
+   ],
+   "lemmas": [
+    [
+     "Unatkozom",
+     "unatkozom",
+     ""
+    ],
+    [
+     "nélküled",
+     "nélküle",
+     ""
+    ],
+    [
+     "csendes",
+     "csendes",
+     ""
+    ],
+    [
+     "itt",
+     "itt",
+     "이트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "De egész nap együtt voltunk!",
+   "rd": "데 에게쓰 너프 에쥐트 볼툰크!",
+   "ko": "아니, 하루 종일 같이 있었잖아!",
+   "note": "egész nap = 하루 종일",
+   "tags": [],
+   "lemmas": [
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "együtt",
+     "együtt",
+     "에듀트"
+    ],
+    [
+     "voltunk",
+     "volt",
+     "볼트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Tudom. Pont ezért furcsa most egyedül lenni.",
+   "rd": "투돔. 폰트 에제르트 푸르처 모슈트 에제뒬 렌니.",
+   "ko": "알아. 바로 그래서 지금 혼자 있는 게 이상해.",
+   "note": "pont ezért = 바로 그래서",
+   "tags": [
+    "expr:pont ezért"
+   ],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "furcsa",
+     "furcsa",
+     "푸르처"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "egyedül",
+     "egyed",
+     "에제드"
+    ],
+    [
+     "lenni",
+     "lesz",
+     "레쓰"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Én is úgy érzem, túl nagy a csend.",
+   "rd": "엔 이시 우지 에르젬, 툴 너지 어 첸드.",
+   "ko": "나도 너무 조용하다고 느껴.",
+   "note": "túl nagy a csend = 너무 조용해",
+   "tags": [],
+   "lemmas": [
+    [
+     "úgy",
+     "úgy",
+     "우지"
+    ],
+    [
+     "érzem",
+     "érez",
+     "에레즈"
+    ],
+    [
+     "túl",
+     "túl",
+     "툴"
+    ],
+    [
+     "nagy",
+     "nagy",
+     "너지"
+    ],
+    [
+     "csend",
+     "csen",
+     "첸"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "És mit csinálsz most?",
+   "rd": "에시 미트 치날쓰 모슈트?",
+   "ko": "그래서 지금 뭐 해?",
+   "note": "mit csinálsz most = 지금 뭐 해",
+   "tags": [
+    "expr:mit csinálsz most"
+   ],
+   "lemmas": [
+    [
+     "csinálsz",
+     "csinál",
+     "치날"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Csak fekszem és bámulom a plafont. Nagyon izgalmas.",
+   "rd": "척 펙쎔 에시 바물롬 어 플러폰트. 너죤 이즈걸머시.",
+   "ko": "그냥 누워서 천장만 멍하니 보고 있어. 엄청 흥미진진해.",
+   "note": "bámulom a plafont = 천장을 멍하니 봐",
+   "tags": [],
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "fekszem",
+     "fekszik",
+     "페크스지크"
+    ],
+    [
+     "bámulom",
+     "bámul",
+     ""
+    ],
+    [
+     "plafont",
+     "plafon",
+     ""
+    ],
+    [
+     "izgalmas",
+     "izgalmas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Én is. Fehér a plafonom.",
+   "rd": "엔 이시. 페헤르 어 플러포놈.",
+   "ko": "나도. 내 천장은 하얘.",
+   "note": "fehér a plafonom = 내 천장은 하얘",
+   "tags": [],
+   "lemmas": [
+    [
+     "plafonom",
+     "plafonom",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Az enyém is. Látod, mennyire hasonlítunk.",
+   "rd": "어즈 에넴 이시. 라토드, 메니레 허숀리툰크.",
+   "ko": "내 것도. 봐, 우리 얼마나 닮았는지.",
+   "note": "mennyire hasonlítunk = 우리가 얼마나 닮았는지",
+   "tags": [],
+   "lemmas": [
+    [
+     "hasonlítunk",
+     "hasonlít",
+     "허숀리트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Na, menj már aludni. Jó éjszakát!",
+   "rd": "너, 멘이 마르 얼루드니. 요 에이써카트!",
+   "ko": "자, 이제 가서 자. 잘 자!",
+   "note": "jó éjszakát = 잘 자",
+   "tags": [
+    "expr:jó éjszakát"
+   ],
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "menj",
+     "megy",
+     "메지"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "aludni",
+     "alszik",
+     "얼루시크"
+    ],
+    [
+     "éjszakát",
+     "éjszaka",
+     "에이사카"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Jó éjt. De még ne tedd le a telefont.",
+   "rd": "요 에이트. 데 멕 네 테드 레 어 텔레폰트.",
+   "ko": "잘 자. 근데 아직 휴대폰 내려놓지는 마.",
+   "note": "még ne tedd le = 아직 내려놓지 마",
+   "tags": [
+    "expr:még ne tedd le"
+   ],
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "éjt",
+     "éj",
+     "에이"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "tedd",
+     "tesz",
+     "테스"
+    ],
+    [
+     "le",
+     "le",
+     "레"
+    ],
+    [
+     "telefont",
+     "telefon",
+     "텔레폰"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "alszol már",
+   "ko": "벌써 자",
+   "note": "밤늦게 상대가 자는지 물을 때 쓴다."
+  },
+  {
+   "hu": "miért vagy fent",
+   "ko": "왜 깨어 있어",
+   "note": "늦게까지 깨어 있는 이유를 물을 때 쓴다."
+  },
+  {
+   "hu": "unatkozom nélküled",
+   "ko": "네가 없으니 심심해",
+   "note": "상대가 없어 허전할 때 쓴다."
+  },
+  {
+   "hu": "pont ezért",
+   "ko": "바로 그래서",
+   "note": "그것이 바로 이유라고 할 때 쓴다."
+  },
+  {
+   "hu": "mit csinálsz most",
+   "ko": "지금 뭐 해",
+   "note": "지금 하는 일을 물을 때 쓴다."
+  },
+  {
+   "hu": "jó éjszakát",
+   "ko": "잘 자",
+   "note": "자기 전에 인사할 때 쓴다."
+  },
+  {
+   "hu": "még ne tedd le",
+   "ko": "아직 내려놓지 마",
+   "note": "끊지 말라고 붙잡을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Unatkozom nélküled. Túl csendes itt.",
+  "De egész nap együtt voltunk!",
+  "Jó éjt. De még ne tedd le a telefont."
+ ],
+ "new": true
+}

@@ -1,0 +1,477 @@
+{
+ "id": "l2_love_15",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "화났어?",
+ "emoji": "💞",
+ "scene": "Zsófi가 말이 없어 John이 이유를 묻고, 알고 보니 사소한 일이 서운했다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "valami baj van",
+  "olyan csendes vagy",
+  "nincs semmi",
+  "teljesen elfelejtettem",
+  "nagyon sajnálom",
+  "rosszul esett",
+  "milyen volt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Zsófi, mi újság, valami baj van?",
+   "rd": "죠피, 미 우이샥, 벌러미 버이 번?",
+   "ko": "조피, 어떻게 지내, 무슨 일 있어?",
+   "note": "valami baj van = 무슨 문제 있어",
+   "tags": [
+    "expr:valami baj van"
+   ],
+   "lemmas": [
+    [
+     "Zsófi",
+     "zsófi",
+     ""
+    ],
+    [
+     "újság",
+     "újság",
+     "우이샤그"
+    ],
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Nincs semmi.",
+   "rd": "닌치 셈미.",
+   "ko": "아무것도 아니야.",
+   "note": "nincs semmi = 아무것도 아니야",
+   "tags": [
+    "expr:nincs semmi"
+   ],
+   "lemmas": [
+    [
+     "Nincs",
+     "nincs",
+     "닌치"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Biztos? Ma olyan csendes vagy.",
+   "rd": "비즈토시? 머 오연 첸데시 버지.",
+   "ko": "정말? 오늘 너무 조용한데.",
+   "note": "olyan csendes vagy = 너무 조용하네",
+   "tags": [
+    "expr:olyan csendes vagy"
+   ],
+   "lemmas": [
+    [
+     "Biztos",
+     "biztos",
+     "비즈토슈"
+    ],
+    [
+     "csendes",
+     "csendes",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Már mondtam, hogy nincs semmi.",
+   "rd": "마르 몬드텀, 호지 닌치 셈미.",
+   "ko": "벌써 말했잖아, 아무것도 아니라고.",
+   "note": "már mondtam = 벌써 말했잖아",
+   "tags": [
+    "expr:nincs semmi"
+   ],
+   "lemmas": [
+    [
+     "Már",
+     "már",
+     "마르"
+    ],
+    [
+     "mondtam",
+     "mond",
+     "몬드"
+    ],
+    [
+     "nincs",
+     "nincs",
+     "닌치"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Mindig ezt mondod, ha valami baj van.",
+   "rd": "민딕 에즈트 몬도드, 허 벌러미 버이 번.",
+   "ko": "뭔가 문제 있을 때 넌 언제나 그렇게 말하잖아.",
+   "note": "mindig ezt mondod = 넌 언제나 그렇게 말해",
+   "tags": [
+    "expr:valami baj van"
+   ],
+   "lemmas": [
+    [
+     "Mindig",
+     "mindig",
+     "민딕"
+    ],
+    [
+     "mondod",
+     "mond",
+     "몬드"
+    ],
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Oké. De tegnap nem kérdezted meg, milyen volt a vizsgám.",
+   "rd": "오케. 데 텍너프 넴 케르데즈테드 멕, 미옌 볼트 어 비지감.",
+   "ko": "좋아. 근데 어제 내 시험 어땠는지 안 물어봤잖아.",
+   "note": "nem kérdezted meg = 안 물어봤어",
+   "tags": [
+    "expr:milyen volt"
+   ],
+   "lemmas": [
+    [
+     "Oké",
+     "oké",
+     "오케"
+    ],
+    [
+     "tegnap",
+     "tegnap",
+     "테그너프"
+    ],
+    [
+     "kérdezted",
+     "kérdez",
+     "케르데즈"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "vizsgám",
+     "vizsgám",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Jaj, a vizsgád! Teljesen elfelejtettem.",
+   "rd": "여이, 어 비지가드! 텔예센 엘펠레이테뗌.",
+   "ko": "아, 네 시험! 완전히 잊어버렸어.",
+   "note": "teljesen elfelejtettem = 완전히 잊어버렸어",
+   "tags": [
+    "expr:teljesen elfelejtettem"
+   ],
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "vizsgád",
+     "vizsgád",
+     ""
+    ],
+    [
+     "elfelejtettem",
+     "elfelejtett",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Na, látod. Pedig már egy hete csak erről beszélek.",
+   "rd": "너, 라토드. 페딕 마르 에지 헤테 척 에뢸 베쎌렉.",
+   "ko": "거봐. 벌써 일주일째 그 얘기만 했는데.",
+   "note": "egy hete = 일주일째",
+   "tags": [],
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "látod",
+     "lát",
+     "라트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "hete",
+     "hét",
+     "헤트"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "beszélek",
+     "beszél",
+     "베쎌"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Tényleg igazad van. Nagyon sajnálom.",
+   "rd": "테닐렉 이거저드 번. 너죤 셔이날롬.",
+   "ko": "정말 네 말이 맞아. 진짜 미안해.",
+   "note": "igazad van = 네 말이 맞아",
+   "tags": [
+    "expr:nagyon sajnálom"
+   ],
+   "lemmas": [
+    [
+     "Tényleg",
+     "tényleg",
+     "테니렉"
+    ],
+    [
+     "igazad",
+     "igaz",
+     "이거즈"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "sajnálom",
+     "sajnál",
+     "셔이날"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Nem nagy baj. Csak kicsit rosszul esett.",
+   "rd": "넴 너지 버이. 척 키치트 로쑬 에세트.",
+   "ko": "큰일은 아니야. 그냥 조금 서운했어.",
+   "note": "rosszul esett = 서운했어",
+   "tags": [
+    "expr:rosszul esett"
+   ],
+   "lemmas": [
+    [
+     "nagy",
+     "nagy",
+     "너지"
+    ],
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "rosszul",
+     "rossz",
+     "로쓰"
+    ],
+    [
+     "esett",
+     "eset",
+     "에셰트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Dehogynem nagy baj! Na, meséld el, milyen volt!",
+   "rd": "데호지넴 너지 버이! 너, 메셀드 엘, 미옌 볼트!",
+   "ko": "큰일이지 왜 아니야! 자, 얘기해 봐, 어땠어!",
+   "note": "milyen volt = 어땠어",
+   "tags": [
+    "expr:milyen volt"
+   ],
+   "lemmas": [
+    [
+     "Dehogynem",
+     "dehogy",
+     "데허고"
+    ],
+    [
+     "nagy",
+     "nagy",
+     "너지"
+    ],
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "meséld",
+     "meséld",
+     ""
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Ötöst kaptam! Na, látod, most már mosolygok.",
+   "rd": "외퇴슈트 커프텀! 너, 라토드, 모슈트 마르 모쇼이곡.",
+   "ko": "최고 점수 받았어! 봐, 이제 나 웃잖아.",
+   "note": "ötöst kaptam = 최고 점수 받았어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Ötöst",
+     "ötös",
+     ""
+    ],
+    [
+     "kaptam",
+     "kap",
+     "커프"
+    ],
+    [
+     "látod",
+     "lát",
+     "라트"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "mosolygok",
+     "mosolyog",
+     ""
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "valami baj van",
+   "ko": "무슨 일 있어",
+   "note": "상대의 기분이 안 좋아 보일 때 쓴다."
+  },
+  {
+   "hu": "olyan csendes vagy",
+   "ko": "되게 조용하네",
+   "note": "평소와 다르게 말이 없을 때 쓴다."
+  },
+  {
+   "hu": "nincs semmi",
+   "ko": "아무 일 없어",
+   "note": "괜찮다고 넘길 때 쓴다."
+  },
+  {
+   "hu": "teljesen elfelejtettem",
+   "ko": "완전히 잊어버렸어",
+   "note": "까맣게 잊었다고 할 때 쓴다."
+  },
+  {
+   "hu": "nagyon sajnálom",
+   "ko": "정말 미안해",
+   "note": "진심으로 사과할 때 쓴다."
+  },
+  {
+   "hu": "rosszul esett",
+   "ko": "서운했어",
+   "note": "상대 행동에 마음이 상했을 때 쓴다."
+  },
+  {
+   "hu": "milyen volt",
+   "ko": "어땠어",
+   "note": "지난 일이 어땠는지 물을 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Biztos? Ma olyan csendes vagy.",
+  "Jaj, a vizsgád! Teljesen elfelejtettem.",
+  "Nem nagy baj. Csak kicsit rosszul esett."
+ ],
+ "new": true
+}

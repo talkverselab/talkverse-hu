@@ -1,0 +1,435 @@
+{
+ "id": "l2_love_27",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "보고 싶어서 날짜를 세",
+ "emoji": "💞",
+ "scene": "며칠 못 보는 사이, John과 Zsófi는 만날 날까지 날짜를 세고 있다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "hiányzol",
+  "te is nekem",
+  "hány nap van még hátra",
+  "lassan megy az idő",
+  "és te",
+  "a legjobban",
+  "nem engedlek el"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia! Mi a helyzet ott messze?",
+   "rd": "씨어! 미 어 헤이제트 오트 메쎄?",
+   "ko": "안녕! 거기 멀리서 어떻게 지내?",
+   "note": "mi a helyzet = 어떻게 지내",
+   "tags": [],
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "helyzet",
+     "helyzet",
+     "헤이젯"
+    ],
+    [
+     "ott",
+     "ott",
+     "오트"
+    ],
+    [
+     "messze",
+     "messze",
+     "메쎄"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Jól vagyok, csak nagyon hiányzol.",
+   "rd": "욜 버죡, 척 너죤 히아니졸.",
+   "ko": "잘 지내, 그냥 네가 너무 보고 싶어.",
+   "note": "hiányzol = 보고 싶어",
+   "tags": [
+    "expr:hiányzol"
+   ],
+   "lemmas": [
+    [
+     "Jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "hiányzol",
+     "hiányzik",
+     "히아니직"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Te is nekem. Hány nap van még hátra?",
+   "rd": "테 이시 네켐. 하니 너프 번 멕 하트러?",
+   "ko": "나도 네가 보고 싶어. 며칠 남았어?",
+   "note": "hány nap van még hátra = 며칠 남았어",
+   "tags": [
+    "expr:te is nekem",
+    "expr:hány nap van még hátra"
+   ],
+   "lemmas": [
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "hátra",
+     "hát",
+     "핫"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Négy. Minden reggel megszámolom őket.",
+   "rd": "네지. 민덴 렉겔 멕싸몰롬 외케트.",
+   "ko": "나흘. 아침마다 세어 봐.",
+   "note": "megszámolom = 세어 봐",
+   "tags": [],
+   "lemmas": [
+    [
+     "reggel",
+     "reggel",
+     "렉겔"
+    ],
+    [
+     "megszámolom",
+     "megszámol",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Én is számolom. Tegnap még öt nap volt.",
+   "rd": "엔 이시 싸몰롬. 텍너프 멕 외트 너프 볼트.",
+   "ko": "나도 세고 있어. 어제만 해도 닷새였는데.",
+   "note": "tegnap még = 어제만 해도",
+   "tags": [],
+   "lemmas": [
+    [
+     "számolom",
+     "számol",
+     ""
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Tudom. Nélküled nagyon lassan megy az idő.",
+   "rd": "투돔. 넬퀼레드 너죤 러쎤 메지 어즈 이되.",
+   "ko": "알아. 너 없이는 시간이 너무 느리게 가.",
+   "note": "lassan megy az idő = 시간이 느리게 가",
+   "tags": [
+    "expr:lassan megy az idő"
+   ],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "lassan",
+     "lassan",
+     "러셔느"
+    ],
+    [
+     "megy",
+     "megy",
+     "메지"
+    ],
+    [
+     "idő",
+     "idő",
+     "이뢰"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Mit csinálsz, ha hiányzom?",
+   "rd": "미트 치날쓰, 허 히아니좀?",
+   "ko": "내가 보고 싶을 땐 뭐 해?",
+   "note": "ha hiányzom = 내가 보고 싶을 때",
+   "tags": [],
+   "lemmas": [
+    [
+     "csinálsz",
+     "csinál",
+     "치날"
+    ],
+    [
+     "hiányzom",
+     "hiányzom",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "A képeinket nézem. És te?",
+   "rd": "어 케페인케트 네젬. 에시 테?",
+   "ko": "우리 사진을 봐. 너는?",
+   "note": "és te = 너는",
+   "tags": [
+    "expr:és te"
+   ],
+   "lemmas": [
+    [
+     "képeinket",
+     "képei",
+     ""
+    ],
+    [
+     "nézem",
+     "néz",
+     "네즈"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Én a régi üzeneteidet olvasom.",
+   "rd": "엔 어 레기 위제네테이데트 올버숌.",
+   "ko": "난 네 옛날 메시지를 읽어.",
+   "note": "a régi üzeneteidet = 네 옛날 메시지를",
+   "tags": [],
+   "lemmas": [
+    [
+     "régi",
+     "régi",
+     "레기"
+    ],
+    [
+     "üzeneteidet",
+     "üzenete",
+     "위제네테"
+    ],
+    [
+     "olvasom",
+     "olvas",
+     "올버스"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Azokat is, amikben elírtam a nevedet?",
+   "rd": "어조커트 이시, 어믹벤 엘리르텀 어 네베데트?",
+   "ko": "내가 네 이름을 잘못 쓴 것들도?",
+   "note": "elírtam a nevedet = 네 이름을 잘못 썼어",
+   "tags": [],
+   "lemmas": [
+    [
+     "elírtam",
+     "elír",
+     ""
+    ],
+    [
+     "nevedet",
+     "név",
+     "네브"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Azokat a legjobban. Mindig nevetek rajtuk.",
+   "rd": "어조커트 어 렉요번. 민딕 네베텍 러이툭.",
+   "ko": "그게 제일 좋아. 볼 때마다 웃어.",
+   "note": "a legjobban = 제일",
+   "tags": [
+    "expr:a legjobban"
+   ],
+   "lemmas": [
+    [
+     "legjobban",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "nevetek",
+     "nevet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Még négy nap, aztán már sehova nem engedlek el.",
+   "rd": "멕 네지 너프, 어즈탄 마르 세호버 넴 엔게들렉 엘.",
+   "ko": "나흘만 더, 그다음엔 어디에도 안 보내 줄 거야.",
+   "note": "nem engedlek el = 안 보내 줄 거야",
+   "tags": [
+    "expr:nem engedlek el"
+   ],
+   "lemmas": [
+    [
+     "Még",
+     "még",
+     "메그"
+    ],
+    [
+     "nap",
+     "nap",
+     "넙"
+    ],
+    [
+     "aztán",
+     "aztán",
+     "어스탄"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "sehova",
+     "sehova",
+     "셰호버"
+    ],
+    [
+     "engedlek",
+     "enged",
+     "엔게드"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "hiányzol",
+   "ko": "보고 싶어",
+   "note": "떨어져 있는 사람이 그리울 때 쓴다."
+  },
+  {
+   "hu": "te is nekem",
+   "ko": "나도 네가 (보고 싶어)",
+   "note": "같은 마음을 돌려줄 때 쓴다."
+  },
+  {
+   "hu": "hány nap van még hátra",
+   "ko": "며칠 남았어",
+   "note": "남은 날을 물을 때 쓴다."
+  },
+  {
+   "hu": "lassan megy az idő",
+   "ko": "시간이 천천히 가",
+   "note": "기다림이 길게 느껴질 때 쓴다."
+  },
+  {
+   "hu": "és te",
+   "ko": "너는",
+   "note": "같은 질문을 되돌려 물을 때 쓴다."
+  },
+  {
+   "hu": "a legjobban",
+   "ko": "제일 많이",
+   "note": "가장 좋아하는 것을 말할 때 쓴다."
+  },
+  {
+   "hu": "nem engedlek el",
+   "ko": "안 보내 줄 거야",
+   "note": "곁에 두고 싶다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Jól vagyok, csak nagyon hiányzol.",
+  "Tudom. Nélküled nagyon lassan megy az idő.",
+  "Még négy nap, aztán már sehova nem engedlek el."
+ ],
+ "new": true
+}

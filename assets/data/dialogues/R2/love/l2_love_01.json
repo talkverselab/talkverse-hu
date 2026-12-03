@@ -1,0 +1,441 @@
+{
+ "id": "l2_love_01",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "집에 와서 보내는 첫 문자",
+ "emoji": "💞",
+ "scene": "처음 만난 날 밤, John이 망설이다 문자를 보내고 Anna도 기다리고 있었지만 둘 다 아닌 척한다.",
+ "speakers": {
+  "A": "John",
+  "B": "Anna"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "hazaértél rendben",
+  "épp most",
+  "kedves tőled",
+  "na jó",
+  "miért nem írtál hamarabb",
+  "mind a ketten",
+  "úgy tűnik"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Szia Anna! Hazaértél rendben?",
+   "rd": "씨어 언너! 허저에르텔 렌드벤?",
+   "ko": "안녕 안나! 집에 잘 들어갔어?",
+   "note": "hazaértél rendben = 집에 잘 들어갔어",
+   "tags": [
+    "expr:hazaértél rendben"
+   ],
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "rendben",
+     "rend",
+     "렌드"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Szia! Igen, épp most érkeztem meg.",
+   "rd": "씨어! 이겐, 에프 모슈트 에르케즈템 멕.",
+   "ko": "안녕! 응, 방금 막 도착했어.",
+   "note": "épp most érkeztem meg = 방금 막 도착했어",
+   "tags": [
+    "expr:épp most"
+   ],
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "épp",
+     "éppen",
+     "에펜"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "érkeztem",
+     "érkezik",
+     "에르께직"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Csak úgy érdeklődtem.",
+   "rd": "척 우지 에르덱뢰드템.",
+   "ko": "그냥 궁금해서.",
+   "note": "csak úgy = 그냥",
+   "tags": [],
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "úgy",
+     "úgy",
+     "우지"
+    ],
+    [
+     "érdeklődtem",
+     "érdeklődik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Kedves tőled. Nem is számítottam rá, hogy írsz.",
+   "rd": "케드베시 퇼레드. 넴 이시 싸미토떰 라, 호지 이르쓰.",
+   "ko": "다정하네. 네가 연락할 줄은 몰랐어.",
+   "note": "kedves tőled = 다정하네",
+   "tags": [
+    "expr:kedves tőled"
+   ],
+   "lemmas": [
+    [
+     "Kedves",
+     "kedves",
+     "케드베슈"
+    ],
+    [
+     "számítottam",
+     "számított",
+     ""
+    ],
+    [
+     "írsz",
+     "ír",
+     "이르"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Komolyan?",
+   "rd": "코모연?",
+   "ko": "정말?",
+   "note": "komolyan = 정말",
+   "tags": [],
+   "lemmas": [
+    [
+     "Komolyan",
+     "komoly",
+     "코모이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Na jó, egy kicsit reménykedtem.",
+   "rd": "너 요, 에지 키치트 레메니케드템.",
+   "ko": "그래, 조금은 기대했어.",
+   "note": "na jó = 그래, 알았어",
+   "tags": [
+    "expr:na jó"
+   ],
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "reménykedtem",
+     "reménykedik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Én már fél órája csak a mobilt nézem.",
+   "rd": "엔 마르 펠 오라여 척 어 모빌트 네젬.",
+   "ko": "난 벌써 삼십 분째 휴대폰만 보고 있어.",
+   "note": "fél órája = 삼십 분째",
+   "tags": [],
+   "lemmas": [
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "fél",
+     "fél",
+     "펠"
+    ],
+    [
+     "órája",
+     "óra",
+     "오러"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "mobilt",
+     "mobil",
+     ""
+    ],
+    [
+     "nézem",
+     "néz",
+     "네즈"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Fél órája? Miért nem írtál hamarabb?",
+   "rd": "펠 오라여? 미에르트 넴 이르탈 허머러브?",
+   "ko": "삼십 분째? 그럼 왜 더 일찍 안 보냈어?",
+   "note": "miért nem írtál hamarabb = 왜 더 일찍 안 보냈어",
+   "tags": [
+    "expr:miért nem írtál hamarabb"
+   ],
+   "lemmas": [
+    [
+     "Fél",
+     "fél",
+     "펠"
+    ],
+    [
+     "órája",
+     "óra",
+     "오러"
+    ],
+    [
+     "írtál",
+     "ír",
+     "이르"
+    ],
+    [
+     "hamarabb",
+     "hamar",
+     "허머르"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Nem akartam túl türelmetlennek tűnni.",
+   "rd": "넴 어커르텀 툴 튀렐메틀렌넥 튄니.",
+   "ko": "너무 조급해 보이기 싫었어.",
+   "note": "türelmetlennek tűnni = 조급해 보이다",
+   "tags": [],
+   "lemmas": [
+    [
+     "akartam",
+     "akart",
+     ""
+    ],
+    [
+     "túl",
+     "túl",
+     "툴"
+    ],
+    [
+     "türelmetlennek",
+     "türelmetlen",
+     ""
+    ],
+    [
+     "tűnni",
+     "tűnik",
+     "튀닉"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Hát, én sem akartam elsőnek írni.",
+   "rd": "하트, 엔 셈 어커르텀 엘쇠넥 이르니.",
+   "ko": "음, 나도 먼저 보내기 싫었어.",
+   "note": "elsőnek írni = 먼저 문자 보내다",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hát",
+     "hát",
+     "핫"
+    ],
+    [
+     "akartam",
+     "akart",
+     ""
+    ],
+    [
+     "írni",
+     "ír",
+     "이르"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Szóval mind a ketten butaságot csináltunk.",
+   "rd": "쏘벌 민드 어 케뗀 부터샤고트 치날툰크.",
+   "ko": "그러니까 우리 둘 다 바보짓 했네.",
+   "note": "mind a ketten = 우리 둘 다",
+   "tags": [
+    "expr:mind a ketten"
+   ],
+   "lemmas": [
+    [
+     "Szóval",
+     "szó",
+     "쏘"
+    ],
+    [
+     "butaságot",
+     "butaság",
+     ""
+    ],
+    [
+     "csináltunk",
+     "csinált",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Úgy tűnik. De nagyon jó volt az este, John.",
+   "rd": "우지 튀닉. 데 너죤 요 볼트 어즈 에슈테, 요흔.",
+   "ko": "그런가 봐. 그래도 정말 좋은 저녁이었어, 존.",
+   "note": "jó volt az este = 좋은 저녁이었어",
+   "tags": [
+    "expr:úgy tűnik"
+   ],
+   "lemmas": [
+    [
+     "Úgy",
+     "úgy",
+     "우지"
+    ],
+    [
+     "tűnik",
+     "tűnik",
+     "튀닉"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "volt",
+     "van",
+     "번"
+    ],
+    [
+     "este",
+     "este",
+     "에슈테"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "hazaértél rendben",
+   "ko": "집에 잘 들어갔어",
+   "note": "헤어진 뒤 잘 도착했는지 물을 때 쓴다."
+  },
+  {
+   "hu": "épp most",
+   "ko": "방금 막",
+   "note": "방금 막 일어난 일을 말할 때 쓴다."
+  },
+  {
+   "hu": "kedves tőled",
+   "ko": "다정하네",
+   "note": "상대의 마음 씀이 고마울 때 쓴다."
+  },
+  {
+   "hu": "na jó",
+   "ko": "그래, 알았어",
+   "note": "한발 물러서며 인정할 때 쓴다."
+  },
+  {
+   "hu": "miért nem írtál hamarabb",
+   "ko": "왜 더 일찍 안 보냈어",
+   "note": "연락이 늦은 이유를 물을 때 쓴다."
+  },
+  {
+   "hu": "mind a ketten",
+   "ko": "우리 둘 다",
+   "note": "두 사람 모두를 말할 때 쓴다."
+  },
+  {
+   "hu": "úgy tűnik",
+   "ko": "그런가 봐",
+   "note": "그렇게 보인다고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Szia! Igen, épp most érkeztem meg.",
+  "Na jó, egy kicsit reménykedtem.",
+  "Szóval mind a ketten butaságot csináltunk."
+ ],
+ "new": true
+}

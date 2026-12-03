@@ -1,0 +1,401 @@
+{
+ "id": "l2_love_06",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "틀리게 한 고백",
+ "emoji": "💞",
+ "scene": "John이 준비한 고백을 틀리게 말해 Zsófi가 웃고, 그 덕에 분위기가 풀린다.",
+ "speakers": {
+  "A": "John",
+  "B": "Zsófi"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "szeretnék mondani valamit",
+  "ne nevess",
+  "megígérem",
+  "rosszul mondtam",
+  "azt akartam mondani, hogy",
+  "sokkal jobb",
+  "én is"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Zsófi, szeretnék mondani valamit magyarul.",
+   "rd": "죠피, 쎄레트넥 몬더니 벌러미트 머져룰.",
+   "ko": "조피, 헝가리어로 하고 싶은 말이 있어.",
+   "note": "szeretnék mondani valamit = 하고 싶은 말이 있어",
+   "tags": [
+    "expr:szeretnék mondani valamit"
+   ],
+   "lemmas": [
+    [
+     "Zsófi",
+     "zsófi",
+     ""
+    ],
+    [
+     "szeretnék",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "mondani",
+     "mond",
+     "몬드"
+    ],
+    [
+     "magyarul",
+     "magyar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Jól van, hallgatlak.",
+   "rd": "욜 번, 헐거틀럭.",
+   "ko": "그래, 듣고 있어.",
+   "note": "hallgatlak = 듣고 있어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Jól",
+     "jól",
+     "욜"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "hallgatlak",
+     "hallgat",
+     "헐르거트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Ezt gyakoroltam egész héten. Ne nevess!",
+   "rd": "에즈트 져코롤텀 에게쓰 헤텐. 네 네베시!",
+   "ko": "일주일 내내 이걸 연습했어. 웃지 마!",
+   "note": "egész héten = 일주일 내내",
+   "tags": [
+    "expr:ne nevess"
+   ],
+   "lemmas": [
+    [
+     "gyakoroltam",
+     "gyakorol",
+     ""
+    ],
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ],
+    [
+     "héten",
+     "hét",
+     "헤트"
+    ],
+    [
+     "nevess",
+     "nevess",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Nem fogok nevetni, megígérem.",
+   "rd": "넴 포곡 네베트니, 메기게렘.",
+   "ko": "안 웃을게, 약속해.",
+   "note": "megígérem = 약속해",
+   "tags": [
+    "expr:megígérem"
+   ],
+   "lemmas": [
+    [
+     "fogok",
+     "fog",
+     "포그"
+    ],
+    [
+     "nevetni",
+     "nevet",
+     ""
+    ],
+    [
+     "megígérem",
+     "megígér",
+     "메그이게르"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Nagyon szeretlek téged enni.",
+   "rd": "너죤 쎄레틀렉 테게드 엔니.",
+   "ko": "나는 너를 먹는 걸 아주 좋아해.",
+   "note": "— = (틀린 문장: enni = 먹다)",
+   "tags": [],
+   "lemmas": [
+    [
+     "Nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "szeretlek",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "enni",
+     "eszik",
+     "에식"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Hogy mit szeretsz? Engem enni?",
+   "rd": "호지 미트 쎄레트쓰? 엔겜 엔니?",
+   "ko": "뭘 좋아한다고? 나를 먹는 거?",
+   "note": "mit szeretsz = 뭘 좋아한다고",
+   "tags": [],
+   "lemmas": [
+    [
+     "szeretsz",
+     "szeret",
+     "쎄레트"
+    ],
+    [
+     "enni",
+     "eszik",
+     "에식"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Á, nem! Valamit rosszul mondtam, ugye?",
+   "rd": "아, 넴! 벌러미트 로쑬 몬드텀, 우제?",
+   "ko": "아, 아니야! 나 뭐 틀리게 말했지?",
+   "note": "rosszul mondtam = 틀리게 말했어",
+   "tags": [
+    "expr:rosszul mondtam"
+   ],
+   "lemmas": [
+    [
+     "rosszul",
+     "rossz",
+     "로쓰"
+    ],
+    [
+     "mondtam",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Egy kicsit. De szerintem tudom, mit akartál mondani.",
+   "rd": "에지 키치트. 데 쎄린템 투돔, 미트 어커르탈 몬더니.",
+   "ko": "조금. 그래도 뭘 말하려던 건지 알 것 같아.",
+   "note": "mit akartál mondani = 뭘 말하려던 건지",
+   "tags": [],
+   "lemmas": [
+    [
+     "kicsit",
+     "kicsi",
+     "키치"
+    ],
+    [
+     "tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "akartál",
+     "akar",
+     "어커르"
+    ],
+    [
+     "mondani",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Csak azt akartam mondani, hogy szeretlek.",
+   "rd": "척 어즈트 어커르텀 몬더니, 호지 쎄레틀렉.",
+   "ko": "그냥 좋아한다고 말하고 싶었어.",
+   "note": "azt akartam mondani, hogy = ~라고 말하고 싶었어",
+   "tags": [
+    "expr:azt akartam mondani, hogy"
+   ],
+   "lemmas": [
+    [
+     "Csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "akartam",
+     "akart",
+     ""
+    ],
+    [
+     "mondani",
+     "mond",
+     "몬드"
+    ],
+    [
+     "szeretlek",
+     "szeret",
+     "쎄레트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Így már sokkal jobb.",
+   "rd": "이지 마르 쇼껄 요브.",
+   "ko": "이제 훨씬 낫네.",
+   "note": "sokkal jobb = 훨씬 나아",
+   "tags": [
+    "expr:sokkal jobb"
+   ],
+   "lemmas": [
+    [
+     "Így",
+     "így",
+     "이지"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "sokkal",
+     "sokk",
+     ""
+    ],
+    [
+     "jobb",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "És te? Mit mondasz erre?",
+   "rd": "에시 테? 미트 몬더쓰 에레?",
+   "ko": "너는? 넌 뭐라고 할 거야?",
+   "note": "mit mondasz erre = 이 말에 뭐라고 할 거야",
+   "tags": [],
+   "lemmas": [
+    [
+     "mondasz",
+     "mond",
+     "몬드"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Azt, hogy én is. De azért ne egyél meg!",
+   "rd": "어즈트, 호지 엔 이시. 데 어제르트 네 에젤 멕!",
+   "ko": "나도라고. 근데 나는 먹지 마!",
+   "note": "én is = 나도",
+   "tags": [
+    "expr:én is"
+   ],
+   "lemmas": [
+    [
+     "egyél",
+     "eszik",
+     "에식"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "szeretnék mondani valamit",
+   "ko": "하고 싶은 말이 있어",
+   "note": "중요한 말을 꺼낼 때 쓴다."
+  },
+  {
+   "hu": "ne nevess",
+   "ko": "웃지 마",
+   "note": "놀리지 말라고 할 때 쓴다."
+  },
+  {
+   "hu": "megígérem",
+   "ko": "약속해",
+   "note": "꼭 그러겠다고 할 때 쓴다."
+  },
+  {
+   "hu": "rosszul mondtam",
+   "ko": "틀리게 말했어",
+   "note": "말이 틀렸다는 걸 알아챘을 때 쓴다."
+  },
+  {
+   "hu": "azt akartam mondani, hogy",
+   "ko": "~라고 말하고 싶었어",
+   "note": "하려던 말을 다시 할 때 쓴다."
+  },
+  {
+   "hu": "sokkal jobb",
+   "ko": "훨씬 나아",
+   "note": "전보다 좋아졌다고 할 때 쓴다."
+  },
+  {
+   "hu": "én is",
+   "ko": "나도",
+   "note": "같은 마음이라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Ezt gyakoroltam egész héten. Ne nevess!",
+  "Csak azt akartam mondani, hogy szeretlek.",
+  "Így már sokkal jobb."
+ ],
+ "new": true
+}

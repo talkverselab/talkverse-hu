@@ -1,0 +1,430 @@
+{
+ "id": "l2_love_08",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "purpose": [],
+ "domain": [
+  "love"
+ ],
+ "title": "늦어서 미안, 기다렸지?",
+ "emoji": "💞",
+ "scene": "데이트에 늦은 John을 Réka가 화난 척하다가 봐준다.",
+ "speakers": {
+  "A": "John",
+  "B": "Réka"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "ne haragudj, hogy késtem",
+  "sokáig vártál",
+  "mondom",
+  "futottam idáig",
+  "nagyon haragszol",
+  "megbocsátok",
+  "te fizeted a vacsorát"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Réka! Ne haragudj, hogy késtem.",
+   "rd": "레커! 네 허러구드이, 호지 케슈템.",
+   "ko": "레카! 늦어서 미안해.",
+   "note": "ne haragudj, hogy késtem = 늦어서 미안해",
+   "tags": [
+    "expr:ne haragudj, hogy késtem"
+   ],
+   "lemmas": [
+    [
+     "Réka",
+     "réka",
+     ""
+    ],
+    [
+     "haragudj",
+     "haragudj",
+     ""
+    ],
+    [
+     "késtem",
+     "késik",
+     "케시크"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Húsz percet. Pontosan számoltam.",
+   "rd": "후쓰 페르체트. 폰토션 싸몰텀.",
+   "ko": "이십 분. 정확히 셌어.",
+   "note": "számoltam = 세고 있었어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Húsz",
+     "húsz",
+     ""
+    ],
+    [
+     "percet",
+     "perce",
+     ""
+    ],
+    [
+     "számoltam",
+     "számol",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Tudom, borzasztó vagyok. Sokáig vártál?",
+   "rd": "투돔, 보르저쓰토 버죡. 쇼카익 바르탈?",
+   "ko": "알아, 나 진짜 나쁘지. 오래 기다렸어?",
+   "note": "sokáig vártál = 오래 기다렸어",
+   "tags": [
+    "expr:sokáig vártál"
+   ],
+   "lemmas": [
+    [
+     "Tudom",
+     "tud",
+     "투드"
+    ],
+    [
+     "borzasztó",
+     "borzaszt",
+     ""
+    ],
+    [
+     "vagyok",
+     "van",
+     "번"
+    ],
+    [
+     "vártál",
+     "vár",
+     "바르"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Éppen ezt mondom, húsz percet.",
+   "rd": "에뻰 에즈트 몬돔, 후쓰 페르체트.",
+   "ko": "바로 그 말이잖아, 이십 분.",
+   "note": "mondom = 말하잖아",
+   "tags": [
+    "expr:mondom"
+   ],
+   "lemmas": [
+    [
+     "Éppen",
+     "éppen",
+     "에펜"
+    ],
+    [
+     "mondom",
+     "mond",
+     "몬드"
+    ],
+    [
+     "húsz",
+     "húsz",
+     ""
+    ],
+    [
+     "percet",
+     "perce",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Nem jött a busz, aztán futottam idáig.",
+   "rd": "넴 요트 어 부쓰, 어즈탄 푸토떰 이다익.",
+   "ko": "버스가 안 와서, 여기까지 뛰어왔어.",
+   "note": "futottam idáig = 여기까지 뛰어왔어",
+   "tags": [
+    "expr:futottam idáig"
+   ],
+   "lemmas": [
+    [
+     "jött",
+     "jön",
+     "왼"
+    ],
+    [
+     "busz",
+     "busz",
+     ""
+    ],
+    [
+     "aztán",
+     "aztán",
+     "어스탄"
+    ],
+    [
+     "futottam",
+     "fut",
+     "푸트"
+    ],
+    [
+     "idáig",
+     "ida",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Látszik. Egész vörös az arcod.",
+   "rd": "라트씩. 에게쓰 뵈뢰시 어즈 어르초드.",
+   "ko": "그래 보여. 얼굴이 온통 빨개.",
+   "note": "vörös az arcod = 얼굴이 빨개",
+   "tags": [],
+   "lemmas": [
+    [
+     "Látszik",
+     "látszik",
+     "랏직"
+    ],
+    [
+     "vörös",
+     "vörös",
+     "뵈뢰시"
+    ],
+    [
+     "arcod",
+     "arc",
+     "어르츠"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Nagyon haragszol rám?",
+   "rd": "너죤 허럭쏠 람?",
+   "ko": "나한테 많이 화났어?",
+   "note": "nagyon haragszol = 많이 화났어",
+   "tags": [
+    "expr:nagyon haragszol"
+   ],
+   "lemmas": [
+    [
+     "Nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "haragszol",
+     "haragszik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Igen, nagyon haragszom.",
+   "rd": "이겐, 너죤 허럭쏨.",
+   "ko": "응, 많이 화났어.",
+   "note": "haragszom = 화났어",
+   "tags": [],
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "haragszom",
+     "haragszik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "De közben mosolyogsz.",
+   "rd": "데 쾨즈벤 모쇼욕쓰.",
+   "ko": "근데 너 지금 웃고 있는데.",
+   "note": "közben = 그러면서",
+   "tags": [],
+   "lemmas": [
+    [
+     "közben",
+     "köz",
+     "쾨즈"
+    ],
+    [
+     "mosolyogsz",
+     "mosolyog",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Nem mosolygok. Ez egy dühös arc.",
+   "rd": "넴 모쇼이곡. 에즈 에지 뒤회시 어르츠.",
+   "ko": "안 웃어. 이건 화난 얼굴이야.",
+   "note": "dühös arc = 화난 얼굴",
+   "tags": [],
+   "lemmas": [
+    [
+     "mosolygok",
+     "mosolyog",
+     ""
+    ],
+    [
+     "dühös",
+     "dühös",
+     "뒤회시"
+    ],
+    [
+     "arc",
+     "arc",
+     "어르츠"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Akkor nagyon szép vagy, amikor dühös vagy.",
+   "rd": "어꼬르 너죤 쎄프 버지, 어미코르 뒤회시 버지.",
+   "ko": "그럼 넌 화났을 때 정말 예쁘네.",
+   "note": "amikor dühös vagy = 네가 화났을 때",
+   "tags": [],
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "nagyon",
+     "nagyon",
+     "너존"
+    ],
+    [
+     "szép",
+     "szép",
+     "쎕"
+    ],
+    [
+     "dühös",
+     "dühös",
+     "뒤회시"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Na jó, megbocsátok. De te fizeted a vacsorát!",
+   "rd": "너 요, 멕보차톡. 데 테 피제테드 어 버초라트!",
+   "ko": "좋아, 용서할게. 대신 저녁은 네가 사!",
+   "note": "megbocsátok = 용서할게",
+   "tags": [
+    "expr:megbocsátok",
+    "expr:te fizeted a vacsorát"
+   ],
+   "lemmas": [
+    [
+     "Na",
+     "na",
+     "너"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ],
+    [
+     "megbocsátok",
+     "megbocsát",
+     "메그보차트"
+    ],
+    [
+     "fizeted",
+     "fizet",
+     "피제트"
+    ],
+    [
+     "vacsorát",
+     "vacsora",
+     "버초라"
+    ]
+   ]
+  }
+ ],
+ "genders": {
+  "A": "male",
+  "B": "female"
+ },
+ "keys": [
+  {
+   "hu": "ne haragudj, hogy késtem",
+   "ko": "늦어서 미안해",
+   "note": "약속에 늦어 사과할 때 쓴다."
+  },
+  {
+   "hu": "sokáig vártál",
+   "ko": "오래 기다렸어",
+   "note": "기다린 사람에게 물을 때 쓴다."
+  },
+  {
+   "hu": "mondom",
+   "ko": "말했잖아",
+   "note": "같은 말을 되풀이할 때 쓴다."
+  },
+  {
+   "hu": "futottam idáig",
+   "ko": "여기까지 뛰어왔어",
+   "note": "서둘러 왔다고 할 때 쓴다."
+  },
+  {
+   "hu": "nagyon haragszol",
+   "ko": "많이 화났어",
+   "note": "상대 기분을 살피며 물을 때 쓴다."
+  },
+  {
+   "hu": "megbocsátok",
+   "ko": "용서할게",
+   "note": "사과를 받아 줄 때 쓴다."
+  },
+  {
+   "hu": "te fizeted a vacsorát",
+   "ko": "저녁은 네가 사",
+   "note": "벌로 한턱내라고 할 때 쓴다."
+  }
+ ],
+ "dict": [
+  "Réka! Ne haragudj, hogy késtem.",
+  "Nem jött a busz, aztán futottam idáig.",
+  "Na jó, megbocsátok. De te fizeted a vacsorát!"
+ ],
+ "new": true
+}
