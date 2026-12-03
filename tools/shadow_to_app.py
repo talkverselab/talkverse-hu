@@ -11,6 +11,7 @@
 import glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, f'{R}/tools')
 import hu_dialogue as H
+PK = json.load(open(f'{R}/data/review/gem_shadow/picks.json', encoding='utf-8'))
 FREE = {'l1_chat_10', 'l1_chat_12', 'l1_chat_13', 'l1_chat_14', 'l1_chat_15'}
 MALE = {'Bence', 'Máté', 'Dávid'}
 lex = json.load(open(H.LEX, encoding='utf-8'))['words']; lem = H.lemmas_of(lex); new = {1: [], 2: []}
@@ -28,6 +29,7 @@ for f in sorted(glob.glob(f'{R}/data/review/gem_shadow/final/*.md')):
     e['b'] = names[0] if names else 'Anna'; e['expressions'] = '; '.join(k['hu'] for k in keys); e['emoji'] = '💬' if isl == 'chat' else '💞'
     d = H.to_json(e, lem); d['id'] = eid; d['speakers']['A'] = 'John'; d['genders'] = {'A': 'male', 'B': 'male' if e['b'] in MALE else 'female'}
     d['keys'] = keys; d['dict'] = dic; d['new'] = True
+    d['written_by'] = 'cg' if any(v and v[0] != 0 for v in PK.get(eid, {}).values()) else 'c'  # 글쓴이 표시(화면에는 안 보임)
     if eid in FREE: d = {**{k: d[k] for k in ('id', 'region')}, 'free': True, **{k: v for k, v in d.items() if k not in ('id', 'region')}}
     p = f'{R}/assets/data/dialogues/R{lv}/{isl}/{eid}.json'; os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); new[lv].append(eid)
