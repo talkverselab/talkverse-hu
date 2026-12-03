@@ -77,7 +77,7 @@ class _SheetState extends State<_Sheet> {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text('${l.word} · ${l.wordKo}', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c)),
                   const SizedBox(height: 4),
-                  Text('IPA [${l.ipa}] · ${tr('한글')} ${l.kor}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
+                  Text(UiLang.code == 'ko' ? 'IPA [${l.ipa}] · 한글 ${l.kor}' : 'IPA [${l.ipa}]', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   const SizedBox(height: 2),
                   InkWell(
                     onTap: () => TtsService.instance.speak(l.name),

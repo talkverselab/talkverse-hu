@@ -89,7 +89,8 @@ class ProfileScreen extends StatelessWidget {
                   title: tr('화면 언어'),
                   subtitle: '${UiLang.nameOf(UiLang.code)} — ${tr('탭해서 변경')}',
                   onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const UiLangSelectScreen()))),
-              _SettingItem(
+              if (UiLang.code == 'ko')
+                _SettingItem(
                   icon: Icons.subtitles_outlined,
                   title: tr('한글독음'),
                   subtitle: on ? tr('표시') : tr('미표시'),

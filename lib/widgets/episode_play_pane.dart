@@ -42,7 +42,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   bool _playing = false;
   double _rate = 1.0; // 0.75 / 1.0 / 1.25
   bool _showGloss = false;
-  bool get _showRd => KoReadingPrefs.show.value; // 전역 독음 토글(기본 미표시)
+  bool get _showRd => KoReadingPrefs.show.value && UiLang.code == 'ko'; // 전역 독음 토글(기본 미표시)
   void _onRd() {
     if (mounted) setState(() {});
   }
