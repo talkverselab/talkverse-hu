@@ -81,7 +81,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Future<void> _exam() async {
     final c = _st.course!;
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    // 잠긴 편(편 파일에 free 가 없고 이용권도 없음)은 정규과정에서도 빼고 고른다 — 무료 단계로 들어와 전편이 열리지 않게(12-03).
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where((d) => !CurriculumService.locked(CurriculumService.dialogueFree(d))).toList();
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed)]..shuffle();
@@ -285,7 +286,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ];
     }
     if (_picking || c == null) return _picker();
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    // 잠긴 편(편 파일에 free 가 없고 이용권도 없음)은 정규과정에서도 빼고 고른다 — 무료 단계로 들어와 전편이 열리지 않게(12-03).
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where((d) => !CurriculumService.locked(CurriculumService.dialogueFree(d))).toList();
     final lv = _st.level!;
     return [
       Row(children: [
