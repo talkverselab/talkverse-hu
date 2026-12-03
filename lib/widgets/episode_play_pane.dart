@@ -440,7 +440,7 @@ class _ControlBar extends StatelessWidget {
       ValueListenableBuilder<bool>(valueListenable: HuSuffixes.show, builder: (_, on, _) => chip('접미사', on, () => HuSuffixes.show.value = !on)), // 헝가리어 강점 칸(UX 시안 01)
       if (hasGloss) chip('단어 뜻', showGloss, onGloss), // 헝가리어 데이터엔 아직 단어 뜻 칸이 없다
       if (hasRd) chip('독음', showRd, onRd),
-      chip('한국어', showKo, onKo),
+      chip(UiLang.code == 'ko' ? '한국어' : tr('뜻'), showKo, onKo),
     ]);
     final speed = Row(mainAxisSize: MainAxisSize.min, children: [
       Text(tr('속도'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),
