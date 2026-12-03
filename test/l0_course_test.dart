@@ -59,8 +59,8 @@ void main() {
     t.view.physicalSize = const Size(360, 740);
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
+    L0Data.setForTest(all); // 원고 읽기(서버 원고·파일)는 화면 시험의 가짜 시간에서 멈추므로 읽어 둔 것을 끼운다
     await t.pumpWidget(const MaterialApp(home: L0CourseScreen()));
-    await t.runAsync(() => L0Data.load());
     await t.pumpAndSettle();
     expect(find.byKey(const ValueKey('l0-day-1')), findsOneWidget);
     await t.pumpWidget(const MaterialApp(home: L0DayScreen(day: 2)));

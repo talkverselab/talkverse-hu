@@ -7,8 +7,8 @@ import 'package:hungarian_universe/services/usage.dart';
 
 /// 화면 이름(12-01)과 열람 기록 문구·화면 목록(USAGE_LOG.md).
 void main() {
-  test('절벽 구간 이름 L0A·L0B·L1·L2·L3, 그 밖의 값은 그대로', () {
-    expect(['R1', 'R2', 'R3', 'R4', 'R5', 'C', 'EXT'].map(cliffLabel), ['L0A', 'L0B', 'L1', 'L2', 'L3', 'C', 'EXT']);
+  test('절벽 구간 이름 L0·L1·L2·L3(앞 두 구간은 L0 하나), 그 밖의 값은 그대로', () {
+    expect(['R1', 'R2', 'R3', 'R4', 'R5', 'C', 'EXT'].map(cliffLabel), ['L0', 'L0', 'L1', 'L2', 'L3', 'C', 'EXT']);
     expect(['R1', 'R4', 'R5'].map(levelLabel), ['L1', 'L4', 'R5']);
     expect(['L1', 'L10', 'x'].map(senseLabel), ['S1', 'S10', 'x']);
   });

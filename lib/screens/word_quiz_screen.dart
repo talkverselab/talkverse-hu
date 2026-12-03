@@ -2,14 +2,13 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/cliff.dart';
-import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
+import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 
 /// 단어 퀴즈 복습 — 일본어앱 「외국어 단어 퀴즈」(빌드 110, 2026-11-18 전달)를 헝가리어 단어 복습으로 옮김.
@@ -52,7 +51,7 @@ class WordQuizHomeScreen extends StatelessWidget {
   const WordQuizHomeScreen({super.key});
 
   static Future<List<GQWord>> words(int stage) async {
-    final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/cliff_words_hu.json'))) as Map<String, dynamic>;
+    final j = json.decode(await ScriptSync.instance.load('freq/cliff_words_hu.json')) as Map<String, dynamic>;
     final keep = const [{'R1'}, {'R1', 'R2'}, {'R1', 'R2', 'R3'}][stage];
     return [
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>())
@@ -62,7 +61,7 @@ class WordQuizHomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final stages = [(tr('핵심'), cliffLabel('R1')), (tr('중급까지'), '${cliffLabel('R1')}~${cliffLabel('R2')}'), (tr('전체'), '${cliffLabel('R1')}~${cliffLabel('R3')}')];
+    final stages = [(tr('핵심'), '1-${Cliff.ends[0]}'), (tr('중급까지'), cliffLabel('R2')), (tr('전체'), '${cliffLabel('R1')}~${cliffLabel('R3')}')];
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(tr('단어 퀴즈'))),

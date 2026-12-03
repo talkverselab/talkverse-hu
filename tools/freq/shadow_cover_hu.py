@@ -8,7 +8,7 @@ from hu_morph_cliff import split2, WORD  # noqa: E402
 G = f'{R}/data/review/gem_shadow'
 W = [r['word'] for r in csv.DictReader(open(f'{R}/data/freq/hu_morph_freq.csv', encoding='utf-8'))]
 KEEP = set(json.load(open(f'{R}/data/freq/hu_morph_info.json', encoding='utf-8'))['keep'])
-Z = [('L0A', 1, 69), ('L0B', 70, 93), ('L1', 94, 401), ('L2', 402, 652), ('L3', 653, 1153)]
+Z = [('L0', 1, 93), ('L1', 94, 401), ('L2', 402, 652), ('L3', 653, 1153)]
 args = [a for a in sys.argv[1:] if not a.startswith('--') and a not in dict((z[0], 1) for z in Z)]
 dirs = args or ([f'{G}/final'] if glob.glob(f'{G}/final/*.md') else [f'{G}/claude_base', f'{G}/gemini_written'])
 seen = set(); eps = 0

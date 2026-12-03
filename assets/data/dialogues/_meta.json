@@ -27,8 +27,8 @@
  },
  "characters_canonical": {
   "A": {
-   "name": "Minjun",
-   "role": "한국인 학습자(남)",
+   "name": "John",
+   "role": "외국인 학습자(남)",
    "gender": "male"
   },
   "B": {

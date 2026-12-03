@@ -1,15 +1,14 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
-import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
+import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import '../services/usage.dart';
 
@@ -26,9 +25,15 @@ class L0Data {
   static const perDay = 20;
   static const asset = 'assets/data/sentences/hu_l0_sentences.json';
   static Future<List<L0Item>>? _f;
+  static void clear() => _f = null;
+
+  /// 시험용 — 읽어 둔 문장을 바로 끼운다(파일·서버를 거치지 않게).
+  @visibleForTesting
+  static void setForTest(List<L0Item> items) => _f = Future.value(items);
   static Future<List<L0Item>> load() =>
       // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
-      _f ??= rootBundle.load(assetPath(asset)).then((b) => parse(utf8.decode(b.buffer.asUint8List())));
+      // 서버 원고가 있으면 그것, 없으면 앱 안 것(ScriptSync) — L0 문장을 빌드 없이 고칠 수 있게.
+      _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
 
   static List<L0Item> parse(String raw) => [
         for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)

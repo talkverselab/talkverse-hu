@@ -16,9 +16,9 @@ class Cliff {
   }
 }
 
-/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 2026-12-01 — 「L0 자주 쓰는 문장」 과정이 앞 두 구간을 덮어 둘을 L0A·L0B 로).
-/// 내부 키·단어장 lv·편 id·경로는 R1~R5 그대로. 그 밖의 값(C·EXT)은 그대로 돌려준다.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 화면 이름: 절벽 구간 R1~R5 → L0·L0·L1·L2·L3 — 앞 두 구간(옛 L0A·L0B)은 L0 하나로 보인다(사용자 2026-12-03 「L0A L0B -> L0로 통합」).
+/// 내부 키·단어장 lv·편 id·경로·학습 기록은 R1~R5 그대로(기록을 잃지 않게). 그 밖의 값(C·EXT)은 그대로 돌려준다.
+const kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3'];
 String cliffLabel(String region) {
   final m = RegExp(r'^R([1-5])$').firstMatch(region);
   return m == null ? region : kCliffNames[int.parse(m.group(1)!) - 1];

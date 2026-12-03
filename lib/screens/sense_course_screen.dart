@@ -1,9 +1,9 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import '../core/cliff.dart';
 import '../services/usage.dart';
 import '../services/script_sync.dart';
+import 'package:http/http.dart' as http;
 import 'package:video_player/video_player.dart';
 
 import '../core/l10n.dart';
@@ -25,6 +25,9 @@ const _kAsset = 'assets/data/grammar/sense_course.json';
 
 class SenseCourse {
   static Map<String, dynamic>? _cache;
+
+  /// 서버 원고가 새로 들어오면 읽어 둔 것을 버린다 — 새로 올라온 회차가 앱을 다시 켜지 않아도 보이게(12-03, vi 와 같게).
+  static void clear() => _cache = null;
   static Future<Map<String, dynamic>> load() async =>
       // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
       _cache ??= prune(json.decode(await ScriptSync.instance.load(_kAsset.substring('assets/data/'.length))) as Map<String, dynamic>);
@@ -133,7 +136,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${senseLabel('${lv['id']}')}  ${lv['title']}',
+        child: Text('S${sensePos(all, lv)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -261,7 +264,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${senseLabel('${lv['id']}')} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -371,7 +374,9 @@ class _Memorize extends StatelessWidget {
     const koStyle = TextStyle(fontSize: 14, color: AppColors.sumi, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       // 영상이 있을 때만 보인다 — 빈 「영상 준비 중」 칸은 심사에서 미완성으로 보여 숨김(2026-11-22 uk 공지)
-      if (video.isNotEmpty) ...[LessonVideo(url: video), const SizedBox(height: 12)],
+      // 영상 자리 = 원고의 video(서버 파일 이름 「sense_L3」 또는 전체 주소)가 먼저, 없으면 회차 id 에서(sense_L<급>.mp4).
+      // 서버에 올리기만 하면 새 빌드 없이 보이고, 없으면 칸째 숨긴다(12-03, vi 와 같게).
+      _ServerLessonVideo(key: ValueKey('sense-video-${lesson['id']}-$video'), lessonId: (lesson['id'] as String?) ?? '', video: video),
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
@@ -418,6 +423,64 @@ class _Memorize extends StatelessWidget {
 }
 
 /// 회차 영상 — 주소가 있을 때만 부른다(비었으면 화면에서 뺌). 주소가 비면 「영상 준비 중」 칸, 있으면 서버에서 바로 틀기(앱에 넣지 않는다). 탭 = 재생/멈춤.
+/// 화면에 보이는 세션 번호 = 원고에 놓인 차례(1부터). 서버 원고에서 차례를 바꾸거나 새 세션을 끼워도 번호가 차례대로 붙는다.
+int sensePos(List<(Map<String, dynamic>, Map<String, dynamic>)> all, Map<String, dynamic> lv) {
+  final ids = <String>[];
+  for (final e in all) {
+    final id = '${e.$1['id']}';
+    if (!ids.contains(id)) ids.add(id);
+  }
+  return ids.indexOf('${lv['id']}') + 1;
+}
+
+/// 서버의 정해진 자리에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
+class _ServerLessonVideo extends StatefulWidget {
+  final String lessonId; // 'L3-talk'
+  final String video; // 원고의 video — 서버 파일 이름 또는 전체 주소(비면 id 에서)
+  const _ServerLessonVideo({super.key, required this.lessonId, this.video = ''});
+
+  static const _root = 'https://auth.talkverse.uk/art/video/hu/';
+
+  static String? urlFor(String lessonId, [String video = '']) {
+    if (video.startsWith('http')) return video;
+    if (video.isNotEmpty) return '$_root${video.endsWith('.mp4') ? video : '$video.mp4'}';
+    final m = RegExp(r'^L(\d+)-talk$').firstMatch(lessonId);
+    return m == null ? null : '${_root}sense_L${m.group(1)}.mp4';
+  }
+
+  @override
+  State<_ServerLessonVideo> createState() => _ServerLessonVideoState();
+}
+
+class _ServerLessonVideoState extends State<_ServerLessonVideo> {
+  String? _url;
+
+  @override
+  void initState() {
+    super.initState();
+    final u = _ServerLessonVideo.urlFor(widget.lessonId, widget.video);
+    if (u == null) return;
+    () async {
+      try {
+        // 서버가 영상을 오래 캐시로 내려 주므로, 물어볼 때는 시각을 붙여 캐시를 피하고
+        // 재생 주소에는 파일의 지문(etag)을 붙인다 — 영상을 바꿔 올리면 주소가 달라져 새 영상이 나온다.
+        final r = await http.head(Uri.parse('$u?t=${DateTime.now().millisecondsSinceEpoch ~/ 60000}')).timeout(const Duration(seconds: 6));
+        if (r.statusCode == 200) {
+          final tag = (r.headers['etag'] ?? r.headers['content-length'] ?? '').replaceAll(RegExp(r'[^A-Za-z0-9]'), '');
+          if (mounted) setState(() => _url = tag.isEmpty ? u : '$u?v=${tag.length > 12 ? tag.substring(0, 12) : tag}');
+        }
+      } catch (_) {}
+    }();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final url = _url;
+    if (url == null) return const SizedBox.shrink();
+    return Padding(padding: const EdgeInsets.only(bottom: 12), child: LessonVideo(url: url));
+  }
+}
+
 class LessonVideo extends StatefulWidget {
   final String url;
   const LessonVideo({super.key, required this.url});

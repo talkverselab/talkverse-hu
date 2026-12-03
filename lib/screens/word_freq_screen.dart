@@ -1,14 +1,13 @@
 import 'dart:convert';
-import '../core/embed_env.dart';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
+import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import '../widgets/word_art_thumb.dart';
 
@@ -33,8 +32,8 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     const e = Cliff.ends;
     return {
       'ALL': _Region(tr('전체'), AppColors.sumi),
-      'R1': _Region('${cliffLabel('R1')} · 1-${e[0]}', AppColors.beni),
-      'R2': _Region('${cliffLabel('R2')} · ${e[0] + 1}-${e[1]}', AppColors.beniLight),
+      'R1': _Region('${cliffLabel('R1')} · 1-${e[1]}', AppColors.beni), // L0 = 앞 두 구간을 하나로 보여 준다(12-03)
+      'R2': _Region('${cliffLabel('R2')} · 1-${e[1]}', AppColors.beni),
       'R3': _Region('${cliffLabel('R3')} · ${e[1] + 1}-${e[2]}', AppColors.kinDeep),
       'R4': _Region('${cliffLabel('R4')} · ${e[2] + 1}-${e[3]}', AppColors.matcha),
       'R5': _Region('${cliffLabel('R5')} · ${e[3] + 1}-${Cliff.cap}', AppColors.muted),
@@ -49,7 +48,8 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   }
 
   Future<List<Map<String, dynamic>>> _read(String asset) async {
-    final j = json.decode(await rootBundle.loadString(assetPath(asset))) as Map<String, dynamic>;
+    // 서버 원고가 있으면 그것, 없으면 앱 안 것 — 절벽 낱말을 빌드 없이 고칠 수 있게.
+    final j = json.decode(await ScriptSync.instance.load(asset.substring('assets/data/'.length))) as Map<String, dynamic>;
     return (j['words'] as List).cast<Map<String, dynamic>>();
   }
 

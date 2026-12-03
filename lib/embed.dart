@@ -8,7 +8,9 @@ import 'data/account.dart';
 import 'data/db/app_database.dart';
 import 'data/db/seed_loader.dart';
 import 'data/purchase.dart';
+import 'screens/l0_course_screen.dart' show L0Data;
 import 'screens/main_screen.dart';
+import 'screens/sense_course_screen.dart' show SenseCourse;
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
 import 'services/content_sync.dart';
@@ -58,8 +60,16 @@ Future<void> embedInit({bool standalone = false}) async {
   ]);
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(일본어앱 빌드 114, 2026-11-18 전달).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
+  // 원고가 뒤늦게 들어와도 읽어 둔 언어감각·L0 문장을 버리고 다시 읽는다(12-03, vi 와 같게).
+  final script = ScriptSync.instance.refresh().then((changed) {
+    if (changed) {
+      SenseCourse.clear();
+      L0Data.clear();
+    }
+    return changed;
+  });
   try {
-    await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
+    await script.timeout(ScriptSync.startupWait);
   } catch (_) {}
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;

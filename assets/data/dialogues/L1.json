@@ -14,7 +14,7 @@
  },
  "characters": {
   "A": {
-   "name": "Minjun",
+   "name": "John",
    "role": "",
    "gender": "male"
   },
@@ -35,9 +35,9 @@
     {
      "num": 1,
      "speaker": "A",
-     "es": "Szia! Minjun vagyok. És te?",
-     "rd": "씨어! 민준 버죡. 에시 테?",
-     "ko": "안녕! 나는 민준이야. 너는?",
+     "es": "Szia! John vagyok. És te?",
+     "rd": "씨어! 존 버죡. 에시 테?",
+     "ko": "안녕! 나는 존이야. 너는?",
      "note": "vagyok = 나는 ~이다",
      "tags": [
       "draft"
@@ -86,9 +86,9 @@
     {
      "num": 3,
      "speaker": "A",
-     "es": "Koreából jövök. Magyarul tanulok.",
-     "rd": "코레아볼 요뵈크. 머져룰 터눌록.",
-     "ko": "한국에서 왔어. 헝가리어 배우고 있어.",
+     "es": "Egy másik országból jövök. Magyarul tanulok.",
+     "rd": "에지 마식 오르싹볼 요뵉. 머져룰 터눌록.",
+     "ko": "다른 나라에서 왔어. 헝가리어 배우고 있어.",
      "note": "-ból = ~에서",
      "tags": [
       "draft"
@@ -1069,9 +1069,9 @@
     {
      "num": 8,
      "speaker": "B",
-     "es": "Jó éjszakát, Minjun. Szia!",
-     "rd": "요 에이써카트, 민준. 씨어!",
-     "ko": "잘 자, 민준. 안녕!",
+     "es": "Jó éjszakát, John. Szia!",
+     "rd": "요 에이써카트, 존. 씨어!",
+     "ko": "잘 자, 존. 안녕!",
      "note": "szia = 안녕(양쪽)",
      "tags": [
       "draft"

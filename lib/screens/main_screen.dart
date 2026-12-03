@@ -198,7 +198,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            tr('한국 학습자, 오늘도 시작해요'),
+                            tr('오늘도 한 걸음 시작해요'),
                             style: TextStyle(
                               fontSize: 13,
                               color: AppColors.tintaLight,
@@ -427,7 +427,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const SentenceFlashcardScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: 'L0A~L3', badge: 'F', color: AppColors.magyar,
+        _MenuItem(label: tr('절벽 단어'), sub: 'L0~L3', badge: 'F', color: AppColors.magyar,
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('단어 카드'), sub: 'Kártyák', badge: 'R', color: AppColors.gualdaDeep,
           builder: (_) => const WordFlashcardScreen()),

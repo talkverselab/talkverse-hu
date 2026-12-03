@@ -150,8 +150,10 @@
 "dialogues/R3/work/r3_work_b3.json": "5bf920c17638",
 "dialogues/R3/work/r3_work_b4.json": "24686368e1e8",
 "dialogues/R3/work/r3_work_c1.json": "8690ba58a520",
-"grammar/lesson1.json": "669c384fab3e",
-"grammar/sense_course.json": "d437aeef222e"
+"freq/cliff_words_hu.json": "4e65fa94e19d",
+"grammar/lesson1.json": "ad7932fc6fa0",
+"grammar/sense_course.json": "d437aeef222e",
+"sentences/hu_l0_sentences.json": "343a17f96f4c"
 },
-"rev": 11
+"rev": 12
 }

@@ -34,10 +34,10 @@ class AboutScreen extends StatelessWidget {
           _Para(tr('말뭉치 — 헝가리어 영화·드라마 대사 자막 표본 약 69만 줄(약 400만 토큰). 기호·숫자는 뺐습니다.')),
           _Para(tr('나누기 — 낱말은 기본형으로 모으고, 격 접미사(모음조화 짝은 하나로)·소유 접미사·복수 -k·동사 어미는 각각 따로 셉니다. 기본형 변환과 규칙으로 나눈 근사치입니다.')),
           _Para(tr('빈도 — 각 항목의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.')),
-          _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 L0A·L0B·L1·L2 의 끝. 80% 밖은 L3. 이 네 비율은 Talkverse 19개 언어 공통 기준입니다(2026-11-03).')),
+          _Para(tr('구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 네 비율은 Talkverse 19개 언어 공통 기준입니다(2026-11-03).')),
           const SizedBox(height: 18),
           _H(tr('3. 앱에서 쓰는 곳')),
-          _Para(tr('절벽 단어 — L0A→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
+          _Para(tr('절벽 단어 — L0→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
           _Para(tr('회화 — 문장의 낱말을 누르면 단어창이, 길게 누르면 접미사 시트가 열립니다.')),
           const SizedBox(height: 24),
           const BandDivider(),
@@ -85,14 +85,15 @@ class _CliffTable extends StatelessWidget {
   const _CliffTable();
 
   static const _pct = ['55%', '60%', '70%', '80%', '${Cliff.capPct}%'];
-  static const _colors = [AppColors.beni, AppColors.beniLight, AppColors.kinDeep, AppColors.matcha, AppColors.muted];
+  static const _colors = [AppColors.beni, AppColors.kinDeep, AppColors.matcha, AppColors.muted];
 
   @override
   Widget build(BuildContext context) {
     final rows = <(String, String, int, String)>[];
     var prev = 0;
     final ends = [...Cliff.ends, Cliff.cap];
-    for (var i = 0; i < 5; i++) {
+    for (var i = 1; i < 5; i++) {
+      // L0 = 앞 두 구간(55%·60%)을 한 줄로(12-03)
       rows.add((kCliffNames[i], '${prev + 1}-${ends[i]}', ends[i] - prev, _pct[i]));
       prev = ends[i];
     }
@@ -102,11 +103,11 @@ class _CliffTable extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.fromLTRB(12, 12, 12, 6),
           child: Row(children: [
-            for (var i = 0; i < 5; i++)
+            for (var i = 0; i < 4; i++)
               Expanded(
                 child: Container(
                   height: 10,
-                  margin: EdgeInsets.only(right: i < 4 ? 2 : 0),
+                  margin: EdgeInsets.only(right: i < 3 ? 2 : 0),
                   decoration: BoxDecoration(color: _colors[i], borderRadius: BorderRadius.circular(2)),
                 ),
               ),

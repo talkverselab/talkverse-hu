@@ -22,9 +22,9 @@
    "stage": 1,
    "examples": [
     {
-     "tl": "Minjun vagyok.",
-     "rd": "민준 버죡.",
-     "ko": "나는 민준이야."
+     "tl": "John vagyok.",
+     "rd": "존 버죡.",
+     "ko": "나는 존이야."
     },
     {
      "tl": "Diák vagyok.",
@@ -75,9 +75,9 @@
      "ko": "어디에서 왔어?"
     },
     {
-     "tl": "Koreából jövök.",
-     "rd": "코레아볼 요뵈크.",
-     "ko": "한국에서 왔어."
+     "tl": "Egy másik országból jövök.",
+     "rd": "에지 마식 오르싹볼 요뵉.",
+     "ko": "다른 나라에서 왔어."
     },
     {
      "tl": "Ő Szegedről jön.",
