@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: Zsófi가 작은 비밀을 털어놓고, John도 하나를 털어놓는다.
+
+1. A: Min gondolkodsz? Nagyon csendes lettél.  (무슨 생각 해? 엄청 조용해졌네.)
+2. B: Elmondjak neked egy titkot?  (비밀 하나 말해 줄까?)
+3. A: Persze! Nem mondom el senkinek, egy szót sem.  (그럼! 아무한테도 말 안 해, 한마디도.)
+4. B: De tényleg ne! Ígérd meg!  (진짜 하지 마! 약속해!)
+5. A: Megígérem. Na, mi a titok?  (약속할게. 자, 비밀이 뭐야?)
+6. B: Félek a sötéttől. Még most is égve hagyom a lámpát.  (난 어둠이 무서워. 지금도 불을 켜 놓고 자.)
+7. A: Tényleg? Ez nagyon aranyos.  (정말? 그거 되게 귀엽다.)
+8. B: Nem aranyos, hanem ciki! Már felnőtt vagyok.  (귀여운 게 아니라 창피한 거야! 나 어른인데.)
+9. A: Akkor én is mondok egyet, hogy ne legyél egyedül.  (그럼 나도 하나 말할게, 너 혼자가 아니게.)
+10. B: Hát, csak mondd már!  (자, 얼른 말해 봐!)
+11. A: Én még mindig a plüssmacimmal alszom.  (난 아직도 곰 인형이랑 자.)
+12. B: Jó, akkor mindketten cikik vagyunk. Ez megnyugtat.  (좋아, 그럼 우리 둘 다 창피하네. 그게 위로가 돼.)
+
+핵심 표현:
+key: min gondolkodsz | 무슨 생각 해 | 상대가 생각에 잠겨 있을 때 쓴다.
+key: elmondjak neked egy titkot | 비밀 하나 말해 줄까 | 비밀을 꺼내기 전에 쓴다.
+key: nem mondom el senkinek | 아무한테도 말 안 해 | 비밀을 지키겠다고 할 때 쓴다.
+key: ígérd meg | 약속해 | 약속을 받아낼 때 쓴다.
+key: ez nagyon aranyos | 그거 정말 귀엽다 | 상대의 말이나 행동이 귀여울 때 쓴다.
+key: még mindig | 아직도 | 지금까지 계속 그렇다고 할 때 쓴다.
+key: ez megnyugtat | 마음이 놓여 | 걱정이 풀렸을 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_21
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

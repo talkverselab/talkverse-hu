@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Már alszol?", "Már alapsz?"],
+  "2": ["Még sem. Te miért nem alszol?", "Nem még. Te miért vagy ébredt?"],
+  "3": ["Unalommártok nélküled. Túl csendes itt."], ["Unatkozom, mert nincs itt velőm. Ilyen csend van a lakásban."],
+  "4": ["De egész nap együtt voltunk!", "Hiszen egész nap együtt töltöttük a napot!"],
+  "5": ["Tudom, de azért furcsa most egyedül lenni.", "Épp ezért érzek ilyen furcsán most, hogy egyedül vagyok."],
+  "6": ["Nálom is túl csendes minden.", "Én is úgy érzem, túl nagy a csend."],
+  "7": ["Mi foglalkoztat most?", "Mit csinálsz épp?"],
+  "8": ["Csak fekszem és bámulom a plafont. Brutálisan izgalmas.", "Fekszem és nézem a mennyezetet. Nagyon pörgős."],
+  "9": ["Én is. Az enyém is fehér.", "Én is. Fehér a plafonom."],
+  "10": ["Az enyém is. Nézd, mennyi közös pontunk van.", "Az enyém is. Látod, mennyire hasonlítunk."],
+  "11": ["Na jó, aludj már. Jó éjjel!", "Na, menj már aludni. Jó éjszakát!"],
+  "12": ["Jó éjt. De ne tedd le még a mobilt.", "Szia, jó éjt. De maradj még online."]
+}
+```

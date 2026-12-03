@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Szia! Hogy vagy ott messze?",
+  "Jól, csak nagyon hiányzol.",
+  "Te is nekem. Hány nap van még hátra?",
+  "Négy. Minden reggel megszámolom.",
+  "Én is számolom. Tegnap még öt volt.",
+  "Tudom. Lassan megy az idő nélküled.",
+  "Mit csinálsz, amikor hiányzom?",
+  "Megnézem a képeinket. És te?",
+  "Én elolvasom a régi üzeneteidet.",
+  "Azokat is, amikben hibásan írtam a nevedet?",
+  "Azokat a legjobban. Azokon mindig nevetek.",
+  "Még négy nap. Aztán nem engedlek el sehova."
+ ],
+ "var": {
+  "1": [
+   "Szia! Hogy goes ott messze?",
+   "Szia! Mi a helyzet ott távol"
+  ],
+  "2": [
+   "Jól vagyok, csak nagyon hiányzol.",
+   "Oké minden, csak nagyon hiányzol"
+  ],
+  "3": [
+   "Én is téged. Hány nap van még?",
+   "Nekem is. Mennyi idő van még hátra?"
+  ],
+  "4": [
+   "Négy. Minden reggel lemérném.",
+   "Négy. Minden reggel megszámolom őket"
+  ],
+  "5": [
+   "Én is. Tegnap még öt volt.",
+   "Én is számolom. Tegnap még öt nap volt"
+  ],
+  "6": [
+   "Tudom. Nélküled nagyon lassú az idő.",
+   "Tiszem. Haltingan megy az idő nélküled"
+  ],
+  "7": [
+   "Mit csinálsz, ha hiányzom?",
+   "Mit csinálsz akkor, amikor hiányzom?"
+  ],
+  "8": [
+   "Nézegedem a képeinket. És te?",
+   "A képeinket nézem. Te mit?"
+  ],
+  "9": [
+   "Én a régi üzeneteidet olvasom.",
+   "Én átolvasom a régi üzeneteidet"
+  ],
+  "10": [
+   "Azokat is, amikor elírtam a nevedet?",
+   "Azokat is, amikben elírtam a nevedet?"
+  ],
+  "11": [
+   "Azokat a leginkább. Mindig nevetek rajtuk.",
+   "Azokat a legjobban. Mindig nevetszem azokon"
+  ],
+  "12": [
+   "Még négy nap, aztán már nem engedlek el.",
+   "Még négy nap, utána már sehova nem engedlek"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Felhívhatlak ma este?", "Beszélnénk ma este telefonon?"],
+  "2": ["Sajnos ma későre végzek, csak tizenegykor tudnék.", "Bocs, ma csak későn szabadulok, talán tizenegykor."],
+  "3": ["Semmi baj, megvárlak.", "Áldtomban is megvárlak, nem gond."],
+  "4": ["De holnap korán kell kelned.", "De neked reggel korán kell kelned."],
+  "5": ["Tudom, de mégis szeretném hallani a hangodat.", "Értem, de nagyon szeretnék beszélni veled."],
+  "6": ["Csak öt percem lesz, mert teljesen elfáradok.", "Csak öt percig tudok majd, mert nagyon lesznek rám a fáradságok."],
+  "7": ["Öt perc is elég lesz.", "Kégy ér elég."],
+  "8": ["Biztos benne? Nem alszol el addig?", "Biztos vagy? Nem fogsz elaludni közben?"],
+  "9": ["Iszom egy kávét. Vagy inkább kettőt.", "Kiszaladok egy kávét. Vagy kettőt."],
+  "10": ["Őr vagy, de örülök neki.", "Bolond vagy, de köszönem."],
+  "11": ["Akkor tizenegyre. Én hívjalak, vagy te?", "Oké, tizenegykor. Ki hív kinek?"],
+  "12": ["Én hívlak, amint kiszállok.", "Én hívlak, amint kilépek."]
+}
+```

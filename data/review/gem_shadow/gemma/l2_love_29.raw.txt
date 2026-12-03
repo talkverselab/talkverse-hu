@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Réka, menjünk el valahova nyáron!", "Réka, utazzunk el valahova a nyárban!"],
+  "2": ["Szuper ötlet! Én inkább a hegyekbe mennék.", "Jól van! Én a hegyekre gondoltam."],
+  "3": ["A hegyekbe? Én inkább a tengerre terveztem.", "Hegyekbe? Én inkább a tengerre gondoltam."],
+  "4": ["A tengernél túl forró van, meg túl sok a nép.", "Túl meleg a tengernél, és rengeteg ember van."],
+  "5": ["A hegyekben viszont egész nap sétálni kell.", "De a hegyekben egész nap gyalogolni kell."],
+  "6": [" pont ez a jó benne! Friss levegő, nyugalom.", "Éppen ez a lényege! Tiszta levegő, csend."],
+  "7": ["Én inkább pihenni akarok, nem hegyet mászni.", "Pihenni akarok, nem akarok hegyet mászni."],
+  "8": ["Szó conductivity akkor mi legyen? Nem utazunk?", "Akkor mi lesz? Maradunk otthon?"],
+  "9": ["Várj csak. Létezik olyan hely, ahol van tenger és hegy is?", "Tűz. Van olyan hely, ahol egyszerre van tenger és hegy?"],
+  "10": ["Persze, hogy van. Ez elég okos ötlet.", "Hát persze. Ez egész jó terv."],
+  "11": ["Akkor reggel te mászol, én meg alszom a parton.", "Szó resetting reggel te túrázol, én meg pihengetek a parton."],
+  "12": ["A délutánra meg együtt úszunk. Megegyeztünk!", "Délután meg együtt megyünk úszni. Oké?"]
+}
+```

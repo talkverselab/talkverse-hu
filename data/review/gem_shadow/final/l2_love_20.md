@@ -8,7 +8,7 @@ B | Ne gyere, mert még elkapod. | 오지 마, 옮을 수도 있어. | ne gyere 
 A | Nem érdekel. Van nálad tea? | 상관없어. 집에 차 있어? | nem érdekel = 상관없어
 B | Nincs. De komolyan, nem kell jönnöd. | 없어. 근데 진짜, 올 필요 없어. | nem kell jönnöd = 올 필요 없어
 A | Jól van. Akkor nem megyek. | 알겠어. 그럼 안 갈게. | akkor nem megyek = 그럼 안 갈게
-B | Ó. Oké. | 아. 알겠어. | oké = 알겠어
+B | Ó. Hát jó. | 아. 음, 그래. | hát jó = 음, 그래
 A | De most csalódott lettél, ugye? | 근데 지금 실망했지, 그렇지? | csalódott = 실망한
 B | Nem. Na jó, de. Egy picit. | 아니. 그래, 맞아. 조금. | na jó = 그래, 사실은
 A | Húsz perc múlva ott vagyok, hozok teát és levest. | 이십 분 뒤에 도착해, 차랑 수프 가져갈게. | húsz perc múlva = 이십 분 뒤에
@@ -23,4 +23,4 @@ key: siess, kérlek | 빨리 와 줘 | 서둘러 달라고 부탁할 때 쓴다.
 dict: Hát egy picit. Fáj a torkom, és lázam van.
 dict: Ne gyere, mert még elkapod.
 dict: Húsz perc múlva ott vagyok, hozok teát és levest.
-src: C G C G G C G G G C G C
+src: C G C G G C G C G C G C

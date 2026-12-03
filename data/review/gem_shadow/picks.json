@@ -1305,7 +1305,9 @@
    "mindent rám hagyott = 다 나한테 떠넘겼어"
   ],
   "5": [
-   2
+   2,
+   "mondd meg neki = 그 사람한테 말해",
+   "내일 그 사람한테 말해, 그러니까…"
   ],
   "6": [
    0
@@ -1374,9 +1376,9 @@
    "알겠어. 그럼 안 갈게."
   ],
   "8": [
-   1,
-   "oké = 알겠어",
-   "아. 알겠어."
+   "Ó. Hát jó.",
+   "hát jó = 음, 그래",
+   "아. 음, 그래."
   ],
   "9": [
    2,
@@ -1395,6 +1397,569 @@
   "12": [
    "Hozz citromot is, és siess, kérlek!",
    "siess, kérlek = 서둘러 줘"
+  ]
+ },
+ "l2_love_21": {
+  "1": [
+   "Min gondolkodsz? Nagyon csendes lettél.",
+   "min gondolkodsz = 무슨 생각 해",
+   "무슨 생각 해? 엄청 조용해졌네."
+  ],
+  "2": [
+   0,
+   "elmondjak neked egy titkot = 비밀 하나 말해 줄까"
+  ],
+  "3": [
+   "Persze! Nem mondom el senkinek, egy szót sem.",
+   "nem mondom el senkinek = 아무한테도 말 안 해",
+   "그럼! 아무한테도 말 안 해, 한마디도."
+  ],
+  "4": [
+   1
+  ],
+  "5": [
+   1,
+   "mi a titok = 비밀이 뭐야",
+   "약속할게. 자, 비밀이 뭐야?"
+  ],
+  "6": [
+   "Félek a sötéttől. Még most is égve hagyom a lámpát.",
+   "félek a sötéttől = 어둠이 무서워",
+   "난 어둠이 무서워. 지금도 불을 켜 놔."
+  ],
+  "7": [
+   "Tényleg? Ez nagyon aranyos.",
+   "ez nagyon aranyos = 그거 정말 귀엽다"
+  ],
+  "8": [
+   "Nem aranyos, hanem ciki! Már felnőtt vagyok.",
+   "ciki = 창피한"
+  ],
+  "9": [
+   1,
+   "mondok egyet = 하나 말할게",
+   "그럼 나도 하나 말할게, 너 혼자가 아니게."
+  ],
+  "10": [
+   2,
+   "mondd már = 얼른 말해",
+   "자, 얼른 말해 봐!"
+  ],
+  "11": [
+   0
+  ],
+  "12": [
+   1,
+   "ez megnyugtat = 그게 위로가 돼",
+   "좋아, 그럼 우리 둘 다 창피하네. 그게 위로가 돼."
+  ]
+ },
+ "l2_love_22": {
+  "1": [
+   0
+  ],
+  "2": [
+   1,
+   "nem fogsz rajtam nevetni = 나 보고 안 웃을 거지",
+   "와, 진지한 질문이네. 나 보고 안 웃을 거지?"
+  ],
+  "3": [
+   "Nem fogok. Komolyan, tényleg érdekel.",
+   "tényleg érdekel = 정말 궁금해",
+   "안 웃어. 진심으로, 정말 궁금해."
+  ],
+  "4": [
+   1,
+   "szeretnék egyszer = 언젠가 ~하고 싶어",
+   "언젠가 아주 작은 빵집을 열고 싶어."
+  ],
+  "5": [
+   2,
+   "de hiszen = 아니, ~잖아",
+   "빵집? 아니, 너 은행원이잖아!"
+  ],
+  "6": [
+   2,
+   "ezért mondtam = 그래서 말했잖아",
+   "나도 알아. 그래서 나 보고 웃지 말라고 했잖아."
+  ],
+  "7": [
+   "Nem nevetek, csak meglepődtem. Értesz a sütéshez?",
+   "értesz a sütéshez = 빵 구울 줄 알아",
+   "안 웃어, 그냥 놀랐어. 빵 구울 줄 알아?"
+  ],
+  "8": [
+   "Minden vasárnap sütök valamit. Még kicsi voltam, amikor a nagymamám megtanított.",
+   "minden vasárnap = 일요일마다",
+   "일요일마다 뭔가를 구워. 아주 어릴 때 할머니가 가르쳐 주셨어."
+  ],
+  "9": [
+   0
+  ],
+  "10": [
+   "Mert aggódom. Mi lesz, ha nem sikerül?",
+   "mi lesz, ha = ~하면 어떡해",
+   "걱정되니까. 잘 안 되면 어떡해?"
+  ],
+  "11": [
+   1
+  ],
+  "12": [
+   1,
+   "neked mindig jár = 너한테는 언제나 줄게"
+  ]
+ },
+ "l2_love_23": {
+  "1": [
+   "Mi a terved szombat estére?",
+   "mi a terved = 계획이 뭐야",
+   "토요일 저녁에 계획이 뭐야?"
+  ],
+  "2": [
+   "Találkozom a barátaimmal. Eljössz velem?",
+   "eljössz velem = 나랑 같이 갈래"
+  ],
+  "3": [
+   2,
+   "a barátaid közé = 네 친구들 사이에",
+   "내가? 네 친구들 사이에?"
+  ],
+  "4": [
+   2,
+   "kíváncsiak rád = 널 궁금해해",
+   "응, 벌써 오래전부터 널 궁금해해."
+  ],
+  "5": [
+   "Jaj. És ha nem értem őket, mi lesz akkor?",
+   "és ha nem értem = 못 알아들으면",
+   "어쩌지. 내가 못 알아들으면 그땐 어떡해?"
+  ],
+  "6": [
+   "Akkor megkérdezed őket. Nem harapnak.",
+   "nem harapnak = 안 깨물어",
+   "그럼 걔들한테 물어보면 돼. 깨물진 않아."
+  ],
+  "7": [
+   1,
+   "túl gyorsan beszélnek = 말이 너무 빨라",
+   "헝가리 사람들은 그냥 말이 너무 빨라."
+  ],
+  "8": [
+   2
+  ],
+  "9": [
+   0,
+   "mit mondtál nekik rólam = 걔들한테 나에 대해 뭐라고 했어"
+  ],
+  "10": [
+   2,
+   "csak jókat = 좋은 얘기만",
+   "좋은 얘기만 했어. 어쩌면 너무 많이 했을지도."
+  ],
+  "11": [
+   1
+  ],
+  "12": [
+   "Nyugodj meg, ne izgulj! Ha én szeretlek, ők is szeretni fognak.",
+   "ne izgulj = 긴장하지 마",
+   "진정해, 긴장하지 마! 내가 널 좋아하면 걔들도 좋아할 거야."
+  ]
+ },
+ "l2_love_24": {
+  "1": [
+   1,
+   "meg akarnak ismerni = 나를 만나 보고 싶어 해",
+   "뭐라고 했어? 너희 부모님이 날 만나 보고 싶어 하신다고?"
+  ],
+  "2": [
+   "Igen, vasárnap ebédre várnak minket.",
+   "ebédre várnak minket = 점심에 우리를 기다리셔"
+  ],
+  "3": [
+   "Vasárnap? De az már csak három nap múlva van!",
+   "három nap múlva = 사흘 뒤",
+   "일요일? 그건 겨우 사흘 뒤잖아!"
+  ],
+  "4": [
+   "Nyugi. Anya már kérdezte, mit eszel szívesen.",
+   "nyugi = 진정해",
+   "진정해. 엄마가 벌써 네가 뭘 즐겨 먹는지 물어보셨어."
+  ],
+  "5": [
+   "De hogy köszönjek nekik? Mondjam csak, hogy szia?",
+   "hogy köszönjek = 어떻게 인사하지",
+   "근데 어떻게 인사하지? 그냥 '안녕'이라고 해?"
+  ],
+  "6": [
+   "Jaj, ne! Mondd inkább, hogy jó napot kívánok.",
+   "jó napot kívánok = 안녕하세요",
+   "아이고, 안 돼! 차라리 '안녕하세요'라고 해."
+  ],
+  "7": [
+   2
+  ],
+  "8": [
+   "Tökéletes. Apával pedig fogj kezet!",
+   "fogj kezet = 악수해",
+   "완벽해. 그리고 아빠랑은 악수해!"
+  ],
+  "9": [
+   2,
+   "tegeznem kell = 반말해야 해",
+   "반말해야 해, 아니면 존댓말을 써야 해?"
+  ],
+  "10": [
+   "Magázd őket, amíg nem mondják, hogy tegezd őket. De úgyis mondani fogják.",
+   "magázd őket = 존댓말을 써",
+   "말 놓으라고 하실 때까지는 존댓말을 써. 어차피 그러라고 하실 거야."
+  ],
+  "11": [
+   "Ez nagyon fontos. Le kell írnom.",
+   "le kell írnom = 적어 둬야겠어",
+   "이거 정말 중요하네. 적어 둬야겠어."
+  ],
+  "12": [
+   "Ne félj, már most imádnak, mert miattad mosolygok.",
+   "ne félj = 걱정 마",
+   "걱정 마, 벌써 널 아주 좋아하셔, 너 때문에 내가 웃으니까."
+  ]
+ },
+ "l2_love_25": {
+  "1": [
+   1,
+   "emlékszel = 기억나",
+   "우리가 마주쳤던 첫날 아직 기억나?"
+  ],
+  "2": [
+   "Persze. Esett az eső, és te teljesen eltévedtél.",
+   "eltévedtél = 길을 잃었어",
+   "그럼. 비가 왔고 넌 완전히 길을 잃었지."
+  ],
+  "3": [
+   1
+  ],
+  "4": [
+   0
+  ],
+  "5": [
+   2,
+   "először megszólított = 먼저 말을 걸었어",
+   "그리고 먼저 말을 건 건 너였어."
+  ],
+  "6": [
+   1
+  ],
+  "7": [
+   1,
+   "rám mosolyogtál = 나한테 웃어 줬어",
+   "그건 네가 나한테 웃어 줬으니까 그랬지."
+  ],
+  "8": [
+   2,
+   "ez nem számít = 그건 안 쳐",
+   "난 누구한테나 웃어, 그러니까 그건 안 쳐."
+  ],
+  "9": [
+   "Dehogynem számít! Csak ezért mertem megszólalni.",
+   "dehogynem = 왜 아니야",
+   "왜 안 쳐! 그래서 용기 내서 말을 걸었는데."
+  ],
+  "10": [
+   1,
+   "a mosolyom miatt = 내 미소 때문에",
+   "그러니까 겨우 내 미소 때문에 우리가 지금 사귀는 거야?"
+  ],
+  "11": [
+   1
+  ],
+  "12": [
+   0
+  ]
+ },
+ "l2_love_26": {
+  "1": [
+   0
+  ],
+  "2": [
+   1,
+   "mit szeretnél tanulni = 뭘 배우고 싶어",
+   "그럼, 뭘 배우고 싶어?"
+  ],
+  "3": [
+   2
+  ],
+  "4": [
+   2,
+   "hát azt, hogy = 음, 그건",
+   "음, 그건 '세레틀렉'이라고 해."
+  ],
+  "5": [
+   2,
+   "csak ennyi = 그게 다야",
+   "그게 다야? 단어 하나면 돼?"
+  ],
+  "6": [
+   2,
+   "benne van = 그 안에 들어 있어",
+   "그게 다야. 그 안에 '나'도 '너'도 이미 들어 있어."
+  ],
+  "7": [
+   1,
+   "egy szóban = 한 단어 안에",
+   "정말 예쁘다. 두 사람이 한 단어 안에."
+  ],
+  "8": [
+   1
+  ],
+  "9": [
+   1
+  ],
+  "10": [
+   1,
+   "még egyszer = 한 번 더",
+   "한 번 더, 내 눈을 봐."
+  ],
+  "11": [
+   "Szeretlek, Réka. Ez már nem csak gyakorlás volt.",
+   "gyakorlás = 연습",
+   "사랑해, 레카. 이건 이제 그냥 연습이 아니었어."
+  ],
+  "12": [
+   1
+  ]
+ },
+ "l2_love_27": {
+  "1": [
+   "Szia! Mi a helyzet ott messze?",
+   "mi a helyzet = 어떻게 지내",
+   "안녕! 거기 멀리서 어떻게 지내?"
+  ],
+  "2": [
+   1,
+   "hiányzol = 보고 싶어",
+   "잘 지내, 그냥 네가 너무 보고 싶어."
+  ],
+  "3": [
+   0
+  ],
+  "4": [
+   "Négy. Minden reggel megszámolom őket.",
+   "megszámolom = 세어 봐"
+  ],
+  "5": [
+   "Én is számolom. Tegnap még öt nap volt.",
+   "tegnap még = 어제만 해도",
+   "나도 세고 있어. 어제만 해도 닷새였는데."
+  ],
+  "6": [
+   "Tudom. Nélküled nagyon lassan megy az idő.",
+   "lassan megy az idő = 시간이 느리게 가",
+   "알아. 너 없이는 시간이 너무 느리게 가."
+  ],
+  "7": [
+   1,
+   "ha hiányzom = 내가 보고 싶을 때"
+  ],
+  "8": [
+   "A képeinket nézem. És te?",
+   "és te = 너는",
+   "우리 사진을 봐. 너는?"
+  ],
+  "9": [
+   1,
+   "a régi üzeneteidet = 네 옛날 메시지를",
+   "난 네 옛날 메시지를 읽어."
+  ],
+  "10": [
+   2,
+   "elírtam a nevedet = 네 이름을 잘못 썼어",
+   "내가 네 이름을 잘못 쓴 것들도?"
+  ],
+  "11": [
+   "Azokat a legjobban. Mindig nevetek rajtuk.",
+   "a legjobban = 제일",
+   "그게 제일 좋아. 볼 때마다 웃어."
+  ],
+  "12": [
+   "Még négy nap, aztán már sehova nem engedlek el.",
+   "nem engedlek el = 안 보내 줄 거야",
+   "나흘만 더, 그다음엔 어디에도 안 보내 줄 거야."
+  ]
+ },
+ "l2_love_28": {
+  "1": [
+   1
+  ],
+  "2": [
+   "Bocs, ma csak későn végzek, talán tizenegykor.",
+   "későn végzek = 늦게 끝나",
+   "미안, 오늘은 늦게야 끝나, 아마 열한 시쯤."
+  ],
+  "3": [
+   1,
+   "megvárlak = 기다릴게",
+   "괜찮아, 기다릴게."
+  ],
+  "4": [
+   2,
+   "korán kell kelned = 일찍 일어나야 하잖아",
+   "근데 넌 아침에 일찍 일어나야 하잖아."
+  ],
+  "5": [
+   1,
+   "szeretném hallani a hangodat = 네 목소리 듣고 싶어",
+   "알아, 그래도 네 목소리 듣고 싶어."
+  ],
+  "6": [
+   "Csak öt percem lesz, mert nagyon fáradt leszek.",
+   "öt percem lesz = 오 분밖에 없을 거야",
+   "오 분밖에 못 할 거야, 엄청 피곤할 테니까."
+  ],
+  "7": [
+   1,
+   "öt perc is elég = 오 분이면 충분해",
+   "오 분이면 충분할 거야."
+  ],
+  "8": [
+   "Biztos? Nem fogsz elaludni közben?",
+   "nem fogsz elaludni = 안 잠들 거야",
+   "정말? 그사이에 안 잠들 거야?"
+  ],
+  "9": [
+   1,
+   "vagy inkább = 아니면 차라리",
+   "커피 한 잔 마실게. 아니면 차라리 두 잔."
+  ],
+  "10": [
+   "Bolond vagy, de örülök neki.",
+   "örülök neki = 그래서 기뻐"
+  ],
+  "11": [
+   "Akkor tizenegykor. Én hívjalak, vagy te?",
+   "én hívjalak = 내가 걸까",
+   "그럼 열한 시에. 내가 걸까, 네가 걸래?"
+  ],
+  "12": [
+   2,
+   "amint kilépek = 나서자마자",
+   "내가 걸게, 나서자마자."
+  ]
+ },
+ "l2_love_29": {
+  "1": [
+   1
+  ],
+  "2": [
+   "Szuper, jó ötlet! Én inkább a hegyekbe mennék.",
+   "jó ötlet = 좋은 생각이야",
+   "와, 좋은 생각이야! 난 차라리 산에 가고 싶어."
+  ],
+  "3": [
+   2,
+   "a tengerre gondoltam = 바다를 생각했어",
+   "산? 난 오히려 바다를 생각했는데."
+  ],
+  "4": [
+   "Túl meleg van a tengernél, és sok az ember.",
+   "sok az ember = 사람이 많아"
+  ],
+  "5": [
+   2,
+   "gyalogolni kell = 걸어야 해",
+   "근데 산에서는 하루 종일 걸어야 하잖아."
+  ],
+  "6": [
+   "Pont az a jó benne! Friss levegő, nyugalom.",
+   "az a jó benne = 그게 좋은 점이야",
+   "바로 그게 좋은 점이지! 맑은 공기, 평온함."
+  ],
+  "7": [
+   "Én inkább pihenni szeretnék, nem hegyet mászni.",
+   "pihenni szeretnék = 쉬고 싶어",
+   "난 차라리 쉬고 싶어, 등산 말고."
+  ],
+  "8": [
+   "Akkor mi legyen? Maradunk otthon?",
+   "mi legyen = 어떻게 할까",
+   "그럼 어떻게 할까? 집에 있을까?"
+  ],
+  "9": [
+   "Várj csak. Van olyan hely, ahol van tenger és hegy is?",
+   "van olyan hely, ahol = ~한 곳이 있어",
+   "잠깐만. 바다도 산도 있는 곳이 있나?"
+  ],
+  "10": [
+   1,
+   "okos ötlet = 똑똑한 생각",
+   "당연히 있지. 그거 꽤 똑똑한 생각이네."
+  ],
+  "11": [
+   1,
+   "én meg = 나는",
+   "그럼 아침엔 넌 산에 오르고, 난 해변에서 잘게."
+  ],
+  "12": [
+   "Délután meg együtt megyünk úszni. Megegyeztünk!",
+   "megegyeztünk = 합의했어",
+   "그리고 오후엔 같이 수영하러 가자. 합의했어!"
+  ]
+ },
+ "l2_love_30": {
+  "1": [
+   0
+  ],
+  "2": [
+   "Még nem. Te miért vagy fent, miért nem alszol?",
+   "miért vagy fent = 왜 안 자고 있어",
+   "아직. 넌 왜 깨어 있어, 왜 안 자?"
+  ],
+  "3": [
+   "Unatkozom nélküled. Túl csendes itt.",
+   "unatkozom nélküled = 너 없으니 심심해",
+   "너 없으니 심심해. 여기 너무 조용해."
+  ],
+  "4": [
+   1,
+   "egész nap = 하루 종일",
+   "아니, 하루 종일 같이 있었잖아!"
+  ],
+  "5": [
+   "Tudom. Pont ezért furcsa most egyedül lenni.",
+   "pont ezért = 바로 그래서",
+   "알아. 바로 그래서 지금 혼자 있는 게 이상해."
+  ],
+  "6": [
+   2,
+   "túl nagy a csend = 너무 조용해",
+   "나도 너무 조용하다고 느껴."
+  ],
+  "7": [
+   "És mit csinálsz most?",
+   "mit csinálsz most = 지금 뭐 해",
+   "그래서 지금 뭐 해?"
+  ],
+  "8": [
+   "Csak fekszem és bámulom a plafont. Nagyon izgalmas.",
+   "bámulom a plafont = 천장을 멍하니 봐",
+   "그냥 누워서 천장만 멍하니 보고 있어. 엄청 흥미진진해."
+  ],
+  "9": [
+   2,
+   "fehér a plafonom = 내 천장은 하얘",
+   "나도. 내 천장은 하얘."
+  ],
+  "10": [
+   2,
+   "mennyire hasonlítunk = 우리가 얼마나 닮았는지",
+   "내 것도. 봐, 우리 얼마나 닮았는지."
+  ],
+  "11": [
+   2,
+   "jó éjszakát = 잘 자",
+   "자, 이제 가서 자. 잘 자!"
+  ],
+  "12": [
+   0
   ]
  }
 }

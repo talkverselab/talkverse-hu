@@ -52,7 +52,7 @@ def run(c):
         time.sleep(5)
         path = c.ev('location.pathname') or ''
         busy = c.ev(BUSY)
-        els = [x for x in (c.ev(ANS) or []) if len(x.strip()) > 40]
+        els = [x for x in (c.ev(ANS) or []) if len(x.strip()) > 40 or (os.environ.get('GEMINI_NEED') and os.environ['GEMINI_NEED'] in x)]   # 지적이 없는 짧은 검수 답(끝 표시만)도 답으로 받는다
         cur = els[-1] if els else ''
         # 생성이 끝났는데 본문이 비면 바로 새로 고친다. 채팅 주소(/app/…)가 생기기 전에 고치면 채팅이 사라진다.
         blank = blank + 1 if not busy and not cur and '/app/' in path else 0

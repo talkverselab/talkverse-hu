@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: Anna의 꿈이 뜻밖이어서 John이 놀라고, 응원한다.
+
+1. A: Anna, neked mi az álmod?  (안나, 넌 꿈이 뭐야?)
+2. B: Hú, ez komoly kérdés. Nem fogsz rajtam nevetni?  (와, 진지한 질문이네. 나 보고 안 웃을 거지?)
+3. A: Nem fogok. Komolyan, tényleg érdekel.  (안 웃어. 진심으로, 정말 궁금해.)
+4. B: Szeretnék egyszer egy pici pékséget nyitni.  (언젠가 아주 작은 빵집을 열고 싶어.)
+5. A: Pékséget? De hiszen te banki alkalmazott vagy!  (빵집? 아니, 너 은행원이잖아!)
+6. B: Én is tudom. Ezért mondtam, hogy ne nevess rajtam.  (나도 알아. 그래서 나 보고 웃지 말라고 했잖아.)
+7. A: Nem nevetek, csak meglepődtem. Értesz a sütéshez?  (안 웃어, 그냥 놀랐어. 빵 구울 줄 알아?)
+8. B: Minden vasárnap sütök valamit. Még kicsi voltam, amikor a nagymamám megtanított.  (일요일마다 뭔가를 구워. 아주 어릴 때 할머니가 가르쳐 주셨어.)
+9. A: És miért nem csinálod egyszerűen?  (그럼 왜 그냥 안 해?)
+10. B: Mert aggódom. Mi lesz, ha nem sikerül?  (걱정되니까. 잘 안 되면 어떡해?)
+11. A: És mi lesz, ha sikerül? Én leszek az első vendéged!  (잘되면 어떡할 건데? 내가 첫 손님이 될게.)
+12. B: Akkor neked mindig jár egy ingyen kifli.  (그럼 넌 언제나 빵 하나는 공짜야.)
+
+핵심 표현:
+key: mi az álmod | 꿈이 뭐야 | 상대의 꿈을 물을 때 쓴다.
+key: tényleg érdekel | 정말 궁금해 | 진심으로 알고 싶다고 할 때 쓴다.
+key: szeretnék egyszer | 언젠가 ~하고 싶어 | 앞으로 하고 싶은 일을 말할 때 쓴다.
+key: ezért mondtam | 그래서 말한 거야 | 앞서 한 말의 이유를 밝힐 때 쓴다.
+key: miért nem csinálod | 왜 안 해 | 하지 않는 이유를 물을 때 쓴다.
+key: mi lesz, ha | ~하면 어떡해 | 걱정되는 일을 말할 때 쓴다.
+key: én leszek az első | 내가 첫 번째가 될게 | 가장 먼저 응원하겠다고 할 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_22
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝

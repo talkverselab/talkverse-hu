@@ -5,7 +5,7 @@ A | Szia! Milyen napod volt? | 안녕! 오늘 하루 어땠어? | milyen napod v
 B | Borzasztó. Ne is kérdezd. | 끔찍했어. 묻지도 마. | ne is kérdezd = 묻지도 마
 A | Mi történt? Meséld el! | 무슨 일이야? 얘기해 봐! | meséld el = 얘기해 줘
 B | A főnököm ismét mindent rám hagyott. | 상사가 또 일을 전부 나한테 떠넘겼어. | mindent rám hagyott = 다 나한테 떠넘겼어
-A | Mondd meg neki holnap, hogy... | 그럼 내일 상사한테 말해, 그러니까… | mondd meg neki = 그 사람한테 말해
+A | Mondd meg neki holnap, hogy... | 내일 그 사람한테 말해, 그러니까… | mondd meg neki = 그 사람한테 말해
 B | John, most nem tanácsot kérek. | 존, 지금 조언을 구하는 게 아니야. | nem tanácsot kérek = 조언을 구하는 게 아니야
 A | Igazad van. Bocs. Csak hallgatlak. | 네 말이 맞아. 미안. 그냥 들을게. | csak hallgatlak = 그냥 들을게
 B | Köszi. Este nyolcig voltam bent. | 고마워. 저녁 여덟 시까지 회사에 있었어. | nyolcig = 여덟 시까지

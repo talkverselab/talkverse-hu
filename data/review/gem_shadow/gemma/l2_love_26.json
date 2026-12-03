@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Réka, tanítasz nekem egy új mondatot?",
+  "Persze. Mit szeretnél tudni?",
+  "Hogy mondják magyarul azt, hogy valakit nagyon szeretsz?",
+  "Azt, hogy „szeretlek”.",
+  "Csak ennyi? Egyetlen szó?",
+  "Csak ennyi. Benne van az is, hogy én, és az is, hogy téged.",
+  "Ez nagyon szép. Egy szóban két ember.",
+  "Na, próbáld meg! Mondd utánam: szeretlek.",
+  "Szeretlek.",
+  "Még egyszer, a szemembe nézve.",
+  "Szeretlek, Réka. Ez most nem gyakorlás volt.",
+  "Tudom. Azért kértem még egyszer."
+ ],
+ "var": {
+  "1": [
+   "Réka, tanítasz egy új mondatot?",
+   "Réka, tudatnál egy új mondatot?"
+  ],
+  "2": [
+   "Persze, mit szeretnél tanulni?",
+   "Nyugodtan, mire lenne szükséged?"
+  ],
+  "3": [
+   "Hogy mondják magyarul, ha nagyon szeretsz valakit?",
+   "Hogy mondják magyarul, hogy valakit nagyon szeretsz?"
+  ],
+  "4": [
+   "Hogy: szeretlek.",
+   "Hát azt, hogy szeretlek."
+  ],
+  "5": [
+   "Ez csak ennyi? Egy szó?",
+   "Csak ennyi? Egyetlen szó elég?"
+  ],
+  "6": [
+   "Igen, csak ennyi. Benne van az én és a te is.",
+   "Csak ennyi. Már benne van az én és a te is."
+  ],
+  "7": [
+   "Ez nagyon szép. Két ember egy szóban.",
+   "Nagyon szép ez. Egy szó, két ember."
+  ],
+  "8": [
+   "Na, próbáld meg! Mondd utánam: szeretlek.",
+   "Na, próbáld meg kimondani: szeretlek."
+  ],
+  "9": [
+   "Szeretlek.",
+   "Szeretlek."
+  ],
+  "10": [
+   "Még egyszer, nézz a szemembe.",
+   "Még egyet, de nézz bele a szemembe."
+  ],
+  "11": [
+   "Szeretlek, Réka. Ez már nem volt csak gyakorlás.",
+   "Szeretlek, Réka. Ez most komolyan volt."
+  ],
+  "12": [
+   "Tudom. Azért kértem még egyszer.",
+   "Éreztem. Azért kértem még egyet."
+  ]
+ }
+}

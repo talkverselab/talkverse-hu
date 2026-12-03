@@ -1,0 +1,36 @@
+당신은 부다페스트에서 나고 자란 헝가리어 원어민 교정자입니다. 아래는 외국인 학습자가 소리 내어 따라 말할 헝가리어 대화입니다(친한 사이 반말, A = 헝가리어를 배우는 외국인 John, B = 헝가리 사람). 괄호 안은 한국어 번역입니다.
+장면: Zsófi가 집에 초대하자 John은 부모님께 헝가리어로 뭐라고 인사할지 걱정한다.
+
+1. A: Hogy mondtad? A szüleid meg akarnak ismerni?  (뭐라고 했어? 너희 부모님이 날 만나 보고 싶어 하신다고?)
+2. B: Igen, vasárnap ebédre várnak minket.  (응. 일요일 점심에 우릴 기다리셔.)
+3. A: Vasárnap? De az már csak három nap múlva van!  (일요일? 그건 겨우 사흘 뒤잖아!)
+4. B: Nyugi. Anya már kérdezte, mit eszel szívesen.  (진정해. 엄마가 벌써 네가 뭘 즐겨 먹는지 물어보셨어.)
+5. A: De hogy köszönjek nekik? Mondjam csak, hogy szia?  (근데 어떻게 인사하지? 그냥 '안녕'이라고 해?)
+6. B: Jaj, ne! Mondd inkább, hogy jó napot kívánok.  (아이고, 안 돼! 차라리 '안녕하세요'라고 해.)
+7. A: Jó napot kívánok. Jól mondtam ezt?  (Jó napot kívánok. 맞게 했어?)
+8. B: Tökéletes. Apának pedig fogj kezet!  (완벽해. 그리고 아빠랑은 악수해!)
+9. A: És tegeznem kell, vagy inkább magáznom őket?  (반말해야 해, 아니면 존댓말을 써야 해?)
+10. B: Magázd őket, amíg nem mondják, hogy tegeződj. De úgyis mondani fogják.  (말 놓으라고 하실 때까지는 존댓말을 써. 어차피 그러라고 하실 거야.)
+11. A: Ez nagyon fontos. Le kell írnom.  (이거 정말 중요하네. 적어 둬야겠어.)
+12. B: Ne félj, már most imádnak, mert miattad mosolygok.  (걱정 마, 벌써 널 아주 좋아하셔, 너 때문에 내가 웃으니까.)
+
+핵심 표현:
+key: meg akarnak ismerni | 만나 보고 싶어 해 | 누가 상대를 만나고 싶어 할 때 쓴다.
+key: ebédre várnak minket | 점심에 우리를 기다려 | 식사에 초대받았다고 할 때 쓴다.
+key: nyugi | 진정해 | 당황한 사람을 가볍게 달랠 때 쓴다.
+key: hogy köszönjek | 뭐라고 인사해 | 인사하는 법을 물을 때 쓴다.
+key: jó napot kívánok | 안녕하세요 | 어른이나 처음 뵙는 분께 인사할 때 쓴다.
+key: jól mondtam | 맞게 말했어 | 내 말이 맞는지 확인할 때 쓴다.
+key: ne félj | 겁내지 마 | 걱정하는 사람을 다독일 때 쓴다.
+
+줄마다 검수해 주세요. 지적할 것만 적습니다:
+- 문법·철자·활용이 틀린 것, 없는 낱말, 다른 언어·다른 글자가 섞인 것
+- 원어민이 그렇게 말하지 않는 어색한 표현(번역투), 앞뒤 줄과 안 맞는 것
+- 한국어 번역이 헝가리어와 뜻이 다른 것, 핵심 표현의 뜻풀이가 틀린 것
+자연스럽고 맞는 줄은 적지 않습니다. 취향 차이로 바꾸지 마세요.
+
+[출력 형식 — 이 형식 그대로, 설명·인사 없이]
+=== l2_love_24
+<줄 번호> | <무엇이 문제인지 한국어 한 줄> | <고친 헝가리어 문장>
+(key 는 줄 번호 대신 key 라고 씁니다. 지적할 것이 하나도 없으면 「문제 없음」 한 줄만. 표로 만들지 말고 줄글로)
+=== 끝
