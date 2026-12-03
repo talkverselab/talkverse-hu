@@ -125,7 +125,7 @@ A | A szomszédomnak. Túl hangos a zenéje. | 옆집 사람한테. 음악 소�
 B | Na, ezt meg kell néznem! Küldd most! | 오, 이건 꼭 봐야겠다! 지금 보내! | meg kell néznem = 꼭 봐야겠어
 key: segítenél nekem | 나 좀 도와줄래 | 정중하게 도움을 청할 때 쓴다.
 key: megnéznéd | 봐 줄래 | 무엇을 봐 달라고 부탁할 때 쓴다.
-key: most éppen dolgozom | 지금 일하는 중이야 | 지금은 바쁘다고 할 때 쓴다.
+key: most éppen dolgozom | 지금 일하는 중이야 | 지금 일하는 중이라 바쁘다고 할 때 쓴다.
 key: este jó lesz | 저녁이면 괜찮아 | 다른 시간을 제안할 때 쓴다.
 key: nem sürgős | 급하지 않아 | 천천히 해도 된다고 할 때 쓴다.
 dict: Dávid, segítenél nekem egy kicsit?
@@ -146,7 +146,7 @@ key: nem fogod elhinni | 너 안 믿을걸 | 놀라운 얘기를 꺼낼 때 쓴�
 key: mesélj | 얘기해 봐 | 무슨 일인지 들려 달라고 할 때 쓴다.
 key: megértették | 알아들었어 | 상대방들이 이해했는지 말할 때 쓴다.
 key: büszke vagyok rád | 네가 자랑스러워 | 상대가 잘해냈을 때 쓴다.
-key: ez neked köszönhető | 다 네 덕분이야 | 고마움을 전할 때 쓴다.
+key: nélküled nem ment volna | 너 없었으면 못 했어 | 상대 덕분이라고 고마워할 때 쓴다.
 dict: Zsófi, nem fogod elhinni!
 dict: És? Megértették?
 dict: De jó! Nagyon büszke vagyok rád.

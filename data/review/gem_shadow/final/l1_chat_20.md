@@ -8,7 +8,7 @@ B | Szombaton foci, utána mozi, vasárnap pedig kirándulás. | 토요일엔 �
 A | Az durva. Nekem nincs semmi tervem. | 대박. 난 아무 계획도 없는데. | nincs semmi tervem = 아무 계획도 없어
 B | Akkor gyere velünk te is vasárnap! | 그럼 너도 일요일에 우리랑 같이 가! | gyere velünk = 우리랑 같이 가
 A | Komolyan? Nem zavarok, ha csatlakozom? | 정말? 내가 껴도 방해 안 돼? | nem zavarok = 방해 안 돼
-B | Dehogy, teljesen oké! Csak hozz jó cipőt. | 무슨 소리, 완전 괜찮아! 편한 신발만 가져와. | dehogy = 무슨 소리(전혀 아니야)
+B | Dehogy, teljesen oké! Csak hozz jó cipőt. | 무슨 소리, 완전 괜찮아! 튼튼한 신발만 가져와. | dehogy = 무슨 소리(전혀 아니야)
 key: mit csinálsz a hétvégén | 주말에 뭐 해 | 주말 계획을 물을 때 쓴다.
 key: például | 예를 들면 | 예를 들어 달라고 할 때 쓴다.
 key: nincs semmi tervem | 아무 계획도 없어 | 할 일이 없다고 할 때 쓴다.

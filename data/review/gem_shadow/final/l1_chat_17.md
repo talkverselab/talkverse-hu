@@ -11,7 +11,7 @@ A | A szomszédomnak. Túl hangosan szól a zenéje. | 옆집 사람한테. 음�
 B | Na, ezt mindenképp meg kell néznem! Küldd már! | 오, 이건 꼭 봐야겠다! 얼른 보내! | meg kell néznem = 꼭 봐야겠어
 key: segítenél nekem | 나 좀 도와줄래 | 정중하게 도움을 청할 때 쓴다.
 key: megnéznéd | 봐 줄래 | 무엇을 봐 달라고 부탁할 때 쓴다.
-key: most éppen dolgozom | 지금 일하는 중이야 | 지금은 바쁘다고 할 때 쓴다.
+key: most éppen dolgozom | 지금 일하는 중이야 | 지금 일하는 중이라 바쁘다고 할 때 쓴다.
 key: este jó lesz | 저녁이면 괜찮아 | 다른 시간을 제안할 때 쓴다.
 key: nem sürgős | 급하지 않아 | 천천히 해도 된다고 할 때 쓴다.
 dict: Dávid, segítenél nekem egy picit?

@@ -268,9 +268,9 @@
    "mesélj = 얘기해 봐"
   ],
   "3": [
-   2,
+   "Sikerült magyarul megvennem a kenyeret a pékségben.",
    "sikerült magyarul = 헝가리어로 해냈어",
-   "가게에서 헝가리어로 빵 사는 데 성공했어."
+   "빵집에서 헝가리어로 빵 사는 데 성공했어."
   ],
   "4": [
    1,
@@ -288,8 +288,9 @@
    "잘됐다! 축하해, 네가 자랑스러워."
   ],
   "7": [
-   "Köszi, ez neked köszönhető.",
-   "neked köszönhető = 네 덕분이야"
+   "Köszi, nélküled nem ment volna.",
+   "nélküled nem ment volna = 너 없었으면 못 했어",
+   "고마워, 너 없었으면 못 했어."
   ],
   "8": [
    2,
@@ -316,10 +317,12 @@
    "ma hoztam haza = 오늘 집에 데려왔어"
   ],
   "5": [
-   0
+   "Nem hiszem el. Hiszen félsz a kutyáktól!",
+   "nem hiszem el = 못 믿겠어",
+   "못 믿겠어. 너 개 무서워하잖아!"
   ],
   "6": [
-   "Ettől nem. Egy perc, küldök képet.",
+   "Ettől nem félek. Egy perc, küldök képet.",
    "küldök képet = 사진 보낼게",
    "얘는 안 무서워. 잠깐만, 사진 보낼게."
   ],
@@ -370,7 +373,7 @@
   "8": [
    "Dehogy, teljesen oké! Csak hozz jó cipőt.",
    "dehogy = 무슨 소리(전혀 아니야)",
-   "무슨 소리, 완전 괜찮아! 편한 신발만 가져와."
+   "무슨 소리, 완전 괜찮아! 튼튼한 신발만 가져와."
   ]
  }
 }

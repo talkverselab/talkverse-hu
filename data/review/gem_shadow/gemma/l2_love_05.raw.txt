@@ -1,0 +1,16 @@
+```json
+{
+  "1": ["Réka, beszélhetnénk valamiről?", "Réka, tudnánk beszélni valamiről?"],
+  "2": ["Ez komolyan szól. Mi történt?", "Ez elég komolyan hangzik. Baj van?"],
+  "3": ["Nincs baj. Csak nem tudom, mi a viszonyunk.", "Semmi baj nincs. Csak nem értsem, mik vagyunk mi."],
+  "4": ["Hát, jó barátok. Nem így?", "Szerintem jó barátok. Nem?"],
+  "5": ["A barátok nem írnak egymásnak minden egyes este.", "Nem szoktak a barátok minden este írni egymásnak."],
+  "6": ["Hát, nagyon jó barátok vagyunk.", "Nagyon jó barátok, ez biztos."],
+  "7": ["Réka, figyelj.", "Réka, kérlek."],
+  "8": ["Na jó. Tudom, mire akarsz kitenni.", "Oké, tudom már, mire gondolsz."],
+  "9": ["És? Te mit gondolsz ebben?", "És? Te mit gondolsz erről?"],
+  "10": ["Azt, hogy félek kimondani.", "Csak azt, hogy félek kinyilváníttetni."],
+  "11": ["Én is féltem, de mégis megkérdeztem.", "Én is féltem, de végül megmondtam."],
+  "12": ["Akkor nem csak barátok vagyunk. Hanem több is.", "Akkor nem barátok. Valami több vagyunk."]
+}
+```

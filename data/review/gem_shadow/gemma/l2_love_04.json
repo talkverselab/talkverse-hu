@@ -1,0 +1,66 @@
+{
+ "base": [
+  "Te milyen zenét szeretsz?",
+  "Mindenfélét. De leginkább a régi dalokat.",
+  "Régi dalokat? Amilyeneket a szüleid hallgatnak?",
+  "Pontosan olyanokat. Van ezzel valami baj?",
+  "Nincs, csak nem gondoltam volna.",
+  "És te? Biztos valami hangosat.",
+  "Eltaláltad. Minél hangosabb, annál jobb.",
+  "Jaj ne. Akkor mi sosem megyünk együtt koncertre.",
+  "Miért ne? Egyszer te választasz, egyszer én.",
+  "Szerintem ez igazságosan hangzik.",
+  "És közben mindketten szenvedünk egy kicsit.",
+  "De legalább együtt szenvedünk."
+ ],
+ "var": {
+  "1": [
+   "Milyen zenét hallgatsz?",
+   "Te mit szeretsz hallgatni?"
+  ],
+  "2": [
+   "Mindenfélét, de a régi dalakat kedvelem a legjobban.",
+   "Minden megy, de inkább a régebbiekben játszom."
+  ],
+  "3": [
+   "Régi dalokat? Olyasmit, amit a szüleid hallgatnak?",
+   "Régi zenét? Olyanokat, mint amiket a szüleid szeretik?"
+  ],
+  "4": [
+   "Pontosan azokat. Probléma ez?",
+   "Igen, pont olyanokat. Baj van ezzel?"
+  ],
+  "5": [
+   "Semmi, csak nem számítottam rá.",
+   "Nincs, csak meglepette a dolog."
+  ],
+  "6": [
+   "És te? Biztos valami nyomatékosat hallgatsz.",
+   "Te hogy vagy? Szerintem valami hangosat szeretsz."
+  ],
+  "7": [
+   "Tudtad. Minél brutálisabb, annál jobb.",
+   "Pontosan. Minél hangosabb, annál szívesebben hallgatom."
+  ],
+  "8": [
+   "Ne már. Akkor sosem megyünk együtt koncertre.",
+   "Jaj, ne. Akkor nem fogunk együtt koncertre menni."
+  ],
+  "9": [
+   "Miért nem? Egyszer te döntesz, egyszer én.",
+   "Miért ne? Egyszer te választasz, egyszer én."
+  ],
+  "10": [
+   "Szerintem ez fair.",
+   "Szerintem ez igazságos."
+  ],
+  "11": [
+   "És közben mindkettőnk kicsit szenved.",
+   "És közben mindjárt szenvedünk egy kicsit."
+  ],
+  "12": [
+   "De legalább együtt leszünk benne.",
+   "De legalább együtt szenvedünk."
+  ]
+ }
+}
