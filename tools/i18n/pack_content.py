@@ -2,7 +2,7 @@
 """학습 자료 뜻풀이 번역 원고 → 서버 묶음.
 
   python3 tools/i18n/pack_content.py            # 묶음만 만들어 수를 본다(build/i18n_content/<코드>.json)
-  python3 tools/i18n/pack_content.py --upload   # 서버 script/vi/i18n_content/<코드>.json 에 올린다
+  python3 tools/i18n/pack_content.py --upload   # 서버 script/hu/i18n_content/<코드>.json 에 올린다
 
 원고 = data/i18n/content_tr/<코드>/*.json {한국어: 번역}. 앱(lib/core/ui_lang.dart)은 고른 언어의 묶음만 받아
 화면 문구 묶음 뒤에 얹는다. 그래서 화면 문구와 같은 키는 뺀다(화면 문구가 이긴다).
@@ -45,7 +45,7 @@ def main():
         f.write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')
         if '--upload' in sys.argv:
-            r = subprocess.run(['npx', '-y', 'wrangler@4', 'r2', 'object', 'put', f'talkverse-art/script/vi/i18n_content/{d.name}.json', '--file', str(f),
+            r = subprocess.run(['npx', '-y', 'wrangler@4', 'r2', 'object', 'put', f'talkverse-art/script/hu/i18n_content/{d.name}.json', '--file', str(f),
                                 '--content-type', 'application/json; charset=utf-8', '--remote'], cwd=ROOT, capture_output=True, text=True)
             if r.returncode != 0: sys.exit(f'올리기 실패 {d.name}\n{r.stdout[-300:]}{r.stderr[-300:]}')
             print('  올림')
