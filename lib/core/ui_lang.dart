@@ -55,6 +55,7 @@ class UiLang {
   static List<(RegExp, String)> _t = const [];
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
 
   static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
 
@@ -196,6 +197,14 @@ class UiLang {
         if (mm == null) continue;
         out = tpl.replaceAllMapped(RegExp('\u0001(\\d+)\u0002'), (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''));
         break;
+      }
+      // 「💡 új = 새로운」「☕ 수업 끝나고」처럼 앞에 그림 글자·기호가 붙은 내용 — 앞을 떼고 뒤만 옮긴다
+      if (identical(out, ko)) {
+        final pm = _lead.firstMatch(trimmed);
+        if (pm != null) {
+          final rest = tr(pm[2]!);
+          if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+        }
       }
     }
     if (_memo.length > 4000) _memo.clear();
