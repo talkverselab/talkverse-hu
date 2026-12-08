@@ -289,7 +289,18 @@ class _TodayMissionState extends State<_TodayMission> {
   @override
   void initState() {
     super.initState();
+    UiLang.contentRev.addListener(_redraw);
     _load();
+  }
+
+  void _redraw() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void dispose() {
+    UiLang.contentRev.removeListener(_redraw);
+    super.dispose();
   }
 
   /// 검수된 회화에서 고른다 — 마지막으로 연 편, 없으면 첫 편(무료). 옛 스타터 편(L1 · 첫 인사)은 쓰지 않는다(12-08 화면 리뷰).

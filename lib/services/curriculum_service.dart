@@ -1,3 +1,4 @@
+import 'learner_prefs.dart';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
@@ -237,7 +238,7 @@ List<CurQuestion> buildQuestions(Dialogue d, {required int limit, List<Dialogue>
   final out = <CurQuestion>[];
   for (final t in turns) {
     if (out.length >= limit) break;
-    final ja = t.tl.replaceAll(RegExp(r'\{[a-z_]+\}'), '○○');
+    final ja = LearnerPrefs.fill(t.tl);
     // 헝가리어: 낱말 통째로만(「az」이 「azt」 안에서 잡히지 않게)
     RegExp whole(String w) => RegExp('(?<![\\p{L}])${RegExp.escape(w)}(?![\\p{L}])', unicode: true);
     final lem = t.lemmas.where((l) => l.surface.length >= 2 && whole(l.surface).hasMatch(ja)).toList();

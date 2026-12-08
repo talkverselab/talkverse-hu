@@ -49,6 +49,9 @@ class UiLang {
   /// 바뀌면 앱 전체를 다시 그린다(main.dart 가 듣는다).
   static final ValueNotifier<String> notifier = ValueNotifier<String>('ko');
 
+  /// 뜻풀이 묶음을 새로 받아 실었을 때 올라간다 — 이미 떠 있는 화면(홈 카드)이 듣고 다시 그린다.
+  static final ValueNotifier<int> contentRev = ValueNotifier<int>(0);
+
   static const _key = '${storePrefix}ui_lang';
   static const _oldKey = '${storePrefix}app_lang'; // 옛 4개 언어 설정(ko·en·ja·zh) — 처음 한 번 옮긴다
   static Map<String, String> _s = const {};
@@ -171,7 +174,10 @@ class UiLang {
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final tag = r.headers['etag'];
       if (tag != null) await p.setString(tagKey, tag);
-      if (c == code) await _load0(fetch: false);
+      if (c == code) {
+        await _load0(fetch: false);
+        contentRev.value++;
+      }
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 

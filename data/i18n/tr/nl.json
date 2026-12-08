@@ -394,7 +394,6 @@
 "언어감각 익히기 S{0} 이상": "Taalgevoel vanaf S{0}",
 "언어를 골라 주세요": "Kies een taal",
 "업데이트는 푸시할 때마다 GitHub Actions가 서명해 올린 APK입니다.\n": "Updates zijn APK's die GitHub Actions bij elke push ondertekent en uploadt.\n",
-"없음 — 회화에서 「○○」로 보여요": "Geen — in de dialogen staat er ‘○○’",
 "에": "e",
 "여": "Vrouw",
 "여기": "hier",
@@ -739,7 +738,8 @@
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Je bent binnen een week terug. Terugkomen is het beste wat je kon doen!",
 "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Je bent er weer! Alleen al terugkomen is goed gedaan.",
 "문법 {0}단계부터": "Grammatica vanaf stap {0}",
-"언어감각 익히기 {0}단계부터": "Taalgevoel vanaf stap {0}"
+"언어감각 익히기 {0}단계부터": "Taalgevoel vanaf stap {0}",
+"없음 — 회화에서 「{0}」로 보여요": "Geen — in de dialogen staat er ‘{0}’"
 },
 "t": {
 "Achievement: load 실패 {0}": "",

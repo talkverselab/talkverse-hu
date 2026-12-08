@@ -82,7 +82,7 @@ class WordQuizHomeScreen extends StatelessWidget {
                 if (!context.mounted) return;
                 Navigator.of(context).push(MaterialPageRoute(builder: (_) => GairaigoQuizScreen(words: ws)));
               },
-              child: Text('${trf('{0}단계', [k + 1])} · ${stages[k].$1} (${stages[k].$2})', style: const TextStyle(fontWeight: FontWeight.w800)),
+              child: Text('${trf('{0}단계', [k + 1])} · ${stages[k].$2}', style: const TextStyle(fontWeight: FontWeight.w800)),
             ),
           ),
       ]),

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../core/cliff.dart';
 import '../core/tr_text.dart';
 import '../services/curriculum_service.dart';
 import '../services/usage.dart';
@@ -80,9 +81,9 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     const SizedBox(height: 10),
                     // 혜택 = 유료 범위 그대로(PAYWALL_SPEC §2·§3)
                     _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                    _row(Icons.check_circle, tr('회화 2단계 이상 편 전부')),
-                    _row(Icons.check_circle, trf('문법 {0}단계부터', [CurriculumService.instance.freeSteps + 1])), // 화면에 보이는 이름으로(12-08 화면 리뷰, 힌디어 본보기)
-                    _row(Icons.check_circle, trf('언어감각 익히기 {0}단계부터', [CurriculumService.instance.freeSenseLevels + 1])),
+                    _row(Icons.check_circle, '${tr('회화')} ${levelLabel('R2')}–${levelLabel('R3')}'), // 회화 목록의 단계 이름(L1·L2·L3) 그대로
+                    // 문법 강의가 아직 1개(무료 한도 안)라 혜택 줄에서 뺐다 — 강의가 freeSteps 를 넘으면 「문법 {0}단계부터」를 다시 넣는다
+                    _row(Icons.check_circle, '${tr('언어감각 익히기')} S${CurriculumService.instance.freeSenseLevels + 1}–S10'), // 급 이름은 S1~S10(VI_STANDARD §2)
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 휴대폰·태블릿 어디서나')),
                     if (Purchase.queried.value && Purchase.products.value.isEmpty) ...[

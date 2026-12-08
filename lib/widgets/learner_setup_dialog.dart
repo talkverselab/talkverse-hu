@@ -21,7 +21,7 @@ Future<void> ensureLearnerName(BuildContext context, {required bool needed}) asy
         backgroundColor: AppColors.washi,
         title: Text(tr('회화 속 「나」 이름'), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: AppColors.sumi)),
         content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('대사의 〇〇 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.'), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight, height: 1.4)),
+          Text(tr('대사의 〇〇 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.').replaceAll(RegExp('[〇○]{2}'), '「${LearnerPrefs.defaultName(hangul: UiLang.code == 'ko')}」'), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight, height: 1.4)),
           const SizedBox(height: 12),
           TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: tr('이름 (예: Alex, Stella)'), counterText: '')),
           const SizedBox(height: 10),
