@@ -56,6 +56,7 @@ class UiLang {
   static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I)
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
+  static final _leadSpace = RegExp(r'^\S+\s+');
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
 
   static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
@@ -212,8 +213,16 @@ class UiLang {
       if (identical(out, ko)) {
         final pm = _lead.firstMatch(trimmed);
         if (pm != null) {
-          final rest = tr(pm[2]!);
-          if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+          // 「💡 -ból/-ből = ~에서」처럼 내용이 기호로 시작하면 첫 빈칸 뒤에서 먼저 잘라 본다
+          final sp = _leadSpace.firstMatch(pm[1]!);
+          for (final cut in {if (sp != null) sp.end, pm[1]!.length}) {
+            final rest = trimmed.substring(cut);
+            final r = tr(rest);
+            if (r != rest) {
+              out = ko.replaceFirst(trimmed, '${trimmed.substring(0, cut)}$r');
+              break;
+            }
+          }
         }
       }
     }

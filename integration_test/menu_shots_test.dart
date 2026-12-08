@@ -115,12 +115,27 @@ void main() {
 
   testWidgets('menu shots', timeout: const Timeout(Duration(minutes: 25)), (t) async {
     await embedInit(standalone: true);
-    await UiLang.set('ko');
+    // 새 설치 첫 실행처럼: 화면 언어를 고른 적 없는 상태로 시작(내려받기 → 화면 언어 → 홈)
+    UiLang.code = 'ko';
+    UiLang.chosen = false;
     await t.pumpWidget(embedApp());
     await wait(t, 1500);
-    if (find.byType(MainScreen).evaluate().isEmpty) await shot(t, '00_first_run_download');
-    for (var i = 0; i < 60 && find.byType(MainScreen).evaluate().isEmpty; i++) {
+    if (find.byType(MainScreen).evaluate().isEmpty && find.byType(UiLangSelectScreen).evaluate().isEmpty) await shot(t, '00a_first_run_download');
+    var langShot = false;
+    for (var i = 0; i < 90 && find.byType(MainScreen).evaluate().isEmpty; i++) {
       await wait(t, 1000);
+      if (find.byType(UiLangSelectScreen).evaluate().isNotEmpty) {
+        if (!langShot) {
+          langShot = true;
+          await shot(t, '00b_first_run_language');
+          // 기기 언어와 같은 말(한국어)을 골라도 홈으로 넘어가는지(12-08 19:10 공지)
+          await t.tap(find.text('한국어').first);
+          await wait(t, 500);
+        }
+        await t.tap(find.textContaining('OK').first);
+        await wait(t, 2000);
+        continue;
+      }
       for (final s in ['나중에', '건너뛰기', '시작하기']) {
         if (find.textContaining(s).evaluate().isNotEmpty) await t.tap(find.textContaining(s).first);
       }
