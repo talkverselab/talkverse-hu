@@ -4001,14 +4001,6 @@
 "rank": 642,
 "lv": "EXT"
 },
-"csi": {
-"ko": "(불명확한 조각, 작은 소리) (사전형: 불명)",
-"rd": "치",
-"en": "unclear fragment",
-"pos": "other",
-"rank": 643,
-"lv": "EXT"
-},
 "melyik": {
 "ko": "어느 것",
 "rd": "메이익",
@@ -4407,14 +4399,6 @@
 "en": "to fight",
 "pos": "verb",
 "rank": 702,
-"lv": "EXT"
-},
-"tar": {
-"ko": "(불명확한 조각) (사전형: 불명)",
-"rd": "터르",
-"en": "unclear fragment",
-"pos": "other",
-"rank": 704,
 "lv": "EXT"
 },
 "szed": {
@@ -7031,14 +7015,6 @@
 "en": "gate",
 "pos": "noun",
 "rank": 1096,
-"lv": "EXT"
-},
-"lgen": {
-"ko": "네(오타: igen)",
-"rd": "이겐",
-"en": "yes",
-"pos": "interj",
-"rank": 1097,
 "lv": "EXT"
 },
 "épít": {

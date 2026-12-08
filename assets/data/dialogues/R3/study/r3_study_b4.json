@@ -37,7 +37,7 @@
    "hu": "Még nem alszol? Már éjfél van.",
    "rd": "멕 넴 얼쏠? 마르 에이펠 번.",
    "ko": "아직 안 자? 벌써 자정이야.",
-   "note": "fent vagy = 깨어 있다",
+   "note": "alszol = (너) 자다 · alszik",
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
@@ -130,7 +130,7 @@
    "hu": "Köszi, jól jön. Milyen tea ez?",
    "rd": "쾨씨, 욜 욘. 미옌 테어 에즈?",
    "ko": "고마워, 딱 좋다. 이거 무슨 차야?",
-   "note": "jólesik = 반갑다",
+   "note": "jól jön = 마침 딱 좋다",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [

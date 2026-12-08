@@ -16311,7 +16311,7 @@
 "vi": "Hozzak valamit? Virágot vagy bort?"
 },
 {
-"ko": "hoz zak = 가져갈까",
+"ko": "hozzak = 가져갈까(hoz = 가져오다)",
 "vi": "Hozzak valamit? Virágot vagy bort?"
 },
 {
@@ -16609,7 +16609,7 @@
 "vi": "Nem én kiabálok. A telefon az."
 },
 {
-"ko": "csinálja = (그것을) 한다",
+"ko": "az = 그것(앞에서 말한 소리)",
 "vi": "Nem én kiabálok. A telefon az."
 },
 {
@@ -16637,7 +16637,7 @@
 "vi": "Tudom, kedvesem. Holnap viszek kolbászt."
 },
 {
-"ko": "átvisz = 건너가 갖다주다",
+"ko": "visz = 가져가다(viszek = 내가 가져갈게)",
 "vi": "Tudom, kedvesem. Holnap viszek kolbászt."
 },
 {
@@ -18864,7 +18864,7 @@
 "vi": "A listán hármas van a nevem mellett."
 },
 {
-"ko": "áll = 적혀 있다",
+"ko": "hármas = 3점(5점 만점)",
 "vi": "A listán hármas van a nevem mellett."
 },
 {
@@ -18937,7 +18937,7 @@
 "vi": "Még nem alszol? Már éjfél van."
 },
 {
-"ko": "fent vagy = 깨어 있다",
+"ko": "alszol = (너) 자다 · alszik",
 "vi": "Még nem alszol? Már éjfél van."
 },
 {
@@ -18957,7 +18957,7 @@
 "vi": "Köszi, jól jön. Milyen tea ez?"
 },
 {
-"ko": "jólesik = 반갑다",
+"ko": "jól jön = 마침 딱 좋다",
 "vi": "Köszi, jól jön. Milyen tea ez?"
 },
 {
