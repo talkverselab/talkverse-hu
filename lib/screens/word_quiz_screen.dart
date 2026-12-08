@@ -56,13 +56,14 @@ class WordQuizHomeScreen extends StatelessWidget {
     final keep = const [{'R1'}, {'R1', 'R2'}, {'R1', 'R2', 'R3'}][stage];
     return [
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>())
-        if (keep.contains(Cliff.regionOf(w['rank'] as int)) && '${w['ko']}'.isNotEmpty) GQWord('${w['word']}', '${w['rd'] ?? ''}', '${w['ko']}'),
+        if (keep.contains(Cliff.regionOf(w['rank'] as int)) && '${w['ko']}'.isNotEmpty) GQWord('${w['word']}', '${w['rd'] ?? ''}', UiLang.trWord('${w['ko']}')),
     ];
   }
 
   @override
   Widget build(BuildContext context) {
-    final stages = [(tr('핵심'), '1-${Cliff.ends[0]}'), (tr('중급까지'), cliffLabel('R2')), (tr('전체'), '${cliffLabel('R1')}~${cliffLabel('R3')}')];
+    // 이름과 괄호 범위가 어긋나던 것(「중급까지 (L0)」) — 단계 표시와 순위 범위만 보여 준다(12-08 화면 리뷰)
+    final stages = [(cliffLabel('R1'), '1-${Cliff.ends[0]}'), (cliffLabel('R2'), '1-${Cliff.ends[1]}'), ('${cliffLabel('R1')}~${cliffLabel('R3')}', '1-${Cliff.ends[2]}')];
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(tr('단어 퀴즈'))),

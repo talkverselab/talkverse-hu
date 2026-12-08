@@ -68,7 +68,9 @@ class _PaywallScreenState extends State<PaywallScreen> {
             builder: (c, _, _) {
               final sel = _sel == null ? null : Purchase.plan(_sel!);
               final selPrice = sel == null ? null : Purchase.price(sel.id);
-              return SafeArea(
+              return Material(
+                type: MaterialType.transparency, // 누르는 칸(InkWell)이 어디서 띄워도 Material 조상을 갖게(12-08 화면 리뷰)
+                child: SafeArea(
                 top: false,
                 child: SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
@@ -79,8 +81,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     // 혜택 = 유료 범위 그대로(PAYWALL_SPEC §2·§3)
                     _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                     _row(Icons.check_circle, tr('회화 2단계 이상 편 전부')),
-                    _row(Icons.check_circle, tr('문법 3스텝 이후')),
-                    _row(Icons.check_circle, trf('언어감각 익히기 S{0} 이상', [CurriculumService.instance.freeSenseLevels + 1])),
+                    _row(Icons.check_circle, trf('문법 {0}단계부터', [CurriculumService.instance.freeSteps + 1])), // 화면에 보이는 이름으로(12-08 화면 리뷰, 힌디어 본보기)
+                    _row(Icons.check_circle, trf('언어감각 익히기 {0}단계부터', [CurriculumService.instance.freeSenseLevels + 1])),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 휴대폰·태블릿 어디서나')),
                     if (Purchase.queried.value && Purchase.products.value.isEmpty) ...[
@@ -148,6 +150,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     ),
                     const LegalLinks(),
                   ]),
+                ),
                 ),
               );
             },

@@ -737,7 +737,9 @@
 "🔥 {0}일 연속": "🔥 {0} dias seguidos",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Você está estudando todos os dias há {0} dias. Sensacional!",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Você voltou em menos de uma semana. Voltar foi a melhor coisa que você fez!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Você voltou! Só de ter voltado, você já foi muito bem."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Você voltou! Só de ter voltado, você já foi muito bem.",
+"문법 {0}단계부터": "Gramática a partir da etapa {0}",
+"언어감각 익히기 {0}단계부터": "Senso da Língua a partir da etapa {0}"
 },
 "t": {
 "Achievement: load 실패 {0}": "",

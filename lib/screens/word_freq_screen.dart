@@ -57,13 +57,13 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   Future<void> _load() async {
     final words = [
       for (final w in await _read('assets/data/freq/cliff_words_hu.json'))
-        WordEntry(rank: w['rank'] as int, word: '${w['word']}', ko: '${w['ko']}', rd: '${w['rd']}', region: Cliff.regionOf(w['rank'] as int)),
+        WordEntry(rank: w['rank'] as int, word: '${w['word']}', ko: UiLang.trWord('${w['ko']}'), rd: '${w['rd']}', region: Cliff.regionOf(w['rank'] as int)),
     ];
     final conv = <WordEntry>[];
     try {
       var n = 0;
       for (final w in await _read('assets/data/freq/conv_words_hu.json')) {
-        conv.add(WordEntry(rank: ++n, word: '${w['word']}', ko: '${w['ko']}', rd: '${w['rd']}', region: 'C'));
+        conv.add(WordEntry(rank: ++n, word: '${w['word']}', ko: UiLang.trWord('${w['ko']}'), rd: '${w['rd']}', region: 'C'));
       }
     } catch (_) {}
     if (!mounted) return;
@@ -80,12 +80,13 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   Widget build(BuildContext context) {
     final regions = _regions;
     final pool = _pool;
-    final filtered = _filter == 'ALL' ? pool : pool.where((w) => w.region == _filter).toList();
+    // L0 칩 하나가 앞 두 구간(R1·R2)을 함께 보여 준다 — 칩이 둘로 나오던 것(12-08 화면 리뷰)
+    final filtered = _filter == 'ALL' ? pool : pool.where((w) => w.region == _filter || (_filter == 'R1' && w.region == 'R2')).toList();
     final units = <List<WordEntry>>[];
     for (var i = 0; i < filtered.length; i += Cliff.unit) {
       units.add(filtered.sublist(i, (i + Cliff.unit).clamp(0, filtered.length)));
     }
-    final chips = regions.entries.where((e) => e.key != 'C' || _withConv).toList();
+    final chips = regions.entries.where((e) => e.key != 'R2' && (e.key != 'C' || _withConv)).toList();
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

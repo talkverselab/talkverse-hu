@@ -10,12 +10,10 @@ import 'package:hungarian_universe/screens/grammar_lesson_screen.dart';
 import 'package:hungarian_universe/screens/l0_course_screen.dart';
 import 'package:hungarian_universe/screens/login_screen.dart';
 import 'package:hungarian_universe/screens/main_screen.dart';
-import 'package:hungarian_universe/screens/paywall_screen.dart';
 import 'package:hungarian_universe/screens/profile_screen.dart';
 import 'package:hungarian_universe/screens/sense_course_screen.dart';
 import 'package:hungarian_universe/screens/suffix_map_screen.dart';
 import 'package:hungarian_universe/screens/ui_lang_select_screen.dart';
-import 'package:hungarian_universe/screens/verb_screen.dart';
 import 'package:hungarian_universe/screens/word_flashcard_screen.dart';
 import 'package:hungarian_universe/screens/word_freq_screen.dart';
 import 'package:hungarian_universe/screens/word_quiz_screen.dart';
@@ -63,11 +61,26 @@ void main() {
     await home(t);
   }
 
-  Future<void> sheet(WidgetTester t, String name) async {
+  Future<void> sheetBottom(WidgetTester t, String name) async {
     try {
-      PaywallScreen.show(ctx(t)).ignore();
+      await t.drag(find.byType(SingleChildScrollView).last, const Offset(0, -1400));
+      await wait(t, 1200);
+      await shot(t, name);
+    } catch (e) {
+      // ignore: avoid_print
+      print('SKIP:$name $e');
+    }
+  }
+
+  /// 프로필 → 「이용권」 줄을 눌러 여는 길
+  Future<void> paywallFromProfile(WidgetTester t, String name) async {
+    try {
+      nav(t).push(MaterialPageRoute(builder: (_) => const ProfileScreen()));
+      await wait(t, 2500);
+      await t.tap(find.text(tr('이용권')).first);
       await wait(t, 3000);
       await shot(t, name);
+      await sheetBottom(t, '${name}_bottom');
     } catch (e) {
       // ignore: avoid_print
       print('SKIP:$name $e');
@@ -104,6 +117,8 @@ void main() {
     await embedInit(standalone: true);
     await UiLang.set('ko');
     await t.pumpWidget(embedApp());
+    await wait(t, 1500);
+    if (find.byType(MainScreen).evaluate().isEmpty) await shot(t, '00_first_run_download');
     for (var i = 0; i < 60 && find.byType(MainScreen).evaluate().isEmpty; i++) {
       await wait(t, 1000);
       for (final s in ['나중에', '건너뛰기', '시작하기']) {
@@ -130,10 +145,9 @@ void main() {
     await open(t, '13_language_sense', const SenseCourseScreen());
     await open(t, '14_grammar', const GrammarHubScreen());
     await open(t, '15_suffix_map_hu_only', const SuffixMapScreen());
-    await open(t, '16_verb_conjugation_hu_only', const VerbScreen());
     await open(t, '17_profile_settings', const ProfileScreen());
     await open(t, '18_ui_language_select', const UiLangSelectScreen());
-    await sheet(t, '19_paywall');
+    await paywallFromProfile(t, '19_paywall_from_profile');
     await episode(t, '20_locked_dialogue_tap', 'r2_culture_b1');
     await open(t, '21_login', const LoginScreen());
 
@@ -146,7 +160,7 @@ void main() {
     await episode(t, '25_new_dialogue_1203', 'l1_chat_01');
     await open(t, '26_word_list_cliff', const WordFreqScreen());
     await open(t, '27_word_cards', const WordFlashcardScreen());
-    await sheet(t, '28_paywall');
+    await paywallFromProfile(t, '28_paywall_from_profile');
     await episode(t, '29_locked_dialogue_tap', 'r2_culture_b1');
     await UiLang.set('ko');
     expect(true, isTrue);

@@ -737,7 +737,9 @@
 "🔥 {0}일 연속": "🔥 {0} jours d'affilée",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Vous étudiez chaque jour depuis {0} jours. Bravo !",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Vous êtes revenu en moins d'une semaine. Revenir, c'est ce que vous pouviez faire de mieux !",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Vous revoilà ! Le simple fait de revenir, c'est déjà très bien."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Vous revoilà ! Le simple fait de revenir, c'est déjà très bien.",
+"문법 {0}단계부터": "Grammaire à partir de l'étape {0}",
+"언어감각 익히기 {0}단계부터": "Sens de la langue à partir de l'étape {0}"
 },
 "t": {
 "Achievement: load 실패 {0}": "",

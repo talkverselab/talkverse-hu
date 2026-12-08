@@ -4,7 +4,6 @@ import '../core/tr_text.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
-import '../embed.dart';
 import '../widgets/spanish_decor.dart';
 import 'about_screen.dart';
 import 'alphabet_screen.dart';
@@ -14,7 +13,7 @@ import 'sense_course_screen.dart';
 import 'word_quiz_screen.dart';
 import 'chunk_search_screen.dart';
 import 'dialogue_screen.dart';
-import 'episode_screen.dart';
+import '../services/dialogue_service.dart';
 import 'grammar_lesson_screen.dart';
 import 'l0_course_screen.dart';
 import 'profile_screen.dart';
@@ -23,7 +22,6 @@ import 'speaking_practice_screen.dart';
 import 'suffix_map_screen.dart';
 import 'progress_screen.dart';
 import 'topic_vocab_screen.dart';
-import 'verb_screen.dart';
 import 'word_flashcard_screen.dart';
 import 'word_freq_screen.dart';
 import '../core/l10n.dart';
@@ -285,9 +283,8 @@ class _TodayMission extends StatefulWidget {
 }
 
 class _TodayMissionState extends State<_TodayMission> {
-  EpisodeMeta? _meta;
-  int _learned = 0;
-  int _total = 40;
+  Dialogue? _d;
+  bool _resume = false;
 
   @override
   void initState() {
@@ -295,43 +292,31 @@ class _TodayMissionState extends State<_TodayMission> {
     _load();
   }
 
+  /// 검수된 회화에서 고른다 — 마지막으로 연 편, 없으면 첫 편(무료). 옛 스타터 편(L1 · 첫 인사)은 쓰지 않는다(12-08 화면 리뷰).
   Future<void> _load() async {
-    await EpisodeCatalog.instance.ensureLoaded();
-    final all = EpisodeCatalog.instance.all;
-    if (all.isEmpty) return;
-    final turns = await appDb.select(appDb.turns).get();
-    final progress = await appDb.select(appDb.userProgress).get();
-    final learnedIds = progress.where((p) => p.learned).map((p) => p.turnId).toSet();
-    for (final meta in all) {
-      final epTurns = turns
-          .where((t) => t.level == meta.level && t.episodeId == meta.id)
-          .toList();
-      final total = epTurns.length;
-      final learned = epTurns.where((t) => learnedIds.contains(t.id)).length;
-      if (total == 0 || learned < total || meta == all.last) {
-        if (mounted) {
-          setState(() {
-            _meta = meta;
-            _learned = learned;
-            _total = total == 0 ? 40 : total;
-          });
-        }
-        return;
-      }
+    final svc = DialogueService.instance;
+    await svc.ensureLoaded();
+    final last = svc.lastOpenedId != null ? svc.byId(svc.lastOpenedId!) : null;
+    final d = last ?? (svc.all.isNotEmpty ? svc.all.first : null);
+    if (mounted) {
+      setState(() {
+        _d = d;
+        _resume = last != null;
+      });
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    final meta = _meta;
-    if (meta == null) return const SizedBox(height: 120);
-    final ratio = _total == 0 ? 0.0 : _learned / _total;
+    final d = _d;
+    if (d == null) return const SizedBox(height: 120);
     return InkWell(
       onTap: () async {
-        await openPane(context, (_) => EpisodeScreen(meta: meta));
+        await openDialogue(context, d);
         _load();
       },
       child: Container(
+        width: double.infinity,
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
           gradient: const LinearGradient(
@@ -348,7 +333,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'KEZDŐ 1' : meta.level, // 헝가리어 「초급」
+              tr(_resume ? '이어서 읽기' : '오늘의 컷'),
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,
@@ -358,32 +343,26 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '${meta.level} · ${meta.title}',
+              '${d.emoji} ${d.title}',
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
               style: const TextStyle(
                 color: AppColors.cal,
                 fontSize: 19,
                 fontWeight: FontWeight.w900,
               ),
             ),
-            const SizedBox(height: 2),
+            const SizedBox(height: 4),
             Text(
-              trf('메인 스토리 {0}', [meta.emoji]),
+              '${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.topicKo[d.topic] ?? d.topic)} · ${trf('{0}턴', [d.turns.length])}',
               style: TextStyle(color: AppColors.cal.withValues(alpha: 0.85), fontSize: 12),
             ),
-            const SizedBox(height: 12),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(3),
-              child: LinearProgressIndicator(
-                value: ratio,
-                minHeight: 6,
-                backgroundColor: AppColors.rojoDeep,
-                color: AppColors.gualdaBright,
-              ),
-            ),
-            const SizedBox(height: 6),
+            const SizedBox(height: 10),
             Text(
-              '$_learned / $_total turn',
-              style: const TextStyle(color: AppColors.cal, fontSize: 11, fontWeight: FontWeight.w600),
+              d.turns.first.tl,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(color: AppColors.cal, fontSize: 14, fontWeight: FontWeight.w700),
             ),
           ],
         ),
@@ -412,8 +391,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const GrammarHubScreen()),
         _MenuItem(label: tr('접미사'), sub: 'Ragok', badge: '-ból', color: AppColors.beni, // 헝가리어 강점(UX 시안 01)
           builder: (_) => const SuffixMapScreen()),
-        _MenuItem(label: tr('동사 활용'), sub: 'Ragozás', badge: 'V', color: AppColors.irregular,
-          builder: (_) => const VerbScreen()),
+        // 「동사 활용」은 헝가리어 자료가 생길 때까지 숨긴다(verbs_core.json 이 빈 틀 — 12-08 화면 리뷰)
       ]),
       (tr('회화'), [
         _MenuItem(label: tr('회화'), sub: 'Beszélgetés', badge: 'Ch', color: AppColors.rojo,

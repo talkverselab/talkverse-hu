@@ -53,6 +53,7 @@ class UiLang {
   static const _oldKey = '${storePrefix}app_lang'; // 옛 4개 언어 설정(ko·en·ja·zh) — 처음 한 번 옮긴다
   static Map<String, String> _s = const {};
   static List<(RegExp, String)> _t = const [];
+  static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I)
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
   static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
@@ -100,7 +101,9 @@ class UiLang {
     _memo.clear();
     _s = const {};
     _t = const [];
+    _c = const {};
     if (code == 'ko') return;
+    final c = <String, String>{};
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
@@ -121,6 +124,9 @@ class UiLang {
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) s[k] = v;
         });
+        (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+          if (v is String && v.isNotEmpty) c[k] = v;
+        });
         for (final e in (j['t'] as List? ?? const [])) {
           final ko = e[0] as String, tr = e[1] as String;
           if (tr.isEmpty) continue;
@@ -138,6 +144,7 @@ class UiLang {
     }
     _s = s;
     _t = t;
+    _c = c;
     if (fetch) {
       if (code != 'en') _fetchContent('en').ignore();
       _fetchContent(code).ignore();
@@ -178,6 +185,9 @@ class UiLang {
     _t = const [];
     _memo.clear();
   }
+
+  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
+  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
