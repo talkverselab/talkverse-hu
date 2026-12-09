@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
+import '../core/cliff.dart';
+import '../services/curriculum_service.dart';
 import '../core/tr_text.dart';
 
 import '../core/l10n.dart';
@@ -63,7 +65,7 @@ class AccountSection extends StatelessWidget {
             builder: (context, _, _) => ListTile(
               leading: const Icon(Icons.workspace_premium_outlined, color: AppColors.rojo),
               title: Text(tr('이용권')),
-              subtitle: Text(Entitlement.premium ? tr('이용 중') : tr('2단계 이상 회화·커리큘럼 · 문법·언어감각 전체'), style: const TextStyle(fontSize: 12)),
+              subtitle: Text(Entitlement.premium ? tr('이용 중') : '${tr('회화')} ${levelLabel('R2')}–${levelLabel('R3')} · ${tr('언어감각 익히기')} S${CurriculumService.instance.freeSenseLevels + 1}–S10', style: const TextStyle(fontSize: 12)),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Entitlement.showPaywall(context),
             ),
