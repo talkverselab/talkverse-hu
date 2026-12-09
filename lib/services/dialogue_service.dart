@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import 'dart:convert';
 import '../core/embed_env.dart';
 
@@ -108,13 +109,44 @@ class Dialogue {
       );
 
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111, 2026-11-18 전달).
-  String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+  String get sceneShown {
+    var out = scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+    if (UiLang.code == 'ko') {
+      for (final v in speakers.values) {
+        final k = koSpeaker(v);
+        if (k != v && RegExp(r'^[A-ZÁÉÍÓÖŐÚÜŰ][a-záéíóöőúüű]+$').hasMatch(v)) out = out.replaceAll(RegExp('(?<![\\p{L}])${RegExp.escape(v)}(?![\\p{L}])', unicode: true), k);
+      }
+    }
+    return out;
+  }
+
+  /// 한국어 화면의 말한 사람 꼬리표 — 헝가리어 이름·호칭을 한글로(NOTICES 12-09 23:40). 대사 본문 속 이름은 그대로.
+  static const _koSpeaker = {
+    'Réka': '레카', 'Anna': '안나', 'John': '존', 'Dávid': '다비드', 'Bence': '벤체', 'Zsófi': '조피', 'Máté': '마테',
+    'Peti': '페티', 'Tamás': '터마시', 'Kovács': '코바치', 'Marika néni': '머리커 아주머니', 'Margit néni': '머르기트 아주머니',
+    'Feri bácsi': '페리 아저씨', 'Laci bácsi': '러치 아저씨', 'Néni': '아주머니', 'Bácsi': '아저씨', 'Nagymama': '할머니',
+    'Eladó': '점원', 'Pincér': '종업원', 'Pincérnő': '종업원', 'Orvos': '의사', 'Pénztáros': '계산원', 'Igazgató': '원장',
+    'Tanár': '선생님', 'Tanárnő': '선생님', 'Főnök': '상사', 'Asszisztens': '조수', 'Futár': '배달원', 'Ellenőr': '검표원',
+    'Jegyellenőr': '검표원', 'Recepciós': '접수원', 'Sofőr': '운전기사', 'Teremőr': '전시실 직원', 'Gondnok': '관리인',
+    'Professzor': '교수님', 'Nővér': '간호사', 'Kolléga': '동료', 'Biztonsági őr': '경비원', 'Vevő': '손님', 'Ügyintéző': '담당 직원',
+    'Férfi': '남자', 'Tánctanár': '춤 선생님',
+  };
+  static const _koFamily = {'anyukája': '엄마', 'apukája': '아빠', 'apja': '아빠'};
+
+  static String koSpeaker(String raw) {
+    final hit = _koSpeaker[raw];
+    if (hit != null) return hit;
+    final m = RegExp(r'^(\S+) (anyukája|apukája|apja)$').firstMatch(raw);
+    if (m != null && _koSpeaker[m[1]] != null) return '${_koSpeaker[m[1]]} ${_koFamily[m[2]]}';
+    return raw;
+  }
 
   /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 「나」).
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
     if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '나';
-    return raw.replaceAll(RegExp(r'[{}]'), '');
+    final n = raw.replaceAll(RegExp(r'[{}]'), '');
+    return UiLang.code == 'ko' ? koSpeaker(n) : n;
   }
 
   /// 목소리 성별 — 지금 회화는 화자 이름·성별이 정해진 이야기(A Minjun 남 · B Anna 여)라 데이터의 성별을 따른다.
