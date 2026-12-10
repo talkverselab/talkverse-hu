@@ -98,7 +98,7 @@ class _SuffixMapScreenState extends State<SuffixMapScreen> {
             shrinkWrap: true,
             padding: EdgeInsets.fromLTRB(24, 0, 24, 20 + bottomInset(c)),
             children: [
-              Text('${s.pair} · ${s.ko}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.beni)),
+              Text('${s.pair} · ${tr(s.ko)}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.beni)),
               const SizedBox(height: 8),
               for (final o in used)
                 Padding(

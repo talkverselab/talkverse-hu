@@ -75,7 +75,7 @@ class _SheetState extends State<_Sheet> {
               const SizedBox(width: 16),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('${l.word} · ${l.wordKo}', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c)),
+                  Text('${l.word} · ${tr(l.wordKo)}', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c)),
                   const SizedBox(height: 4),
                   Text(UiLang.code == 'ko' ? 'IPA [${l.ipa}] · 한글 ${l.kor}' : 'IPA [${l.ipa}]', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   const SizedBox(height: 2),
@@ -88,8 +88,9 @@ class _SheetState extends State<_Sheet> {
               IconButton(iconSize: 44, color: c, tooltip: tr('다시 듣기'), icon: const Icon(Icons.play_circle_fill), onPressed: _word),
             ]),
             const SizedBox(height: 20),
-            _box(tr('👄 소리 나는 곳 · 입 모양'), l.place, c),
-            if (vc != null) ...[
+            _box(tr('👄 소리 나는 곳 · 입 모양'), tr(l.place), c),
+            // 한국어 모음과 견주는 그림·「한국어와 비교」는 한국어 화면 전용(한글로 적은 소리라 다른 화면 언어에서는 숨김, NOTICES 12-10 10:45)
+            if (vc != null && UiLang.code == 'ko') ...[
               const SizedBox(height: 14),
               Container(
                 padding: const EdgeInsets.all(14),
@@ -120,8 +121,8 @@ class _SheetState extends State<_Sheet> {
                 ),
               ],
             ],
-            const SizedBox(height: 14),
-            _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [l.sim, l.diff]), c),
+            if (UiLang.code == 'ko') const SizedBox(height: 14),
+            if (UiLang.code == 'ko') _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [l.sim, l.diff]), c),
           ],
         ),
       ),

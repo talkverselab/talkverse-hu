@@ -13,5 +13,9 @@ String trf(String template, List<Object?> args) {
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
+  // 영어 화면의 단수 — 「1 episodes」→「1 episode」(uk 12-10 영어 화면 확인)
+  if (UiLang.code == 'en') s = s.replaceAllMapped(_oneMany, (m) => '${m[1]}${m[2]}');
   return s;
 }
+
+final _oneMany = RegExp(r'(?<![\d.,])(1 )(episode|turn|item|word|sentence|day|point|card|pattern|example|lesson|level|stage|letter)s\b');
