@@ -112,7 +112,7 @@ class HungarianUniverseApp extends StatelessWidget {
           );
         },
         // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03) → 홈
-        home: syncFirst ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
+        home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );
   }

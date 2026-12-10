@@ -89,15 +89,24 @@ class Purchase {
   }
 
   /// 스토어 상품을 (다시) 받는다. 끝나면 [queried] = true.
+  static bool _loading = false;
   static Future<void> loadProducts() async {
+    if (_loading) return; // 겹쳐 부르지 않는다
+    _loading = true;
     queried.value = false;
     try {
-      if (await InAppPurchase.instance.isAvailable()) {
-        final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 15));
+      if (await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) {
+        final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 10));
         products.value = {for (final d in r.productDetails) d.id: d};
       }
     } catch (_) {}
+    _loading = false;
     queried.value = true;
+  }
+
+  /// 이용권 창을 열 때 — 상품을 아직 못 받았으면 지금 받는다(스토어 확인 10초 제한, NOTICES 12-10 04:30).
+  static void ensureProducts() {
+    if (products.value.isEmpty && !_loading && (isIOS || isAndroid)) loadProducts();
   }
 
   /// 스토어 표시 가격(예 ₩3,900). 상품을 못 받았으면 null.

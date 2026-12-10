@@ -739,7 +739,8 @@
 "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 ¡Has vuelto! Solo con volver ya lo hiciste muy bien.",
 "문법 {0}단계부터": "Gramática: desde la etapa {0}",
 "언어감각 익히기 {0}단계부터": "Sentido del idioma: desde la etapa {0}",
-"없음 — 회화에서 「{0}」로 보여요": "Ninguno — en los diálogos aparece como «{0}»"
+"없음 — 회화에서 「{0}」로 보여요": "Ninguno — en los diálogos aparece como «{0}»",
+"로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.": "Al iniciar sesión aceptas los Términos de uso y la recopilación de datos (correo, nombre, ID de cuenta) según la Política de privacidad."
 },
 "t": {
 "Achievement: load 실패 {0}": "",

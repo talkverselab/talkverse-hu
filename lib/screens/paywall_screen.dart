@@ -40,6 +40,12 @@ class PaywallScreen extends StatefulWidget {
 class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
 
+  @override
+  void initState() {
+    super.initState();
+    Purchase.ensureProducts();
+  }
+
 
   String _title(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => tr('1개월'),

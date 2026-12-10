@@ -2,6 +2,7 @@
 """회화·낱말 뜻풀이 번역용 번호 묶음 만들기와 합치기.
 
   python3 tools/i18n/chunk_content.py make            # content_src 의 문장·낱말·회화를 번호 묶음 m01… 로(data/i18n/content_num/src/)
+  python3 tools/i18n/chunk_content.py merge-g <코드>…  # 문법·언어감각 설명 묶음(content_num/src_g/g01.json) 합치기
   python3 tools/i18n/chunk_content.py merge <코드>…    # data/i18n/content_num/<코드>/m??.json {"번호": "번역"} → content_tr/<코드>/m??.json {한국어: 번역}
 
 make 는 영어처럼 이미 옮긴 언어가 있으면 그 언어에 빠진 것만 담은 묶음(src_<코드>/)도 만든다.
@@ -43,9 +44,10 @@ def ph_key(x):
     return '|' + x.rsplit('|', 1)[1] if '|' in x else x
 
 
-def merge(code):
+def merge(code, src=None):
     ok = bad = 0
-    src = R / f'content_num/src_{code}'
+    if src is None:
+        src = R / f'content_num/src_{code}'
     if not src.exists():
         src = R / 'content_num/src'
     for p in sorted(src.glob('*.json')):
@@ -88,6 +90,10 @@ if __name__ == '__main__':
             miss = [x for x in all_rows if x['ko'] not in have]
             if len(miss) < len(all_rows) / 2:
                 write(R / f'content_num/src_{d.name}', miss, 'm')
+    elif sys.argv[1] == 'merge-g':
+        # 문법·언어감각 설명(content_src/grammar.json) + 나중에 바뀐 대사 몇 줄 — 묶음 content_num/src_g/g01.json
+        for c in sys.argv[2:]:
+            merge(c, R / 'content_num/src_g')
     else:
         for c in sys.argv[2:]:
             merge(c)

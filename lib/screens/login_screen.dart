@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../widgets/legal_links.dart';
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
 import '../core/l10n.dart';
@@ -113,6 +114,9 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 10),
                     FilledButton(onPressed: busy != null ? null : _goEmail, child: Text(tr('로그인'))),
                   ],
+                  // 동의 문구 + 이용약관·개인정보처리방침(심사 필수, NOTICES 12-10 00:00)
+                  const SizedBox(height: 22),
+                  LegalLinks(lead: tr('로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.')),
                 ],
               ),
             ),
