@@ -1,0 +1,442 @@
+[
+{
+"n": 1,
+"ko": "어디야? 난 벌써 카페에 앉아 있어.",
+"hu": "Hol vagy? Már a kávézóban ülök."
+},
+{
+"n": 2,
+"ko": "미안, 아직 지하철에 있어.",
+"hu": "Bocsi, még a metróban vagyok."
+},
+{
+"n": 3,
+"ko": "여기 모퉁이 카페로 오는 거 맞지?",
+"hu": "Ugye ide jössz, a sarki kávézóba?"
+},
+{
+"n": 4,
+"ko": "응. 5분 뒤에 지하철에서 내려.",
+"hu": "Igen. Öt perc múlva kiszállok a metróból."
+},
+{
+"n": 5,
+"ko": "가방에 우산 있어? 비 와.",
+"hu": "Van esernyő a táskádban? Esik."
+},
+{
+"n": 6,
+"ko": "없어. 집에, 내 방에 두고 왔어.",
+"hu": "Nincs. Otthon hagytam, a szobámban."
+},
+{
+"n": 7,
+"ko": "그럼 가게로 뛰어 들어가, 거기서 하나 살 수 있어.",
+"hu": "Akkor fuss be az üzletbe, ott vehetsz egyet."
+},
+{
+"n": 8,
+"ko": "좋은 생각. 벌써 가게 안에 들어왔어.",
+"hu": "Jó ötlet. Már bent vagyok a boltban."
+},
+{
+"n": 9,
+"ko": "새 우산 들고 가게에서 나왔어.",
+"hu": "Kijöttem a boltból egy új esernyővel."
+},
+{
+"n": 10,
+"ko": "드디어! 카페로 들어와, 네 커피 벌써 식는다.",
+"hu": "Végre! Gyere be a kávézóba, már kihűl a kávéd."
+},
+{
+"n": 11,
+"ko": "열쇠 책상 위에 있어?",
+"hu": "A kulcs az asztalon van?"
+},
+{
+"n": 12,
+"ko": "아니, 선반 위에. 책상에 올려 둘래?",
+"hu": "Nem, a polcon. Tedd az asztalra, jó?"
+},
+{
+"n": 13,
+"ko": "선반에서 내릴게... 찾았다!",
+"hu": "Leveszem a polcról... megvan!"
+},
+{
+"n": 14,
+"ko": "오늘 저녁은 Anna 네서 먹어.",
+"hu": "Ma este Annánál vacsorázunk."
+},
+{
+"n": 15,
+"ko": "Anna 네로? 언제 출발해?",
+"hu": "Annához? Mikor indulunk?"
+},
+{
+"n": 16,
+"ko": "7시에. 그 전에 의사한테 다녀올게.",
+"hu": "Hétkor. Előtte elmegyek az orvoshoz."
+},
+{
+"n": 17,
+"ko": "나는 그동안 우체국에 갈게.",
+"hu": "Én addig a postára megyek."
+},
+{
+"n": 18,
+"ko": "의사한테서 곧장 Anna 네로 갈게.",
+"hu": "Az orvostól egyenesen Annához megyek."
+},
+{
+"n": 19,
+"ko": "좋아. Anna 새 집에 대해 들었어?",
+"hu": "Rendben. Hallottál már Anna új lakásáról?"
+},
+{
+"n": 20,
+"ko": "응, 10층에 있대. 전망이 끝내준대.",
+"hu": "Igen, a tizedik emeleten van, csodás a kilátás."
+},
+{
+"n": 21,
+"ko": "빵을 하나, 키플리를 두 개 주세요.",
+"hu": "Egy kenyeret és két kiflit kérek."
+},
+{
+"n": 22,
+"ko": "사과도 드릴까요? 오늘 아주 달아요.",
+"hu": "Kér almát is? Ma nagyon édes."
+},
+{
+"n": 23,
+"ko": "네, 1킬로를... 아니 반 킬로요.",
+"hu": "Igen, egy kilót... vagyis fél kilót."
+},
+{
+"n": 24,
+"ko": "우유 있어요? 우유가 안 보여요.",
+"hu": "Van tej? Nem látom a tejet."
+},
+{
+"n": 25,
+"ko": "찾았어요. 카드도 받으세요?",
+"hu": "Megvan. Elfogadnak kártyát?"
+},
+{
+"n": 26,
+"ko": "그럼요. 봉투를 드릴까요?",
+"hu": "Persze. Kér szatyrot?"
+},
+{
+"n": 27,
+"ko": "괜찮아요, 가방을 가져왔어요. 감사합니다!",
+"hu": "Nem kell, hoztam táskát. Köszönöm!"
+},
+{
+"n": 28,
+"ko": "뭐를 봐?",
+"hu": "Mit nézel?"
+},
+{
+"n": 29,
+"ko": "옛날 영화를 하나 봐.",
+"hu": "Egy régi filmet nézek."
+},
+{
+"n": 30,
+"ko": "어떤 거? 나도 그거 알아?",
+"hu": "Melyiket? Ismerem?"
+},
+{
+"n": 31,
+"ko": "분명 그거 알 거야, 아빠가 제일 좋아하는 거.",
+"hu": "Biztos ismered, apa kedvence."
+},
+{
+"n": 32,
+"ko": "아, 그거! 나도 좋아해.",
+"hu": "Ja, azt! Én is szeretem."
+},
+{
+"n": 33,
+"ko": "팝콘 먹을래? 지금 조금 만들게.",
+"hu": "Kérsz popcornt? Most csinálok egy kicsit."
+},
+{
+"n": 34,
+"ko": "먹을래! 콜라도 두 개 가져올게.",
+"hu": "Kérek! És hozok két kólát."
+},
+{
+"n": 35,
+"ko": "그 콜라는 냉장고에 있어.",
+"hu": "A kólát a hűtőben találod."
+},
+{
+"n": 36,
+"ko": "찾았어. 영화 틀어 줄래?",
+"hu": "Megvan. Elindítod a filmet?"
+},
+{
+"n": 37,
+"ko": "틀게. 이제 조용!",
+"hu": "Elindítom. Csend legyen!"
+},
+{
+"n": 38,
+"ko": "이건 우리 가족이야.",
+"hu": "Ez a családom."
+},
+{
+"n": 39,
+"ko": "이 사람 누구야? 네 형제야?",
+"hu": "Ki ez? A testvéred?"
+},
+{
+"n": 40,
+"ko": "응, 우리 형. 페테르야.",
+"hu": "Igen, a bátyám. Ő Péter."
+},
+{
+"n": 41,
+"ko": "그럼 이건 그 사람 강아지야?",
+"hu": "És ez az ő kutyája?"
+},
+{
+"n": 42,
+"ko": "아니, 우리 집 개야. 보드리.",
+"hu": "Nem, ez a mi kutyánk, Bodri."
+},
+{
+"n": 43,
+"ko": "난 개는 없고 고양이만 한 마리 있어.",
+"hu": "Nekem nincs kutyám, csak egy macskám."
+},
+{
+"n": 44,
+"ko": "네 고양이 이름이 뭐야?",
+"hu": "Hogy hívják a macskádat?"
+},
+{
+"n": 45,
+"ko": "치르미. 우리 부모님이 주셨어.",
+"hu": "Cirmi. A szüleim adták nekem."
+},
+{
+"n": 46,
+"ko": "너 걔 사진 있어?",
+"hu": "Van fényképed róla?"
+},
+{
+"n": 47,
+"ko": "당연하지, 내 폰에 백 장쯤 있어.",
+"hu": "Persze, a telefonomon van vagy száz."
+},
+{
+"n": 48,
+"ko": "주말에 뭐 했어?",
+"hu": "Mit csináltál hétvégén?"
+},
+{
+"n": 49,
+"ko": "토요일엔 마트라 산에 하이킹 갔어.",
+"hu": "Szombaton kirándultam a Mátrában."
+},
+{
+"n": 50,
+"ko": "혼자 갔어?",
+"hu": "Egyedül mentél?"
+},
+{
+"n": 51,
+"ko": "아니, 친구들이랑. 많이 웃었어.",
+"hu": "Nem, a barátaimmal. Sokat nevettünk."
+},
+{
+"n": 52,
+"ko": "일요일엔 그냥 잤고 요리했어.",
+"hu": "Vasárnap csak aludtam és főztem."
+},
+{
+"n": 53,
+"ko": "뭘 요리했어?",
+"hu": "Mit főztél?"
+},
+{
+"n": 54,
+"ko": "굴라시. 이번에 처음 혼자 만들었어.",
+"hu": "Gulyást. Most főztem először egyedül."
+},
+{
+"n": 55,
+"ko": "그래서 잘 됐어?",
+"hu": "És sikerült?"
+},
+{
+"n": 56,
+"ko": "거의. 좀 짰는데 다 먹었어.",
+"hu": "Majdnem. Kicsit sós lett, de mindet megettük."
+},
+{
+"n": 57,
+"ko": "가게 다녀올게, 뭐 필요해?",
+"hu": "Elmegyek a boltba, kérsz valamit?"
+},
+{
+"n": 58,
+"ko": "응! 우유 사 오고, 편지 좀 우체통에 넣어 줄래?",
+"hu": "Igen! Vegyél tejet, és bedobnád a levelet a postaládába?"
+},
+{
+"n": 59,
+"ko": "책상 위에. 아, 쓰레기도 내다 버려 줄래?",
+"hu": "Az asztalon. Ja, és kivinnéd a szemetet is?"
+},
+{
+"n": 60,
+"ko": "알았어, 그럼 넌 부엌 바닥을 닦아.",
+"hu": "Jó, de akkor te felmosod a konyhát."
+},
+{
+"n": 61,
+"ko": "좋아, 금방 해 놓을게.",
+"hu": "Rendben, mindjárt megcsinálom."
+},
+{
+"n": 62,
+"ko": "열쇠가 안 보이네... 아, 찾았다!",
+"hu": "Nem találom a kulcsot... ja, megvan!"
+},
+{
+"n": 63,
+"ko": "우유 잊지 마!",
+"hu": "Ne felejtsd el a tejet!"
+},
+{
+"n": 64,
+"ko": "안 잊어. 30분 뒤에 올게.",
+"hu": "Nem felejtem el. Fél óra múlva jövök."
+},
+{
+"n": 65,
+"ko": "내려가면 우편함도 봐 줘!",
+"hu": "Ha lemész, nézd meg a postaládát is!"
+},
+{
+"n": 66,
+"ko": "누가 케이크 먹었어?",
+"hu": "Ki ette meg a tortát?"
+},
+{
+"n": 67,
+"ko": "내가 먹은 거 아니야! 페테르가 먹었어.",
+"hu": "Nem én ettem meg! Péter ette meg."
+},
+{
+"n": 68,
+"ko": "페테르? 걔는 어제 왔었지, 오늘이 아니라.",
+"hu": "Péter? Ő tegnap volt itt, nem ma."
+},
+{
+"n": 69,
+"ko": "그럼 개가 먹었나 봐.",
+"hu": "Akkor a kutya ette meg."
+},
+{
+"n": 70,
+"ko": "개는 케이크 안 먹어.",
+"hu": "A kutya nem eszik tortát."
+},
+{
+"n": 71,
+"ko": "나는 한 조각만 먹었어.",
+"hu": "Én csak egy szeletet ettem."
+},
+{
+"n": 72,
+"ko": "알았어, 알았어... 두 조각 먹었어.",
+"hu": "Jó, jó... kettőt ettem."
+},
+{
+"n": 73,
+"ko": "나머지는 내가 아니라 우리 형이 먹었어.",
+"hu": "A maradékot nem én ettem meg, hanem a bátyám."
+},
+{
+"n": 74,
+"ko": "들어가도 돼?",
+"hu": "Bejöhetek?"
+},
+{
+"n": 75,
+"ko": "그럼. 여기 앉아도 돼.",
+"hu": "Persze. Leülhetsz ide."
+},
+{
+"n": 76,
+"ko": "시간 있으면 나 좀 도와줄래?",
+"hu": "Ha lenne időd, segítenél nekem?"
+},
+{
+"n": 77,
+"ko": "기꺼이 도와주고 싶은데, 지금 일하는 중이야.",
+"hu": "Szívesen segítenék, de most dolgozom."
+},
+{
+"n": 78,
+"ko": "그럼 내일은 시간 될까?",
+"hu": "És holnap ráérnél?"
+},
+{
+"n": 79,
+"ko": "방을 칠해야 할 텐데.",
+"hu": "Ki kéne festeni a szobát."
+},
+{
+"n": 80,
+"ko": "페인트도 가져올 수 있어.",
+"hu": "Hozhatok festéket is."
+},
+{
+"n": 81,
+"ko": "그럼 정말 좋겠다!",
+"hu": "Az nagyszerű lenne!"
+},
+{
+"n": 82,
+"ko": "네, 확인됐습니다. 이 종이 좀 작성해 주시겠어요?",
+"hu": "Igen, megvan. Kitöltené ezt a lapot?"
+},
+{
+"n": 83,
+"ko": "물론이죠. 어디에 서명할까요?",
+"hu": "Persze. Hol írjam alá?"
+},
+{
+"n": 84,
+"ko": "여기에 서명해 주세요.",
+"hu": "Itt írja alá, kérem."
+},
+{
+"n": 85,
+"ko": "손님도 조식 드시겠어요?",
+"hu": "Ön is kér reggelit?"
+},
+{
+"n": 86,
+"ko": "7시부터 10시까지요. 푹 쉬세요!",
+"hu": "Héttől tízig. Pihenjen jól!"
+},
+{
+"n": 87,
+"ko": "감사합니다. 제 캐리어 좀 올려다 주실 수 있어요?",
+"hu": "Köszönöm. Fel tudná vinni a bőröndömet?"
+},
+{
+"n": 88,
+"ko": "물론이죠. 따라오세요!",
+"hu": "Természetesen. Kövessen, kérem!"
+}
+]

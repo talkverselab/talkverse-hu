@@ -176,10 +176,14 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
-                  SizedBox(
-                    width: 44,
-                    child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                  // 너비를 못 박으면 영어 「Lesson 1」「Reference」가 글자 중간에서 꺾인다(12-10 영어 화면 확인)
+                  ConstrainedBox(
+                    constraints: const BoxConstraints(minWidth: 44),
+                    child: Padding(
+                      padding: const EdgeInsets.only(right: 8),
+                      child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]), softWrap: false,
+                          style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    ),
                   ),
                   Expanded(
                     child: Text(ls['title'] as String,
@@ -265,7 +269,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${tr(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -399,7 +403,11 @@ class _Memorize extends StatelessWidget {
                 if (sentences[i]['rd'] != null)
                   KoReadingText(sentences[i]['rd'] as String, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
                 const SizedBox(height: 4),
-                Text.rich(TextSpan(style: koStyle, children: markedSpans(sentences[i]['ko'] as String, koStyle))),
+                // 뜻 줄: 한국어 화면은 조사 색칠, 다른 화면 언어는 색 표시를 뺀 문장을 번역해 그대로(12-10 영어 화면 확인)
+                if (UiLang.code == 'ko')
+                  Text.rich(TextSpan(style: koStyle, children: markedSpans(sentences[i]['ko'] as String, koStyle)))
+                else
+                  Text(tr(plainMarked(sentences[i]['ko'] as String)), style: koStyle),
               ]),
             ),
             IconButton(
