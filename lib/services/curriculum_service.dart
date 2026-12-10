@@ -1,3 +1,4 @@
+import '../core/l10n.dart';
 import 'learner_prefs.dart';
 import 'dart:convert';
 import 'dart:io';
@@ -386,7 +387,10 @@ class CurriculumService {
   String levelTitle(String lv) {
     if (stageMode) {
       final s = _stages!.where((x) => '${x['n']}' == lv).firstOrNull;
-      return '${s?['title'] ?? '$lv단계'}';
+      final t = '${s?['title'] ?? '$lv단계'}';
+      // 「1단계」는 틀 문구 「{0}단계」로 옮긴다(tr 만으로는 못 찾아 모든 화면 언어에서 한국어로 남았다, NOTICES 12-10 10:55)
+      final m = RegExp(r'^(\d+)단계$').firstMatch(t);
+      return m != null ? trf('{0}단계', [m[1]!]) : t;
     }
     return DialogueService.levelKo[lv] ?? lv;
   }
