@@ -1,0 +1,241 @@
+{
+ "id": "tv_03",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "요일 필수 회화 · 언제 시간 돼?",
+ "emoji": "📅",
+ "scene": "A 가 조피에게 커피 한잔하자고 한다. 조피는 요일마다 할 일이 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zsófi"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "Must-know days: hétfő, kedd, szerda, csütörtök, péntek, szombat, vasárnap (+ -n/-on/-en 「…에」)",
+ "expressions": [
+  "Ráérsz?",
+  "Tudod mit?",
+  "Mit vigyek?"
+ ],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Zsófi, ráérsz hétfőn? Igyunk egy kávét!",
+   "rd": "죠피, 라에르쓰 헤트푄? 이쥰크 에지 카베트!",
+   "ko": "조피, 월요일에 시간 돼? 커피 한잔하자!",
+   "note": "hétfő = 월요일(「주의 머리」). -n = 「…에」. ráérsz? = 시간 돼?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Hétfőn úszni megyek.",
+   "rd": "헤트푄 우쓰니 메젝.",
+   "ko": "월요일엔 수영하러 가.",
+   "tags": [],
+   "emotion": "calm",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "És kedden?",
+   "rd": "에시 케덴?",
+   "ko": "화요일은?",
+   "note": "kedd = 화요일 → kedden.",
+   "tags": [],
+   "emotion": "hopeful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Kedden táncórám van.",
+   "rd": "케덴 탄초람 번.",
+   "ko": "화요일엔 춤 수업이 있어.",
+   "tags": [],
+   "emotion": "calm",
+   "lemmas": [
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Szerdán?",
+   "rd": "쎄르단?",
+   "ko": "수요일?",
+   "note": "szerda = 수요일 → szerdán.",
+   "tags": [],
+   "emotion": "hopeful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Szerdán a nagymamámhoz megyek.",
+   "rd": "쎄르단 어 너지머맘호즈 메젝.",
+   "ko": "수요일엔 할머니 댁에 가.",
+   "note": "-hoz = 「…에게(사람 쪽으로)」.",
+   "tags": [],
+   "emotion": "calm",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Csütörtökön?",
+   "rd": "취퇴르퇴쾬?",
+   "ko": "목요일?",
+   "note": "csütörtök = 목요일 → csütörtökön.",
+   "tags": [],
+   "emotion": "hopeful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Csütörtökön… a macskám születésnapja van.",
+   "rd": "취퇴르퇴쾬… 어 머치캄 쓀레테슈너프여 번.",
+   "ko": "목요일엔… 우리 고양이 생일이야.",
+   "note": "születésnap = 생일.",
+   "tags": [],
+   "emotion": "serious",
+   "lemmas": [
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "A macskádnak? Hát jó. És pénteken?",
+   "rd": "어 머치카드넉? 하트 요. 에시 펜테켄?",
+   "ko": "고양이? 그래, 알았어. 그럼 금요일은?",
+   "note": "péntek = 금요일 → pénteken.",
+   "tags": [],
+   "emotion": "confused",
+   "lemmas": [
+    [
+     "jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Pénteken pihenek, mert fáradt vagyok.",
+   "rd": "펜테켄 피헤넥, 메르트 파러드트 버죡.",
+   "ko": "금요일엔 쉬어, 피곤하니까.",
+   "tags": [],
+   "emotion": "tired",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "És szombaton? Vasárnap?",
+   "rd": "에시 쏨버톤? 버샤르너프?",
+   "ko": "토요일은? 일요일은?",
+   "note": "szombat = 토요일, vasárnap = 일요일(「장날」에서 온 말).",
+   "tags": [],
+   "emotion": "desperate",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Szombaton takarítok, vasárnap alszom.",
+   "rd": "쏨버톤 터커리톡, 버샤르너프 얼쏨.",
+   "ko": "토요일엔 청소하고, 일요일엔 자.",
+   "tags": [],
+   "emotion": "calm",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "hu": "Szóval egész héten nem érsz rá.",
+   "rd": "쏘벌 에게쓰 헤텐 넴 에르쓰 라.",
+   "ko": "그러니까 일주일 내내 시간이 없구나.",
+   "note": "hét = 일주일(그리고 숫자 7). egész héten = 일주일 내내.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "hu": "Tudod mit? Gyere el csütörtökön a macskám születésnapjára!",
+   "rd": "투도드 미트? 제레 엘 취퇴르퇴쾬 어 머치캄 쓀레테슈너프야러!",
+   "ko": "있잖아. 목요일에 우리 고양이 생일 파티에 와!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "el",
+     "el",
+     "엘"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "hu": "Komolyan? Mit vigyek?",
+   "rd": "코모연? 미트 비젝?",
+   "ko": "진짜? 뭐 가져갈까?",
+   "note": "Mit vigyek? = 뭐 가져갈까?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "hu": "Halat. Ő csak halat eszik.",
+   "rd": "헐러트. 외 척 헐러트 에씩.",
+   "ko": "생선. 걔는 생선만 먹어.",
+   "tags": [],
+   "emotion": "serious",
+   "lemmas": [
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "eszik",
+     "eszik",
+     "에식"
+    ]
+   ]
+  }
+ ]
+}

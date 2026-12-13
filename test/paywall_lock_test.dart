@@ -47,8 +47,10 @@ void main() {
 
   test('회화: 무료 = L1 절반 · L2·L3 다섯 편씩(편 파일의 free), 나머지는 잠김', () {
     int open(String r) => DialogueService.instance.list(region: r).where((d) => !CurriculumService.locked(CurriculumService.dialogueFree(d))).length;
-    final n1 = DialogueService.instance.list(region: 'R1').length;
-    expect(open('R1'), (n1 / 2).ceil());
+    // 토크버스 필수 회화(series 태그, 12-14)는 모두 무료 — ko·vi 와 같음. 나머지 L1 은 절반.
+    final ess = DialogueService.instance.list(region: 'R1').where((d) => d.essential).length;
+    final n1 = DialogueService.instance.list(region: 'R1').length - ess;
+    expect(open('R1'), (n1 / 2).ceil() + ess);
     expect(open('R2'), 5);
     expect(open('R3'), 5);
     final r2 = DialogueService.instance.list(region: 'R2').firstWhere((d) => !d.free);
