@@ -7,10 +7,16 @@ import 'package:package_info_plus/package_info_plus.dart';
 import '../core/l10n.dart';
 import '../data/account.dart';
 import '../usage_log.dart';
+import 'audio_service.dart';
+import 'speech_service.dart';
+import 'tts_service.dart';
 
 /// 화면 열람 기록(~/talkverse/_shared/talkverse_usage/USAGE_LOG.md, 2026-11-28 — 독일어앱 71076b4 를 옮김, 2026-12-01).
 /// 학습 화면 한 단위를 열 때 한 줄. 화면 ID 는 `tools/usage_catalog_hu.py` 가 내보내는 목록(tool/usage_catalog.json)과 글자까지 같아야 한다.
 ///   회화 편 = 편 id(r1_culture_a1) · 언어감각 = sense/<회 id> · 문법 스텝 = grammar/lesson<번호>
+/// 실제 앱 버전 표시(예 0.1.0 (61)). 못 읽으면 빈 글자.
+String appVersionLabel = '';
+
 class Usage {
   Usage._();
 
@@ -32,7 +38,9 @@ class Usage {
     _on = true;
     int? build;
     try {
-      build = int.tryParse((await PackageInfo.fromPlatform()).buildNumber);
+      final info = await PackageInfo.fromPlatform().timeout(const Duration(seconds: 2));
+      build = int.tryParse(info.buildNumber);
+      appVersionLabel = '${info.version} (${info.buildNumber})'; // 프로필 「앱 버전」(옛 고정 글자 「0.1.0 · alpha」 — 외부 리뷰 12-13)
     } catch (_) {}
     UsageLog.init(lang: lang, token: () async => Account.signedIn ? await Account.accessToken() : null, appBuild: build);
     WidgetsBinding.instance.addObserver(_Flush());
@@ -72,6 +80,12 @@ class Usage {
 class _Flush with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.paused) UsageLog.flush();
+    if (state == AppLifecycleState.paused) {
+      UsageLog.flush();
+      // 뒤로 가면 재생 중인 소리·읽어 주기·마이크를 멈춘다(외부 리뷰 12-13)
+      AudioService.instance.stop().catchError((_) {});
+      TtsService.instance.stop().catchError((_) {});
+      SpeechService.instance.cancel().catchError((_) {});
+    }
   }
 }

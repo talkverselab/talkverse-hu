@@ -11,7 +11,7 @@ import '../widgets/learner_section.dart';
 import '../core/l10n.dart';
 import 'ui_lang_select_screen.dart';
 import 'about_screen.dart';
-import '../embed.dart' show switchLanguage;
+import '../embed.dart' show switchLanguage, appVersionLabel;
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -102,7 +102,7 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(height: 8),
           _SettingsGroup(items: [
             _SettingItem(icon: Icons.menu_book_outlined, title: tr('앱 소개'), subtitle: tr('절벽구간 — 이 앱이 단어를 나누는 기준'), onTap: () => openPane(context, (_) => const AboutScreen())),
-            _SettingItem(icon: Icons.info_outline, title: tr('앱 버전'), subtitle: '0.1.0 · alpha'),
+            _SettingItem(icon: Icons.info_outline, title: tr('앱 버전'), subtitle: appVersionLabel),
             _SettingItem(icon: Icons.copyright, title: tr('저작권'), subtitle: 'Talkverse · 2026'),
             _SettingItem(icon: Icons.gavel_outlined, title: tr('라이선스'), subtitle: tr('사용한 그림·라이브러리'), onTap: () => showLicensePage(context: context, applicationName: 'Talkverse')),
           ]),

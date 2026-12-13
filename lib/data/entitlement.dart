@@ -9,7 +9,7 @@ import '../screens/paywall_screen.dart';
 class Entitlement {
   Entitlement._();
   static const lang = 'hu';
-  static bool get premium => Account.has(lang) || Purchase.owns(lang);
+  static bool get premium => Account.has(lang) || Account.has('all') || Purchase.owns(lang); // 서버가 종합 이용권을 'all' 로 줄 때도(외부 리뷰 12-13)
 
   static Future<void> showPaywall(BuildContext context) => PaywallScreen.show(context);
 }

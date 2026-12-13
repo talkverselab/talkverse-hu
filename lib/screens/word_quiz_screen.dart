@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math';
 
+import '../widgets/leave_guard.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -160,7 +161,7 @@ class _GairaigoQuizScreenState extends State<GairaigoQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final qs = _qs;
-    return Scaffold(
+    return LeaveGuard(active: qs != null && _i > 0 && _i < qs.length, child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(tr('퀴즈 복습'))),
       body: qs == null
@@ -168,7 +169,7 @@ class _GairaigoQuizScreenState extends State<GairaigoQuizScreen> {
           : _i >= qs.length
               ? _summary(qs.length)
               : _question(qs[_i], qs.length),
-    );
+    ));
   }
 
   Widget _summary(int n) => Center(

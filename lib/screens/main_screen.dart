@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../services/curriculum_service.dart';
 import '../core/tr_text.dart';
 
 import '../core/pane.dart';
@@ -207,7 +208,7 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                     ),
-                    const StreakChip(days: 1),
+                    const _HomeStreak(), // 실제 연속 일수(옛 고정값 1 — 외부 리뷰 12-13)
                     const SizedBox(width: 8),
                     Container(
                       width: 36,
@@ -530,5 +531,40 @@ class _MenuTile extends StatelessWidget {
         ),
       ),
     );
+  }
+}
+
+/// 홈 머리의 🔥 칩 — 커리큘럼 연속 학습 일수. 0 이면 그리지 않는다(옛 고정값 1 — 외부 리뷰 12-13).
+class _HomeStreak extends StatefulWidget {
+  const _HomeStreak();
+  @override
+  State<_HomeStreak> createState() => _HomeStreakState();
+}
+
+class _HomeStreakState extends State<_HomeStreak> {
+  final _svc = CurriculumService.instance;
+  bool _ready = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _svc.changed.addListener(_refresh);
+    _svc.ensureLoaded().then((_) => _refresh());
+  }
+
+  @override
+  void dispose() {
+    _svc.changed.removeListener(_refresh);
+    super.dispose();
+  }
+
+  void _refresh() {
+    if (mounted) setState(() => _ready = true);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final n = _ready ? _svc.state.streakShown(_svc.today) : 0;
+    return n > 0 ? StreakChip(days: n) : const SizedBox.shrink();
   }
 }

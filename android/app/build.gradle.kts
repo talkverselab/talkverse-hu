@@ -3,12 +3,11 @@ import java.io.FileInputStream
 
 plugins {
     id("com.android.application")
-    id("kotlin-android")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// 릴리스 서명: android/key.properties 가 있으면 사용, 없으면 debug 키 폴백.
+// 릴리스 서명: android/key.properties(CI 는 시크릿에서 복원) — 없으면 빌드를 멈춘다(디버그 서명으로 떨어지지 않게, 외부 리뷰 12-13).
 val keystoreProperties = Properties()
 val keystorePropertiesFile = rootProject.file("key.properties")
 val hasReleaseKey = keystorePropertiesFile.exists()
@@ -24,10 +23,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_17.toString()
     }
 
     defaultConfig {
@@ -54,11 +49,8 @@ android {
 
     buildTypes {
         release {
-            signingConfig = if (hasReleaseKey) {
-                signingConfigs.getByName("release")
-            } else {
-                signingConfigs.getByName("debug")
-            }
+            if (!hasReleaseKey) throw GradleException("android/key.properties 가 없어 릴리스 서명을 할 수 없습니다")
+            signingConfig = signingConfigs.getByName("release")
         }
     }
 }

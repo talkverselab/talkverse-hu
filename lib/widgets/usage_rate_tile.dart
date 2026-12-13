@@ -29,7 +29,7 @@ class _UsageRateTileState extends State<UsageRateTile> {
             child: ListTile(
               leading: const Icon(Icons.menu_book_outlined, color: AppColors.muted),
               title: Text(trf('유료 화면 열람 {0}/{1} ({2}%)', ['${v.viewed}', '${v.total}', '$pct'])),
-              subtitle: Text('${Usage.refundLine(v.cut)} · ${tr('환불 규정')}', style: const TextStyle(fontSize: 12)),
+              subtitle: Text('${tr('환불은 구입한 스토어의 정책에 따릅니다.')} · ${tr('환불 규정')}', style: const TextStyle(fontSize: 12)),
               trailing: const Icon(Icons.open_in_new, size: 18, color: AppColors.muted),
               onTap: () => Legal.open(Usage.refundUrl),
             ),

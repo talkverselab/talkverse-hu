@@ -41,6 +41,7 @@ dependencies:
   in_app_purchase: ^3.3.1
   url_launcher: ^6.3.3
   in_app_purchase_storekit: ^0.4.16
+  in_app_purchase_android: ^0.5.5
 
 dev_dependencies:
   flutter_test:
@@ -92,6 +93,8 @@ flutter:
     - assets/data/sentences/
     - assets/data/vocab/
     - assets/images/ipa/
+    - assets/images/map/
+    - assets/data/map_places.json
 
 flutter_launcher_icons:
   android: true

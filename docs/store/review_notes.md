@@ -1,37 +1,27 @@
-# 심사 메모(App Review Notes) · 개인정보처리방침 추가 문안 — 2026-11-02
+# 심사 메모(App Review Notes) — 2026-12-13 지금 코드대로 다시 씀
 
-> 한자 앱 `docs/store/review_notes.md` 를 헝가리어유니버스용으로 옮김. 공통 구성은 `~/talkverse/TALKVERSE_ID_APP_GUIDE.md`.
-> 지금 판 = Talkverse ID 로그인(선택) + 인앱 구입(평생 이용권) 기반. **잠그는 기능은 아직 없음** — 유료 범위가 정해지면 아래 [인앱 구입] 문단을 고친다.
-> App Store 는 "산 것이 무엇을 여는지" 를 보므로, 잠금이 없는 채로 IAP 상품을 심사에 내면 거절될 수 있다(지침 3.1.1). 상품 심사는 유료 범위가 정해진 뒤에.
+> 출시는 Talkverse 통합 앱 하나(uk). 이 메모는 헝가리어 부분의 사실이다. 상품·잠금은 `docs/STORE_PRODUCTS.md`.
 
 ## App Store Connect "심사 정보 → 메모"
 
 ```
-[로그인] 로그인은 선택입니다. 모든 학습 기능은 로그인 없이 사용할 수 있고, 로그인은 구매 복원과 기기 간 이용권 공유에만 쓰입니다.
-- 로그인 화면: 프로필(설정) 화면 → 계정 → 로그인. Apple로 로그인 + 이메일 로그인(심사·테스트용).
+[로그인] 로그인은 선택입니다. 무료 학습 기능은 로그인 없이 쓸 수 있고, 로그인은 구매 복원·기기 간 이용권 공유에 쓰입니다.
+- 로그인 화면: 프로필(설정) → 계정 → 로그인. Apple로 로그인 + 「이메일로 로그인 (심사·테스트용)」.
 - 데모 계정(이메일 로그인): review@talkverse.uk / 비밀번호: <Doppler keys/prd TALKVERSE_REVIEW_ACCOUNT 에서 복사해 여기 입력>
-- 계정 삭제: 프로필 → 계정 → 계정 삭제(확인 창) → 서버에서 개인정보가 삭제되고 모든 기기에서 로그아웃됩니다.
-[인앱 구입] 비소모성 "평생 이용권"(com.talkverse.hungarianUniverse.lifetime) 1개. 프로필 → 계정 → 평생 이용권에서 구매, [구매 복원] 으로 복원합니다. Sandbox 계정으로 시험할 수 있습니다. 로그인 없이도 구매·복원이 됩니다.
-[마이크·음성 인식] 말하기 연습에서만 사용하며, 녹음은 저장하거나 전송하지 않습니다.
+- 계정 삭제: 프로필 → 계정 → 계정 삭제(확인 창, 구독은 스토어에서 따로 해지된다는 안내 포함).
+[인앱 구입] 헝가리어 1개월·3개월·1년(자동 갱신 구독), 헝가리어 평생(비소모성), 종합 패키지 1년(구독)·평생(비소모성) — 6개.
+- 잠금(무료 = 커리큘럼 1단계의 무료 표시 편, 언어감각 S1–S5, 자주 쓰는 문장 L0 전부, 알파벳·접미사 지도·단어):
+  이용권이 여는 것 = 잠긴 회화 전부(L1 나머지 편과 L2–L3), 커리큘럼 2단계 이상, 언어감각 S6–S10.
+- 자물쇠를 누르거나 프로필 → 이용권에서 결제 창이 열립니다. 결제 창 오른쪽 위 X 로 닫고, [이전 구매 복원] 으로 복원합니다. Sandbox 계정으로 시험할 수 있습니다.
+[마이크·음성 인식] 말하기 연습에서만 씁니다. 녹음은 저장하거나 우리 서버로 보내지 않습니다(인식은 기기의 음성 인식 서비스).
 
-[Sign-in] Optional. Every learning feature works without an account; sign-in is only for restoring purchases across devices.
-- Where: Profile (settings) → Account → Sign in (Sign in with Apple, or email sign-in for review/testing).
-- Demo account (email sign-in): review@talkverse.uk / password: <paste from Doppler>
-- Account deletion: Profile → Account → Delete account (confirmation) → personal data is deleted server-side and all sessions are revoked.
-[IAP] One non-consumable "Lifetime Pass" (com.talkverse.hungarianUniverse.lifetime). Profile → Account → Lifetime Pass to buy, [Restore purchases] to restore. Works with a Sandbox account; sign-in is not required to buy or restore.
-[Microphone / speech] Used only in speaking practice; audio is not stored or sent.
-```
-
-## 개인정보처리방침 페이지에 추가할 문안 (talkverse.uk 세션 반영 요청)
-```
-계정(선택)
-헝가리어유니버스는 로그인 없이 쓸 수 있습니다. Talkverse 계정으로 로그인하면 다음을 처리합니다.
-- 수집 항목: 이메일 주소, 이름(Apple·Google 등 로그인 제공자가 전달하는 범위), 계정 ID, 로그인 시각·기기 식별 토큰.
-- 목적: 로그인 유지, 구매(평생 이용권) 복원과 기기 간 공유, 고객 문의 응대.
-- 보관: 계정 삭제 시 즉시 삭제(구매·주문 기록은 관계 법령에 따라 회계 목적으로 사용자 ID 만 남깁니다).
-- 삭제 방법: 앱 → 프로필 → 계정 → 계정 삭제, 또는 https://talkverse.uk/account/delete
-- 처리 위탁·국외 이전: 계정 서버는 Cloudflare(미국 등 글로벌 리전)에서 운영됩니다.
-
-결제
-평생 이용권 결제는 Apple App Store 또는 Google Play 가 처리하며, 앱은 카드 정보를 받지 않습니다. 앱은 구매 영수증(거래 번호·상품 ID)만 확인해 이용권을 적용합니다.
+[Sign-in] Optional. Free learning features work without an account; sign-in restores purchases across devices.
+- Where: Profile (settings) → Account → Sign in (Sign in with Apple, or "Email sign-in (review/testing)").
+- Demo account: review@talkverse.uk / password: <paste from Doppler>
+- Account deletion: Profile → Account → Delete account (confirmation dialog, notes that subscriptions must be cancelled in the store).
+[IAP] Six products: Hungarian 1 month / 3 months / 1 year (auto-renewable), Hungarian Lifetime (non-consumable), All-languages 1 year (auto-renewable) / Lifetime (non-consumable).
+- Free: the free-marked episodes of curriculum stage 1, Language Sense S1–S5, all L0 common sentences, alphabet, suffix map, words.
+  The pass unlocks: all locked dialogues (rest of L1 and L2–L3), curriculum stage 2+, Language Sense S6–S10.
+- Tap any lock or Profile → Pass to open the paywall; close it with the X at top right; [Restore purchases] restores. Works with a Sandbox account.
+[Microphone / speech] Used only in speaking practice; audio is not stored or sent to our servers (recognition by the device's speech service).
 ```

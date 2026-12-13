@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'services/usage.dart';
 
+import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
 import 'core/theme.dart';
@@ -21,6 +22,7 @@ import 'services/script_sync.dart';
 import 'services/learner_prefs.dart';
 
 export 'core/embed_env.dart' show embedded;
+export 'services/usage.dart' show appVersionLabel;
 
 /// 통합 앱(Talkverse) 연결점 — 2026-11-09 uk `~/talkverse/talkverse-app/EMBED_GUIDE.md`(일본어앱 lib/embed.dart 와 같은 구조).
 /// 단독 앱 `main()` 도 이 두 함수를 쓴다: `await embedInit(standalone: true)` → `runApp(embedApp())`.
@@ -75,7 +77,12 @@ Future<void> embedInit({bool standalone = false}) async {
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide);
+  // 그림 목록 확인도 시간 제한·예외 잡기 — 넘거나 실패하면 바로 앱을 열고 뒤에서 마저(외부 리뷰 12-13)
+  try {
+    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 8), onTimeout: () => false);
+  } catch (_) {
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯. [onSwitchLanguage] 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
@@ -108,7 +115,7 @@ class HungarianUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: child ?? const SizedBox.shrink(),
+            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()), // 두 화면 기기 좌우 시스템 여백·경첩 비키기(외부 리뷰 12-13, vi 와 같은 틀)
           );
         },
         // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03) → 홈
