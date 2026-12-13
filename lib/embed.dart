@@ -44,7 +44,7 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await UiLang.init(); // 화면 언어(설명 언어) 22개 — 번역 묶음은 서버 원고로도 받는다
+  await UiLang.init(); // 화면 언어(설명 언어) 29개 — 번역 묶음은 서버 원고로도 받는다
   await LearnerPrefs.load();
   await HuSuffixes.load();
   await AchievementService.instance.load();
@@ -115,7 +115,11 @@ class HungarianUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()), // 두 화면 기기 좌우 시스템 여백·경첩 비키기(외부 리뷰 12-13, vi 와 같은 틀)
+            // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+            child: Directionality(
+              textDirection: UiLang.isRtl(lang) ? TextDirection.rtl : TextDirection.ltr,
+              child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()), // 두 화면 기기 좌우 시스템 여백·경첩 비키기(외부 리뷰 12-13, vi 와 같은 틀)
+            ),
           );
         },
         // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03) → 홈

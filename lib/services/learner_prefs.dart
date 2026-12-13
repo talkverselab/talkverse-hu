@@ -43,6 +43,7 @@ class LearnerPrefs {
     'ko': '한국', 'en': 'Korea', 'ja': '韓国', 'zh-Hant': '韓國', 'th': 'เกาหลี', 'id': 'Korea', 'ms': 'Korea', 'fil': 'Korea',
     'my': 'ကိုရီးယား', 'km': 'កូរ៉េ', 'lo': 'ເກົາຫຼີ', 'hi': 'कोरिया', 'uz': 'Koreya', 'kk': 'Корея', 'mn': 'Солонгос', 'es': 'Corea',
     'pt': 'Coreia', 'de': 'Korea', 'fr': 'Corée', 'it': 'Corea', 'nl': 'Korea', 'vi': 'Hàn Quốc',
+    'zh-Hans': '韩国', 'ru': 'Корея', 'tr': 'Kore', 'pl': 'Korea', 'el': 'Κορέα', 'ar': 'كوريا', 'fa': 'کره', // 12-13 추가 7개
   };
 
   /// 본문의 `{name}`·`{country}` 치환. 이름이 없으면 기본 이름, 나라는 「한국」.
