@@ -1,0 +1,116 @@
+{
+ "id": "tv_07",
+ "level": "L1",
+ "title": "말 높이기 필수 다이얼로그 · 저한테 tetszik 쓰지 마요",
+ "scene": "셰어하우스 계단. '나'와 다비드가 아래층에 사는 머리커 할머니를 만난다. '나'는 친구에게 하듯 「Szia!」라고 인사해 버린다.",
+ "goal": "Must-know address forms: tegezés (Szia! Hogy vagy?) vs polite speech to elders (Csókolom! Hogy tetszik lenni? Tetszik kérni …?); tegez / magáz; néni",
+ "topic_why": "헝가리어에도 반말(tegezés)과 높임(magázás)이 있고, 어르신께는 tetszik 을 써서 말한다 — 「Szia」 한마디로 실수하기 쉽다.",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dávid",
+  "C": "Marika néni"
+ },
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "hu": "Jó reggelt, Dávid! Ő az új lakótársad?",
+   "ko": "좋은 아침, 다비드! 이쪽이 새 룸메이트니?",
+   "note": "어르신은 젊은 사람에게 말을 놓는다(lakótársad = 네 룸메이트)."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Csókolom, Marika néni! Igen, ő {name}.",
+   "ko": "안녕하세요, 머리커 할머니! 네, 이쪽은 {name}.",
+   "note": "Csókolom = 젊은 사람이 어르신(특히 할머니)께 하는 인사. néni = 아주머니·할머니를 부르는 말, 이름 뒤에 붙인다."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Szia! Hogy vagy?",
+   "ko": "안녕! 잘 지내?",
+   "note": "Szia 와 Hogy vagy? 는 친구 사이의 말(tegezés)."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Jaj, ne! Marika néninek nem mondjuk azt, hogy „szia”.",
+   "ko": "아, 안 돼! 머리커 할머니께는 「szia」라고 안 해."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Miért? Neked is azt mondom.",
+   "ko": "왜? 너한테도 그렇게 하잖아."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Engem tegezhetsz, a barátod vagyok. De az idősebbeket magázzuk.",
+   "ko": "나한테는 말 놓아도 돼, 친구니까. 하지만 나이 많은 분들께는 높여서 말해.",
+   "note": "tegez = 말을 놓다(te), magáz = 높여 말하다(maga·ön)."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Akkor mit mondjak?",
+   "ko": "그럼 뭐라고 해?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "„Csókolom! Hogy tetszik lenni?”",
+   "ko": "「Csókolom! Hogy tetszik lenni?」",
+   "note": "tetszik + 동사 원형 = 어르신께 쓰는 다정한 높임. Hogy tetszik lenni? = 어떻게 지내세요?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Csókolom, Marika néni! Hogy tetszik lenni?",
+   "ko": "안녕하세요, 머리커 할머니! 어떻게 지내세요?"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "hu": "Köszönöm, jól, aranyom! Milyen udvarias!",
+   "ko": "고마워요, 잘 지내요, 우리 예쁜이! 참 예의도 바르지!",
+   "note": "aranyom = 「내 금덩이」, 어르신이 젊은 사람을 귀엽게 부르는 말."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Tetszik kérni segítséget? Nehéz a szatyor?",
+   "ko": "도와드릴까요? 장바구니 무거우세요?",
+   "note": "Tetszik kérni …? = …드릴까요?"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "hu": "Köszönöm, nem nehéz. Tessék, hoztam nektek pogácsát!",
+   "ko": "고마워요, 안 무거워요. 자, 너희 주려고 포가처 가져왔어!"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "hu": "Dávid, tetszik kérni pogácsát?",
+   "ko": "다비드, 포가처 드시겠어요?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "hu": "Nekem ne mondd, hogy „tetszik”! Huszonöt éves vagyok, nem nyolcvan!",
+   "ko": "나한테 「tetszik」 쓰지 마! 나 스물다섯 살이야, 여든이 아니라!",
+   "note": "…éves vagyok = 나는 …살이다."
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "hu": "Nyolcvan?! Én még csak hetvenkilenc vagyok, fiatalember!",
+   "ko": "여든?! 나는 아직 일흔아홉밖에 안 됐어, 젊은이!"
+  }
+ ]
+}

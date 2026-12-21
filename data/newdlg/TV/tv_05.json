@@ -1,0 +1,122 @@
+{
+ "id": "tv_05",
+ "level": "L1",
+ "title": "큰 숫자 필수 다이얼로그 · 3만 포린트짜리 집",
+ "scene": "'나'가 레카와 함께 휴대전화로 부다페스트의 월세 광고를 본다. 숫자가 전부 크다. 그러다 3만 포린트짜리 집을 찾아낸다.",
+ "goal": "Must-know big numbers: ezer (1,000), tízezer, százezer, millió — counted in thousands (250 000 = kétszázötven-ezer), not in ten-thousands; lakbér, rezsi, kaució, havonta",
+ "topic_why": "헝가리어는 큰 수를 「천」 단위로 끊어 읽어서, 「만」으로 세는 한국어 화자는 25만을 「이백오십 천」으로 다시 세어야 한다.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "Réka"
+ },
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Réka, lakást keresek. Nézd, ez szép!",
+   "ko": "레카, 나 집 구하고 있어. 봐, 여기 예쁘다!"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Mutasd! Mennyi a lakbér?",
+   "ko": "보여 줘! 월세가 얼마야?",
+   "note": "lakbér = 집세."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Kettő, öt, nulla, nulla, nulla, nulla forint havonta.",
+   "ko": "이, 오, 영, 영, 영, 영 포린트, 한 달에.",
+   "note": "havonta = 한 달에, 달마다."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Az kétszázötvenezer. Mi ezresekben számolunk: kétszázötven… ezer.",
+   "ko": "그건 25만이야. 우리는 천 단위로 세. 이백오십… 천.",
+   "note": "250 000 = kétszázötven(250) + ezer(1,000). 한국어의 「만」 단위는 없다."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Kétszázötvenezer… És a rezsi negyvenezer.",
+   "ko": "25만… 그리고 공과금이 4만.",
+   "note": "rezsi = 전기·가스·물값 같은 달마다 내는 비용."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Meg a kaució: két havi lakbér, vagyis ötszázezer.",
+   "ko": "거기에 보증금, 두 달 치 월세니까 50만.",
+   "note": "kaució = 보증금. 보통 두 달 치 월세다."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Akkor az első hónap… hétszázkilencvenezer?!",
+   "ko": "그럼 첫 달에… 79만?!",
+   "note": "250 + 40 + 500 = 790(천)."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Pontosan. Majdnem egymillió.",
+   "ko": "정확해. 거의 백만이지."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Egymillió! Az hány nulla?",
+   "ko": "백만! 그건 0이 몇 개야?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Hat. Ezer, tízezer, százezer, egymillió.",
+   "ko": "여섯 개. 천, 만, 십만, 백만.",
+   "note": "ezer(천) → tízezer(열 천 = 만) → százezer(백 천 = 십만) → millió(백만)."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Ennyi pénzem nincs. Várj… itt van egy másik! Harmincezer forint!",
+   "ko": "그런 돈 없어. 잠깐… 여기 다른 집 있다! 3만 포린트!"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Harmincezer? Budapesten? Az lehetetlen.",
+   "ko": "3만? 부다페스트에서? 그건 말이 안 돼."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "hu": "De igen, ide van írva: harmincezer. Már írok is a tulajdonosnak!",
+   "ko": "진짜야, 여기 써 있어. 3만. 지금 바로 집주인한테 연락한다!"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "hu": "Olvasd tovább. „Harmincezer forint… éjszakánként.”",
+   "ko": "계속 읽어 봐. 「3만 포린트… 하룻밤에.」",
+   "note": "éjszakánként = 하룻밤마다."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "hu": "Éjszakánként?! Akkor egy hónap…",
+   "ko": "하룻밤에?! 그럼 한 달이면…"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "hu": "Kilencszázezer. Inkább maradj Dávidnál!",
+   "ko": "90만. 그냥 다비드네에 계속 살아!",
+   "note": "30 × 30 000 = 900 000 = kilencszázezer."
+  }
+ ]
+}

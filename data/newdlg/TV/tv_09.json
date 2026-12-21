@@ -1,0 +1,119 @@
+{
+ "id": "tv_09",
+ "level": "L2",
+ "title": "어디에·어디로·어디서 필수 다이얼로그 · 넌 늘 「에서」 나와",
+ "scene": "'나'와 레카가 전화로 서로를 찾는다. '나'가 영화관으로 가면 레카는 영화관에서 나왔고, 식당으로 가면 식당에서 나왔다.",
+ "goal": "Must-know place endings: hol? -ban/-ben (in), hova? -ba/-be (into), honnan? -ból/-ből (out of) with vowel harmony — kávézóban / moziba / moziból, étteremben / étterembe / étteremből",
+ "topic_why": "한국어의 「에」 하나가 헝가리어에서는 있는 곳(-ban)·가는 곳(-ba)·나오는 곳(-ból) 셋으로 갈리고, 모음조화까지 맞춰야 한다.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "Réka"
+ },
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "hu": "Szia! Hol vagy?",
+   "ko": "안녕! 어디야?",
+   "note": "Hol? = 어디에(있어)?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "hu": "Szia, Réka! A kávézóban vagyok. És te?",
+   "ko": "안녕, 레카! 나 카페에 있어. 너는?",
+   "note": "있는 곳 = -ban/-ben: kávézóban."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "hu": "Én a moziban. Gyere a moziba!",
+   "ko": "나는 영화관에. 영화관으로 와!",
+   "note": "있는 곳 moziban, 가는 곳 moziba — n 하나 차이."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "hu": "Jó, megyek a moziba. Tíz perc!",
+   "ko": "좋아, 영화관으로 갈게. 십 분!",
+   "note": "Hova? = 어디로? → -ba/-be."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Itt vagyok a moziban. Te hol vagy?",
+   "ko": "나 영화관에 왔어. 넌 어디야?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Bocs, már kijöttem a moziból. Az étteremben vagyok.",
+   "ko": "미안, 나 벌써 영화관에서 나왔어. 식당에 있어.",
+   "note": "Honnan? = 어디에서(나와)? → -ból/-ből: moziból. 앞모음 낱말 étterem 에는 -ben."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Az étteremben? Jó, megyek az étterembe.",
+   "ko": "식당에? 알았어, 식당으로 갈게.",
+   "note": "étteremben(에) → étterembe(으로). 뒷모음 낱말은 -ban/-ba, 앞모음 낱말은 -ben/-be."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "hu": "Réka! Az étteremben vagyok. Nem látlak!",
+   "ko": "레카! 나 식당에 있어. 네가 안 보여!",
+   "note": "látlak = 내가 너를 본다."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "hu": "Most jöttem ki az étteremből. Éhes voltam, gyorsan ettem.",
+   "ko": "방금 식당에서 나왔어. 배고파서 빨리 먹었거든.",
+   "note": "étteremből — 앞모음 낱말이라 -ből."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "hu": "Én megyek a moziba, te jössz a moziból. Én megyek az étterembe, te jössz az étteremből!",
+   "ko": "내가 영화관으로 가면 너는 영화관에서 나오고, 내가 식당으로 가면 너는 식당에서 나오고!",
+   "note": "megy + -ba/-be(으로 가다), jön + -ból/-ből(에서 나오다)."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "hu": "Ne mérgelődj! Most már nem megyek sehova.",
+   "ko": "화내지 마! 이제 아무 데도 안 가.",
+   "note": "sehova = 아무 데로도. 헝가리어는 부정을 두 번 쓴다: nem … sehova."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "hu": "Jó. Hol vagy most?",
+   "ko": "좋아. 지금 어디야?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "hu": "A kávézóban. Bence azt mondja, most mentél el innen.",
+   "ko": "카페에. 벤체가 그러는데, 너 방금 여기서 나갔다며.",
+   "note": "innen = 여기에서(부터)."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "hu": "A kávézóból jöttem! Ott voltam egész délelőtt!",
+   "ko": "내가 카페에서 왔잖아! 오전 내내 거기 있었다고!",
+   "note": "kávézóban(에) – kávézóba(으로) – kávézóból(에서)."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "hu": "Tudom. Még meleg a kávéd. Gyere vissza a kávézóba!",
+   "ko": "알아. 네 커피가 아직 따뜻해. 카페로 돌아와!"
+  }
+ ]
+}

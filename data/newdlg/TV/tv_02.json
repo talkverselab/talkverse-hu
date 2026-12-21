@@ -1,0 +1,114 @@
+{
+ "id": "tv_02",
+ "level": "L1",
+ "title": "시간 읽기 필수 다이얼로그 · 「반 넷」은 세 시 반",
+ "scene": "룸메이트 다비드가 내일 수영장에 가자고 한다. 약속은 fél négy. '나'는 읽는 법을 배우고 다음 날 정확히 3시 30분에 도착하지만, 정작 다비드가 오지 않는다.",
+ "goal": "Must-know clock time: fél négy = 3:30, negyed négy = 3:15, háromnegyed négy = 3:45 (always counting toward the next hour); -kor = at, -ra/-re = by",
+ "topic_why": "fél négy 를 4시 반으로 알아들으면 약속에 한 시간 늦는다 — 헝가리어 시간은 「다음 시」를 향해 센다.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dávid"
+ },
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "hu": "Holnap úszunk? Fél négykor találkozunk az uszoda előtt.",
+   "ko": "내일 수영할래? 「반 넷」에 수영장 앞에서 만나자.",
+   "note": "-kor = (몇 시)에: fél négykor."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "hu": "Fél négy… Rendben, négy harminckor!",
+   "ko": "반 넷… 좋아, 네 시 삼십 분에!"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "hu": "Nem, nem! A fél négy az három harminc.",
+   "ko": "아니, 아니! 「반 넷」은 세 시 삼십 분이야.",
+   "note": "fél négy = 넷째 시가 반쯤 찼다 = 3:30."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "hu": "Tessék? Akkor mi a négy harminc?",
+   "ko": "뭐라고? 그럼 네 시 삼십 분은 뭔데?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "hu": "Az fél öt. Mindig a következő órát mondjuk.",
+   "ko": "그건 「반 다섯」. 언제나 다음 시를 말해."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "hu": "Furcsa. És a negyed négy?",
+   "ko": "신기하네. 그럼 「사분의 일 넷」은?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "hu": "Három tizenöt. A háromnegyed négy pedig három negyvenöt.",
+   "ko": "세 시 십오 분. 그리고 「사분의 삼 넷」은 세 시 사십오 분.",
+   "note": "negyed = 1/4, háromnegyed = 3/4. 둘 다 다음 시를 붙인다."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "hu": "Negyed négy, fél négy, háromnegyed négy, négy. Megvan! Holnap ott leszek.",
+   "ko": "세 시 십오 분, 세 시 반, 세 시 사십오 분, 네 시. 알았어! 내일 갈게."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Dávid, itt vagyok! Pontosan fél négy van. Te hol vagy?",
+   "ko": "다비드, 나 왔어! 딱 세 시 반이야. 넌 어디야?",
+   "note": "(다음 날, 수영장 앞) 지금 시각은 van 으로 말한다: fél négy van."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Bocs, úton vagyok! Negyed ötre ott leszek.",
+   "ko": "미안, 가는 중이야! 네 시 십오 분까지 갈게.",
+   "note": "-ra/-re = (몇 시)까지: negyed ötre."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Negyed öt… az négy tizenöt. Jó, várok.",
+   "ko": "「사분의 일 다섯」… 네 시 십오 분이네. 알았어, 기다릴게."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "hu": "Most háromnegyed öt van. Négy negyvenöt! Hol vagy?",
+   "ko": "지금 네 시 사십오 분이야. 사십오 분! 어디야?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "hu": "Itt vagyok, megjöttem! Mennyi az idő?",
+   "ko": "나 왔어, 도착! 지금 몇 시야?",
+   "note": "Mennyi az idő? = 몇 시야?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "hu": "Fél hat. Öt harminc. Te tanítottad!",
+   "ko": "「반 여섯」. 다섯 시 삼십 분. 네가 가르쳐 줬잖아!"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "hu": "Nyugi! Az uszoda hatkor zár. Van még egy fél óránk!",
+   "ko": "진정해! 수영장은 여섯 시에 닫아. 아직 삼십 분이나 남았어!",
+   "note": "fél óra = 30분(길이). fél hat = 5시 30분(시각)."
+  }
+ ]
+}

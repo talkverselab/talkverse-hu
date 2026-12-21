@@ -1,0 +1,117 @@
+{
+ "id": "tv_08",
+ "level": "L2",
+ "title": "동사 두 가지 필수 다이얼로그 · szeretek, szeretem, szeretlek",
+ "scene": "벤체의 카페. '나'가 언너와 함께 주문하면서 동사 끝을 연습한다. 「egy」 뒤와 「a」 뒤가 다르다는 것을 배우고, 그다음 「너를」에 쓰는 끝을 묻는다.",
+ "goal": "Must-know two conjugations: indefinite (kérek egy kávét, látok egy tortát, szeretek kávét inni) vs definite (kérem a számlát, látom a rétest, szeretem a rétest); -lak/-lek for 'I … you' (szeretlek, látlak)",
+ "topic_why": "헝가리어 동사는 목적어가 「어떤 하나(egy)」냐 「바로 그것(a/az)」이냐에 따라 끝이 바뀐다 — 다른 언어에 없어서 모든 학습자가 가장 오래 틀린다.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "Anna",
+  "C": "Bence"
+ },
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "hu": "Sziasztok! Mit kértek?",
+   "ko": "안녕! 뭐 줄까?",
+   "note": "Mit …? 로 물을 때는 부정 활용: kértek."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "hu": "Szia, Bence! Kérem egy kávét.",
+   "ko": "안녕, 벤체! 커피 하나 kérem."
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "hu": "Majdnem! „Kérek egy kávét.” De: „Kérem a számlát.”",
+   "ko": "거의 맞았어! 「Kérek egy kávét.」 하지만 「Kérem a számlát.」",
+   "note": "egy(어떤 하나) → kérek. a/az(바로 그것) → kérem. számla = 계산서."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "hu": "Egy kávét — kérek. A számlát — kérem. Jó: kérek egy kávét!",
+   "ko": "커피 하나는 kérek. 그 계산서는 kérem. 좋아, 커피 하나 주세요!"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "hu": "Tökéletes. Látod ott a rétest? Ma friss.",
+   "ko": "완벽해. 저기 레테시 보여? 오늘 갓 나온 거야.",
+   "note": "a rétest → látod(정 활용). rétes = 얇은 반죽으로 만 헝가리 과자."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "hu": "Látom! Látom a rétest. És látok egy tortát is.",
+   "ko": "보여! 그 레테시가 보여. 그리고 케이크도 하나 보여.",
+   "note": "a rétest → látom, egy tortát → látok."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "hu": "Én a rétest kérem. Imádom!",
+   "ko": "나는 레테시로 할게. 정말 좋아해!",
+   "note": "Imádom = 「(그것을) 아주 좋아해」 — 목적어를 말하지 않아도 정 활용."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "hu": "Én is szeretem a rétest. És szeretek kávét inni.",
+   "ko": "나도 레테시 좋아해. 그리고 커피 마시는 것도 좋아해.",
+   "note": "szeretem + a …(그것을 좋아한다), szeretek + 동사 원형(…하기를 좋아한다)."
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "hu": "Ügyes! Egy hiba sem volt.",
+   "ko": "잘하네! 하나도 안 틀렸어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "hu": "Bence, és hogy mondom: „szeretem te”?",
+   "ko": "벤체, 그럼 「szeretem te」는 어떻게 말해?"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "hu": "Sehogy! Azt úgy mondjuk: „szeretlek”.",
+   "ko": "그렇게는 안 해! 그건 「szeretlek」이라고 해.",
+   "note": "「내가 너를」일 때만 쓰는 끝 -lak/-lek: szeretlek, látlak, várlak."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "hu": "Szeretlek… Anna, szeretlek!",
+   "ko": "szeretlek… 언너, 사랑해!"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "hu": "Tessék?! Ez most nyelvtan, vagy komoly?",
+   "ko": "뭐?! 이거 지금 문법이야, 진심이야?",
+   "note": "nyelvtan = 문법. komoly = 진지한."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "hu": "Öö… nyelvtan! Csak gyakorlok.",
+   "ko": "어… 문법! 그냥 연습하는 거야."
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "hu": "A nyelvtan hibátlan volt. A többit beszéljétek meg — én hozom a rétest.",
+   "ko": "문법은 흠잡을 데 없었어. 나머지는 둘이 얘기해. 나는 레테시 가져올게.",
+   "note": "a rétest → hozom(정 활용)."
+  }
+ ]
+}

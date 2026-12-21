@@ -1,0 +1,115 @@
+{
+ "id": "tv_03",
+ "level": "L1",
+ "title": "요일 필수 다이얼로그 · 나는 일요일",
+ "scene": "셰어하우스 부엌. 다비드가 냉장고에 한 주 집안일 표를 붙이고 요일마다 누가 무엇을 할지 읽어 준다.",
+ "goal": "Must-know days: hétfő, kedd, szerda, csütörtök, péntek, szombat, vasárnap; 'on a day' = -n/-on/-en/-ön (hétfőn, kedden, szerdán, csütörtökön, pénteken, szombaton) but vasárnap takes no ending",
+ "topic_why": "요일은 약속의 기본인데, 「…요일에」를 만드는 끝이 요일마다 다르고 vasárnap(일요일)만 아무것도 붙지 않는다.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dávid"
+ },
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "hu": "Kész a heti terv! Figyelj.",
+   "ko": "이번 주 계획표 다 됐어! 잘 들어.",
+   "note": "hét = 주(週), 그리고 숫자 7. heti = 한 주의."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "hu": "Jó. Mi van hétfőn?",
+   "ko": "좋아. 월요일엔 뭐야?",
+   "note": "hétfő → hétfőn 「월요일에」."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "hu": "Hétfőn te mosogatsz.",
+   "ko": "월요일엔 네가 설거지해."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "hu": "És kedden?",
+   "ko": "화요일엔?",
+   "note": "kedd → kedden."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "hu": "Kedden te viszed le a szemetet.",
+   "ko": "화요일엔 네가 쓰레기를 내다 버려."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "hu": "Szerdán?",
+   "ko": "수요일엔?",
+   "note": "szerda → szerdán(a 가 á 로 길어진다)."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "hu": "Szerdán te porszívózol. Csütörtökön te vásárolsz.",
+   "ko": "수요일엔 네가 청소기 돌려. 목요일엔 네가 장 봐.",
+   "note": "csütörtök → csütörtökön."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "hu": "Hétfő, kedd, szerda, csütörtök… mindig én! És pénteken?",
+   "ko": "월, 화, 수, 목… 계속 나잖아! 그럼 금요일엔?",
+   "note": "péntek → pénteken."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "hu": "Pénteken te főzöl. Szombaton te mosol.",
+   "ko": "금요일엔 네가 요리해. 토요일엔 네가 빨래해.",
+   "note": "szombat → szombaton."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "hu": "És te? Te mikor dolgozol?",
+   "ko": "그럼 너는? 너는 언제 일해?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "hu": "Én vasárnap.",
+   "ko": "나는 일요일."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "hu": "Vasárnapon? Na végre!",
+   "ko": "일요일「에」? 드디어!"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "hu": "Nem „vasárnapon” — csak vasárnap. Hétfőn, kedden… de vasárnap.",
+   "ko": "「vasárnapon」이 아니라 그냥 vasárnap. 월요일에, 화요일에… 하지만 일요일은 그대로.",
+   "note": "vasárnap 은 끝을 붙이지 않고 그대로 「일요일에」."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "hu": "Jó. És vasárnap mit csinálsz?",
+   "ko": "알았어. 그래서 일요일에 넌 뭘 하는데?"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "hu": "Vasárnap pihenünk. Vasárnap mindenki pihen!",
+   "ko": "일요일엔 쉬지. 일요일엔 다들 쉬는 거야!"
+  }
+ ]
+}
