@@ -79,6 +79,11 @@ class Dialogue {
 
   /// 이용권 없이 열리는 편(편 파일의 `free`). L1 의 절반과 L2·L3 다섯 편씩 — 서버 원고로 바꿀 수 있다(12-03, vi 와 같게).
   final bool free;
+
+  /// 묶음 이름(편 파일의 `series`, 서버 원고로 바꿀 수 있음). 값이 있는 편은 레벨 맨 위 「⭐ 토크버스 필수 회화」 줄에 모이고
+  /// 「★ 필수」 뱃지가 붙는다(12-14, ko 68c3d3e·vi b8ba227d). 편 id 를 코드에 두지 않는다 — 태그만 보고 모은다.
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -91,6 +96,7 @@ class Dialogue {
     required this.expressions,
     required this.turns,
     this.free = false,
+    this.series = '',
     this.art,
   });
 
@@ -98,7 +104,9 @@ class Dialogue {
   factory Dialogue.fromJson(Map<String, dynamic> m) => Dialogue(
         id: '${m['id']}',
         region: m['region'] as String? ?? '',
-        topic: m['island'] as String? ?? m['topic'] as String? ?? '',
+        topic: DialogueService.topicOf(m, m['island'] as String? ?? m['topic'] as String? ?? ''),
+        series: m['series'] as String? ?? '',
+        free: m['free'] == true,
         title: m['title'] as String? ?? '${m['id']}',
         emoji: m['emoji'] as String? ?? '💬',
         scene: m['scene'] as String? ?? '',
@@ -157,8 +165,13 @@ class DialogueService {
   DialogueService._();
   static final DialogueService instance = DialogueService._();
 
-  static const topics = ['survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
+  /// 필수 회화 묶음의 주제 키 — `series` 가 있는 편은 원래 주제 대신 여기로(태그를 빼면 원래 주제로 돌아간다).
+  static const essential = 'essential';
+  static String topicOf(Map m, String island) => ((m['series'] as String?) ?? '').isNotEmpty ? essential : island;
+
+  static const topics = [essential, 'survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
   static const topicKo = {
+    essential: '토크버스 필수 회화',
     'survival': '서바이벌',
     'friends': '친구',
     'love': '사랑',
@@ -170,6 +183,7 @@ class DialogueService {
     'chat': '문자 대화',
   };
   static const topicEmoji = {
+    essential: '⭐',
     'survival': '🆘',
     'friends': '🤝',
     'love': '💘',
@@ -230,7 +244,8 @@ class DialogueService {
           next.add(Dialogue(
             id: m['id'] as String,
             region: m['region'] as String? ?? rel.split('/')[1],
-            topic: m['island'] as String? ?? rel.split('/')[2],
+            topic: DialogueService.topicOf(m, m['island'] as String? ?? rel.split('/')[2]),
+            series: m['series'] as String? ?? '',
             title: m['title'] as String? ?? m['id'] as String,
             emoji: m['emoji'] as String? ?? '💬',
             scene: m['scene'] as String? ?? '',

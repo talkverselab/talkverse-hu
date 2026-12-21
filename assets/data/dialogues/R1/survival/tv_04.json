@@ -1,0 +1,271 @@
+{
+ "id": "tv_04",
+ "region": "R1",
+ "free": true,
+ "island": "survival",
+ "kind": "short",
+ "title": "돈 필수 회화 · 이거 얼마예요?",
+ "emoji": "🧀",
+ "scene": "동네 시장. A 가 머리커 아주머니 가게에서 사과와 파프리카를 산다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marika néni"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 15,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "Must-know money: forint, Mennyibe kerül? — 값 묻기·거스름돈",
+ "expressions": [
+  "Mennyibe kerül?",
+  "Kérek…",
+  "Tessék."
+ ],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Jó napot kívánok! Mennyibe kerül az alma?",
+   "rd": "요 너포트 키바녹! 메니베 케륄 어즈 얼머?",
+   "ko": "안녕하세요! 사과 얼마예요?",
+   "note": "Mennyibe kerül? = 얼마예요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "kerül",
+     "kerül",
+     "케륄"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Négyszázkilencven forint kilója.",
+   "rd": "네지싸즈킬렌츠벤 포린트 킬로여.",
+   "ko": "1킬로에 490포린트예요.",
+   "note": "헝가리 돈 = 포린트(Ft). négyszáz 400 + kilencven 90. 잔돈은 5포린트 단위로 반올림한다.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "És a paprika?",
+   "rd": "에시 어 퍼프리커?",
+   "ko": "파프리카는요?",
+   "tags": [],
+   "emotion": "curious",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "A paprika darabja százötven.",
+   "rd": "어 퍼프리커 더러브여 싸죄트벤.",
+   "ko": "파프리카는 한 개에 150이에요.",
+   "note": "darab = 개. száz 100 + ötven 50.",
+   "tags": [],
+   "emotion": "calm",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Kérek egy kiló almát és két paprikát.",
+   "rd": "케렉 에지 킬로 얼마트 에시 케트 퍼프리카트.",
+   "ko": "사과 1킬로하고 파프리카 두 개 주세요.",
+   "note": "명사 앞에서는 kettő 가 아니라 két. 숫자 뒤 명사는 단수(két paprika).",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Tessék. Összesen hétszázkilencven forint.",
+   "rd": "테쎅. 외쎄센 헤트싸즈킬렌츠벤 포린트.",
+   "ko": "여기요. 다 해서 790포린트예요.",
+   "note": "összesen = 다 해서.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tessék",
+     "tessék",
+     "테셰크"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Itt van ezer forint.",
+   "rd": "이트 번 에제르 포린트.",
+   "ko": "여기 천 포린트요.",
+   "note": "ezer = 1,000.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Itt",
+     "itt",
+     "이트"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Kétszáztíz vissza.",
+   "rd": "케트싸즈티즈 비써.",
+   "ko": "210 거스름돈이요.",
+   "note": "vissza = 돌려줌·거스름.",
+   "tags": [],
+   "emotion": "calm",
+   "lemmas": [
+    [
+     "vissza",
+     "vissza",
+     "비써"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Köszönöm. Ó, és ez a sajt mennyi?",
+   "rd": "쾨쐬뇜. 오, 에시 에즈 어 셔이트 메니?",
+   "ko": "고맙습니다. 아, 이 치즈는 얼마예요?",
+   "note": "mennyi? = 얼마?",
+   "tags": [],
+   "emotion": "curious",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Ez a darab kétezer-háromszáz.",
+   "rd": "에즈 어 더러브 케테제르-하롬싸즈.",
+   "ko": "이 덩어리는 2,300이에요.",
+   "note": "kétezer 2,000 + háromszáz 300.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "darab",
+     "darab",
+     "더럽"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Kétezer-háromszáz? Nekem csak kétszáztíz forintom van.",
+   "rd": "케테제르-하롬싸즈? 네켐 척 케트싸즈티즈 포린톰 번.",
+   "ko": "2,300이요? 저 210포린트밖에 없는데요.",
+   "note": "방금 받은 거스름돈이 전부다.",
+   "tags": [],
+   "emotion": "embarrassed",
+   "lemmas": [
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Kétszáz forintért vágok egy szeletet.",
+   "rd": "케트싸즈 포린테르트 바곡 에지 쎌레테트.",
+   "ko": "200포린트면 한 조각 잘라 줄게요.",
+   "note": "-ért = 「…에(값으로)」.",
+   "tags": [],
+   "emotion": "kind",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "hu": "Köszönöm, kérek egy szeletet.",
+   "rd": "쾨쐬뇜, 케렉 에지 쎌레테트.",
+   "ko": "고맙습니다, 한 조각 주세요.",
+   "tags": [],
+   "emotion": "happy",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "hu": "Tessék, egy szelet.",
+   "rd": "테쎅, 에지 쎌레트.",
+   "ko": "여기요, 한 조각.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tessék",
+     "tessék",
+     "테셰크"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "hu": "Marika néni… ez átlátszó!",
+   "rd": "머리커 네니… 에즈 아틀라트쏘!",
+   "ko": "머리커 아주머니… 이거 투명해요!",
+   "note": "átlátszó = 투명한.",
+   "tags": [],
+   "emotion": "shocked",
+   "lemmas": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "hu": "Kétszáz forintért ennyi jár, drágám.",
+   "rd": "케트싸즈 포린테르트 에니 야르, 드라감.",
+   "ko": "200포린트면 이만큼이야, 얘야.",
+   "note": "drágám = 얘야·자기야(다정한 부름).",
+   "tags": [],
+   "emotion": "playful",
+   "lemmas": [
+    [
+     "ennyi",
+     "ennyi",
+     "엔니"
+    ],
+    [
+     "jár",
+     "jár",
+     "야르"
+    ]
+   ]
+  }
+ ]
+}

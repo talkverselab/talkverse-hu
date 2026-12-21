@@ -144,11 +144,28 @@ class _TopicRow extends StatelessWidget {
           child: ListTile(
             onTap: onTap,
             leading: Text(DialogueService.topicEmoji[topic] ?? '💬', style: const TextStyle(fontSize: 26)),
-            title: Text(tr(DialogueService.topicKo[topic] ?? topic), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+            title: topic == DialogueService.essential
+                ? Wrap(spacing: 6, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                    Text(tr(DialogueService.topicKo[topic] ?? topic), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                    const EssentialBadge(),
+                  ])
+                : Text(tr(DialogueService.topicKo[topic] ?? topic), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
             subtitle: Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
             trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
           ),
         ),
+      );
+}
+
+/// 필수 회화(편 파일 `series`) 뱃지 — 붉은 「★ 필수」(vi·ko 와 같은 색).
+class EssentialBadge extends StatelessWidget {
+  const EssentialBadge({super.key});
+  @override
+  Widget build(BuildContext context) => Container(
+        margin: const EdgeInsets.only(bottom: 3),
+        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
+        decoration: BoxDecoration(color: const Color(0xFFD64545), borderRadius: BorderRadius.circular(6)),
+        child: Text('★ ${tr('필수')}', style: const TextStyle(color: Colors.white, fontSize: 10.5, fontWeight: FontWeight.w800)),
       );
 }
 
@@ -189,7 +206,12 @@ class DialogueListScreen extends StatelessWidget {
               child: ListTile(
                 onTap: () => openDialogue(context, d),
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
-                title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                title: d.essential
+                    ? Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                        const EssentialBadge(),
+                        Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                      ])
+                    : Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 subtitle: Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
                 trailing: CurriculumService.locked(CurriculumService.dialogueFree(d))
                     ? const Icon(Icons.lock_outline, color: AppColors.muted, semanticLabel: '잠김')
