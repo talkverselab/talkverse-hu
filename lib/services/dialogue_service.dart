@@ -117,8 +117,16 @@ class Dialogue {
       );
 
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111, 2026-11-18 전달).
+  /// 다른 화면 언어는 원문으로 먼저 옮기고, 옮긴 글 속 「A」(키릴 А 포함)를 이름으로 — 이름을 먼저 넣으면 번역 열쇠와 달라 한국어로 남는다(12-26).
   String get sceneShown {
-    var out = scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+    final ph = RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])');
+    final t = UiLang.tr(scene);
+    if (t != scene) {
+      if (!ph.hasMatch(scene)) return t;
+      final mine = speakerName('A');
+      return t.replaceAll(RegExp(r'(?<!\p{L})[AА](?!\p{L})', unicode: true), mine == '나' ? LearnerPrefs.defaultName() : mine);
+    }
+    var out = scene.replaceAllMapped(ph, (_) => speakerName('A'));
     if (UiLang.code == 'ko') {
       for (final v in speakers.values) {
         final k = koSpeaker(v);
