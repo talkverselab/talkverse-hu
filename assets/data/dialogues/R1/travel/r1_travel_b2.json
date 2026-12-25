@@ -15,7 +15,7 @@
  "scene": "식당에서 굴라시를 주문한다. 직원 말이 빨라서 다 「네」라고 답한다",
  "speakers": {
   "A": "{name}",
-  "B": "Pincér"
+  "B": "Szilvia"
  },
  "register": "polite",
  "twist": 8,

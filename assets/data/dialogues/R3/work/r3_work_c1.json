@@ -14,8 +14,8 @@
  "scene": "회사 메신저. 이사님이 월요일 아침 8시 팀 회의를 공지한다. 동료에게만 보낸다는 불평이 단체방에 올라간다",
  "speakers": {
   "A": "{name}",
-  "B": "Kolléga",
-  "C": "Igazgató"
+  "B": "Viki",
+  "C": "Zoltán"
  },
  "register": "chat",
  "twist": 11,

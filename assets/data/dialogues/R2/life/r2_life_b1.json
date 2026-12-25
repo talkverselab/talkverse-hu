@@ -14,7 +14,7 @@
  "scene": "은행 창구에서 계좌를 연다. 마지막에 휴대폰으로 인증 문자가 와야 하는데…",
  "speakers": {
   "A": "{name}",
-  "B": "Ügyintéző"
+  "B": "Erika"
  },
  "register": "polite",
  "twist": 11,

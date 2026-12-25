@@ -14,7 +14,7 @@
  "scene": "동네 카페 아르바이트 면접. 사장님이 경험·주말 근무·시작 날짜를 묻는다",
  "speakers": {
   "A": "{name}",
-  "B": "Férfi",
+  "B": "Róbert",
   "C": "Bence"
  },
  "register": "mixed",
@@ -405,5 +405,8 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "genders": {
+  "B": "male"
+ }
 }

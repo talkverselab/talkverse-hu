@@ -15,7 +15,7 @@
  "scene": "동네 병원 진료실. 어디가 아픈지 말하는데 단어 하나를 헷갈렸다",
  "speakers": {
   "A": "{name}",
-  "B": "Orvos"
+  "B": "Petra"
  },
  "register": "polite",
  "twist": 5,

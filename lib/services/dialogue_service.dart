@@ -138,6 +138,15 @@ class Dialogue {
     'Jegyellenőr': '검표원', 'Recepciós': '접수원', 'Sofőr': '운전기사', 'Teremőr': '전시실 직원', 'Gondnok': '관리인',
     'Professzor': '교수님', 'Nővér': '간호사', 'Kolléga': '동료', 'Biztonsági őr': '경비원', 'Vevő': '손님', 'Ügyintéző': '담당 직원',
     'Férfi': '남자', 'Tánctanár': '춤 선생님',
+    // 12-25 역할로만 적혀 있던 조연에게 붙인 헝가리 이름
+    'Gábor': '가보르', 'Péter': '페테르', 'Zoltán': '졸탄', 'Attila': '어띨러', 'Eszter': '에쓰테르', 'Nóra': '노러',
+    'Kata': '커터', 'Judit': '유디트', 'Balázs': '벌라지', 'Petra': '페트러', 'Erzsi néni': '에르지 아주머니', 'Józsi bácsi': '요지 아저씨',
+    'Dóra': '도러', 'Pista bácsi': '피슈터 아저씨', 'Lilla': '릴러', 'Viki': '비키', 'Ildikó': '일디코', 'Szilvia': '씰비어',
+    'Tibor': '티보르', 'Ica néni': '이처 아주머니', 'László': '라쓸로', 'Ádám': '아담', 'Erika': '에리커', 'Boglárka': '복라르커',
+    'Csaba': '처버', 'Norbert': '노르베르트', 'István': '이슈트반', 'Krisztina': '크리쓰티너', 'Ágnes': '악네시', 'Gyuri bácsi': '쥬리 아저씨',
+    'Gergő': '게르괴', 'Sanyi bácsi': '셔니 아저씨', 'Kati néni': '커티 아주머니', 'Zsuzsa néni': '쥬져 아주머니', 'Rózsi néni': '로지 아주머니', 'Juci néni': '유치 아주머니',
+    'Zsolt': '죨트', 'Miklós': '믹로시', 'Sándor': '샨도르', 'Levente': '레벤테', 'Éva néni': '에버 아주머니', 'Magdi néni': '먹디 아주머니',
+    'Róbert': '로베르트',
   };
   static const _koFamily = {'anyukája': '엄마', 'apukája': '아빠', 'apja': '아빠'};
 

@@ -15,7 +15,7 @@
  "scene": "동네 병원(가정의). 목이 아프고 기침이 난다. 의사가 증상을 묻는다",
  "speakers": {
   "A": "{name}",
-  "B": "Orvos"
+  "B": "Nóra"
  },
  "register": "polite",
  "twist": 8,

@@ -14,8 +14,8 @@
  "scene": "목이 아파 약국을 찾는다. 길에서 할머니에게 물었는데 지나가던 할아버지가 끼어든다",
  "speakers": {
   "A": "{name}",
-  "B": "Néni",
-  "C": "Bácsi"
+  "B": "Erzsi néni",
+  "C": "Józsi bácsi"
  },
  "register": "polite",
  "twist": 7,

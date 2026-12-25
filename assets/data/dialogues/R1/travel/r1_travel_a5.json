@@ -15,7 +15,7 @@
  "scene": "기차역 매표소. 에게르행 표를 산다",
  "speakers": {
   "A": "{name}",
-  "B": "Pénztáros"
+  "B": "Ildikó"
  },
  "register": "polite",
  "twist": 6,
