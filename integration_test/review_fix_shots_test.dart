@@ -38,7 +38,7 @@ void main() {
     for (var i = 0; i < 60 && find.byType(MainScreen).evaluate().isEmpty; i++) {
       await wait(t, 1000);
       for (final s in ['Later', 'Skip', 'Start']) {
-        if (find.textContaining(s).evaluate().isNotEmpty) await t.tap(find.textContaining(s).first);
+        if (find.textContaining(s).evaluate().isNotEmpty) await t.tap(find.textContaining(s).last);
       }
       if (find.textContaining('OK').evaluate().isNotEmpty) await t.tap(find.textContaining('OK').first);
     }

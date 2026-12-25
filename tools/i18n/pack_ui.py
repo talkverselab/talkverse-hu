@@ -15,11 +15,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{\d+\}')
+# 코드에서는 없어졌지만 이미 깔린 앱(빌드 64까지)이 쓰는 문구 — 서버 묶음을 함께 쓰므로 빼지 않는다
+KEEP = {'그림 준비 중', '나중에 — 앱 먼저 열기(뒤에서 계속 받음)'}
 
 
 def main():
     src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
-    S, T = set(src['s']), set(src['t'])
+    S, T = set(src['s']) | KEEP, set(src['t'])
     out_dir = ROOT / 'assets/data/i18n'
     out_dir.mkdir(parents=True, exist_ok=True)
     for p in sorted(glob.glob(str(ROOT / 'data/i18n/tr/*.json'))):

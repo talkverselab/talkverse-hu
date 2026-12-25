@@ -11,6 +11,8 @@ import '../widgets/learner_section.dart';
 import '../core/l10n.dart';
 import 'ui_lang_select_screen.dart';
 import 'about_screen.dart';
+import 'sync_screen.dart';
+import '../services/content_sync.dart';
 import '../embed.dart' show switchLanguage, appVersionLabel;
 
 class ProfileScreen extends StatelessWidget {
@@ -78,9 +80,9 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(height: 16),
           _SectionTitle(tr('설정')),
           const SizedBox(height: 8),
-          ValueListenableBuilder<bool>(
-            valueListenable: KoReadingPrefs.show,
-            builder: (context, on, _) => _SettingsGroup(items: [
+          ListenableBuilder(
+            listenable: Listenable.merge([KoReadingPrefs.show, ContentSync.instance.progress]),
+            builder: (context, _) => _SettingsGroup(items: [
               // 통합 앱(Talkverse)에서만: 다른 언어 앱으로(2026-11-09)
               if (switchLanguage != null)
                 _SettingItem(icon: Icons.swap_horiz, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 의 다른 언어로 이동'), onTap: switchLanguage!),
@@ -93,8 +95,15 @@ class ProfileScreen extends StatelessWidget {
                 _SettingItem(
                   icon: Icons.subtitles_outlined,
                   title: tr('한글독음'),
-                  subtitle: on ? tr('표시') : tr('미표시'),
+                  subtitle: KoReadingPrefs.show.value ? tr('표시') : tr('미표시'),
                   onTap: () => KoReadingToggleAction.toggle(context)),
+              // 「나중에」로 남은 그림 이어 받기 — 다 받았으면 안 보인다(uk 12-25)
+              if (ContentSync.instance.estimate case (final n, final mb) when n > 0)
+                _SettingItem(
+                  icon: Icons.download_outlined,
+                  title: tr('그림 내려받기'),
+                  subtitle: trf('그림 {0}장 · 약 {1}MB', [n, mb]),
+                  onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const SyncScreen()))),
             ]),
           ),
           const SizedBox(height: 16),

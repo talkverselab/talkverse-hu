@@ -796,7 +796,16 @@
 "헝가리어로 말하기": "Venger tilida gapirish",
 "환불은 구입한 스토어의 정책에 따릅니다.": "Pul qaytarish xarid qilgan doʻkoningiz siyosatiga koʻra amalga oshiriladi.",
 "회사": "Ofis",
-"토크버스 필수 회화": "Talkverse majburiy suhbatlari"
+"토크버스 필수 회화": "Talkverse majburiy suhbatlari",
+"그림을 내려받는 중": "Rasmlar yuklab olinmoqda",
+"그림 내려받기": "Rasmlarni yuklab olish",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi-Fi orqali yuklab olish tavsiya etiladi. «Keyinroq»ni tanlasangiz, yuklamasdan ilova ochiladi.",
+"지금 받기": "Hozir yuklab olish",
+"그림 {0}장을 받지 못했어요.": "{0} ta rasm yuklab olinmadi.",
+"다시 받기": "Qayta yuklab olish",
+"앱 열기": "Ilovani ochish",
+"그만 받고 앱 열기": "Yuklashni to'xtatib, ilovani ochish",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Ularni istalgan vaqtda «Profil · Sozlamalar» bo‘limida yuklab olishingiz mumkin."
 },
 "t": {
 "Achievement: load 실패 {0}": "",

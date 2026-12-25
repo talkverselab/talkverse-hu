@@ -795,7 +795,16 @@
 "헝가리어로 말하기": "Falar em húngaro",
 "환불은 구입한 스토어의 정책에 따릅니다.": "Os reembolsos seguem a política da loja onde você comprou.",
 "회사": "Empresa",
-"토크버스 필수 회화": "Diálogos essenciais do Talkverse"
+"토크버스 필수 회화": "Diálogos essenciais do Talkverse",
+"그림을 내려받는 중": "Baixando imagens",
+"그림 내려받기": "Baixar imagens",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Recomendamos baixar no Wi-Fi. Se você escolher «Mais tarde», o app abre sem baixar.",
+"지금 받기": "Baixar agora",
+"그림 {0}장을 받지 못했어요.": "Não foi possível baixar {0} imagens.",
+"다시 받기": "Baixar novamente",
+"앱 열기": "Abrir o app",
+"그만 받고 앱 열기": "Parar de baixar e abrir o app",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Você pode baixá-las quando quiser em «Perfil · configurações»."
 },
 "t": {
 "Achievement: load 실패 {0}": "",

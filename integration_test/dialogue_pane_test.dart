@@ -40,6 +40,8 @@ void main() {
       await wait(t, 500); // 시작 화면이 지나갈 때까지
     }
     await wait(t, 1500);
+    if (find.text('나중에').evaluate().isNotEmpty) await t.tap(find.text('나중에').first); // 그림 내려받기를 묻는 화면이면 건너뛰기
+    await wait(t, 1500);
     await shot(t, '01_home_wide');
 
     await t.tap(find.text('회화').at(1)); // 묶음 제목 다음이 홈 메뉴 타일 — → 오른쪽 칸에 회화 홈

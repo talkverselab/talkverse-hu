@@ -795,7 +795,16 @@
 "헝가리어로 말하기": "Berbicara dalam bahasa Hungaria",
 "환불은 구입한 스토어의 정책에 따릅니다.": "Pengembalian dana mengikuti kebijakan toko tempat kamu membeli.",
 "회사": "Kantor",
-"토크버스 필수 회화": "Percakapan Wajib Talkverse"
+"토크버스 필수 회화": "Percakapan Wajib Talkverse",
+"그림을 내려받는 중": "Mengunduh gambar",
+"그림 내려받기": "Unduh gambar",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Disarankan mengunduh lewat Wi-Fi. Jika memilih「Nanti」, aplikasi dibuka tanpa mengunduh.",
+"지금 받기": "Unduh sekarang",
+"그림 {0}장을 받지 못했어요.": "{0} gambar tidak berhasil diunduh.",
+"다시 받기": "Unduh lagi",
+"앱 열기": "Buka aplikasi",
+"그만 받고 앱 열기": "Berhenti mengunduh dan buka aplikasi",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Anda bisa mengunduhnya kapan saja di「Profil · Pengaturan」."
 },
 "t": {
 "Achievement: load 실패 {0}": "",

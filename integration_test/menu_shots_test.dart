@@ -141,7 +141,7 @@ void main() {
         continue;
       }
       for (final s in ['나중에', '건너뛰기', '시작하기']) {
-        if (find.textContaining(s).evaluate().isNotEmpty) await t.tap(find.textContaining(s).first);
+        if (find.textContaining(s).evaluate().isNotEmpty) await t.tap(find.textContaining(s).last);
       }
     }
     // ignore: avoid_print
