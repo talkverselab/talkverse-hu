@@ -74,7 +74,7 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
       backgroundColor: AppColors.washi,
       appBar: AppBar(
         title: Column(mainAxisSize: MainAxisSize.min, children: [
-          Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
+          Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
           Text('${_pos + 1} / ${_order.length}', style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 2)),
         ]),
@@ -173,7 +173,7 @@ class _CardText extends StatelessWidget {
                 const BrushDivider(height: 2),
                 const SizedBox(height: 10),
                 Text(LearnerPrefs.fill(UiLang.tr(t.ko), ko: true), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.4)),
-                if (t.note.isNotEmpty) ...[const SizedBox(height: 10), Text('💡 ${t.note}', style: const TextStyle(fontSize: 12, color: AppColors.beniDeep, height: 1.4))],
+                if (t.note.isNotEmpty) ...[const SizedBox(height: 10), Text('💡 ${tr(t.note)}', style: const TextStyle(fontSize: 12, color: AppColors.beniDeep, height: 1.4))],
                 if (t.lemmas.isNotEmpty) ...[const SizedBox(height: 12), LemmaChips(turn: t)],
               ]),
             )

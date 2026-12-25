@@ -9,9 +9,12 @@ class IndexedSentence {
   final String tl; // 대상어
   final String rd; // 한글 독음
   final String ko; // 뜻
-  final String source; // '회화 · 제목' | '문법 · 강의'
+  final String _source, title; // 틀 '회화 · {0}' | '문법 · {0}' 과 그 자리에 들어갈 제목
   final String gender; // TTS 음성
-  const IndexedSentence(this.tl, this.rd, this.ko, this.source, this.gender);
+  const IndexedSentence(this.tl, this.rd, this.ko, this._source, this.gender, {this.title = ''});
+
+  /// 화면에 보일 출처 — 제목을 먼저 옮기고 틀에 넣는다(붙인 뒤에는 번역을 못 찾는다, 12-26).
+  String get source => trf(_source, [UiLang.tr(title)]);
 }
 
 /// 청크 = 단어 1개 또는 이어진 단어 2~3개. 검색어가 들어간 청크별로 문장을 모은다.
@@ -45,8 +48,9 @@ class ChunkIndexService {
         t.es,
         t.rd ?? '',
         t.ko ?? '',
-        trf('회화 · {0}', [titles['${t.level}/${t.episodeId}'] ?? t.level]),
+        '회화 · {0}',
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
+        title: titles['${t.level}/${t.episodeId}'] ?? t.level,
       ));
     }
     for (final l in await GrammarLesson.loadAll()) {
@@ -55,7 +59,7 @@ class ChunkIndexService {
           final tl = '${ex['tl'] ?? ''}';
           if (tl.isEmpty) continue;
           _add(IndexedSentence(tl, '${ex['rd'] ?? ''}', '${ex['ko'] ?? ''}',
-              trf('문법 · {0}', [l.title]), 'female'));
+              '문법 · {0}', 'female', title: l.title));
         }
       }
     }
@@ -109,7 +113,9 @@ class ChunkIndexService {
       return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
     }
     final nq = _norm(q);
-    if (nq.isEmpty) return const [];
+    // 화면에 보이는 뜻(고른 화면 언어)에서도 찾는다 — 한국어를 모르는 학습자가 자기 말로 찾게(12-26).
+    final meant = byMeaning(_all, q);
+    if (nq.isEmpty) return [if (meant.isNotEmpty) ChunkHit(q, meant)];
     final keys = _index.keys.where((k) => k.contains(nq)).toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
@@ -119,8 +125,21 @@ class ChunkIndexService {
         return c != 0 ? c : a.length.compareTo(b.length);
       });
     return [
+      if (meant.isNotEmpty && !_index.containsKey(nq)) ChunkHit(q, meant),
       for (final k in keys.take(40))
         ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
+      if (meant.isNotEmpty && _index.containsKey(nq)) ChunkHit(q, meant),
+    ];
+  }
+
+  /// 옮긴 뜻에 [q] 가 든 문장. 로마자 등은 낱말 첫머리에서만 맞춘다(「art」 가 「start」 에 걸리지 않게).
+  static List<IndexedSentence> byMeaning(List<IndexedSentence> all, String q) {
+    if (UiLang.code == 'ko' || q.trim().isEmpty) return const [];
+    final spaced = RegExp(r'^[\p{Script=Latin}\p{Script=Cyrillic}]', unicode: true).hasMatch(q);
+    final re = RegExp('${spaced ? r'(?<![\p{L}\p{M}])' : ''}${RegExp.escape(q.trim())}', unicode: true, caseSensitive: false);
+    return [
+      for (final s in all)
+        if (re.hasMatch(UiLang.tr(s.ko))) s,
     ];
   }
 }

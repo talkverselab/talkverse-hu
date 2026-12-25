@@ -115,7 +115,7 @@
    "hu": "De aranyos! Virág is?",
    "rd": "데 어러뇨시! 비락 이시?",
    "ko": "정말 다정하다! 꽃도?",
-   "note": "kedves = 다정한",
+   "note": "aranyos = 다정한",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
@@ -132,7 +132,7 @@
    "hu": "Igen, neked.",
    "rd": "이겐, 네케드.",
    "ko": "응, 너 거야.",
-   "note": "a tiéd = 네 것",
+   "note": "neked = 너에게",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
@@ -166,7 +166,7 @@
    "hu": "Tényleg? Már délután van.",
    "rd": "테닐렉? 마르 델루탄 번.",
    "ko": "진짜? 벌써 오후인데.",
-   "note": "pedig = ~인데도",
+   "note": "délután = 오후",
    "tags": [
     "expr:Tényleg"
    ],

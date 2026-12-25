@@ -2642,7 +2642,7 @@
 "vi": "De aranyos! Virág is?"
 },
 {
-"ko": "kedves = 다정한",
+"ko": "aranyos = 다정한",
 "vi": "De aranyos! Virág is?"
 },
 {
@@ -2650,7 +2650,7 @@
 "vi": "Igen, neked."
 },
 {
-"ko": "a tiéd = 네 것",
+"ko": "neked = 너에게",
 "vi": "Igen, neked."
 },
 {
@@ -2666,7 +2666,7 @@
 "vi": "Tényleg? Már délután van."
 },
 {
-"ko": "pedig = ~인데도",
+"ko": "délután = 오후",
 "vi": "Tényleg? Már délután van."
 },
 {
@@ -6622,6 +6622,10 @@
 "vi": "Hát... a következő randi a tiéd."
 },
 {
+"ko": "a tiéd = 네 것",
+"vi": "Hát... a következő randi a tiéd."
+},
+{
 "ko": "아직 시작도 안 했어"
 },
 {
@@ -6721,10 +6725,6 @@
 },
 {
 "ko": "와, 케이크! 너 정말 다정하다.",
-"vi": "Hű, torta! Nagyon aranyos vagy."
-},
-{
-"ko": "aranyos = 다정한",
 "vi": "Hű, torta! Nagyon aranyos vagy."
 },
 {
@@ -6909,6 +6909,10 @@
 },
 {
 "ko": "아이, 고마워, 벤체! 다정하네.",
+"vi": "Jaj, köszi, Bence! Kedves vagy."
+},
+{
+"ko": "kedves = 다정한",
 "vi": "Jaj, köszi, Bence! Kedves vagy."
 },
 {
@@ -7815,10 +7819,6 @@
 },
 {
 "ko": "이거요? 1200포린트예요.",
-"vi": "Ez? Ezerkétszáz forint."
-},
-{
-"ko": "mágnes = 자석",
 "vi": "Ez? Ezerkétszáz forint."
 },
 {
@@ -9948,7 +9948,7 @@
 "vi": "És hogy mondtad neki?"
 },
 {
-"ko": "pontosan = 정확히",
+"ko": "mondtad = 네가 말했다",
 "vi": "És hogy mondtad neki?"
 },
 {
@@ -12007,7 +12007,7 @@
 "vi": "Csütörtök? Vagy péntek?"
 },
 {
-"ko": "— = (요일 이름)",
+"ko": "csütörtök = 목요일",
 "vi": "Csütörtök? Vagy péntek?"
 },
 {
@@ -14171,10 +14171,6 @@
 "vi": "Na, próbáld meg! Mondd utánam: szeretlek."
 },
 {
-"ko": "— = (따라 말함)",
-"vi": "Szeretlek."
-},
-{
 "ko": "한 번 더, 내 눈을 봐.",
 "vi": "Még egyszer, nézz a szemembe."
 },
@@ -15786,10 +15782,6 @@
 "vi": "Holnap délután nekem jó."
 },
 {
-"ko": "délután = 오후",
-"vi": "Holnap délután nekem jó."
-},
-{
 "ko": "나도. 네 시에 도서관?",
 "vi": "Nekem is. Négykor a könyvtárban?"
 },
@@ -16130,10 +16122,6 @@
 },
 {
 "ko": "레카, 너도 하나 필요해?",
-"vi": "Réka, kell neked is egy?"
-},
-{
-"ko": "neked = 너에게",
 "vi": "Réka, kell neked is egy?"
 },
 {
@@ -17354,10 +17342,6 @@
 "vi": "És mit mondjak neki? Boldog névnapot?"
 },
 {
-"ko": "mit kell mondani? = 뭐라고 해야 해?",
-"vi": "És mit mondjak neki? Boldog névnapot?"
-},
-{
 "ko": "그것도 좋고, 아니면 존댓말로 \"Isten éltesse\".",
 "vi": "Az is jó, vagy „Isten éltesse”, magázva."
 },
@@ -17580,10 +17564,6 @@
 "vi": "Hű! Kolbász benne van vagy nincs?"
 },
 {
-"ko": "anélkül = 그것 없이",
-"vi": "Hű! Kolbász benne van vagy nincs?"
-},
-{
 "ko": "없어. 집에 소시지가 없었어.",
 "vi": "Nincs. Nem volt itthon kolbász."
 },
@@ -17721,6 +17701,10 @@
 "vi": "Vigyázok. Remélem, nem ébresztünk fel senkit."
 },
 {
+"ko": "felébreszt = 깨우다",
+"vi": "Vigyázok. Remélem, nem ébresztünk fel senkit."
+},
+{
 "ko": "오전 내내 이게 무슨 소음이야?",
 "vi": "Mi ez a zaj egész délelőtt?"
 },
@@ -17749,7 +17733,7 @@
 "vi": "Ide költözik? Melyik lakásba?"
 },
 {
-"ko": "költözöl = 이사한다",
+"ko": "költözik = 이사하다",
 "vi": "Ide költözik? Melyik lakásba?"
 },
 {
@@ -19085,6 +19069,10 @@
 "vi": "És mikor jössz vissza pontosan?"
 },
 {
+"ko": "pontosan = 정확히",
+"vi": "És mikor jössz vissza pontosan?"
+},
+{
 "ko": "1월 7일. 2주뿐이야, 그렇게 길지 않아.",
 "vi": "Január hetedikén. Csak két hét, nem olyan sok."
 },
@@ -19449,10 +19437,6 @@
 },
 {
 "ko": "안녕! 토요일 저녁 시간 돼? 😊",
-"vi": "Szia! Szombat este ráérsz? 😊"
-},
-{
-"ko": "szabad = 비어 있는, 한가한",
 "vi": "Szia! Szombat este ráérsz? 😊"
 },
 {

@@ -75,7 +75,7 @@ class _SheetState extends State<_Sheet> {
               const SizedBox(width: 16),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('${l.word} · ${tr(l.wordKo)}', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c)),
+                  Text('${l.word} · ${UiLang.trWord(l.wordKo)}', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c)),
                   const SizedBox(height: 4),
                   Text(UiLang.code == 'ko' ? 'IPA [${l.ipa}] · 한글 ${l.kor}' : 'IPA [${l.ipa}]', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   const SizedBox(height: 2),

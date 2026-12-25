@@ -133,7 +133,7 @@
    "hu": "Vigyázok. Remélem, nem ébresztünk fel senkit.",
    "rd": "비자족. 레멜렘, 넴 에브레쓰튄크 펠 센키트.",
    "ko": "조심할게. 누구 안 깨우면 좋겠다.",
-   "note": "szomszéd = 이웃",
+   "note": "felébreszt = 깨우다",
    "tags": [],
    "emotion": "worried",
    "lemmas": [
@@ -251,7 +251,7 @@
    "hu": "Ide költözik? Melyik lakásba?",
    "rd": "이데 쾰퇴직? 메익 러카슈버?",
    "ko": "여기로 이사 오신다고요? 어느 집으로요?",
-   "note": "költözöl = 이사한다",
+   "note": "költözik = 이사하다",
    "tags": [],
    "emotion": "stiff",
    "lemmas": [
