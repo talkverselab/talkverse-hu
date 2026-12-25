@@ -124,6 +124,7 @@ class _GairaigoQuizScreenState extends State<GairaigoQuizScreen> {
   Future<void> _build() async {
     final p = await Prefs.getInstance();
     final wrong = (p.getStringList(_kWrong) ?? const []).toSet();
+    if (wrong.remove('dolgoz')) await p.setStringList(_kWrong, (wrong..add('dolgozik')).toList()); // 낱말 꼴을 바로잡음(12-26) — 틀린 기록을 잇는다
     final uniq = <String, GQWord>{for (final w in widget.words) w.ja: w}.values.toList()..shuffle(_rnd);
     uniq.sort((a, b) => (wrong.contains(b.ja) ? 1 : 0) - (wrong.contains(a.ja) ? 1 : 0));
     final picked = uniq.take(kGairaigoQuizSize).toList()..shuffle(_rnd);

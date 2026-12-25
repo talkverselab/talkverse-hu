@@ -30,8 +30,8 @@ void main() {
       }
       expect(find.text('1단원'), findsOneWidget);
       expect(find.text('절벽구간 단어만'), findsOneWidget);
-      expect(find.text('회화 단어 포함 (+14)'), findsOneWidget);
-      await t.tap(find.text('회화 단어 포함 (+14)'));
+      expect(find.text('회화 단어 포함 (+13)'), findsOneWidget);
+      await t.tap(find.text('회화 단어 포함 (+13)'));
       await t.pump();
       await t.dragUntilVisible(find.text('회화'), find.byType(ListView).first, const Offset(-200, 0));
       await t.pump();

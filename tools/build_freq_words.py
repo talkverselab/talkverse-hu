@@ -8,6 +8,8 @@
 """
 import collections, csv, json, os, sys
 
+from word_fixes import DROP, RENAME  # 뺄 낱말·잘린 꼴(12-26). 다시 만든 뒤 word_fixes.py 를 한 번 더 돌린다
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAP = 1500
 # 12+ 등급: 단어 화면·퀴즈에서 비속어를 뺀다(uk 출시 점검 11-23)
@@ -26,7 +28,8 @@ def dump(path, obj):
 
 def main():
     rows = list(csv.DictReader(open(sys.argv[1], encoding='utf-8')))
-    rows = [r for r in rows if r['word'].lower() not in BAD]
+    rows = [r for r in rows if r['word'].lower() not in BAD | DROP]
+    for r in rows: r['word'] = RENAME.get(r['word'], r['word'])
     meta = json.load(open(LEX, encoding='utf-8'))['_meta']
     words = {r['word'].lower(): {'ko': r['ko'], 'rd': r['reading'], 'en': r['en'], 'pos': r['pos'], 'rank': int(r['rank']), 'lv': r['level']}
              for r in rows if r['pos'] != 'suffix'}

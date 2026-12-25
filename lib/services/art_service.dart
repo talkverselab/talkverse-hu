@@ -148,6 +148,9 @@ class ArtService {
     _loading = Future.value();
   }
 
+  /// 단어표에서 잘린 꼴을 바로잡은 낱말(12-26, tools/word_fixes.py) — 서버 그림은 옛 이름으로 있다. 새 이름의 그림이 생기면 그것이 먼저.
+  static const _renamed = {'dolgozik': 'dolgoz', 'csatlakozik': 'csatlakoz', 'mindannyian': 'mindannyi', 'állapot': 'állap', 'bűn': 'bű'};
+
   bool _apply(String body) {
     try {
       final j = json.decode(body) as Map<String, dynamic>;
@@ -162,6 +165,10 @@ class ArtService {
         if (key == null) continue;
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
+      }
+      for (final e in _renamed.entries) {
+        final k = _byWord[e.value];
+        if (k != null) _byWord.putIfAbsent(e.key, () => k);
       }
       return _byWord.isNotEmpty;
     } catch (e) {

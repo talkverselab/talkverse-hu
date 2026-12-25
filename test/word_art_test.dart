@@ -11,10 +11,12 @@ void main() {
         'base': 'https://x/art/',
         'items': [
           {'word': 'pogácsa', 'rank': 34, 'key_512': 'p.webp'},
+          {'word': 'dolgoz', 'rank': 216, 'key_512': 'd.webp'},
         ],
       }));
     expect(await art.urlFor('pogácsa'), 'https://x/art/p.webp');
     expect(await art.urlFor('-t'), isNull);
     expect(art.urlForSync('-t'), isNull);
+    expect(await art.urlFor('dolgozik'), 'https://x/art/d.webp', reason: '바로잡은 낱말은 옛 이름의 그림을 잇는다');
   });
 }
