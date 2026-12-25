@@ -458,7 +458,7 @@
 "lv": "R1"
 },
 "beszél": {
-"ko": "말한다",
+"ko": "말하다, 이야기하다",
 "rd": "베쎌",
 "en": "to speak",
 "pos": "verb",
@@ -1322,7 +1322,7 @@
 "lv": "R3"
 },
 "él": {
-"ko": "산다",
+"ko": "살다, 살아 있다",
 "rd": "엘",
 "en": "to live",
 "pos": "verb",
@@ -1858,7 +1858,7 @@
 "lv": "EXT"
 },
 "mind": {
-"ko": "모두",
+"ko": "모두, 전부",
 "rd": "민드",
 "en": "all",
 "pos": "det",
@@ -3714,7 +3714,7 @@
 "lv": "EXT"
 },
 "valószínűleg": {
-"ko": "아마도",
+"ko": "아마, 십중팔구",
 "rd": "벌로씨뉠렉",
 "en": "probably",
 "pos": "adv",
@@ -4210,7 +4210,7 @@
 "lv": "EXT"
 },
 "rendőr": {
-"ko": "경찰",
+"ko": "경찰관",
 "rd": "렌되르",
 "en": "police officer",
 "pos": "noun",
@@ -4370,7 +4370,7 @@
 "lv": "EXT"
 },
 "zsaru": {
-"ko": "경찰",
+"ko": "경찰관(속어)",
 "rd": "져루",
 "en": "cop",
 "pos": "noun",
@@ -4818,7 +4818,7 @@
 "lv": "EXT"
 },
 "lényeg": {
-"ko": "핵심",
+"ko": "핵심, 본질",
 "rd": "레넥",
 "en": "essence",
 "pos": "noun",
@@ -5626,7 +5626,7 @@
 "lv": "EXT"
 },
 "bízik": {
-"ko": "믿다",
+"ko": "믿다, 신뢰하다",
 "rd": "비직",
 "en": "to trust",
 "pos": "verb",
@@ -5930,7 +5930,7 @@
 "lv": "EXT"
 },
 "mindannyian": {
-"ko": "모두",
+"ko": "모두, 전부",
 "rd": "민더니언",
 "en": "all",
 "pos": "pron",
@@ -6210,7 +6210,7 @@
 "lv": "EXT"
 },
 "kint": {
-"ko": "밖에",
+"ko": "바깥에, 밖에서",
 "rd": "킨트",
 "en": "outside",
 "pos": "adv",
@@ -7394,7 +7394,7 @@
 "lv": "EXT"
 },
 "megismer": {
-"ko": "알게 되다",
+"ko": "(사람을) 알게 되다, 사귀다",
 "rd": "메기슈메르",
 "en": "to get to know",
 "pos": "verb",
@@ -7434,7 +7434,7 @@
 "lv": "EXT"
 },
 "szórakozik": {
-"ko": "즐기다",
+"ko": "재미있게 놀다",
 "rd": "쏘러코직",
 "en": "to have fun",
 "pos": "verb",
@@ -9506,7 +9506,7 @@
 "lv": "EXT"
 },
 "bosszú": {
-"ko": "복수",
+"ko": "복수(앙갚음)",
 "rd": "보쑤",
 "en": "revenge",
 "pos": "noun",

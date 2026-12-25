@@ -32,6 +32,14 @@ void main() {
     expect([for (final w in ['több', 'idő', 'figyel', 'jön', 'megye']) rd(w)], ['퇴브', '이되', '피젤', '욘', '메제']);
   });
 
+  test('번역이 섞이던 뜻은 갈라 적는다 — 산다(사다/살다)·복수(여럿)·핵심(레벨 이름)', () {
+    final ui = (json.decode(File('data/i18n/ui_src.json').readAsStringSync())['s'] as List).toSet();
+    String ko(String w) => '${(lex[w] as Map)['ko']}';
+    expect(ko('él'), isNot(ko('vesz')));
+    expect(ko('bosszú'), isNot('복수'));
+    expect(ui.contains(ko('lényeg')), isFalse);
+  });
+
   testWidgets('틀린 낱말 기록은 바로잡은 낱말로 이어진다', (t) async {
     SharedPreferences.setMockInitialValues({});
     final p = await Prefs.getInstance();

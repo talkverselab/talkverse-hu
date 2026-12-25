@@ -22,13 +22,18 @@ DROP = ROUGH | JUNK
 RENAME = {'dolgoz': 'dolgozik', 'csatlakoz': 'csatlakozik', 'számom': 'számomra', 'mindannyi': 'mindannyian', 'állap': 'állapot',
           'amily': 'amilyen', 'bármily': 'bármilyen', 'semmily': 'semmilyen', 'bű': 'bűn', 'éjszak': 'éjszaka'}
 # 뜻 (한국어, 영어)
-GLOSS = {'dolgozik': ('일하다', 'to work'), 'csatlakozik': ('합류하다', 'to join'), 'számomra': ('나에게는', 'for me'), 'mindannyian': ('모두', 'all'),
+GLOSS = {'dolgozik': ('일하다', 'to work'), 'csatlakozik': ('합류하다', 'to join'), 'számomra': ('나에게는', 'for me'), 'mindannyian': ('모두, 전부', 'all'),
          'állapot': ('상태', 'state'), 'amilyen': ('~와 같은(관계대명사)', 'such as'), 'bármilyen': ('어떤 ~든', 'whatever'), 'semmilyen': ('아무 ~도 아닌', 'no kind of'),
          'bűn': ('죄', 'sin'), 'éjszaka': ('밤', 'night'),
          'ért': ('이해하다', 'to understand'), 'mi': ('무엇, 우리', 'what; we'), 'talál': ('찾아내다, 발견하다', 'to find'),
          'kis': ('작은 (명사 앞)', 'small (before a noun)'), 'kicsi': ('작은 (홀로 또는 서술어로)', 'small (on its own)'),
          'bán': ('후회하다, 유감으로 여기다', 'to regret'), 'elment': ('떠나갔다 (사전형: elmegy)', 'went away'),
-         'félt': ('염려하다, 걱정하다', 'to fear for'), 'őrül': ('미치다', 'to go crazy'), 'hazudik': ('거짓말하다', 'to lie')}
+         'félt': ('염려하다, 걱정하다', 'to fear for'), 'őrül': ('미치다', 'to go crazy'), 'hazudik': ('거짓말하다', 'to lie'),
+         # 번역을 한국어 뜻 글자로 찾으므로, 글자가 같은 다른 말과 갈라 적는다(12-26) — 산다(사다/살다), 복수(여럿/앙갚음), 핵심(레벨 이름) 등
+         'él': ('살다, 살아 있다', 'to live'), 'bosszú': ('복수(앙갚음)', 'revenge'), 'lényeg': ('핵심, 본질', 'essence'),
+         'beszél': ('말하다, 이야기하다', 'to speak'), 'valószínűleg': ('아마, 십중팔구', 'probably'), 'rendőr': ('경찰관', 'police officer'),
+         'zsaru': ('경찰관(속어)', 'cop'), 'bízik': ('믿다, 신뢰하다', 'to trust'), 'megismer': ('(사람을) 알게 되다, 사귀다', 'to get to know'),
+         'szórakozik': ('재미있게 놀다', 'to have fun'), 'mind': ('모두, 전부', 'all'), 'kint': ('바깥에, 밖에서', 'outside')}
 POS = {'őrül': 'verb'}
 # 표기 규칙(rd_hu.py)으로는 어긋나는 것 — 줄임말·감탄사·외래어·겹쳐 나는 소리
 READ = {'dr.': '도크토르', 'oh': '오', 'ah': '아', 'uh': '우', 'film': '필름', 'program': '프로그럼', 'ülj': '위이', 'nyugodj': '뉴고지', 'helyi': '헤이이'}
