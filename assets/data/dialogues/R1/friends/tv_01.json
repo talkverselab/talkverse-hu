@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "숫자 외우기 필수 다이얼로그 · 6이야, 7이야?",
  "emoji": "📱",
- "scene": "언어 교환 모임이 끝난 벤체의 카페. '나'가 언너에게 전화번호를 묻고, 한 자리씩 받아 적는다. 마지막 숫자 hét(7)을 hat(6)으로 적는 바람에 전화는 계산대의 벤체에게 걸린다.",
+ "scene": "언어 교환 모임이 끝난 벤체의 카페. '나'가 언너에게 전화번호를 묻고, 한 자리씩 받아 적는다. 마지막 한 자리는 원두 가는 소리 때문에 언너가 손가락으로 보여 준다. 그 앞 숫자 hét(7)을 hat(6)으로 적는 바람에 전화는 계산대의 벤체에게 걸린다.",
  "speakers": {
   "A": "{name}",
   "B": "Anna",
@@ -136,9 +136,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "hu": "Négy, nyolc, kilenc, hét.",
-   "rd": "네지, 뇰츠, 킬렌츠, 헤트.",
-   "ko": "사, 팔, 구, 칠.",
+   "hu": "Négy, nyolc, hét… Jaj, a kávédaráló! Az utolsót mutatom.",
+   "rd": "네지, 뇰츠, 헤트… 여이, 어 카베더랄로! 어즈 우톨쇼트 무터톰.",
+   "ko": "사, 팔, 칠… 아, 원두 가는 소리! 마지막은 손으로 보여 줄게.",
    "tags": [],
    "emotion": "neutral",
    "lemmas": [
@@ -146,19 +146,30 @@
      "hét",
      "hét",
      "헤트"
+    ],
+    [
+     "Jaj",
+     "jaj",
+     "야이"
     ]
-   ]
+   ],
+   "note": "az utolsó = 마지막 것. mutatom = (내가) 보여 줄게. kávédaráló = 커피 그라인더."
   },
   {
    "num": 9,
    "speaker": "A",
-   "hu": "Négy, nyolc, kilenc… hat. Megvan! Most felhívlak, jó?",
-   "rd": "네지, 뇰츠, 킬렌츠… 허트. 멕번! 모슈트 펠히블럭, 요?",
-   "ko": "사, 팔, 구… 육. 적었어! 지금 걸어 볼게, 괜찮지?",
+   "hu": "Négy, nyolc, hat… és az utolsó. Megvan! Most felhívlak, jó?",
+   "rd": "네지, 뇰츠, 허트… 에시 어즈 우톨쇼. 멕번! 모슈트 펠히블럭, 요?",
+   "ko": "사, 팔, 육… 그리고 마지막. 적었어! 지금 걸어 볼게, 괜찮지?",
    "note": "hat = 6, hét = 7. 모음 하나 차이라 잘 틀린다.",
    "tags": [],
    "emotion": "neutral",
    "lemmas": [
+    [
+     "utolsó",
+     "utolsó",
+     "우톨쇼"
+    ],
     [
      "Megvan",
      "megvan",
@@ -179,9 +190,9 @@
   {
    "num": 10,
    "speaker": "B",
-   "hu": "Jó, hívj fel!",
-   "rd": "요, 히브이 펠!",
-   "ko": "좋아, 걸어 봐!",
+   "hu": "Jó, hívj fel! Kilencig itt vagyok.",
+   "rd": "요, 히브이 펠! 킬렌칙 이트 버죡.",
+   "ko": "좋아, 걸어 봐! 나 아홉 시까지 여기 있어.",
    "tags": [],
    "emotion": "neutral",
    "lemmas": [
@@ -194,8 +205,14 @@
      "fel",
      "fel",
      "펠"
+    ],
+    [
+     "itt",
+     "itt",
+     "이트"
     ]
-   ]
+   ],
+   "note": "kilenc = 9. kilencig = 아홉 시까지(-ig = ~까지)."
   },
   {
    "num": 11,

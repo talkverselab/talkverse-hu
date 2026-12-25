@@ -4535,7 +4535,7 @@
 "ko": "숫자 외우기 필수 다이얼로그 · 6이야, 7이야?"
 },
 {
-"ko": "언어 교환 모임이 끝난 벤체의 카페. '나'가 언너에게 전화번호를 묻고, 한 자리씩 받아 적는다. 마지막 숫자 hét(7)을 hat(6)으로 적는 바람에 전화는 계산대의 벤체에게 걸린다."
+"ko": "언어 교환 모임이 끝난 벤체의 카페. '나'가 언너에게 전화번호를 묻고, 한 자리씩 받아 적는다. 마지막 한 자리는 원두 가는 소리 때문에 언너가 손가락으로 보여 준다. 그 앞 숫자 hét(7)을 hat(6)으로 적는 바람에 전화는 계산대의 벤체에게 걸린다."
 },
 {
 "ko": "토크버스 필수 회화"
@@ -4585,20 +4585,28 @@
 "vi": "Egy, kettő, három. Ez könnyű!"
 },
 {
-"ko": "사, 팔, 구, 칠.",
-"vi": "Négy, nyolc, kilenc, hét."
+"ko": "사, 팔, 칠… 아, 원두 가는 소리! 마지막은 손으로 보여 줄게.",
+"vi": "Négy, nyolc, hét… Jaj, a kávédaráló! Az utolsót mutatom."
 },
 {
-"ko": "사, 팔, 구… 육. 적었어! 지금 걸어 볼게, 괜찮지?",
-"vi": "Négy, nyolc, kilenc… hat. Megvan! Most felhívlak, jó?"
+"ko": "az utolsó = 마지막 것. mutatom = (내가) 보여 줄게. kávédaráló = 커피 그라인더.",
+"vi": "Négy, nyolc, hét… Jaj, a kávédaráló! Az utolsót mutatom."
+},
+{
+"ko": "사, 팔, 육… 그리고 마지막. 적었어! 지금 걸어 볼게, 괜찮지?",
+"vi": "Négy, nyolc, hat… és az utolsó. Megvan! Most felhívlak, jó?"
 },
 {
 "ko": "hat = 6, hét = 7. 모음 하나 차이라 잘 틀린다.",
-"vi": "Négy, nyolc, kilenc… hat. Megvan! Most felhívlak, jó?"
+"vi": "Négy, nyolc, hat… és az utolsó. Megvan! Most felhívlak, jó?"
 },
 {
-"ko": "좋아, 걸어 봐!",
-"vi": "Jó, hívj fel!"
+"ko": "좋아, 걸어 봐! 나 아홉 시까지 여기 있어.",
+"vi": "Jó, hívj fel! Kilencig itt vagyok."
+},
+{
+"ko": "kilenc = 9. kilencig = 아홉 시까지(-ig = ~까지).",
+"vi": "Jó, hívj fel! Kilencig itt vagyok."
 },
 {
 "ko": "여보세요, 말씀하세요!",
@@ -11071,20 +11079,20 @@
 "vi": "Nem fogok nevetni, megígérem."
 },
 {
-"ko": "나는 너를 먹는 걸 아주 좋아해.",
-"vi": "Nagyon szeretlek téged enni."
+"ko": "조피, 나는 쓰레기를 엄청 막 버려.",
+"vi": "Zsófi, én nagyon szemetelek."
 },
 {
-"ko": "— = (틀린 문장: enni = 먹다)",
-"vi": "Nagyon szeretlek téged enni."
+"ko": "(틀린 문장: szemetelek = 쓰레기를 함부로 버려)",
+"vi": "Zsófi, én nagyon szemetelek."
 },
 {
-"ko": "뭘 좋아한다고? 나를 먹는 거?",
-"vi": "Hogy mit szeretsz? Engem enni?"
+"ko": "뭘 한다고? 쓰레기를 막 버린다고?",
+"vi": "Hogy mit csinálsz? Szemetelsz?"
 },
 {
-"ko": "mit szeretsz = 뭘 좋아한다고",
-"vi": "Hogy mit szeretsz? Engem enni?"
+"ko": "mit csinálsz = 뭐 해, 뭘 한다고",
+"vi": "Hogy mit csinálsz? Szemetelsz?"
 },
 {
 "ko": "아, 아니야! 나 뭐 틀리게 말했지?",
@@ -11127,8 +11135,12 @@
 "vi": "És te? Mit mondasz erre?"
 },
 {
-"ko": "나도라고. 근데 나는 먹지 마!",
-"vi": "Azt, hogy én is. De azért ne egyél meg!"
+"ko": "나도라고. 그래도 쓰레기는 막 버리지 마!",
+"vi": "Azt, hogy én is. De azért ne szemetelj!"
+},
+{
+"ko": "ne szemetelj = 쓰레기 버리지 마",
+"vi": "Azt, hogy én is. De azért ne szemetelj!"
 },
 {
 "ko": "하고 싶은 말이 있어",
@@ -14549,12 +14561,12 @@
 "ko": "같이 여행을 가기로 했는데 가고 싶은 곳이 달라서 하나씩 양보한다."
 },
 {
-"ko": "레카, 여름에 어디 가자!",
-"vi": "Réka, menjünk el valahova nyáron!"
+"ko": "안나, 여름에 어디 가자!",
+"vi": "Anna, menjünk el valahova nyáron!"
 },
 {
 "ko": "menjünk el valahova = 어디 가자",
-"vi": "Réka, menjünk el valahova nyáron!"
+"vi": "Anna, menjünk el valahova nyáron!"
 },
 {
 "ko": "와, 좋은 생각이야! 난 차라리 산에 가고 싶어.",
