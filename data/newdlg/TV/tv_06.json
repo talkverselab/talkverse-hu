@@ -76,9 +76,9 @@
   {
    "num": 10,
    "speaker": "B",
-   "hu": "Akkor ő a nővér. A fiatalabb fiú pedig az öcs. De nekem nincs nővérem, és öcsém sincs.",
-   "ko": "그럼 nővér(언니·누나)야. 어린 남자 형제는 öcs(남동생)고. 그런데 나는 언니도 없고 남동생도 없어.",
-   "note": "「없다」 = nincs + …-m. sincs = 「…도 없다」."
+   "hu": "Akkor ő a nővéred. A fiatalabb fiú pedig az öcséd. De nekem nincs nővérem, és öcsém sincs.",
+   "ko": "그럼 nővéred(네 언니·누나)야. 어린 남자 형제는 öcséd(네 남동생)고. 그런데 나는 언니도 없고 남동생도 없어.",
+   "note": "nővér = 손위 여자 형제, öcs = 손아래 남자 형제. 보통 「누구의」를 붙여 말한다: nővéred, öcséd(네 …), nővérem, öcsém(내 …). 「없다」 = nincs + …-m. sincs = 「…도 없다」."
   },
   {
    "num": 11,
@@ -118,5 +118,6 @@
    "hu": "…Egyelőre?",
    "ko": "…일단은?"
   }
- ]
+ ],
+ "reviewed": "2026-12-25"
 }

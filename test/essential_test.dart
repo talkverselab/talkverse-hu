@@ -7,8 +7,8 @@ import 'package:hungarian_universe/services/dialogue_service.dart';
 /// 토크버스 필수 회화(12-14): 편 파일의 `series` 만 보고 맨 위 줄로 모으고, 서버 원고에서 태그를 빼면 원래 주제로 돌아간다.
 void main() {
   test('필수 5편: 태그가 있으면 필수 줄, 빼면 원래 주제', () {
-    final files = [for (final f in Directory('assets/data/dialogues').listSync(recursive: true)) if (f is File && f.path.contains('/tv_0')) f];
-    expect(files.length, 5);
+    final files = [for (final f in Directory('assets/data/dialogues').listSync(recursive: true)) if (f is File && RegExp(r"/tv_\d\d\.json$").hasMatch(f.path)) f];
+    expect(files.length, 10);
     for (final f in files) {
       final m = json.decode(f.readAsStringSync()) as Map<String, dynamic>;
       final d = Dialogue.fromJson(m);

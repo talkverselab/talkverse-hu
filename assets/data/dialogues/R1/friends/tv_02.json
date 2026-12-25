@@ -4,9 +4,9 @@
  "free": true,
  "island": "friends",
  "kind": "short",
- "title": "시간 읽기 필수 회화 · 「반 넷」에 만나",
+ "title": "시간 읽기 필수 다이얼로그 · 「반 넷」은 세 시 반",
  "emoji": "⏰",
- "scene": "다비드가 A 에게 영화를 보자고 한다. 시작 시각은 「fél négy」.",
+ "scene": "룸메이트 다비드가 내일 수영장에 가자고 한다. 약속은 fél négy. '나'는 읽는 법을 배우고 다음 날 정확히 3시 30분에 도착하지만, 정작 다비드가 오지 않는다.",
  "speakers": {
   "A": "{name}",
   "B": "Dávid"
@@ -18,208 +18,79 @@
  "twist": 15,
  "twist_type": "reveal",
  "flags": [],
- "goal": "Must-know time: fél négy = 3:30, negyed öt = 4:15, háromnegyed öt = 4:45",
- "expressions": [
-  "Hánykor?",
-  "Ne késs!",
-  "Tudod mit?"
- ],
+ "goal": "Must-know clock time: fél négy = 3:30, negyed négy = 3:15, háromnegyed négy = 3:45 (always counting toward the next hour); -kor = at, -ra/-re = by",
+ "expressions": [],
  "series": "토크버스 필수 회화",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "hu": "Holnap moziba megyünk?",
-   "rd": "홀너프 모지버 메쥔크?",
-   "ko": "내일 영화 보러 갈래?",
-   "note": "mozi = 영화관. -ba = 「…로(안으로)」.",
+   "hu": "Holnap úszunk? Fél négykor találkozunk az uszoda előtt.",
+   "rd": "홀너프 우쑨크? 펠 네지코르 털랄코준크 어즈 우쏘더 엘뢰트.",
+   "ko": "내일 수영할래? 「반 넷」에 수영장 앞에서 만나자.",
+   "note": "-kor = (몇 시)에: fél négykor.",
    "tags": [],
-   "emotion": "cheerful",
+   "emotion": "neutral",
    "lemmas": [
     [
      "Holnap",
      "holnap",
      "홀넙"
+    ],
+    [
+     "Fél",
+     "fél",
+     "펠"
     ]
    ]
   },
   {
    "num": 2,
    "speaker": "A",
-   "hu": "Igen! Hánykor?",
-   "rd": "이겐! 하니코르?",
-   "ko": "응! 몇 시에?",
-   "note": "Hánykor? = 몇 시에?",
+   "hu": "Fél négy… Rendben, négy harminckor!",
+   "rd": "펠 네지… 렌드벤, 네지 허르민츠코르!",
+   "ko": "반 넷… 좋아, 네 시 삼십 분에!",
    "tags": [],
-   "emotion": "happy",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "Igen",
-     "igen",
-     "이겐"
+     "Fél",
+     "fél",
+     "펠"
     ]
    ]
   },
   {
    "num": 3,
    "speaker": "B",
-   "hu": "Fél négykor kezdődik.",
-   "rd": "펠 네지코르 케즈되딕.",
-   "ko": "「반 넷」에 시작해.",
-   "note": "fél négy = 넷을 향해 반 → 3시 30분. 다음 시각을 기준으로 센다.",
+   "hu": "Nem, nem! A fél négy az három harminc.",
+   "rd": "넴, 넴! 어 펠 네지 어즈 하롬 허르민츠.",
+   "ko": "아니, 아니! 「반 넷」은 세 시 삼십 분이야.",
+   "note": "fél négy = 넷째 시가 반쯤 찼다 = 3:30.",
    "tags": [],
-   "emotion": "calm",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "Fél",
+     "fél",
      "fél",
      "펠"
-    ],
-    [
-     "kezdődik",
-     "kezdődik",
-     "케즈되디크"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "A",
-   "hu": "Fél négy. Értem, négy óra harminc.",
-   "rd": "펠 네지. 에르템, 네지 오러 허르민츠.",
-   "ko": "반 넷. 알았어, 네 시 삼십 분.",
-   "note": "한국어 「네 시 반」처럼 들려서 잘못 알아들었다.",
+   "hu": "Tessék? Akkor mi a négy harminc?",
+   "rd": "테쎅? 어꼬르 미 어 네지 허르민츠?",
+   "ko": "뭐라고? 그럼 네 시 삼십 분은 뭔데?",
    "tags": [],
-   "emotion": "confident",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "Fél",
-     "fél",
-     "펠"
+     "Tessék",
+     "tessék",
+     "테셰크"
     ],
-    [
-     "óra",
-     "óra",
-     "오러"
-    ]
-   ]
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "hu": "Ne késs!",
-   "rd": "네 케시!",
-   "ko": "늦지 마!",
-   "note": "Ne késs! = 늦지 마!",
-   "tags": [],
-   "emotion": "playful",
-   "lemmas": []
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "hu": "Szia! Pontos vagyok. Négy óra harminc.",
-   "rd": "씨어! 폰토시 버죡. 네지 오러 허르민츠.",
-   "ko": "안녕! 나 딱 맞춰 왔어. 네 시 삼십 분.",
-   "note": "다음 날. pontos = 시간을 지키는.",
-   "tags": [],
-   "emotion": "proud",
-   "lemmas": [
-    [
-     "Szia",
-     "szia",
-     "씨어"
-    ],
-    [
-     "óra",
-     "óra",
-     "오러"
-    ]
-   ]
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "hu": "Pontos? A film fél négykor kezdődött!",
-   "rd": "폰토시? 어 필므 펠 네지코르 케즈되되트!",
-   "ko": "딱 맞춰? 영화는 「반 넷」에 시작했어!",
-   "note": "kezdődött = 시작했다(과거).",
-   "tags": [],
-   "emotion": "shocked",
-   "lemmas": [
-    [
-     "Pontos",
-     "pontos",
-     "폰토시"
-    ],
-    [
-     "film",
-     "film",
-     "필름"
-    ],
-    [
-     "fél",
-     "fél",
-     "펠"
-    ]
-   ]
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "hu": "Hát igen, fél négy. Négy harminc.",
-   "rd": "하트 이겐, 펠 네지. 네지 허르민츠.",
-   "ko": "그러니까, 반 넷. 네 시 삼십 분.",
-   "tags": [],
-   "emotion": "confused",
-   "lemmas": [
-    [
-     "Hát",
-     "hát",
-     "핫"
-    ],
-    [
-     "igen",
-     "igen",
-     "이겐"
-    ],
-    [
-     "fél",
-     "fél",
-     "펠"
-    ]
-   ]
-  },
-  {
-   "num": 9,
-   "speaker": "B",
-   "hu": "Nem! A fél négy az három óra harminc.",
-   "rd": "넴! 어 펠 네지 어즈 하롬 오러 허르민츠.",
-   "ko": "아니! 반 넷은 세 시 삼십 분이야.",
-   "tags": [],
-   "emotion": "frustrated",
-   "lemmas": [
-    [
-     "fél",
-     "fél",
-     "펠"
-    ],
-    [
-     "óra",
-     "óra",
-     "오러"
-    ]
-   ]
-  },
-  {
-   "num": 10,
-   "speaker": "A",
-   "hu": "Akkor mi a négy harminc?",
-   "rd": "어꼬르 미 어 네지 허르민츠?",
-   "ko": "그럼 네 시 삼십 분은 뭔데?",
-   "tags": [],
-   "emotion": "confused",
-   "lemmas": [
     [
      "Akkor",
      "akkor",
@@ -228,87 +99,255 @@
    ]
   },
   {
-   "num": 11,
+   "num": 5,
    "speaker": "B",
-   "hu": "Fél öt. A negyed öt pedig négy óra tizenöt.",
-   "rd": "펠 외트. 어 네제드 외트 페딕 네지 오러 티제뇌트.",
-   "ko": "반 다섯. 그리고 「사분의 일 다섯」은 네 시 십오 분.",
-   "note": "negyed = 4분의 1. negyed öt = 4:15.",
+   "hu": "Az fél öt. Mindig a következő órát mondjuk.",
+   "rd": "어즈 펠 외트. 민딕 어 쾨베트케죄 오라트 몬드육.",
+   "ko": "그건 「반 다섯」. 언제나 다음 시를 말해.",
    "tags": [],
-   "emotion": "patient",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "Fél",
+     "fél",
      "fél",
      "펠"
     ],
     [
-     "óra",
-     "óra",
-     "오러"
+     "Mindig",
+     "mindig",
+     "민딕"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "hu": "Furcsa. És a negyed négy?",
+   "rd": "푸르처. 에시 어 네제드 네지?",
+   "ko": "신기하네. 그럼 「사분의 일 넷」은?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Furcsa",
+     "furcsa",
+     "푸르처"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "hu": "Három tizenöt. A háromnegyed négy pedig három negyvenöt.",
+   "rd": "하롬 티제뇌트. 어 하롬네제드 네지 페딕 하롬 네지베뇌트.",
+   "ko": "세 시 십오 분. 그리고 「사분의 삼 넷」은 세 시 사십오 분.",
+   "note": "negyed = 1/4, háromnegyed = 3/4. 둘 다 다음 시를 붙인다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "hu": "Negyed négy, fél négy, háromnegyed négy, négy. Megvan! Holnap ott leszek.",
+   "rd": "네제드 네지, 펠 네지, 하롬네제드 네지, 네지. 멕번! 홀너프 오트 레쎅.",
+   "ko": "세 시 십오 분, 세 시 반, 세 시 사십오 분, 네 시. 알았어! 내일 갈게.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "fél",
+     "fél",
+     "펠"
+    ],
+    [
+     "Megvan",
+     "megvan",
+     "메그번"
+    ],
+    [
+     "Holnap",
+     "holnap",
+     "홀넙"
+    ],
+    [
+     "ott",
+     "ott",
+     "오트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Dávid, itt vagyok! Pontosan fél négy van. Te hol vagy?",
+   "rd": "다비드, 이트 버죡! 폰토션 펠 네지 번. 테 홀 버지?",
+   "ko": "다비드, 나 왔어! 딱 세 시 반이야. 넌 어디야?",
+   "note": "(다음 날, 수영장 앞) 지금 시각은 van 으로 말한다: fél négy van.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "itt",
+     "itt",
+     "이트"
+    ],
+    [
+     "fél",
+     "fél",
+     "펠"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "hol",
+     "hol",
+     "홀"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Bocs, úton vagyok! Negyed ötre ott leszek.",
+   "rd": "보치, 우톤 버죡! 네제드 외트레 오트 레쎅.",
+   "ko": "미안, 가는 중이야! 네 시 십오 분까지 갈게.",
+   "note": "-ra/-re = (몇 시)까지: negyed ötre.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bocs",
+     "bocs",
+     "버치"
+    ],
+    [
+     "ott",
+     "ott",
+     "오트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Negyed öt… az négy tizenöt. Jó, várok.",
+   "rd": "네제드 외트… 어즈 네지 티제뇌트. 요, 바록.",
+   "ko": "「사분의 일 다섯」… 네 시 십오 분이네. 알았어, 기다릴게.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
     ]
    ]
   },
   {
    "num": 12,
    "speaker": "A",
-   "hu": "És a háromnegyed öt?",
-   "rd": "에시 어 하롬네제드 외트?",
-   "ko": "그럼 「사분의 삼 다섯」은?",
-   "note": "háromnegyed = 4분의 3.",
+   "hu": "Most háromnegyed öt van. Négy negyvenöt! Hol vagy?",
+   "rd": "모슈트 하롬네제드 외트 번. 네지 네지베뇌트! 홀 버지?",
+   "ko": "지금 네 시 사십오 분이야. 사십오 분! 어디야?",
+   "note": "(삼십 분 뒤) háromnegyed öt = 4시 45분.",
    "tags": [],
-   "emotion": "curious",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "Hol",
+     "hol",
+     "홀"
+    ]
+   ]
   },
   {
    "num": 13,
    "speaker": "B",
-   "hu": "Négy negyvenöt. A következő film háromnegyed hatkor kezdődik.",
-   "rd": "네지 네지베뇌트. 어 쾨베트케죄 필므 하롬네제드 허트코르 케즈되딕.",
-   "ko": "네 시 사십오 분. 다음 영화는 「사분의 삼 여섯」에 시작해.",
-   "note": "háromnegyed hat = 5:45.",
+   "hu": "Itt vagyok, megjöttem! Mennyi az idő?",
+   "rd": "이트 버죡, 멕요뗌! 메니 어즈 이되?",
+   "ko": "나 왔어, 도착! 지금 몇 시야?",
+   "note": "(다시 사십오 분 뒤) Mennyi az idő? = 몇 시야?",
    "tags": [],
-   "emotion": "calm",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "film",
-     "film",
-     "필름"
+     "Itt",
+     "itt",
+     "이트"
     ],
     [
-     "kezdődik",
-     "kezdődik",
-     "케즈되디크"
+     "idő",
+     "idő",
+     "이뢰"
     ]
    ]
   },
   {
    "num": 14,
    "speaker": "A",
-   "hu": "Szuper! Akkor találkozunk… hat negyvenötkor?",
-   "rd": "쑤페르! 어꼬르 털랄코준크… 허트 네지베뇌트코르?",
-   "ko": "좋아! 그럼 만나자… 여섯 시 사십오 분에?",
-   "note": "또 한 시간 늦게 셌다.",
+   "hu": "Fél hat. Öt harminc. Te tanítottad!",
+   "rd": "펠 허트. 외트 허르민츠. 테 터니토떠드!",
+   "ko": "「반 여섯」. 다섯 시 삼십 분. 네가 가르쳐 줬잖아!",
    "tags": [],
-   "emotion": "happy",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "Szuper",
-     "szuper",
-     "쑤페르"
+     "Fél",
+     "fél",
+     "펠"
     ]
    ]
   },
   {
    "num": 15,
    "speaker": "B",
-   "hu": "Tudod mit? Inkább érted megyek.",
-   "rd": "투도드 미트? 인카브 에르테드 메젝.",
-   "ko": "있잖아. 그냥 내가 데리러 갈게.",
-   "note": "érted megyek = 너를 데리러 간다.",
+   "hu": "Nyugi! Az uszoda hatkor zár. Van még egy fél óránk!",
+   "rd": "뉴기! 어즈 우쏘더 허트코르 자르. 번 멕 에지 펠 오란크!",
+   "ko": "진정해! 수영장은 여섯 시에 닫아. 아직 삼십 분이나 남았어!",
+   "note": "fél óra = 30분(길이). fél hat = 5시 30분(시각).",
    "tags": [],
-   "emotion": "tired",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nyugi",
+     "nyugi",
+     "니우기"
+    ],
+    [
+     "zár",
+     "zár",
+     "자르"
+    ],
+    [
+     "Van",
+     "van",
+     "번"
+    ],
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "fél",
+     "fél",
+     "펠"
+    ]
+   ]
   }
  ]
 }

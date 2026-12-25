@@ -96,9 +96,9 @@
   {
    "num": 13,
    "speaker": "B",
-   "hu": "Tessék?! Ez most nyelvtan, vagy komoly?",
-   "ko": "뭐?! 이거 지금 문법이야, 진심이야?",
-   "note": "nyelvtan = 문법. komoly = 진지한."
+   "hu": "Tessék?! Ez most nyelvtan, vagy komolyan mondod?",
+   "ko": "뭐?! 이거 지금 문법이야, 아니면 진심으로 하는 말이야?",
+   "note": "nyelvtan = 문법. komolyan mondod = 진심으로 말하다(정 활용)."
   },
   {
    "num": 14,
@@ -113,5 +113,6 @@
    "ko": "문법은 흠잡을 데 없었어. 나머지는 둘이 얘기해. 나는 레테시 가져올게.",
    "note": "a rétest → hozom(정 활용)."
   }
- ]
+ ],
+ "reviewed": "2026-12-25"
 }

@@ -83,9 +83,9 @@
   {
    "num": 11,
    "speaker": "A",
-   "hu": "Tetszik kérni segítséget? Nehéz a szatyor?",
+   "hu": "Segíthetek? Nehéz a szatyor?",
    "ko": "도와드릴까요? 장바구니 무거우세요?",
-   "note": "Tetszik kérni …? = …드릴까요?"
+   "note": "Segíthetek? = 도와드릴까요? 높임말 상대에게도 친구에게도 쓸 수 있다."
   },
   {
    "num": 12,
@@ -97,7 +97,8 @@
    "num": 13,
    "speaker": "A",
    "hu": "Dávid, tetszik kérni pogácsát?",
-   "ko": "다비드, 포가처 드시겠어요?"
+   "ko": "다비드, 포가처 드시겠어요?",
+   "note": "Tetszik kérni …? = 어르신께 「…드시겠어요?」. 친구에게는 Kérsz pogácsát? 이라고 한다."
   },
   {
    "num": 14,
@@ -112,5 +113,6 @@
    "hu": "Nyolcvan?! Én még csak hetvenkilenc vagyok, fiatalember!",
    "ko": "여든?! 나는 아직 일흔아홉밖에 안 됐어, 젊은이!"
   }
- ]
+ ],
+ "reviewed": "2026-12-25"
 }

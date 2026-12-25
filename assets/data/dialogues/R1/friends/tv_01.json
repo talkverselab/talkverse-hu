@@ -4,12 +4,12 @@
  "free": true,
  "island": "friends",
  "kind": "short",
- "title": "숫자 외우기 필수 회화 · 번호 좀 줄래?",
+ "title": "숫자 외우기 필수 다이얼로그 · 6이야, 7이야?",
  "emoji": "📱",
- "scene": "언어 교환 모임이 끝난 카페. A 가 레카에게 전화번호를 묻는다.",
+ "scene": "언어 교환 모임이 끝난 벤체의 카페. '나'가 언너에게 전화번호를 묻고, 한 자리씩 받아 적는다. 마지막 숫자 hét(7)을 hat(6)으로 적는 바람에 전화는 계산대의 벤체에게 걸린다.",
  "speakers": {
   "A": "{name}",
-  "B": "Réka",
+  "B": "Anna",
   "C": "Bence"
  },
  "genders": {
@@ -17,37 +17,32 @@
   "C": "male"
  },
  "register": "casual",
- "twist": 13,
+ "twist": 14,
  "twist_type": "reveal",
  "flags": [],
- "goal": "Must-know numbers: nulla, egy, kettő … tíz — 번호를 한 자리씩 주고받기",
- "expressions": [
-  "Megadod a számodat?",
-  "Lassabban!",
-  "Megvan."
- ],
+ "goal": "Must-know numbers 0-10: nulla, egy, kettő, három, négy, öt, hat, hét, nyolc, kilenc, tíz; reading a phone number digit by digit; hat (6) vs hét (7)",
+ "expressions": [],
  "series": "토크버스 필수 회화",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "hu": "Réka, megadod a telefonszámodat?",
-   "rd": "레커, 메거도드 어 텔레폰싸모더트?",
-   "ko": "레카, 전화번호 알려 줄래?",
-   "note": "telefonszám = 전화번호. -odat = 「너의 …를」.",
+   "hu": "Anna, megadod a telefonszámodat?",
+   "rd": "언너, 메거도드 어 텔레폰싸모더트?",
+   "ko": "언너, 전화번호 알려 줄래?",
    "tags": [],
-   "emotion": "shy",
+   "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 2,
    "speaker": "B",
-   "hu": "Persze. Nulla-hat, harminc, százhuszonhárom…",
-   "rd": "페르쎄. 눌러-허트, 허르민츠, 싸즈후쏜하롬…",
-   "ko": "물론이지. 공육, 삼십, 백이십삼…",
-   "note": "헝가리 휴대폰 번호는 06 30(20·70)으로 시작하고, 보통 두세 자리씩 묶어 큰 수로 읽는다.",
+   "hu": "Persze! Írod? Nulla-hat, ötvenöt, százhuszonhárom…",
+   "rd": "페르쎄! 이로드? 눌러-허트, 외트베뇌트, 싸즈후쏜하롬…",
+   "ko": "그럼! 적을 거지? 공육, 오십오, 백이십삼…",
+   "note": "헝가리 사람들은 번호를 두세 자리씩 묶어 읽는다. 국내 번호는 06 으로 시작한다. 이 회화의 번호는 지어낸 것이다(55 는 휴대전화 앞자리로 쓰지 않는다).",
    "tags": [],
-   "emotion": "cheerful",
+   "emotion": "neutral",
    "lemmas": [
     [
      "Persze",
@@ -59,23 +54,33 @@
   {
    "num": 3,
    "speaker": "A",
-   "hu": "Lassabban! Egyenként mondd, kérlek.",
-   "rd": "러쎠번! 에젠켄트 몬드, 케를렉.",
-   "ko": "천천히! 하나씩 말해 줘.",
-   "note": "egyenként = 하나씩.",
+   "hu": "Várj, lassabban! Egyenként, légy szíves.",
+   "rd": "바르이, 러쎠번! 에젠켄트, 레지 씨베시.",
+   "ko": "잠깐, 천천히! 하나씩 말해 줘.",
+   "note": "egyenként = 하나씩. légy szíves = 친한 사이의 「부탁해」.",
    "tags": [],
-   "emotion": "panicked",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "légy",
+     "légy",
+     "레지"
+    ],
+    [
+     "szíves",
+     "szíves",
+     "시베시"
+    ]
+   ]
   },
   {
    "num": 4,
    "speaker": "B",
-   "hu": "Jó. Nulla, hat, három, nulla.",
-   "rd": "요. 눌러, 허트, 하롬, 눌러.",
-   "ko": "좋아. 영, 육, 삼, 영.",
-   "note": "nulla 0 · hat 6 · három 3.",
+   "hu": "Jó. Nulla, hat, öt, öt.",
+   "rd": "요. 눌러, 허트, 외트, 외트.",
+   "ko": "알았어. 영, 육, 오, 오.",
    "tags": [],
-   "emotion": "calm",
+   "emotion": "neutral",
    "lemmas": [
     [
      "Jó",
@@ -87,13 +92,19 @@
   {
    "num": 5,
    "speaker": "A",
-   "hu": "Nulla, hat, három, nulla. Megvan.",
-   "rd": "눌러, 허트, 하롬, 눌러. 멕번.",
-   "ko": "영, 육, 삼, 영. 적었어.",
-   "note": "Megvan. = 됐다·찾았다·받았다.",
+   "hu": "Nulla, hat, öt, öt. Megvan.",
+   "rd": "눌러, 허트, 외트, 외트. 멕번.",
+   "ko": "영, 육, 오, 오. 적었어.",
+   "note": "Megvan. = 「됐어, 받았어」.",
    "tags": [],
-   "emotion": "focused",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Megvan",
+     "megvan",
+     "메그번"
+    ]
+   ]
   },
   {
    "num": 6,
@@ -101,19 +112,19 @@
    "hu": "Egy, kettő, három.",
    "rd": "에지, 케뙤, 하롬.",
    "ko": "일, 이, 삼.",
-   "note": "egy 1 · kettő 2 · három 3. 셀 때는 kettő, 명사 앞에서는 két(két kávé).",
+   "note": "숫자만 따로 말할 때 2 는 kettő. 명사 앞에서는 két(két kávé).",
    "tags": [],
-   "emotion": "calm",
+   "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 7,
    "speaker": "A",
-   "hu": "Egy, kettő, három… ez könnyű!",
-   "rd": "에지, 케뙤, 하롬… 에즈 쾨뉘!",
-   "ko": "일, 이, 삼… 쉽네!",
+   "hu": "Egy, kettő, három. Ez könnyű!",
+   "rd": "에지, 케뙤, 하롬. 에즈 쾨뉘!",
+   "ko": "일, 이, 삼. 이건 쉽네!",
    "tags": [],
-   "emotion": "happy",
+   "emotion": "neutral",
    "lemmas": [
     [
      "könnyű",
@@ -125,12 +136,11 @@
   {
    "num": 8,
    "speaker": "B",
-   "hu": "Négy, öt, hat, hét.",
-   "rd": "네지, 외트, 허트, 헤트.",
-   "ko": "사, 오, 육, 칠.",
-   "note": "négy 4 · öt 5 · hat 6 · hét 7. hét 은 「일주일」이라는 뜻도 된다.",
+   "hu": "Négy, nyolc, kilenc, hét.",
+   "rd": "네지, 뇰츠, 킬렌츠, 헤트.",
+   "ko": "사, 팔, 구, 칠.",
    "tags": [],
-   "emotion": "calm",
+   "emotion": "neutral",
    "lemmas": [
     [
      "hét",
@@ -142,99 +152,120 @@
   {
    "num": 9,
    "speaker": "A",
-   "hu": "Négy, öt, hat, hét? Ez túl könnyű. Biztos?",
-   "rd": "네지, 외트, 허트, 헤트? 에즈 툴 쾨뉘. 비즈토시?",
-   "ko": "사, 오, 육, 칠? 너무 쉬운데. 확실해?",
-   "note": "túl = 너무. Biztos? = 확실해?",
+   "hu": "Négy, nyolc, kilenc… hat. Megvan! Most felhívlak, jó?",
+   "rd": "네지, 뇰츠, 킬렌츠… 허트. 멕번! 모슈트 펠히블럭, 요?",
+   "ko": "사, 팔, 구… 육. 적었어! 지금 걸어 볼게, 괜찮지?",
+   "note": "hat = 6, hét = 7. 모음 하나 차이라 잘 틀린다.",
    "tags": [],
-   "emotion": "suspicious",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "hét",
-     "hét",
-     "헤트"
+     "Megvan",
+     "megvan",
+     "메그번"
     ],
     [
-     "túl",
-     "túl",
-     "툴"
+     "Most",
+     "most",
+     "모슈트"
     ],
     [
-     "könnyű",
-     "könnyű",
-     "쾬뉘"
+     "jó",
+     "jó",
+     "요"
     ]
    ]
   },
   {
    "num": 10,
    "speaker": "B",
-   "hu": "Biztos. Hívj fel most!",
-   "rd": "비즈토시. 히브이 펠 모슈트!",
-   "ko": "확실해. 지금 걸어 봐!",
-   "note": "Hívj fel! = 전화해!",
+   "hu": "Jó, hívj fel!",
+   "rd": "요, 히브이 펠!",
+   "ko": "좋아, 걸어 봐!",
    "tags": [],
-   "emotion": "playful",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "Biztos",
-     "biztos",
-     "비즈토슈"
+     "Jó",
+     "jó",
+     "요"
     ],
     [
      "fel",
      "fel",
      "펠"
-    ],
-    [
-     "most",
-     "most",
-     "모슈트"
     ]
    ]
   },
   {
    "num": 11,
-   "speaker": "A",
-   "hu": "Rendben, hívom.",
-   "rd": "렌드벤, 히봄.",
-   "ko": "알았어, 건다.",
+   "speaker": "C",
+   "hu": "Halló, tessék!",
+   "rd": "헐로, 테쎅!",
+   "ko": "여보세요, 말씀하세요!",
    "tags": [],
-   "emotion": "determined",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tessék",
+     "tessék",
+     "테셰크"
+    ]
+   ]
   },
   {
    "num": 12,
-   "speaker": "C",
-   "hu": "Halló? Ki az?",
-   "rd": "헐로? 키 어즈?",
-   "ko": "여보세요? 누구세요?",
-   "note": "Halló? = 여보세요? 옆자리 남자의 전화가 울린다.",
+   "speaker": "A",
+   "hu": "Bence?! Miért te veszed fel?",
+   "rd": "벤체?! 미에르트 테 베쎄드 펠?",
+   "ko": "벤체?! 왜 네가 받아?",
    "tags": [],
-   "emotion": "surprised",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Miért",
+     "miért",
+     "미에르트"
+    ],
+    [
+     "fel",
+     "fel",
+     "펠"
+    ]
+   ]
   },
   {
    "num": 13,
-   "speaker": "A",
-   "hu": "Elnézést… maga kicsoda?",
-   "rd": "엘네제슈트… 머거 키초더?",
-   "ko": "저기요… 누구세요?",
-   "note": "maga = 당신(처음 보는 어른에게).",
+   "speaker": "B",
+   "hu": "Mert hatot írtál! Hetet mondtam, nem hatot.",
+   "rd": "메르트 허토트 이르탈! 헤테트 몬드텀, 넴 허토트.",
+   "ko": "네가 6이라고 적었으니까! 난 7이라고 했지, 6이 아니라.",
+   "note": "목적격: hat → hatot, hét → hetet(모음이 짧아진다).",
    "tags": [],
-   "emotion": "confused",
+   "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 14,
    "speaker": "C",
-   "hu": "Réka bátyja vagyok. Mindig az én számomat adja meg.",
-   "rd": "레커 바티여 버죡. 민딕 어즈 엔 싸모머트 어드여 멕.",
-   "ko": "레카 오빠예요. 쟤는 늘 내 번호를 줘요.",
-   "note": "báty = 오빠·형. -ja = 「…의」.",
+   "hu": "Semmi baj. Ma te vagy a tizedik, aki Annát keresi nálam.",
+   "rd": "셈미 버이. 머 테 버지 어 티제딕, 어키 언나트 케레시 날럼.",
+   "ko": "괜찮아. 나한테 전화해서 언너를 찾은 사람, 오늘 네가 열 번째야.",
+   "note": "tíz = 10, tizedik = 열 번째.",
    "tags": [],
-   "emotion": "tired",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "baj",
+     "baj",
+     "버이"
+    ],
+    [
+     "Ma",
+     "ma",
+     "머"
+    ]
+   ]
   }
  ]
 }

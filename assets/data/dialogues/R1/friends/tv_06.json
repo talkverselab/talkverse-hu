@@ -1,0 +1,312 @@
+{
+ "id": "tv_06",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "이름과 가족 필수 다이얼로그 · 친구야, 남자 친구야?",
+ "emoji": "👪",
+ "scene": "벤체의 카페. 언너가 '나'에게 휴대전화 속 가족사진을 보여 준다. 이름 순서와 가족 말을 배우다가, 사진 속 자기 자리를 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Anna"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 16,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "Must-know names and family: family name first (Kovács Anna); anyukám, apukám, báty / öcs, nővér / húg; possession with van + -m (Van egy bátyám, nincs nővérem); a barátom vs egy barátom",
+ "expressions": [],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "hu": "Anna, a teljes neved Anna Kovács?",
+   "rd": "언너, 어 텔예시 네베드 언너 코바치?",
+   "ko": "언너, 네 이름 전체는 언너 코바치야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "teljes",
+     "teljes",
+     "텔예슈"
+    ],
+    [
+     "neved",
+     "neved",
+     "네베드"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Fordítva! Kovács Anna. Nálunk elöl van a vezetéknév.",
+   "rd": "포르디트버! 코바치 언너. 날룬크 엘뢸 번 어 베제텍네브.",
+   "ko": "반대야! 코바치 언너. 우리는 성이 앞에 와.",
+   "note": "vezetéknév = 성, keresztnév = 이름. 헝가리 이름은 한국처럼 성 + 이름 순서.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Kovács Anna… Értem. És ez a kép? A családod?",
+   "rd": "코바치 언너… 에르템. 에시 에즈 어 케프? 어 철라도드?",
+   "ko": "코바치 언너… 알았어. 이 사진은? 너희 가족이야?",
+   "note": "család → családod 「네 가족」.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kép",
+     "kép",
+     "켑"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Igen. Ő az anyukám, ő pedig az apukám.",
+   "rd": "이겐. 외 어즈 어뉴캄, 외 페딕 어즈 어푸캄.",
+   "ko": "응. 이분이 우리 엄마, 이분은 우리 아빠.",
+   "note": "-m = 「나의」: anyuka → anyukám, apuka → apukám. 「…이다」(van)는 3인칭에서 쓰지 않는다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Van testvéred?",
+   "rd": "번 테슈트베레드?",
+   "ko": "형제자매 있어?",
+   "note": "「너는 …가 있니?」 = Van + …-d?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Van. Van egy bátyám és egy húgom.",
+   "rd": "번. 번 에지 바턈 에시 에지 후곰.",
+   "ko": "있어. 오빠 하나, 여동생 하나.",
+   "note": "「가지다」 동사가 없다. Van egy bátyám = 「내 오빠가 하나 있다」.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Van",
+     "van",
+     "번"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Bátyám, húgom… Nem elég a „testvér”?",
+   "rd": "바턈, 후곰… 넴 엘렉 어 „테슈트베르”?",
+   "ko": "bátyám, húgom… 그냥 testvér(형제)라고 하면 안 돼?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "elég",
+     "elég",
+     "엘렉"
+    ],
+    [
+     "testvér",
+     "testvér",
+     "테슈테르"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "Nem. A bátyám idősebb, mint én, a húgom fiatalabb.",
+   "rd": "넴. 어 바턈 이되세브, 민트 엔, 어 후곰 피어털러브.",
+   "ko": "안 돼. 오빠는 나보다 나이가 많고, 여동생은 어려.",
+   "note": "báty = 손위 남자 형제, húg = 손아래 여자 형제. 말하는 사람의 성별은 상관없다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "És ha a lány idősebb?",
+   "rd": "에시 허 어 라니 이되세브?",
+   "ko": "그럼 여자 쪽이 나이가 많으면?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "lány",
+     "lány",
+     "라니"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "hu": "Akkor ő a nővéred. A fiatalabb fiú pedig az öcséd. De nekem nincs nővérem, és öcsém sincs.",
+   "rd": "어꼬르 외 어 뇌베레드. 어 피어털러브 피우 페딕 어즈 외체드. 데 네켐 닌치 뇌베렘, 에시 외쳄 신치.",
+   "ko": "그럼 nővéred(네 언니·누나)야. 어린 남자 형제는 öcséd(네 남동생)고. 그런데 나는 언니도 없고 남동생도 없어.",
+   "note": "nővér = 손위 여자 형제, öcs = 손아래 남자 형제. 보통 「누구의」를 붙여 말한다: nővéred, öcséd(네 …), nővérem, öcsém(내 …). 「없다」 = nincs + …-m. sincs = 「…도 없다」.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "fiú",
+     "fiú",
+     "피우"
+    ],
+    [
+     "nincs",
+     "nincs",
+     "닌치"
+    ],
+    [
+     "sincs",
+     "sincs",
+     "신치"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Nézd, ezen a képen én is ott vagyok! Én ki vagyok neked?",
+   "rd": "네즈드, 에젠 어 케펜 엔 이시 오트 버죡! 엔 키 버죡 네케드?",
+   "ko": "봐, 이 사진엔 나도 있네! 나는 너한테 누구야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ott",
+     "ott",
+     "오트"
+    ],
+    [
+     "ki",
+     "ki",
+     "키"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "hu": "Te egy barátom vagy.",
+   "rd": "테 에지 버라톰 버지.",
+   "ko": "너는 내 친구 중 한 명이지.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "hu": "A barátod. De jó!",
+   "rd": "어 버라토드. 데 요!",
+   "ko": "네 「barátod」구나. 좋다!",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "barátod",
+     "barátod",
+     "버라토드"
+    ],
+    [
+     "jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "hu": "Nem „a barátom” — „egy barátom”! „A barátom” a párom.",
+   "rd": "넴 „어 버라톰” — „에지 버라톰”! „어 버라톰” 어 파롬.",
+   "ko": "「a barátom」이 아니라 「egy barátom」! 「a barátom」은 내 애인이야.",
+   "note": "egy barátom = 내 친구 한 명. a barátom = (보통) 내 남자 친구. pár = 짝, 애인.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "hu": "Értem. Akkor egyelőre csak egy barátod vagyok.",
+   "rd": "에르템. 어꼬르 에젤뢰레 척 에지 버라토드 버죡.",
+   "ko": "알았어. 그럼 나는 일단은 그냥 네 친구 한 명이네.",
+   "note": "egyelőre = 일단은, 지금으로서는.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ],
+    [
+     "barátod",
+     "barátod",
+     "버라토드"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "hu": "…Egyelőre?",
+   "rd": "…에젤뢰레?",
+   "ko": "…일단은?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  }
+ ]
+}

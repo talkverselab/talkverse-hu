@@ -1,0 +1,335 @@
+{
+ "id": "tv_09",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "어디에·어디로·어디서 필수 다이얼로그 · 넌 늘 「에서」 나와",
+ "emoji": "📍",
+ "scene": "'나'와 레카가 전화로 서로를 찾는다. '나'가 영화관으로 가면 레카는 영화관에서 나왔고, 식당으로 가면 식당에서 나왔다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Réka"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 15,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "Must-know place endings: hol? -ban/-ben (in), hova? -ba/-be (into), honnan? -ból/-ből (out of) with vowel harmony — kávézóban / moziba / moziból, étteremben / étterembe / étteremből",
+ "expressions": [],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "hu": "Szia! Hol vagy?",
+   "rd": "씨어! 홀 버지?",
+   "ko": "안녕! 어디야?",
+   "note": "Hol? = 어디에(있어)?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ],
+    [
+     "Hol",
+     "hol",
+     "홀"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "hu": "Szia, Réka! A kávézóban vagyok. És te?",
+   "rd": "씨어, 레커! 어 카베조번 버죡. 에시 테?",
+   "ko": "안녕, 레카! 나 카페에 있어. 너는?",
+   "note": "있는 곳 = -ban/-ben: kávézóban.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "hu": "Én a moziban. Gyere a moziba!",
+   "rd": "엔 어 모지번. 제레 어 모지버!",
+   "ko": "나는 영화관에. 영화관으로 와!",
+   "note": "있는 곳 moziban, 가는 곳 moziba — n 하나 차이.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "hu": "Jó, megyek a moziba. Tíz perc!",
+   "rd": "요, 메젝 어 모지버. 티즈 페르츠!",
+   "ko": "좋아, 영화관으로 갈게. 십 분!",
+   "note": "Hova? = 어디로? → -ba/-be.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "perc",
+     "perc",
+     "페르츠"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Itt vagyok a moziban. Te hol vagy?",
+   "rd": "이트 버죡 어 모지번. 테 홀 버지?",
+   "ko": "나 영화관에 왔어. 넌 어디야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Itt",
+     "itt",
+     "이트"
+    ],
+    [
+     "hol",
+     "hol",
+     "홀"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Bocs, már kijöttem a moziból. Az étteremben vagyok.",
+   "rd": "보치, 마르 키요뗌 어 모지볼. 어즈 에떼렘벤 버죡.",
+   "ko": "미안, 나 벌써 영화관에서 나왔어. 식당에 있어.",
+   "note": "Honnan? = 어디에서(나와)? → -ból/-ből: moziból. 앞모음 낱말 étterem 에는 -ben.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bocs",
+     "bocs",
+     "버치"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Az étteremben? Jó, megyek az étterembe.",
+   "rd": "어즈 에떼렘벤? 요, 메젝 어즈 에떼렘베.",
+   "ko": "식당에? 알았어, 식당으로 갈게.",
+   "note": "étteremben(에) → étterembe(으로). 뒷모음 낱말은 -ban/-ba, 앞모음 낱말은 -ben/-be.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "hu": "Réka! Az étteremben vagyok. Nem látlak!",
+   "rd": "레커! 어즈 에떼렘벤 버죡. 넴 라틀럭!",
+   "ko": "레카! 나 식당에 있어. 네가 안 보여!",
+   "note": "látlak = 내가 너를 본다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "hu": "Most jöttem ki az étteremből. Éhes voltam, gyorsan ettem.",
+   "rd": "모슈트 요뗌 키 어즈 에떼렘뵐. 에헤시 볼텀, 죠르션 에뗌.",
+   "ko": "방금 식당에서 나왔어. 배고파서 빨리 먹었거든.",
+   "note": "étteremből — 앞모음 낱말이라 -ből.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "ki",
+     "ki",
+     "키"
+    ],
+    [
+     "Éhes",
+     "éhes",
+     "에헤시"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "hu": "Én megyek a moziba, te jössz a moziból. Én megyek az étterembe, te jössz az étteremből!",
+   "rd": "엔 메젝 어 모지버, 테 요쓰 어 모지볼. 엔 메젝 어즈 에떼렘베, 테 요쓰 어즈 에떼렘뵐!",
+   "ko": "내가 영화관으로 가면 너는 영화관에서 나오고, 내가 식당으로 가면 너는 식당에서 나오고!",
+   "note": "megy + -ba/-be(으로 가다), jön + -ból/-ből(에서 나오다).",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "hu": "Ne mérgelődj! Most már nem megyek sehova.",
+   "rd": "네 메르겔뢰드이! 모슈트 마르 넴 메젝 세호버.",
+   "ko": "화내지 마! 이제 아무 데도 안 가.",
+   "note": "sehova = 아무 데로도. 헝가리어는 부정을 두 번 쓴다: nem … sehova.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "már",
+     "már",
+     "마르"
+    ],
+    [
+     "sehova",
+     "sehova",
+     "셰호버"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "hu": "Jó. Hol vagy most?",
+   "rd": "요. 홀 버지 모슈트?",
+   "ko": "좋아. 지금 어디야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "Hol",
+     "hol",
+     "홀"
+    ],
+    [
+     "most",
+     "most",
+     "모슈트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "hu": "A kávézóban. Bence azt mondja, most mentél el innen.",
+   "rd": "어 카베조번. 벤체 어즈트 몬드여, 모슈트 멘텔 엘 인넨.",
+   "ko": "카페에. 벤체가 그러는데, 너 방금 여기서 나갔다며.",
+   "note": "innen = 여기에서(부터).",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "most",
+     "most",
+     "모슈트"
+    ],
+    [
+     "el",
+     "el",
+     "엘"
+    ],
+    [
+     "innen",
+     "innen",
+     "인넨"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "hu": "A kávézóból jöttem! Ott voltam egész délelőtt!",
+   "rd": "어 카베조볼 요뗌! 오트 볼텀 에게쓰 델렐뢰트!",
+   "ko": "내가 카페에서 왔잖아! 오전 내내 거기 있었다고!",
+   "note": "kávézóban(에) – kávézóba(으로) – kávézóból(에서).",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Ott",
+     "ott",
+     "오트"
+    ],
+    [
+     "egész",
+     "egész",
+     "에게쓰"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "hu": "Tudom. Még meleg a kávéd. Gyere vissza a kávézóba!",
+   "rd": "투돔. 멕 멜렉 어 카베드. 제레 비써 어 카베조버!",
+   "ko": "알아. 네 커피가 아직 따뜻해. 카페로 돌아와!",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Még",
+     "még",
+     "메그"
+    ],
+    [
+     "meleg",
+     "meleg",
+     "멜레그"
+    ],
+    [
+     "vissza",
+     "vissza",
+     "비써"
+    ]
+   ]
+  }
+ ]
+}

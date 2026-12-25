@@ -4,60 +4,33 @@
  "free": true,
  "island": "life",
  "kind": "short",
- "title": "큰 숫자 필수 회화 · 월세가 얼마라고요?",
+ "title": "큰 숫자 필수 다이얼로그 · 3만 포린트짜리 집",
  "emoji": "🏠",
- "scene": "A 가 부다페스트에서 방을 보러 왔다. 집주인 코바치 씨가 집을 보여 준다.",
+ "scene": "'나'가 레카와 함께 휴대전화로 부다페스트의 월세 광고를 본다. 숫자가 전부 크다. 그러다 3만 포린트짜리 집을 찾아낸다.",
  "speakers": {
   "A": "{name}",
-  "B": "Kovács"
+  "B": "Réka"
  },
  "genders": {
-  "B": "male"
+  "B": "female"
  },
- "register": "polite",
- "twist": 15,
+ "register": "casual",
+ "twist": 16,
  "twist_type": "reveal",
  "flags": [],
- "goal": "Must-know big numbers: ezer(1,000) · százezer · millió — 한국어 「만」 대신 「천」으로 끊어 센다",
- "expressions": [
-  "Mennyi a lakbér?",
-  "Pontosan.",
-  "Hol?"
- ],
+ "goal": "Must-know big numbers: ezer (1,000), tízezer, százezer, millió — counted in thousands (250 000 = kétszázötven-ezer), not in ten-thousands; lakbér, rezsi, kaució, havonta",
+ "expressions": [],
  "series": "토크버스 필수 회화",
  "turns": [
   {
    "num": 1,
-   "speaker": "B",
-   "hu": "Ez a lakás. Szép, ugye?",
-   "rd": "에즈 어 러카시. 쎄프, 우제?",
-   "ko": "이게 그 집이에요. 예쁘죠?",
-   "note": "lakás = 집(아파트).",
-   "tags": [],
-   "emotion": "proud",
-   "lemmas": [
-    [
-     "lakás",
-     "lakás",
-     "러카시"
-    ]
-   ]
-  },
-  {
-   "num": 2,
    "speaker": "A",
-   "hu": "Nagyon szép. Mennyi a lakbér?",
-   "rd": "너죤 쎄프. 메니 어 럭베르?",
-   "ko": "아주 예쁘네요. 월세가 얼마예요?",
-   "note": "lakbér = 월세.",
+   "hu": "Réka, lakást keresek. Nézd, ez szép!",
+   "rd": "레커, 러카슈트 케레섹. 네즈드, 에즈 쎄프!",
+   "ko": "레카, 나 집 구하고 있어. 봐, 여기 예쁘다!",
    "tags": [],
-   "emotion": "polite",
+   "emotion": "neutral",
    "lemmas": [
-    [
-     "Nagyon",
-     "nagyon",
-     "너존"
-    ],
     [
      "szép",
      "szép",
@@ -66,190 +39,255 @@
    ]
   },
   {
-   "num": 3,
+   "num": 2,
    "speaker": "B",
-   "hu": "Havonta kétszázötvenezer forint.",
-   "rd": "허본터 케트싸죄트베네제르 포린트.",
-   "ko": "한 달에 25만 포린트요.",
-   "note": "헝가리어는 「만」이 없이 천(ezer) 단위로 센다: 250,000 = kétszázötven(250) + ezer(천).",
+   "hu": "Mutasd! Mennyi a lakbér?",
+   "rd": "무터슈드! 메니 어 럭베르?",
+   "ko": "보여 줘! 월세가 얼마야?",
+   "note": "lakbér = 집세.",
    "tags": [],
-   "emotion": "calm",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Mutasd",
+     "mutasd",
+     "무터슈트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Kettő, öt, nulla, nulla, nulla, nulla forint havonta.",
+   "rd": "케뙤, 외트, 눌러, 눌러, 눌러, 눌러 포린트 허본터.",
+   "ko": "이, 오, 영, 영, 영, 영 포린트, 한 달에.",
+   "note": "havonta = 한 달에, 달마다.",
+   "tags": [],
+   "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 4,
-   "speaker": "A",
-   "hu": "Kétszázötvenezer… az hány nulla?",
-   "rd": "케트싸죄트베네제르… 어즈 하니 눌러?",
-   "ko": "이십오만… 그거 0이 몇 개예요?",
-   "note": "hány? = 몇 개?",
+   "speaker": "B",
+   "hu": "Az kétszázötvenezer. Mi ezresekben számolunk: kétszázötven… ezer.",
+   "rd": "어즈 케트싸죄트베네제르. 미 에즈레섹벤 싸몰룬크: 케트싸죄트벤… 에제르.",
+   "ko": "그건 25만이야. 우리는 천 단위로 세. 이백오십… 천.",
+   "note": "250 000 = kétszázötven(250) + ezer(1,000). 한국어의 「만」 단위는 없다.",
    "tags": [],
-   "emotion": "confused",
+   "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 5,
-   "speaker": "B",
-   "hu": "Négy. Kettő, öt, és négy nulla.",
-   "rd": "네지. 케뙤, 외트, 에시 네지 눌러.",
-   "ko": "네 개요. 이, 오, 그리고 0 네 개.",
+   "speaker": "A",
+   "hu": "Kétszázötvenezer… És a rezsi negyvenezer.",
+   "rd": "케트싸죄트베네제르… 에시 어 레지 네지베네제르.",
+   "ko": "25만… 그리고 공과금이 4만.",
+   "note": "rezsi = 전기·가스·물값 같은 달마다 내는 비용.",
    "tags": [],
-   "emotion": "patient",
+   "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 6,
-   "speaker": "A",
-   "hu": "És a rezsi?",
-   "rd": "에시 어 레지?",
-   "ko": "공과금은요?",
-   "note": "rezsi = 공과금(전기·가스·물).",
+   "speaker": "B",
+   "hu": "Meg a kaució: két havi lakbér, vagyis ötszázezer.",
+   "rd": "멕 어 커우치오: 케트 허비 럭베르, 버지시 외트싸제제르.",
+   "ko": "거기에 보증금, 두 달 치 월세니까 50만.",
+   "note": "kaució = 보증금. 보통 두 달 치 월세다.",
    "tags": [],
-   "emotion": "worried",
+   "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 7,
-   "speaker": "B",
-   "hu": "Az még harmincezer.",
-   "rd": "어즈 멕 허르민체제르.",
-   "ko": "그건 3만 더요.",
-   "note": "harmincezer = 30,000.",
-   "tags": [],
-   "emotion": "calm",
-   "lemmas": [
-    [
-     "még",
-     "még",
-     "메그"
-    ]
-   ]
-  },
-  {
-   "num": 8,
    "speaker": "A",
-   "hu": "Kaució is van?",
-   "rd": "커우치오 이시 번?",
-   "ko": "보증금도 있어요?",
-   "note": "kaució = 보증금. 보통 월세 두 달 치.",
+   "hu": "Akkor az első hónap… hétszázkilencvenezer?!",
+   "rd": "어꼬르 어즈 엘쇠 호너프… 헤트싸즈킬렌츠베네제르?!",
+   "ko": "그럼 첫 달에… 79만?!",
+   "note": "250 + 40 + 500 = 790(천).",
    "tags": [],
-   "emotion": "worried",
-   "lemmas": [
-    [
-     "van",
-     "van",
-     "번"
-    ]
-   ]
-  },
-  {
-   "num": 9,
-   "speaker": "B",
-   "hu": "Igen, két havi lakbér: ötszázezer.",
-   "rd": "이겐, 케트 허비 럭베르: 외트싸제제르.",
-   "ko": "네, 두 달 치 월세요. 50만.",
-   "note": "ötszázezer = 500,000.",
-   "tags": [],
-   "emotion": "calm",
-   "lemmas": [
-    [
-     "Igen",
-     "igen",
-     "이겐"
-    ]
-   ]
-  },
-  {
-   "num": 10,
-   "speaker": "A",
-   "hu": "Akkor összesen… hétszáznyolcvanezer?!",
-   "rd": "어꼬르 외쎄센… 헤트싸즈뇰츠버네제르?!",
-   "ko": "그럼 다 해서… 78만?!",
-   "note": "250,000 + 30,000 + 500,000 = 780,000.",
-   "tags": [],
-   "emotion": "shocked",
+   "emotion": "neutral",
    "lemmas": [
     [
      "Akkor",
      "akkor",
      "어꼬르"
+    ],
+    [
+     "hónap",
+     "hónap",
+     "호넙"
     ]
    ]
   },
   {
-   "num": 11,
+   "num": 8,
    "speaker": "B",
    "hu": "Pontosan. Majdnem egymillió.",
    "rd": "폰토션. 머이드넴 에지밀리오.",
-   "ko": "정확해요. 거의 백만이죠.",
-   "note": "millió = 백만. egymillió = 1,000,000.",
+   "ko": "정확해. 거의 백만이지.",
    "tags": [],
-   "emotion": "proud",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Majdnem",
+     "majdnem",
+     "머이드넴"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Egymillió! Az hány nulla?",
+   "rd": "에지밀리오! 어즈 하니 눌러?",
+   "ko": "백만! 그건 0이 몇 개야?",
+   "tags": [],
+   "emotion": "neutral",
    "lemmas": []
   },
   {
-   "num": 12,
-   "speaker": "A",
-   "hu": "Egymillió… Ennyi pénzem nincs.",
-   "rd": "에지밀리오… 에니 펜젬 닌치.",
-   "ko": "백만… 그런 돈 없어요.",
-   "note": "Ennyi pénzem nincs. = 그만한 돈이 없다.",
+   "num": 10,
+   "speaker": "B",
+   "hu": "Hat. Ezer, tízezer, százezer, egymillió.",
+   "rd": "허트. 에제르, 티제제르, 싸제제르, 에지밀리오.",
+   "ko": "여섯 개. 천, 만, 십만, 백만.",
+   "note": "ezer(천) → tízezer(열 천 = 만) → százezer(백 천 = 십만) → millió(백만).",
    "tags": [],
-   "emotion": "sad",
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Ennyi pénzem nincs. Várj… itt van egy másik! Harmincezer forint!",
+   "rd": "에니 펜젬 닌치. 바르이… 이트 번 에지 마식! 허르민체제르 포린트!",
+   "ko": "그런 돈 없어. 잠깐… 여기 다른 집 있다! 3만 포린트!",
+   "tags": [],
+   "emotion": "neutral",
    "lemmas": [
+    [
+     "Ennyi",
+     "ennyi",
+     "엔니"
+    ],
     [
      "nincs",
      "nincs",
      "닌치"
-    ]
-   ]
-  },
-  {
-   "num": 13,
-   "speaker": "B",
-   "hu": "Van egy olcsóbb is. Százezer forint.",
-   "rd": "번 에지 올초브 이시. 싸제제르 포린트.",
-   "ko": "더 싼 집도 있어요. 10만 포린트.",
-   "note": "olcsóbb = 더 싼. százezer = 100,000.",
-   "tags": [],
-   "emotion": "kind",
-   "lemmas": [
+    ],
     [
-     "Van",
+     "itt",
+     "itt",
+     "이트"
+    ],
+    [
+     "van",
      "van",
      "번"
     ]
    ]
   },
   {
-   "num": 14,
-   "speaker": "A",
-   "hu": "Százezer? Hol?",
-   "rd": "싸제제르? 홀?",
-   "ko": "10만이요? 어디요?",
+   "num": 12,
+   "speaker": "B",
+   "hu": "Harmincezer? Budapesten? Az lehetetlen.",
+   "rd": "허르민체제르? 부더페슈텐? 어즈 레헤테틀렌.",
+   "ko": "3만? 부다페스트에서? 그건 말이 안 돼.",
    "tags": [],
-   "emotion": "excited",
-   "lemmas": []
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "lehetetlen",
+     "lehetetlen",
+     "레헤트렌"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "hu": "De igen, ide van írva: harmincezer. Már írok is a tulajdonosnak!",
+   "rd": "데 이겐, 이데 번 이르버: 허르민체제르. 마르 이록 이시 어 툴러이도노슈넉!",
+   "ko": "진짜야, 여기 써 있어. 3만. 지금 바로 집주인한테 연락한다!",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "igen",
+     "igen",
+     "이겐"
+    ],
+    [
+     "ide",
+     "ide",
+     "이데"
+    ],
+    [
+     "van",
+     "van",
+     "번"
+    ],
+    [
+     "Már",
+     "már",
+     "마르"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "hu": "Olvasd tovább. „Harmincezer forint… éjszakánként.”",
+   "rd": "올버슈드 토바브. „허르민체제르 포린트… 에이써칸켄트.”",
+   "ko": "계속 읽어 봐. 「3만 포린트… 하룻밤에.」",
+   "note": "éjszakánként = 하룻밤마다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tovább",
+     "tovább",
+     "토밥"
+    ]
+   ]
   },
   {
    "num": 15,
-   "speaker": "B",
-   "hu": "Fent, a padláson. Ott már laknak galambok, de nagyon kedvesek.",
-   "rd": "펜트, 어 퍼들라숀. 오트 마르 럭넉 걸럼복, 데 너죤 케드베섹.",
-   "ko": "위에, 다락방이요. 비둘기들이 벌써 살고 있지만 아주 순해요.",
-   "note": "padlás = 다락. galamb = 비둘기.",
+   "speaker": "A",
+   "hu": "Éjszakánként?! Akkor egy hónap…",
+   "rd": "에이써칸켄트?! 어꼬르 에지 호너프…",
+   "ko": "하룻밤에?! 그럼 한 달이면…",
    "tags": [],
-   "emotion": "cheerful",
+   "emotion": "neutral",
    "lemmas": [
     [
-     "már",
-     "már",
-     "마르"
+     "Akkor",
+     "akkor",
+     "어꼬르"
     ],
     [
-     "nagyon",
-     "nagyon",
-     "너존"
+     "hónap",
+     "hónap",
+     "호넙"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "hu": "Kilencszázezer. Inkább maradj Dávidnál!",
+   "rd": "킬렌치자제제르. 인카브 머러드이 다비드날!",
+   "ko": "90만. 그냥 다비드네에 계속 살아!",
+   "note": "30 × 30 000 = 900 000 = kilencszázezer.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Inkább",
+     "inkább",
+     "인깝"
     ]
    ]
   }

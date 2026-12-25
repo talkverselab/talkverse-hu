@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-25",
+ "edits": [
+  {
+   "id": "tv_02",
+   "num": 12,
+   "hu": "Most háromnegyed öt van. Négy negyvenöt! Hol vagy?",
+   "ko": "지금 네 시 사십오 분이야. 사십오 분! 어디야?",
+   "note": "(삼십 분 뒤) háromnegyed öt = 4시 45분.",
+   "why": "시간이 건너뛴 것이 드러나지 않아 앞뒤 시각이 안 맞아 보이므로, 헝가리어는 그대로 두고 노트에 장면 표시를 넣음"
+  },
+  {
+   "id": "tv_02",
+   "num": 13,
+   "hu": "Itt vagyok, megjöttem! Mennyi az idő?",
+   "ko": "나 왔어, 도착! 지금 몇 시야?",
+   "note": "(다시 사십오 분 뒤) Mennyi az idő? = 몇 시야?",
+   "why": "4시 45분에서 5시 30분으로 넘어가는 시간 경과를 노트로 밝혀 반전이 바로 이해되게 함"
+  },
+  {
+   "id": "tv_06",
+   "num": 10,
+   "hu": "Akkor ő a nővéred. A fiatalabb fiú pedig az öcséd. De nekem nincs nővérem, és öcsém sincs.",
+   "ko": "그럼 nővéred(네 언니·누나)야. 어린 남자 형제는 öcséd(네 남동생)고. 그런데 나는 언니도 없고 남동생도 없어.",
+   "note": "nővér = 손위 여자 형제, öcs = 손아래 남자 형제. 보통 「누구의」를 붙여 말한다: nővéred, öcséd(네 …), nővérem, öcsém(내 …). 「없다」 = nincs + …-m. sincs = 「…도 없다」.",
+   "why": "가족 호칭은 소유 어미를 붙여 말하는 것이 자연스럽고, 특히 öcs 단독형은 회화에서 드묾"
+  },
+  {
+   "id": "tv_07",
+   "num": 11,
+   "hu": "Segíthetek? Nehéz a szatyor?",
+   "ko": "도와드릴까요? 장바구니 무거우세요?",
+   "note": "Segíthetek? = 도와드릴까요? 높임말 상대에게도 친구에게도 쓸 수 있다.",
+   "why": "「Tetszik kérni segítséget?」은 도움을 제안하는 말로 어색하고, 실제로는 Segíthetek? 이라고 함"
+  },
+  {
+   "id": "tv_07",
+   "num": 13,
+   "hu": "Dávid, tetszik kérni pogácsát?",
+   "ko": "다비드, 포가처 드시겠어요?",
+   "note": "Tetszik kérni …? = 어르신께 「…드시겠어요?」. 친구에게는 Kérsz pogácsát? 이라고 한다.",
+   "why": "농담은 그대로 두고, 11번에서 빠진 tetszik kérni 설명과 친구 사이의 올바른 표현을 노트로 옮김"
+  },
+  {
+   "id": "tv_08",
+   "num": 13,
+   "hu": "Tessék?! Ez most nyelvtan, vagy komolyan mondod?",
+   "ko": "뭐?! 이거 지금 문법이야, 아니면 진심으로 하는 말이야?",
+   "note": "nyelvtan = 문법. komolyan mondod = 진심으로 말하다(정 활용).",
+   "why": "고백이 진심인지 물을 때는 komolyan mondod? 가 더 자연스럽고, 정 활용 예도 하나 늘어남"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "tv_01",
+   "num": 2,
+   "suggestion": "ötvenöt, százhuszonhárom 묶음 읽기가 어색함",
+   "why": "앞자리 두 자리와 세 자리 묶음으로 읽는 것은 실제로 흔하고, 3번의 「하나씩」 부탁을 끌어내는 장치임"
+  },
+  {
+   "id": "tv_01",
+   "num": 11,
+   "suggestion": "Halló? Tessék!",
+   "why": "「Halló, tessék!」은 전화를 받을 때 실제로 쓰는 말이라 고칠 이유가 없음"
+  },
+  {
+   "id": "tv_02",
+   "num": 12,
+   "suggestion": "Most fél hat van. Öt harminc! Hol vagy?",
+   "why": "háromnegyed öt 연습이 사라지고 14번 답을 미리 말해 반전이 깨짐. 시간 경과는 노트로 해결함"
+  },
+  {
+   "id": "tv_02",
+   "num": 15,
+   "suggestion": "30분 남았다는 말을 앞 시각에 맞춰 수정",
+   "why": "5시 30분에 도착해 6시에 닫으니 계산이 맞음. 시간 경과 노트만으로 충분함"
+  },
+  {
+   "id": "tv_03",
+   "num": 3,
+   "suggestion": "te 생략(3·5·7·9번)",
+   "why": "「네가」를 강조하는 te 의 반복이 8번 「계속 나잖아」와 농담의 핵심이고, 빼면 요일이 강조되어 뜻이 달라짐"
+  },
+  {
+   "id": "tv_04",
+   "num": 2,
+   "suggestion": "490/290포린트는 너무 쌈",
+   "why": "동네 빵집 가격으로 무리가 없고, 바꾸면 합계와 거스름돈까지 모두 고쳐야 함"
+  },
+  {
+   "id": "tv_04",
+   "num": 12,
+   "suggestion": "동전 세기가 전체 금액에 비해 너무 짧음",
+   "why": "말줄임표로 계속 세고 있음을 보여 주는 개그라 끝까지 셀 필요가 없음"
+  },
+  {
+   "id": "tv_04",
+   "num": 14,
+   "suggestion": "lesz aprója, drágám",
+   "why": "어르신이 drágám 이라 부르며 말을 놓는 것은 자연스럽고 노트에도 설명되어 있음"
+  },
+  {
+   "id": "tv_05",
+   "num": 3,
+   "suggestion": "kettő 대신 két",
+   "why": "의도된 실수 장면이며, 숫자를 하나씩 읽을 때는 kettő 가 맞음"
+  },
+  {
+   "id": "tv_05",
+   "num": 14,
+   "suggestion": "éjszakánként 대신 egy éjszakára",
+   "why": "숙박 광고에 맞는 표현이고, 3번 havonta 와 대비되는 반전의 핵심 낱말임"
+  },
+  {
+   "id": "tv_06",
+   "num": 12,
+   "suggestion": "Egy barátom vagy.",
+   "why": "11번 「Én ki vagyok neked?」에 대한 답이라 「너는」을 짚는 Te 가 자연스러움"
+  },
+  {
+   "id": "tv_07",
+   "num": 1,
+   "suggestion": "한국어 뜻을 반말로 수정",
+   "why": "「새 룸메이트니?」가 이미 반말이고 할머니 말투에도 맞음"
+  },
+  {
+   "id": "tv_07",
+   "num": 1,
+   "suggestion": "lakótárs 대신 szobatárs",
+   "why": "szobatárs 는 같은 방을 쓰는 사람이라 뜻이 다름. 집을 함께 쓰는 사람은 lakótárs 가 맞음"
+  },
+  {
+   "id": "tv_07",
+   "num": 10,
+   "suggestion": "Köszönöm, jól vagyok, aranyom!",
+   "why": "「Köszönöm, jól」은 안부에 대한 아주 흔하고 자연스러운 대답임"
+  },
+  {
+   "id": "tv_08",
+   "num": 1,
+   "suggestion": "Mit adhatok?",
+   "why": "Mit kértek? 는 단골 카페에서 자연스럽고, 부정 활용을 보여 주는 학습 포인트임"
+  },
+  {
+   "id": "tv_08",
+   "num": 6,
+   "suggestion": "한국어 뜻을 「케이크도 하나 있네」로 수정",
+   "why": "látom 과 látok 의 대비를 보여 주려면 두 문장 모두 「보여」로 두는 편이 나음"
+  },
+  {
+   "id": "tv_09",
+   "num": 11,
+   "suggestion": "mérgelődj 대신 haragudj",
+   "why": "Ne mérgelődj! 는 투덜대는 상대에게 딱 맞는 자연스러운 말이고 뜻도 한국어로 제시됨"
+  },
+  {
+   "id": "tv_09",
+   "num": 13,
+   "suggestion": "innen 대신 onnan",
+   "why": "말하는 레카가 지금 그 카페에 있으므로 「여기서」인 innen 이 맞음"
+  },
+  {
+   "id": "tv_10",
+   "num": 13,
+   "suggestion": "Meg. 대신 Csak. / Azt.",
+   "why": "앞가지만으로 답하는 Meg. 는 올바르고 관용적인 헝가리어이자 이 편의 학습 포인트이며, Csak. 이나 Azt. 는 질문에 맞지 않음"
+  },
+  {
+   "id": "tv_10",
+   "num": 15,
+   "suggestion": "meg 를 csak 으로 교체(14·15번)",
+   "why": "13번의 Meg. 를 유지하므로 이어지는 말장난도 그대로 두어야 함"
+  }
+ ],
+ "summary": "Gemini 제안 중 실제로 어색한 표현 세 곳(tv_06 10번, tv_07 11번, tv_08 13번)을 받아들이고, tv_07 13번 노트를 그에 맞게 보완했습니다. tv_02 의 시각 문제는 대사를 바꾸지 않고 12·13번 노트에 시간 경과를 적어 해결했습니다. te 생략, onnan, Csak. 등 학습 포인트나 농담을 깨거나 그 자체로 틀린 제안은 반영하지 않았습니다."
+}

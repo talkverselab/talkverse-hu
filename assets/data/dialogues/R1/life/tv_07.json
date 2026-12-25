@@ -1,0 +1,302 @@
+{
+ "id": "tv_07",
+ "region": "R1",
+ "free": true,
+ "island": "life",
+ "kind": "short",
+ "title": "말 높이기 필수 다이얼로그 · 저한테 tetszik 쓰지 마요",
+ "emoji": "🙇",
+ "scene": "셰어하우스 계단. '나'와 다비드가 아래층에 사는 머리커 할머니를 만난다. '나'는 친구에게 하듯 「Szia!」라고 인사해 버린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dávid",
+  "C": "Marika néni"
+ },
+ "genders": {
+  "B": "male",
+  "C": "female"
+ },
+ "register": "polite",
+ "twist": 15,
+ "twist_type": "reveal",
+ "flags": [],
+ "goal": "Must-know address forms: tegezés (Szia! Hogy vagy?) vs polite speech to elders (Csókolom! Hogy tetszik lenni? Tetszik kérni …?); tegez / magáz; néni",
+ "expressions": [],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "hu": "Jó reggelt, Dávid! Ő az új lakótársad?",
+   "rd": "요 렉겔트, 다비드! 외 어즈 우이 러코타르셔드?",
+   "ko": "좋은 아침, 다비드! 이쪽이 새 룸메이트니?",
+   "note": "어르신은 젊은 사람에게 말을 놓는다(lakótársad = 네 룸메이트).",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jó",
+     "jó",
+     "요"
+    ],
+    [
+     "új",
+     "új",
+     "우이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "hu": "Csókolom, Marika néni! Igen, ő {name}.",
+   "rd": "초콜롬, 머리커 네니! 이겐, 외 {name}.",
+   "ko": "안녕하세요, 머리커 할머니! 네, 이쪽은 {name}.",
+   "note": "Csókolom = 젊은 사람이 어르신(특히 할머니)께 하는 인사. néni = 아주머니·할머니를 부르는 말, 이름 뒤에 붙인다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Igen",
+     "igen",
+     "이겐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "hu": "Szia! Hogy vagy?",
+   "rd": "씨어! 호지 버지?",
+   "ko": "안녕! 잘 지내?",
+   "note": "Szia 와 Hogy vagy? 는 친구 사이의 말(tegezés).",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Szia",
+     "szia",
+     "씨어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "hu": "Jaj, ne! Marika néninek nem mondjuk azt, hogy „szia”.",
+   "rd": "여이, 네! 머리커 네니넥 넴 몬드육 어즈트, 호지 „씨어”.",
+   "ko": "아, 안 돼! 머리커 할머니께는 「szia」라고 안 해.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jaj",
+     "jaj",
+     "야이"
+    ],
+    [
+     "szia",
+     "szia",
+     "씨어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "hu": "Miért? Neked is azt mondom.",
+   "rd": "미에르트? 네케드 이시 어즈트 몬돔.",
+   "ko": "왜? 너한테도 그렇게 하잖아.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Miért",
+     "miért",
+     "미에르트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "hu": "Engem tegezhetsz, a barátod vagyok. De az idősebbeket magázzuk.",
+   "rd": "엔겜 테게즈헤트쓰, 어 버라토드 버죡. 데 어즈 이되세베케트 머가죽.",
+   "ko": "나한테는 말 놓아도 돼, 친구니까. 하지만 나이 많은 분들께는 높여서 말해.",
+   "note": "tegez = 말을 놓다(te), magáz = 높여 말하다(maga·ön).",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "barátod",
+     "barátod",
+     "버라토드"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "hu": "Akkor mit mondjak?",
+   "rd": "어꼬르 미트 몬드역?",
+   "ko": "그럼 뭐라고 해?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Akkor",
+     "akkor",
+     "어꼬르"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "hu": "„Csókolom! Hogy tetszik lenni?”",
+   "rd": "„초콜롬! 호지 테트씩 렌니?”",
+   "ko": "「Csókolom! Hogy tetszik lenni?」",
+   "note": "tetszik + 동사 원형 = 어르신께 쓰는 다정한 높임. Hogy tetszik lenni? = 어떻게 지내세요?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tetszik",
+     "tetszik",
+     "테트씨크"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "hu": "Csókolom, Marika néni! Hogy tetszik lenni?",
+   "rd": "초콜롬, 머리커 네니! 호지 테트씩 렌니?",
+   "ko": "안녕하세요, 머리커 할머니! 어떻게 지내세요?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tetszik",
+     "tetszik",
+     "테트씨크"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "hu": "Köszönöm, jól, aranyom! Milyen udvarias!",
+   "rd": "쾨쐬뇜, 욜, 어러뇸! 미옌 우드버리어시!",
+   "ko": "고마워요, 잘 지내요, 우리 예쁜이! 참 예의도 바르지!",
+   "note": "aranyom = 「내 금덩이」, 어르신이 젊은 사람을 귀엽게 부르는 말.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "jól",
+     "jól",
+     "욜"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "hu": "Segíthetek? Nehéz a szatyor?",
+   "rd": "세기트헤텍? 네헤즈 어 써툐르?",
+   "ko": "도와드릴까요? 장바구니 무거우세요?",
+   "note": "Segíthetek? = 도와드릴까요? 높임말 상대에게도 친구에게도 쓸 수 있다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nehéz",
+     "nehéz",
+     "네헤즈"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "hu": "Köszönöm, nem nehéz. Tessék, hoztam nektek pogácsát!",
+   "rd": "쾨쐬뇜, 넴 네헤즈. 테쎅, 호즈텀 넥텍 포가차트!",
+   "ko": "고마워요, 안 무거워요. 자, 너희 주려고 포가처 가져왔어!",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "nehéz",
+     "nehéz",
+     "네헤즈"
+    ],
+    [
+     "Tessék",
+     "tessék",
+     "테셰크"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "hu": "Dávid, tetszik kérni pogácsát?",
+   "rd": "다비드, 테트씩 케르니 포가차트?",
+   "ko": "다비드, 포가처 드시겠어요?",
+   "note": "Tetszik kérni …? = 어르신께 「…드시겠어요?」. 친구에게는 Kérsz pogácsát? 이라고 한다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tetszik",
+     "tetszik",
+     "테트씨크"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "hu": "Nekem ne mondd, hogy „tetszik”! Huszonöt éves vagyok, nem nyolcvan!",
+   "rd": "네켐 네 몬드, 호지 „테트씩”! 후쏘뇌트 에베시 버죡, 넴 뇰츠번!",
+   "ko": "나한테 「tetszik」 쓰지 마! 나 스물다섯 살이야, 여든이 아니라!",
+   "note": "…éves vagyok = 나는 …살이다.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tetszik",
+     "tetszik",
+     "테트씨크"
+    ],
+    [
+     "éves",
+     "éves",
+     "에베슈"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "hu": "Nyolcvan?! Én még csak hetvenkilenc vagyok, fiatalember!",
+   "rd": "뇰츠번?! 엔 멕 척 헤트벤킬렌츠 버죡, 피어털렘베르!",
+   "ko": "여든?! 나는 아직 일흔아홉밖에 안 됐어, 젊은이!",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "még",
+     "még",
+     "메그"
+    ],
+    [
+     "csak",
+     "csak",
+     "촉"
+    ]
+   ]
+  }
+ ]
+}

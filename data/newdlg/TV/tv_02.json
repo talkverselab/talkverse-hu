@@ -88,14 +88,15 @@
    "num": 12,
    "speaker": "A",
    "hu": "Most háromnegyed öt van. Négy negyvenöt! Hol vagy?",
-   "ko": "지금 네 시 사십오 분이야. 사십오 분! 어디야?"
+   "ko": "지금 네 시 사십오 분이야. 사십오 분! 어디야?",
+   "note": "(삼십 분 뒤) háromnegyed öt = 4시 45분."
   },
   {
    "num": 13,
    "speaker": "B",
    "hu": "Itt vagyok, megjöttem! Mennyi az idő?",
    "ko": "나 왔어, 도착! 지금 몇 시야?",
-   "note": "Mennyi az idő? = 몇 시야?"
+   "note": "(다시 사십오 분 뒤) Mennyi az idő? = 몇 시야?"
   },
   {
    "num": 14,
@@ -110,5 +111,6 @@
    "ko": "진정해! 수영장은 여섯 시에 닫아. 아직 삼십 분이나 남았어!",
    "note": "fél óra = 30분(길이). fél hat = 5시 30분(시각)."
   }
- ]
+ ],
+ "reviewed": "2026-12-25"
 }

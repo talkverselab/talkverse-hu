@@ -4532,335 +4532,595 @@
 "vi": "Most tényleg! Nézd, már a táskámban van."
 },
 {
-"ko": "숫자 외우기 필수 회화 · 번호 좀 줄래?"
+"ko": "숫자 외우기 필수 다이얼로그 · 6이야, 7이야?"
 },
 {
-"ko": "언어 교환 모임이 끝난 카페. A 가 레카에게 전화번호를 묻는다."
-},
-{
-"ko": "Must-know numbers: nulla, egy, kettő … tíz — 번호를 한 자리씩 주고받기"
+"ko": "언어 교환 모임이 끝난 벤체의 카페. '나'가 언너에게 전화번호를 묻고, 한 자리씩 받아 적는다. 마지막 숫자 hét(7)을 hat(6)으로 적는 바람에 전화는 계산대의 벤체에게 걸린다."
 },
 {
 "ko": "토크버스 필수 회화"
 },
 {
-"ko": "레카, 전화번호 알려 줄래?",
-"vi": "Réka, megadod a telefonszámodat?"
+"ko": "언너, 전화번호 알려 줄래?",
+"vi": "Anna, megadod a telefonszámodat?"
 },
 {
-"ko": "telefonszám = 전화번호. -odat = 「너의 …를」.",
-"vi": "Réka, megadod a telefonszámodat?"
+"ko": "그럼! 적을 거지? 공육, 오십오, 백이십삼…",
+"vi": "Persze! Írod? Nulla-hat, ötvenöt, százhuszonhárom…"
 },
 {
-"ko": "물론이지. 공육, 삼십, 백이십삼…",
-"vi": "Persze. Nulla-hat, harminc, százhuszonhárom…"
+"ko": "헝가리 사람들은 번호를 두세 자리씩 묶어 읽는다. 국내 번호는 06 으로 시작한다. 이 회화의 번호는 지어낸 것이다(55 는 휴대전화 앞자리로 쓰지 않는다).",
+"vi": "Persze! Írod? Nulla-hat, ötvenöt, százhuszonhárom…"
 },
 {
-"ko": "헝가리 휴대폰 번호는 06 30(20·70)으로 시작하고, 보통 두세 자리씩 묶어 큰 수로 읽는다.",
-"vi": "Persze. Nulla-hat, harminc, százhuszonhárom…"
+"ko": "잠깐, 천천히! 하나씩 말해 줘.",
+"vi": "Várj, lassabban! Egyenként, légy szíves."
 },
 {
-"ko": "천천히! 하나씩 말해 줘.",
-"vi": "Lassabban! Egyenként mondd, kérlek."
+"ko": "egyenként = 하나씩. légy szíves = 친한 사이의 「부탁해」.",
+"vi": "Várj, lassabban! Egyenként, légy szíves."
 },
 {
-"ko": "egyenként = 하나씩.",
-"vi": "Lassabban! Egyenként mondd, kérlek."
+"ko": "알았어. 영, 육, 오, 오.",
+"vi": "Jó. Nulla, hat, öt, öt."
 },
 {
-"ko": "좋아. 영, 육, 삼, 영.",
-"vi": "Jó. Nulla, hat, három, nulla."
+"ko": "영, 육, 오, 오. 적었어.",
+"vi": "Nulla, hat, öt, öt. Megvan."
 },
 {
-"ko": "영, 육, 삼, 영. 적었어.",
-"vi": "Nulla, hat, három, nulla. Megvan."
-},
-{
-"ko": "Megvan. = 됐다·찾았다·받았다.",
-"vi": "Nulla, hat, három, nulla. Megvan."
+"ko": "Megvan. = 「됐어, 받았어」.",
+"vi": "Nulla, hat, öt, öt. Megvan."
 },
 {
 "ko": "일, 이, 삼.",
 "vi": "Egy, kettő, három."
 },
 {
-"ko": "egy 1 · kettő 2 · három 3. 셀 때는 kettő, 명사 앞에서는 két(két kávé).",
+"ko": "숫자만 따로 말할 때 2 는 kettő. 명사 앞에서는 két(két kávé).",
 "vi": "Egy, kettő, három."
 },
 {
-"ko": "일, 이, 삼… 쉽네!",
-"vi": "Egy, kettő, három… ez könnyű!"
+"ko": "일, 이, 삼. 이건 쉽네!",
+"vi": "Egy, kettő, három. Ez könnyű!"
 },
 {
-"ko": "사, 오, 육, 칠.",
-"vi": "Négy, öt, hat, hét."
+"ko": "사, 팔, 구, 칠.",
+"vi": "Négy, nyolc, kilenc, hét."
 },
 {
-"ko": "négy 4 · öt 5 · hat 6 · hét 7. hét 은 「일주일」이라는 뜻도 된다.",
-"vi": "Négy, öt, hat, hét."
+"ko": "사, 팔, 구… 육. 적었어! 지금 걸어 볼게, 괜찮지?",
+"vi": "Négy, nyolc, kilenc… hat. Megvan! Most felhívlak, jó?"
 },
 {
-"ko": "사, 오, 육, 칠? 너무 쉬운데. 확실해?",
-"vi": "Négy, öt, hat, hét? Ez túl könnyű. Biztos?"
+"ko": "hat = 6, hét = 7. 모음 하나 차이라 잘 틀린다.",
+"vi": "Négy, nyolc, kilenc… hat. Megvan! Most felhívlak, jó?"
 },
 {
-"ko": "túl = 너무. Biztos? = 확실해?",
-"vi": "Négy, öt, hat, hét? Ez túl könnyű. Biztos?"
+"ko": "좋아, 걸어 봐!",
+"vi": "Jó, hívj fel!"
 },
 {
-"ko": "확실해. 지금 걸어 봐!",
-"vi": "Biztos. Hívj fel most!"
+"ko": "여보세요, 말씀하세요!",
+"vi": "Halló, tessék!"
 },
 {
-"ko": "Hívj fel! = 전화해!",
-"vi": "Biztos. Hívj fel most!"
+"ko": "벤체?! 왜 네가 받아?",
+"vi": "Bence?! Miért te veszed fel?"
 },
 {
-"ko": "알았어, 건다.",
-"vi": "Rendben, hívom."
+"ko": "네가 6이라고 적었으니까! 난 7이라고 했지, 6이 아니라.",
+"vi": "Mert hatot írtál! Hetet mondtam, nem hatot."
 },
 {
-"ko": "여보세요? 누구세요?",
-"vi": "Halló? Ki az?"
+"ko": "목적격: hat → hatot, hét → hetet(모음이 짧아진다).",
+"vi": "Mert hatot írtál! Hetet mondtam, nem hatot."
 },
 {
-"ko": "Halló? = 여보세요? 옆자리 남자의 전화가 울린다.",
-"vi": "Halló? Ki az?"
+"ko": "괜찮아. 나한테 전화해서 언너를 찾은 사람, 오늘 네가 열 번째야.",
+"vi": "Semmi baj. Ma te vagy a tizedik, aki Annát keresi nálam."
 },
 {
-"ko": "저기요… 누구세요?",
-"vi": "Elnézést… maga kicsoda?"
+"ko": "tíz = 10, tizedik = 열 번째.",
+"vi": "Semmi baj. Ma te vagy a tizedik, aki Annát keresi nálam."
 },
 {
-"ko": "maga = 당신(처음 보는 어른에게).",
-"vi": "Elnézést… maga kicsoda?"
+"ko": "시간 읽기 필수 다이얼로그 · 「반 넷」은 세 시 반"
 },
 {
-"ko": "레카 오빠예요. 쟤는 늘 내 번호를 줘요.",
-"vi": "Réka bátyja vagyok. Mindig az én számomat adja meg."
+"ko": "룸메이트 다비드가 내일 수영장에 가자고 한다. 약속은 fél négy. '나'는 읽는 법을 배우고 다음 날 정확히 3시 30분에 도착하지만, 정작 다비드가 오지 않는다."
 },
 {
-"ko": "báty = 오빠·형. -ja = 「…의」.",
-"vi": "Réka bátyja vagyok. Mindig az én számomat adja meg."
+"ko": "내일 수영할래? 「반 넷」에 수영장 앞에서 만나자.",
+"vi": "Holnap úszunk? Fél négykor találkozunk az uszoda előtt."
 },
 {
-"ko": "시간 읽기 필수 회화 · 「반 넷」에 만나"
+"ko": "-kor = (몇 시)에: fél négykor.",
+"vi": "Holnap úszunk? Fél négykor találkozunk az uszoda előtt."
 },
 {
-"ko": "다비드가 A 에게 영화를 보자고 한다. 시작 시각은 「fél négy」."
+"ko": "반 넷… 좋아, 네 시 삼십 분에!",
+"vi": "Fél négy… Rendben, négy harminckor!"
 },
 {
-"ko": "내일 영화 보러 갈래?",
-"vi": "Holnap moziba megyünk?"
+"ko": "아니, 아니! 「반 넷」은 세 시 삼십 분이야.",
+"vi": "Nem, nem! A fél négy az három harminc."
 },
 {
-"ko": "mozi = 영화관. -ba = 「…로(안으로)」.",
-"vi": "Holnap moziba megyünk?"
+"ko": "fél négy = 넷째 시가 반쯤 찼다 = 3:30.",
+"vi": "Nem, nem! A fél négy az három harminc."
 },
 {
-"ko": "응! 몇 시에?",
-"vi": "Igen! Hánykor?"
+"ko": "뭐라고? 그럼 네 시 삼십 분은 뭔데?",
+"vi": "Tessék? Akkor mi a négy harminc?"
 },
 {
-"ko": "「반 넷」에 시작해.",
-"vi": "Fél négykor kezdődik."
+"ko": "그건 「반 다섯」. 언제나 다음 시를 말해.",
+"vi": "Az fél öt. Mindig a következő órát mondjuk."
 },
 {
-"ko": "fél négy = 넷을 향해 반 → 3시 30분. 다음 시각을 기준으로 센다.",
-"vi": "Fél négykor kezdődik."
+"ko": "신기하네. 그럼 「사분의 일 넷」은?",
+"vi": "Furcsa. És a negyed négy?"
 },
 {
-"ko": "반 넷. 알았어, 네 시 삼십 분.",
-"vi": "Fél négy. Értem, négy óra harminc."
+"ko": "세 시 십오 분. 그리고 「사분의 삼 넷」은 세 시 사십오 분.",
+"vi": "Három tizenöt. A háromnegyed négy pedig három negyvenöt."
 },
 {
-"ko": "한국어 「네 시 반」처럼 들려서 잘못 알아들었다.",
-"vi": "Fél négy. Értem, négy óra harminc."
+"ko": "negyed = 1/4, háromnegyed = 3/4. 둘 다 다음 시를 붙인다.",
+"vi": "Három tizenöt. A háromnegyed négy pedig három negyvenöt."
 },
 {
-"ko": "늦지 마!",
-"vi": "Ne késs!"
+"ko": "세 시 십오 분, 세 시 반, 세 시 사십오 분, 네 시. 알았어! 내일 갈게.",
+"vi": "Negyed négy, fél négy, háromnegyed négy, négy. Megvan! Holnap ott leszek."
 },
 {
-"ko": "Ne késs! = 늦지 마!",
-"vi": "Ne késs!"
+"ko": "다비드, 나 왔어! 딱 세 시 반이야. 넌 어디야?",
+"vi": "Dávid, itt vagyok! Pontosan fél négy van. Te hol vagy?"
 },
 {
-"ko": "안녕! 나 딱 맞춰 왔어. 네 시 삼십 분.",
-"vi": "Szia! Pontos vagyok. Négy óra harminc."
+"ko": "(다음 날, 수영장 앞) 지금 시각은 van 으로 말한다: fél négy van.",
+"vi": "Dávid, itt vagyok! Pontosan fél négy van. Te hol vagy?"
 },
 {
-"ko": "다음 날. pontos = 시간을 지키는.",
-"vi": "Szia! Pontos vagyok. Négy óra harminc."
+"ko": "미안, 가는 중이야! 네 시 십오 분까지 갈게.",
+"vi": "Bocs, úton vagyok! Negyed ötre ott leszek."
 },
 {
-"ko": "딱 맞춰? 영화는 「반 넷」에 시작했어!",
-"vi": "Pontos? A film fél négykor kezdődött!"
+"ko": "-ra/-re = (몇 시)까지: negyed ötre.",
+"vi": "Bocs, úton vagyok! Negyed ötre ott leszek."
 },
 {
-"ko": "kezdődött = 시작했다(과거).",
-"vi": "Pontos? A film fél négykor kezdődött!"
+"ko": "「사분의 일 다섯」… 네 시 십오 분이네. 알았어, 기다릴게.",
+"vi": "Negyed öt… az négy tizenöt. Jó, várok."
 },
 {
-"ko": "그러니까, 반 넷. 네 시 삼십 분.",
-"vi": "Hát igen, fél négy. Négy harminc."
+"ko": "지금 네 시 사십오 분이야. 사십오 분! 어디야?",
+"vi": "Most háromnegyed öt van. Négy negyvenöt! Hol vagy?"
 },
 {
-"ko": "아니! 반 넷은 세 시 삼십 분이야.",
-"vi": "Nem! A fél négy az három óra harminc."
+"ko": "(삼십 분 뒤) háromnegyed öt = 4시 45분.",
+"vi": "Most háromnegyed öt van. Négy negyvenöt! Hol vagy?"
 },
 {
-"ko": "그럼 네 시 삼십 분은 뭔데?",
-"vi": "Akkor mi a négy harminc?"
+"ko": "나 왔어, 도착! 지금 몇 시야?",
+"vi": "Itt vagyok, megjöttem! Mennyi az idő?"
 },
 {
-"ko": "반 다섯. 그리고 「사분의 일 다섯」은 네 시 십오 분.",
-"vi": "Fél öt. A negyed öt pedig négy óra tizenöt."
+"ko": "(다시 사십오 분 뒤) Mennyi az idő? = 몇 시야?",
+"vi": "Itt vagyok, megjöttem! Mennyi az idő?"
 },
 {
-"ko": "negyed = 4분의 1. negyed öt = 4:15.",
-"vi": "Fél öt. A negyed öt pedig négy óra tizenöt."
+"ko": "「반 여섯」. 다섯 시 삼십 분. 네가 가르쳐 줬잖아!",
+"vi": "Fél hat. Öt harminc. Te tanítottad!"
 },
 {
-"ko": "그럼 「사분의 삼 다섯」은?",
-"vi": "És a háromnegyed öt?"
+"ko": "진정해! 수영장은 여섯 시에 닫아. 아직 삼십 분이나 남았어!",
+"vi": "Nyugi! Az uszoda hatkor zár. Van még egy fél óránk!"
 },
 {
-"ko": "háromnegyed = 4분의 3.",
-"vi": "És a háromnegyed öt?"
+"ko": "fél óra = 30분(길이). fél hat = 5시 30분(시각).",
+"vi": "Nyugi! Az uszoda hatkor zár. Van még egy fél óránk!"
 },
 {
-"ko": "네 시 사십오 분. 다음 영화는 「사분의 삼 여섯」에 시작해.",
-"vi": "Négy negyvenöt. A következő film háromnegyed hatkor kezdődik."
+"ko": "요일 필수 다이얼로그 · 나는 일요일"
 },
 {
-"ko": "좋아! 그럼 만나자… 여섯 시 사십오 분에?",
-"vi": "Szuper! Akkor találkozunk… hat negyvenötkor?"
+"ko": "셰어하우스 부엌. 다비드가 냉장고에 한 주 집안일 표를 붙이고 요일마다 누가 무엇을 할지 읽어 준다."
 },
 {
-"ko": "또 한 시간 늦게 셌다.",
-"vi": "Szuper! Akkor találkozunk… hat negyvenötkor?"
+"ko": "이번 주 계획표 다 됐어! 잘 들어.",
+"vi": "Kész a heti terv! Figyelj."
 },
 {
-"ko": "있잖아. 그냥 내가 데리러 갈게.",
-"vi": "Tudod mit? Inkább érted megyek."
+"ko": "hét = 주(週), 그리고 숫자 7. heti = 한 주의.",
+"vi": "Kész a heti terv! Figyelj."
 },
 {
-"ko": "érted megyek = 너를 데리러 간다.",
-"vi": "Tudod mit? Inkább érted megyek."
+"ko": "좋아. 월요일엔 뭐야?",
+"vi": "Jó. Mi van hétfőn?"
 },
 {
-"ko": "요일 필수 회화 · 언제 시간 돼?"
+"ko": "hétfő → hétfőn 「월요일에」.",
+"vi": "Jó. Mi van hétfőn?"
 },
 {
-"ko": "A 가 조피에게 커피 한잔하자고 한다. 조피는 요일마다 할 일이 있다."
+"ko": "월요일엔 네가 설거지해.",
+"vi": "Hétfőn te mosogatsz."
 },
 {
-"ko": "Must-know days: hétfő, kedd, szerda, csütörtök, péntek, szombat, vasárnap (+ -n/-on/-en 「…에」)"
-},
-{
-"ko": "조피, 월요일에 시간 돼? 커피 한잔하자!",
-"vi": "Zsófi, ráérsz hétfőn? Igyunk egy kávét!"
-},
-{
-"ko": "hétfő = 월요일(「주의 머리」). -n = 「…에」. ráérsz? = 시간 돼?",
-"vi": "Zsófi, ráérsz hétfőn? Igyunk egy kávét!"
-},
-{
-"ko": "월요일엔 수영하러 가.",
-"vi": "Hétfőn úszni megyek."
-},
-{
-"ko": "화요일은?",
+"ko": "화요일엔?",
 "vi": "És kedden?"
 },
 {
-"ko": "kedd = 화요일 → kedden.",
-"vi": "És kedden?"
+"ko": "화요일엔 네가 쓰레기를 내다 버려.",
+"vi": "Kedden te viszed le a szemetet."
 },
 {
-"ko": "화요일엔 춤 수업이 있어.",
-"vi": "Kedden táncórám van."
-},
-{
-"ko": "수요일?",
+"ko": "수요일엔?",
 "vi": "Szerdán?"
 },
 {
-"ko": "szerda = 수요일 → szerdán.",
+"ko": "szerda → szerdán(a 가 á 로 길어진다).",
 "vi": "Szerdán?"
 },
 {
-"ko": "수요일엔 할머니 댁에 가.",
-"vi": "Szerdán a nagymamámhoz megyek."
+"ko": "수요일엔 네가 청소기 돌려. 목요일엔 네가 장 봐.",
+"vi": "Szerdán te porszívózol. Csütörtökön te vásárolsz."
 },
 {
-"ko": "-hoz = 「…에게(사람 쪽으로)」.",
-"vi": "Szerdán a nagymamámhoz megyek."
+"ko": "월, 화, 수, 목… 계속 나잖아! 그럼 금요일엔?",
+"vi": "Hétfő, kedd, szerda, csütörtök… mindig én! És pénteken?"
 },
 {
-"ko": "목요일?",
-"vi": "Csütörtökön?"
+"ko": "금요일엔 네가 요리해. 토요일엔 네가 빨래해.",
+"vi": "Pénteken te főzöl. Szombaton te mosol."
 },
 {
-"ko": "csütörtök = 목요일 → csütörtökön.",
-"vi": "Csütörtökön?"
+"ko": "그럼 너는? 너는 언제 일해?",
+"vi": "És te? Te mikor dolgozol?"
 },
 {
-"ko": "목요일엔… 우리 고양이 생일이야.",
-"vi": "Csütörtökön… a macskám születésnapja van."
+"ko": "나는 일요일.",
+"vi": "Én vasárnap."
 },
 {
-"ko": "születésnap = 생일.",
-"vi": "Csütörtökön… a macskám születésnapja van."
+"ko": "일요일「에」? 드디어!",
+"vi": "Vasárnapon? Na végre!"
 },
 {
-"ko": "고양이? 그래, 알았어. 그럼 금요일은?",
-"vi": "A macskádnak? Hát jó. És pénteken?"
+"ko": "「vasárnapon」이 아니라 그냥 vasárnap. 월요일에, 화요일에… 하지만 일요일은 그대로.",
+"vi": "Nem „vasárnapon” — csak vasárnap. Hétfőn, kedden… de vasárnap."
 },
 {
-"ko": "péntek = 금요일 → pénteken.",
-"vi": "A macskádnak? Hát jó. És pénteken?"
+"ko": "vasárnap 은 끝을 붙이지 않고 그대로 「일요일에」.",
+"vi": "Nem „vasárnapon” — csak vasárnap. Hétfőn, kedden… de vasárnap."
 },
 {
-"ko": "금요일엔 쉬어, 피곤하니까.",
-"vi": "Pénteken pihenek, mert fáradt vagyok."
+"ko": "알았어. 그래서 일요일에 넌 뭘 하는데?",
+"vi": "Jó. És vasárnap mit csinálsz?"
 },
 {
-"ko": "토요일은? 일요일은?",
-"vi": "És szombaton? Vasárnap?"
+"ko": "일요일엔 쉬지. 일요일엔 다들 쉬는 거야!",
+"vi": "Vasárnap pihenünk. Vasárnap mindenki pihen!"
 },
 {
-"ko": "szombat = 토요일, vasárnap = 일요일(「장날」에서 온 말).",
-"vi": "És szombaton? Vasárnap?"
+"ko": "이름과 가족 필수 다이얼로그 · 친구야, 남자 친구야?"
 },
 {
-"ko": "토요일엔 청소하고, 일요일엔 자.",
-"vi": "Szombaton takarítok, vasárnap alszom."
+"ko": "벤체의 카페. 언너가 '나'에게 휴대전화 속 가족사진을 보여 준다. 이름 순서와 가족 말을 배우다가, 사진 속 자기 자리를 묻는다."
 },
 {
-"ko": "그러니까 일주일 내내 시간이 없구나.",
-"vi": "Szóval egész héten nem érsz rá."
+"ko": "언너, 네 이름 전체는 언너 코바치야?",
+"vi": "Anna, a teljes neved Anna Kovács?"
 },
 {
-"ko": "hét = 일주일(그리고 숫자 7). egész héten = 일주일 내내.",
-"vi": "Szóval egész héten nem érsz rá."
+"ko": "반대야! 코바치 언너. 우리는 성이 앞에 와.",
+"vi": "Fordítva! Kovács Anna. Nálunk elöl van a vezetéknév."
 },
 {
-"ko": "있잖아. 목요일에 우리 고양이 생일 파티에 와!",
-"vi": "Tudod mit? Gyere el csütörtökön a macskám születésnapjára!"
+"ko": "vezetéknév = 성, keresztnév = 이름. 헝가리 이름은 한국처럼 성 + 이름 순서.",
+"vi": "Fordítva! Kovács Anna. Nálunk elöl van a vezetéknév."
 },
 {
-"ko": "진짜? 뭐 가져갈까?",
-"vi": "Komolyan? Mit vigyek?"
+"ko": "코바치 언너… 알았어. 이 사진은? 너희 가족이야?",
+"vi": "Kovács Anna… Értem. És ez a kép? A családod?"
 },
 {
-"ko": "Mit vigyek? = 뭐 가져갈까?",
-"vi": "Komolyan? Mit vigyek?"
+"ko": "család → családod 「네 가족」.",
+"vi": "Kovács Anna… Értem. És ez a kép? A családod?"
 },
 {
-"ko": "생선. 걔는 생선만 먹어.",
-"vi": "Halat. Ő csak halat eszik."
+"ko": "응. 이분이 우리 엄마, 이분은 우리 아빠.",
+"vi": "Igen. Ő az anyukám, ő pedig az apukám."
+},
+{
+"ko": "-m = 「나의」: anyuka → anyukám, apuka → apukám. 「…이다」(van)는 3인칭에서 쓰지 않는다.",
+"vi": "Igen. Ő az anyukám, ő pedig az apukám."
+},
+{
+"ko": "형제자매 있어?",
+"vi": "Van testvéred?"
+},
+{
+"ko": "「너는 …가 있니?」 = Van + …-d?",
+"vi": "Van testvéred?"
+},
+{
+"ko": "있어. 오빠 하나, 여동생 하나.",
+"vi": "Van. Van egy bátyám és egy húgom."
+},
+{
+"ko": "「가지다」 동사가 없다. Van egy bátyám = 「내 오빠가 하나 있다」.",
+"vi": "Van. Van egy bátyám és egy húgom."
+},
+{
+"ko": "bátyám, húgom… 그냥 testvér(형제)라고 하면 안 돼?",
+"vi": "Bátyám, húgom… Nem elég a „testvér”?"
+},
+{
+"ko": "안 돼. 오빠는 나보다 나이가 많고, 여동생은 어려.",
+"vi": "Nem. A bátyám idősebb, mint én, a húgom fiatalabb."
+},
+{
+"ko": "báty = 손위 남자 형제, húg = 손아래 여자 형제. 말하는 사람의 성별은 상관없다.",
+"vi": "Nem. A bátyám idősebb, mint én, a húgom fiatalabb."
+},
+{
+"ko": "그럼 여자 쪽이 나이가 많으면?",
+"vi": "És ha a lány idősebb?"
+},
+{
+"ko": "그럼 nővéred(네 언니·누나)야. 어린 남자 형제는 öcséd(네 남동생)고. 그런데 나는 언니도 없고 남동생도 없어.",
+"vi": "Akkor ő a nővéred. A fiatalabb fiú pedig az öcséd. De nekem nincs nővérem, és öcsém sincs."
+},
+{
+"ko": "nővér = 손위 여자 형제, öcs = 손아래 남자 형제. 보통 「누구의」를 붙여 말한다: nővéred, öcséd(네 …), nővérem, öcsém(내 …). 「없다」 = nincs + …-m. sincs = 「…도 없다」.",
+"vi": "Akkor ő a nővéred. A fiatalabb fiú pedig az öcséd. De nekem nincs nővérem, és öcsém sincs."
+},
+{
+"ko": "봐, 이 사진엔 나도 있네! 나는 너한테 누구야?",
+"vi": "Nézd, ezen a képen én is ott vagyok! Én ki vagyok neked?"
+},
+{
+"ko": "너는 내 친구 중 한 명이지.",
+"vi": "Te egy barátom vagy."
+},
+{
+"ko": "네 「barátod」구나. 좋다!",
+"vi": "A barátod. De jó!"
+},
+{
+"ko": "「a barátom」이 아니라 「egy barátom」! 「a barátom」은 내 애인이야.",
+"vi": "Nem „a barátom” — „egy barátom”! „A barátom” a párom."
+},
+{
+"ko": "egy barátom = 내 친구 한 명. a barátom = (보통) 내 남자 친구. pár = 짝, 애인.",
+"vi": "Nem „a barátom” — „egy barátom”! „A barátom” a párom."
+},
+{
+"ko": "알았어. 그럼 나는 일단은 그냥 네 친구 한 명이네.",
+"vi": "Értem. Akkor egyelőre csak egy barátod vagyok."
+},
+{
+"ko": "egyelőre = 일단은, 지금으로서는.",
+"vi": "Értem. Akkor egyelőre csak egy barátod vagyok."
+},
+{
+"ko": "…일단은?",
+"vi": "…Egyelőre?"
+},
+{
+"ko": "동사 두 가지 필수 다이얼로그 · szeretek, szeretem, szeretlek"
+},
+{
+"ko": "벤체의 카페. '나'가 언너와 함께 주문하면서 동사 끝을 연습한다. 「egy」 뒤와 「a」 뒤가 다르다는 것을 배우고, 그다음 「너를」에 쓰는 끝을 묻는다."
+},
+{
+"ko": "안녕! 뭐 줄까?",
+"vi": "Sziasztok! Mit kértek?"
+},
+{
+"ko": "Mit …? 로 물을 때는 부정 활용: kértek.",
+"vi": "Sziasztok! Mit kértek?"
+},
+{
+"ko": "안녕, 벤체! 커피 하나 kérem.",
+"vi": "Szia, Bence! Kérem egy kávét."
+},
+{
+"ko": "거의 맞았어! 「Kérek egy kávét.」 하지만 「Kérem a számlát.」",
+"vi": "Majdnem! „Kérek egy kávét.” De: „Kérem a számlát.”"
+},
+{
+"ko": "egy(어떤 하나) → kérek. a/az(바로 그것) → kérem. számla = 계산서.",
+"vi": "Majdnem! „Kérek egy kávét.” De: „Kérem a számlát.”"
+},
+{
+"ko": "커피 하나는 kérek. 그 계산서는 kérem. 좋아, 커피 하나 주세요!",
+"vi": "Egy kávét — kérek. A számlát — kérem. Jó: kérek egy kávét!"
+},
+{
+"ko": "완벽해. 저기 레테시 보여? 오늘 갓 나온 거야.",
+"vi": "Tökéletes. Látod ott a rétest? Ma friss."
+},
+{
+"ko": "a rétest → látod(정 활용). rétes = 얇은 반죽으로 만 헝가리 과자.",
+"vi": "Tökéletes. Látod ott a rétest? Ma friss."
+},
+{
+"ko": "보여! 그 레테시가 보여. 그리고 케이크도 하나 보여.",
+"vi": "Látom! Látom a rétest. És látok egy tortát is."
+},
+{
+"ko": "나는 레테시로 할게. 정말 좋아해!",
+"vi": "Én a rétest kérem. Imádom!"
+},
+{
+"ko": "Imádom = 「(그것을) 아주 좋아해」 — 목적어를 말하지 않아도 정 활용.",
+"vi": "Én a rétest kérem. Imádom!"
+},
+{
+"ko": "나도 레테시 좋아해. 그리고 커피 마시는 것도 좋아해.",
+"vi": "Én is szeretem a rétest. És szeretek kávét inni."
+},
+{
+"ko": "szeretem + a …(그것을 좋아한다), szeretek + 동사 원형(…하기를 좋아한다).",
+"vi": "Én is szeretem a rétest. És szeretek kávét inni."
+},
+{
+"ko": "잘하네! 하나도 안 틀렸어.",
+"vi": "Ügyes! Egy hiba sem volt."
+},
+{
+"ko": "벤체, 그럼 「szeretem te」는 어떻게 말해?",
+"vi": "Bence, és hogy mondom: „szeretem te”?"
+},
+{
+"ko": "그렇게는 안 해! 그건 「szeretlek」이라고 해.",
+"vi": "Sehogy! Azt úgy mondjuk: „szeretlek”."
+},
+{
+"ko": "「내가 너를」일 때만 쓰는 끝 -lak/-lek: szeretlek, látlak, várlak.",
+"vi": "Sehogy! Azt úgy mondjuk: „szeretlek”."
+},
+{
+"ko": "szeretlek… 언너, 사랑해!",
+"vi": "Szeretlek… Anna, szeretlek!"
+},
+{
+"ko": "뭐?! 이거 지금 문법이야, 아니면 진심으로 하는 말이야?",
+"vi": "Tessék?! Ez most nyelvtan, vagy komolyan mondod?"
+},
+{
+"ko": "nyelvtan = 문법. komolyan mondod = 진심으로 말하다(정 활용).",
+"vi": "Tessék?! Ez most nyelvtan, vagy komolyan mondod?"
+},
+{
+"ko": "어… 문법! 그냥 연습하는 거야.",
+"vi": "Öö… nyelvtan! Csak gyakorlok."
+},
+{
+"ko": "문법은 흠잡을 데 없었어. 나머지는 둘이 얘기해. 나는 레테시 가져올게.",
+"vi": "A nyelvtan hibátlan volt. A többit beszéljétek meg — én hozom a rétest."
+},
+{
+"ko": "a rétest → hozom(정 활용).",
+"vi": "A nyelvtan hibátlan volt. A többit beszéljétek meg — én hozom a rétest."
+},
+{
+"ko": "어디에·어디로·어디서 필수 다이얼로그 · 넌 늘 「에서」 나와"
+},
+{
+"ko": "'나'와 레카가 전화로 서로를 찾는다. '나'가 영화관으로 가면 레카는 영화관에서 나왔고, 식당으로 가면 식당에서 나왔다."
+},
+{
+"ko": "안녕! 어디야?",
+"vi": "Szia! Hol vagy?"
+},
+{
+"ko": "Hol? = 어디에(있어)?",
+"vi": "Szia! Hol vagy?"
+},
+{
+"ko": "안녕, 레카! 나 카페에 있어. 너는?",
+"vi": "Szia, Réka! A kávézóban vagyok. És te?"
+},
+{
+"ko": "있는 곳 = -ban/-ben: kávézóban.",
+"vi": "Szia, Réka! A kávézóban vagyok. És te?"
+},
+{
+"ko": "나는 영화관에. 영화관으로 와!",
+"vi": "Én a moziban. Gyere a moziba!"
+},
+{
+"ko": "있는 곳 moziban, 가는 곳 moziba — n 하나 차이.",
+"vi": "Én a moziban. Gyere a moziba!"
+},
+{
+"ko": "좋아, 영화관으로 갈게. 십 분!",
+"vi": "Jó, megyek a moziba. Tíz perc!"
+},
+{
+"ko": "Hova? = 어디로? → -ba/-be.",
+"vi": "Jó, megyek a moziba. Tíz perc!"
+},
+{
+"ko": "나 영화관에 왔어. 넌 어디야?",
+"vi": "Itt vagyok a moziban. Te hol vagy?"
+},
+{
+"ko": "미안, 나 벌써 영화관에서 나왔어. 식당에 있어.",
+"vi": "Bocs, már kijöttem a moziból. Az étteremben vagyok."
+},
+{
+"ko": "Honnan? = 어디에서(나와)? → -ból/-ből: moziból. 앞모음 낱말 étterem 에는 -ben.",
+"vi": "Bocs, már kijöttem a moziból. Az étteremben vagyok."
+},
+{
+"ko": "식당에? 알았어, 식당으로 갈게.",
+"vi": "Az étteremben? Jó, megyek az étterembe."
+},
+{
+"ko": "étteremben(에) → étterembe(으로). 뒷모음 낱말은 -ban/-ba, 앞모음 낱말은 -ben/-be.",
+"vi": "Az étteremben? Jó, megyek az étterembe."
+},
+{
+"ko": "레카! 나 식당에 있어. 네가 안 보여!",
+"vi": "Réka! Az étteremben vagyok. Nem látlak!"
+},
+{
+"ko": "látlak = 내가 너를 본다.",
+"vi": "Réka! Az étteremben vagyok. Nem látlak!"
+},
+{
+"ko": "방금 식당에서 나왔어. 배고파서 빨리 먹었거든.",
+"vi": "Most jöttem ki az étteremből. Éhes voltam, gyorsan ettem."
+},
+{
+"ko": "étteremből — 앞모음 낱말이라 -ből.",
+"vi": "Most jöttem ki az étteremből. Éhes voltam, gyorsan ettem."
+},
+{
+"ko": "내가 영화관으로 가면 너는 영화관에서 나오고, 내가 식당으로 가면 너는 식당에서 나오고!",
+"vi": "Én megyek a moziba, te jössz a moziból. Én megyek az étterembe, te jössz az étteremből!"
+},
+{
+"ko": "megy + -ba/-be(으로 가다), jön + -ból/-ből(에서 나오다).",
+"vi": "Én megyek a moziba, te jössz a moziból. Én megyek az étterembe, te jössz az étteremből!"
+},
+{
+"ko": "화내지 마! 이제 아무 데도 안 가.",
+"vi": "Ne mérgelődj! Most már nem megyek sehova."
+},
+{
+"ko": "sehova = 아무 데로도. 헝가리어는 부정을 두 번 쓴다: nem … sehova.",
+"vi": "Ne mérgelődj! Most már nem megyek sehova."
+},
+{
+"ko": "좋아. 지금 어디야?",
+"vi": "Jó. Hol vagy most?"
+},
+{
+"ko": "카페에. 벤체가 그러는데, 너 방금 여기서 나갔다며.",
+"vi": "A kávézóban. Bence azt mondja, most mentél el innen."
+},
+{
+"ko": "innen = 여기에서(부터).",
+"vi": "A kávézóban. Bence azt mondja, most mentél el innen."
+},
+{
+"ko": "내가 카페에서 왔잖아! 오전 내내 거기 있었다고!",
+"vi": "A kávézóból jöttem! Ott voltam egész délelőtt!"
+},
+{
+"ko": "kávézóban(에) – kávézóba(으로) – kávézóból(에서).",
+"vi": "A kávézóból jöttem! Ott voltam egész délelőtt!"
+},
+{
+"ko": "알아. 네 커피가 아직 따뜻해. 카페로 돌아와!",
+"vi": "Tudom. Még meleg a kávéd. Gyere vissza a kávézóba!"
 },
 {
 "ko": "가게 가는 길에"
@@ -5845,113 +6105,322 @@
 "vi": "Tényleg beindult! Köszönöm, azt hiszem."
 },
 {
-"ko": "큰 숫자 필수 회화 · 월세가 얼마라고요?"
+"ko": "큰 숫자 필수 다이얼로그 · 3만 포린트짜리 집"
 },
 {
-"ko": "A 가 부다페스트에서 방을 보러 왔다. 집주인 코바치 씨가 집을 보여 준다."
+"ko": "'나'가 레카와 함께 휴대전화로 부다페스트의 월세 광고를 본다. 숫자가 전부 크다. 그러다 3만 포린트짜리 집을 찾아낸다."
 },
 {
-"ko": "Must-know big numbers: ezer(1,000) · százezer · millió — 한국어 「만」 대신 「천」으로 끊어 센다"
+"ko": "레카, 나 집 구하고 있어. 봐, 여기 예쁘다!",
+"vi": "Réka, lakást keresek. Nézd, ez szép!"
 },
 {
-"ko": "이게 그 집이에요. 예쁘죠?",
-"vi": "Ez a lakás. Szép, ugye?"
+"ko": "보여 줘! 월세가 얼마야?",
+"vi": "Mutasd! Mennyi a lakbér?"
 },
 {
-"ko": "lakás = 집(아파트).",
-"vi": "Ez a lakás. Szép, ugye?"
+"ko": "lakbér = 집세.",
+"vi": "Mutasd! Mennyi a lakbér?"
 },
 {
-"ko": "아주 예쁘네요. 월세가 얼마예요?",
-"vi": "Nagyon szép. Mennyi a lakbér?"
+"ko": "이, 오, 영, 영, 영, 영 포린트, 한 달에.",
+"vi": "Kettő, öt, nulla, nulla, nulla, nulla forint havonta."
 },
 {
-"ko": "lakbér = 월세.",
-"vi": "Nagyon szép. Mennyi a lakbér?"
+"ko": "havonta = 한 달에, 달마다.",
+"vi": "Kettő, öt, nulla, nulla, nulla, nulla forint havonta."
 },
 {
-"ko": "한 달에 25만 포린트요.",
-"vi": "Havonta kétszázötvenezer forint."
+"ko": "그건 25만이야. 우리는 천 단위로 세. 이백오십… 천.",
+"vi": "Az kétszázötvenezer. Mi ezresekben számolunk: kétszázötven… ezer."
 },
 {
-"ko": "헝가리어는 「만」이 없이 천(ezer) 단위로 센다: 250,000 = kétszázötven(250) + ezer(천).",
-"vi": "Havonta kétszázötvenezer forint."
+"ko": "250 000 = kétszázötven(250) + ezer(1,000). 한국어의 「만」 단위는 없다.",
+"vi": "Az kétszázötvenezer. Mi ezresekben számolunk: kétszázötven… ezer."
 },
 {
-"ko": "이십오만… 그거 0이 몇 개예요?",
-"vi": "Kétszázötvenezer… az hány nulla?"
+"ko": "25만… 그리고 공과금이 4만.",
+"vi": "Kétszázötvenezer… És a rezsi negyvenezer."
 },
 {
-"ko": "hány? = 몇 개?",
-"vi": "Kétszázötvenezer… az hány nulla?"
+"ko": "rezsi = 전기·가스·물값 같은 달마다 내는 비용.",
+"vi": "Kétszázötvenezer… És a rezsi negyvenezer."
 },
 {
-"ko": "네 개요. 이, 오, 그리고 0 네 개.",
-"vi": "Négy. Kettő, öt, és négy nulla."
+"ko": "거기에 보증금, 두 달 치 월세니까 50만.",
+"vi": "Meg a kaució: két havi lakbér, vagyis ötszázezer."
 },
 {
-"ko": "공과금은요?",
-"vi": "És a rezsi?"
+"ko": "kaució = 보증금. 보통 두 달 치 월세다.",
+"vi": "Meg a kaució: két havi lakbér, vagyis ötszázezer."
 },
 {
-"ko": "rezsi = 공과금(전기·가스·물).",
-"vi": "És a rezsi?"
+"ko": "그럼 첫 달에… 79만?!",
+"vi": "Akkor az első hónap… hétszázkilencvenezer?!"
 },
 {
-"ko": "그건 3만 더요.",
-"vi": "Az még harmincezer."
+"ko": "250 + 40 + 500 = 790(천).",
+"vi": "Akkor az első hónap… hétszázkilencvenezer?!"
 },
 {
-"ko": "보증금도 있어요?",
-"vi": "Kaució is van?"
-},
-{
-"ko": "kaució = 보증금. 보통 월세 두 달 치.",
-"vi": "Kaució is van?"
-},
-{
-"ko": "네, 두 달 치 월세요. 50만.",
-"vi": "Igen, két havi lakbér: ötszázezer."
-},
-{
-"ko": "그럼 다 해서… 78만?!",
-"vi": "Akkor összesen… hétszáznyolcvanezer?!"
-},
-{
-"ko": "정확해요. 거의 백만이죠.",
+"ko": "정확해. 거의 백만이지.",
 "vi": "Pontosan. Majdnem egymillió."
 },
 {
-"ko": "millió = 백만. egymillió = 1,000,000.",
-"vi": "Pontosan. Majdnem egymillió."
+"ko": "백만! 그건 0이 몇 개야?",
+"vi": "Egymillió! Az hány nulla?"
 },
 {
-"ko": "백만… 그런 돈 없어요.",
-"vi": "Egymillió… Ennyi pénzem nincs."
+"ko": "여섯 개. 천, 만, 십만, 백만.",
+"vi": "Hat. Ezer, tízezer, százezer, egymillió."
 },
 {
-"ko": "Ennyi pénzem nincs. = 그만한 돈이 없다.",
-"vi": "Egymillió… Ennyi pénzem nincs."
+"ko": "ezer(천) → tízezer(열 천 = 만) → százezer(백 천 = 십만) → millió(백만).",
+"vi": "Hat. Ezer, tízezer, százezer, egymillió."
 },
 {
-"ko": "더 싼 집도 있어요. 10만 포린트.",
-"vi": "Van egy olcsóbb is. Százezer forint."
+"ko": "그런 돈 없어. 잠깐… 여기 다른 집 있다! 3만 포린트!",
+"vi": "Ennyi pénzem nincs. Várj… itt van egy másik! Harmincezer forint!"
 },
 {
-"ko": "olcsóbb = 더 싼. százezer = 100,000.",
-"vi": "Van egy olcsóbb is. Százezer forint."
+"ko": "3만? 부다페스트에서? 그건 말이 안 돼.",
+"vi": "Harmincezer? Budapesten? Az lehetetlen."
 },
 {
-"ko": "10만이요? 어디요?",
-"vi": "Százezer? Hol?"
+"ko": "진짜야, 여기 써 있어. 3만. 지금 바로 집주인한테 연락한다!",
+"vi": "De igen, ide van írva: harmincezer. Már írok is a tulajdonosnak!"
 },
 {
-"ko": "위에, 다락방이요. 비둘기들이 벌써 살고 있지만 아주 순해요.",
-"vi": "Fent, a padláson. Ott már laknak galambok, de nagyon kedvesek."
+"ko": "계속 읽어 봐. 「3만 포린트… 하룻밤에.」",
+"vi": "Olvasd tovább. „Harmincezer forint… éjszakánként.”"
 },
 {
-"ko": "padlás = 다락. galamb = 비둘기.",
-"vi": "Fent, a padláson. Ott már laknak galambok, de nagyon kedvesek."
+"ko": "éjszakánként = 하룻밤마다.",
+"vi": "Olvasd tovább. „Harmincezer forint… éjszakánként.”"
+},
+{
+"ko": "하룻밤에?! 그럼 한 달이면…",
+"vi": "Éjszakánként?! Akkor egy hónap…"
+},
+{
+"ko": "90만. 그냥 다비드네에 계속 살아!",
+"vi": "Kilencszázezer. Inkább maradj Dávidnál!"
+},
+{
+"ko": "말 높이기 필수 다이얼로그 · 저한테 tetszik 쓰지 마요"
+},
+{
+"ko": "셰어하우스 계단. '나'와 다비드가 아래층에 사는 머리커 할머니를 만난다. '나'는 친구에게 하듯 「Szia!」라고 인사해 버린다."
+},
+{
+"ko": "좋은 아침, 다비드! 이쪽이 새 룸메이트니?",
+"vi": "Jó reggelt, Dávid! Ő az új lakótársad?"
+},
+{
+"ko": "어르신은 젊은 사람에게 말을 놓는다(lakótársad = 네 룸메이트).",
+"vi": "Jó reggelt, Dávid! Ő az új lakótársad?"
+},
+{
+"ko": "안녕하세요, 머리커 할머니! 네, 이쪽은 {name}.",
+"vi": "Csókolom, Marika néni! Igen, ő {name}."
+},
+{
+"ko": "Csókolom = 젊은 사람이 어르신(특히 할머니)께 하는 인사. néni = 아주머니·할머니를 부르는 말, 이름 뒤에 붙인다.",
+"vi": "Csókolom, Marika néni! Igen, ő {name}."
+},
+{
+"ko": "안녕! 잘 지내?",
+"vi": "Szia! Hogy vagy?"
+},
+{
+"ko": "Szia 와 Hogy vagy? 는 친구 사이의 말(tegezés).",
+"vi": "Szia! Hogy vagy?"
+},
+{
+"ko": "아, 안 돼! 머리커 할머니께는 「szia」라고 안 해.",
+"vi": "Jaj, ne! Marika néninek nem mondjuk azt, hogy „szia”."
+},
+{
+"ko": "왜? 너한테도 그렇게 하잖아.",
+"vi": "Miért? Neked is azt mondom."
+},
+{
+"ko": "나한테는 말 놓아도 돼, 친구니까. 하지만 나이 많은 분들께는 높여서 말해.",
+"vi": "Engem tegezhetsz, a barátod vagyok. De az idősebbeket magázzuk."
+},
+{
+"ko": "tegez = 말을 놓다(te), magáz = 높여 말하다(maga·ön).",
+"vi": "Engem tegezhetsz, a barátod vagyok. De az idősebbeket magázzuk."
+},
+{
+"ko": "그럼 뭐라고 해?",
+"vi": "Akkor mit mondjak?"
+},
+{
+"ko": "tetszik + 동사 원형 = 어르신께 쓰는 다정한 높임. Hogy tetszik lenni? = 어떻게 지내세요?",
+"vi": "„Csókolom! Hogy tetszik lenni?”"
+},
+{
+"ko": "안녕하세요, 머리커 할머니! 어떻게 지내세요?",
+"vi": "Csókolom, Marika néni! Hogy tetszik lenni?"
+},
+{
+"ko": "고마워요, 잘 지내요, 우리 예쁜이! 참 예의도 바르지!",
+"vi": "Köszönöm, jól, aranyom! Milyen udvarias!"
+},
+{
+"ko": "aranyom = 「내 금덩이」, 어르신이 젊은 사람을 귀엽게 부르는 말.",
+"vi": "Köszönöm, jól, aranyom! Milyen udvarias!"
+},
+{
+"ko": "도와드릴까요? 장바구니 무거우세요?",
+"vi": "Segíthetek? Nehéz a szatyor?"
+},
+{
+"ko": "Segíthetek? = 도와드릴까요? 높임말 상대에게도 친구에게도 쓸 수 있다.",
+"vi": "Segíthetek? Nehéz a szatyor?"
+},
+{
+"ko": "고마워요, 안 무거워요. 자, 너희 주려고 포가처 가져왔어!",
+"vi": "Köszönöm, nem nehéz. Tessék, hoztam nektek pogácsát!"
+},
+{
+"ko": "다비드, 포가처 드시겠어요?",
+"vi": "Dávid, tetszik kérni pogácsát?"
+},
+{
+"ko": "Tetszik kérni …? = 어르신께 「…드시겠어요?」. 친구에게는 Kérsz pogácsát? 이라고 한다.",
+"vi": "Dávid, tetszik kérni pogácsát?"
+},
+{
+"ko": "나한테 「tetszik」 쓰지 마! 나 스물다섯 살이야, 여든이 아니라!",
+"vi": "Nekem ne mondd, hogy „tetszik”! Huszonöt éves vagyok, nem nyolcvan!"
+},
+{
+"ko": "…éves vagyok = 나는 …살이다.",
+"vi": "Nekem ne mondd, hogy „tetszik”! Huszonöt éves vagyok, nem nyolcvan!"
+},
+{
+"ko": "여든?! 나는 아직 일흔아홉밖에 안 됐어, 젊은이!",
+"vi": "Nyolcvan?! Én még csak hetvenkilenc vagyok, fiatalember!"
+},
+{
+"ko": "과거와 meg- 필수 다이얼로그 · 누가 먹었어?"
+},
+{
+"ko": "셰어하우스 부엌. 다비드가 냉장고를 열어 보니 자기 케이크가 없다. '나'를 차례로 캐묻는다."
+},
+{
+"ko": "{name}! 네가 내 케이크 먹었어?",
+"vi": "{name}! Megetted a tortámat?"
+},
+{
+"ko": "eszik(먹다) → 과거 ett-. meg + etted = 「다 먹어 버렸어?」",
+"vi": "{name}! Megetted a tortámat?"
+},
+{
+"ko": "안 먹었어!",
+"vi": "Nem ettem meg!"
+},
+{
+"ko": "부정하면 meg 가 동사 뒤로 간다: nem ettem meg.",
+"vi": "Nem ettem meg!"
+},
+{
+"ko": "그래도 들여다보긴 했지?",
+"vi": "De megnézted, ugye?"
+},
+{
+"ko": "néz(보다) → megnézted. ugye? = 「그렇지?」",
+"vi": "De megnézted, ugye?"
+},
+{
+"ko": "들여다봤어. 예쁜 케이크였어.",
+"vi": "Megnéztem. Szép torta volt."
+},
+{
+"ko": "volt = van(이다·있다)의 과거.",
+"vi": "Megnéztem. Szép torta volt."
+},
+{
+"ko": "그리고 맛봤어?",
+"vi": "És megkóstoltad?"
+},
+{
+"ko": "kóstol(맛보다) → megkóstoltad. 새 동사, 같은 틀.",
+"vi": "És megkóstoltad?"
+},
+{
+"ko": "맛 안 봤어! 그냥 보기만 했어.",
+"vi": "Nem kóstoltam meg! Csak megnéztem."
+},
+{
+"ko": "또 부정 → 뒤로: nem kóstoltam meg.",
+"vi": "Nem kóstoltam meg! Csak megnéztem."
+},
+{
+"ko": "그럼 누가 먹었어? 어젯밤엔 아직 여기 있었는데!",
+"vi": "Akkor ki ette meg? Tegnap este még itt volt!"
+},
+{
+"ko": "「누가」처럼 힘을 주는 말이 동사 앞에 오면 meg 는 뒤로: ki ette meg?",
+"vi": "Akkor ki ette meg? Tegnap este még itt volt!"
+},
+{
+"ko": "몰라. 너 어젯밤에 저녁 먹었어?",
+"vi": "Nem tudom. Te vacsoráztál tegnap este?"
+},
+{
+"ko": "vacsorázik = 저녁을 먹다.",
+"vi": "Nem tudom. Te vacsoráztál tegnap este?"
+},
+{
+"ko": "아니. 수영하러 갔다가 늦게 들어왔고, 엄청 배가 고팠는데…",
+"vi": "Nem. Úszni voltam, későn jöttem haza, és nagyon éhes voltam…"
+},
+{
+"ko": "úszni voltam = 수영하러 갔었다. jön → jöttem.",
+"vi": "Nem. Úszni voltam, későn jöttem haza, és nagyon éhes voltam…"
+},
+{
+"ko": "그래서…?",
+"vi": "És…?"
+},
+{
+"ko": "…그래서 케이크를 먹어 버렸네. 아이고. 내가 먹었어!",
+"vi": "…és megettem a tortát. Jaj. Én ettem meg!"
+},
+{
+"ko": "보통 문장은 megettem. 「바로 내가」에 힘을 주면 én ettem meg.",
+"vi": "…és megettem a tortát. Jaj. Én ettem meg!"
+},
+{
+"ko": "전부 다 먹었어?",
+"vi": "Az egészet megetted?"
+},
+{
+"ko": "az egészet = 전부를.",
+"vi": "Az egészet megetted?"
+},
+{
+"ko": "다.",
+"vi": "Meg."
+},
+{
+"ko": "「네」 대신 앞가지 meg 만으로 대답할 수 있다.",
+"vi": "Meg."
+},
+{
+"ko": "「meg」? 그게 대답이야?",
+"vi": "„Meg”? Ez válasz?"
+},
+{
+"ko": "응. 헝가리어에서는 「meg」 하나면 충분해. 그런데 케이크는 충분하지 않았어.",
+"vi": "Igen. A magyarban elég a „meg”. De a torta nem volt elég."
+},
+{
+"ko": "elég = 충분하다.",
+"vi": "Igen. A magyarban elég a „meg”. De a torta nem volt elég."
 },
 {
 "ko": "같이 줄 설래?"
@@ -7080,121 +7549,110 @@
 "vi": "Igen. És majd meglátjuk, ki tudja jobban!"
 },
 {
-"ko": "돈 필수 회화 · 이거 얼마예요?"
+"ko": "돈 세기 필수 다이얼로그 · 잔돈 없어요?"
 },
 {
-"ko": "동네 시장. A 가 머리커 아주머니 가게에서 사과와 파프리카를 산다."
+"ko": "동네 빵집. '나'가 현금 인출기에서 막 뽑은 2만 포린트짜리 한 장으로 빵 두 개를 사려 한다. 주인 머리커 아주머니에게는 동전밖에 없다."
 },
 {
-"ko": "Must-know money: forint, Mennyibe kerül? — 값 묻기·거스름돈"
+"ko": "안녕하세요! 코코아 달팽이빵은 얼마예요?",
+"vi": "Jó napot kívánok! Mennyibe kerül a kakaós csiga?"
 },
 {
-"ko": "안녕하세요! 사과 얼마예요?",
-"vi": "Jó napot kívánok! Mennyibe kerül az alma?"
+"ko": "Mennyibe kerül? = 얼마예요? kakaós csiga = 코코아를 넣어 돌돌 만 빵.",
+"vi": "Jó napot kívánok! Mennyibe kerül a kakaós csiga?"
 },
 {
-"ko": "Mennyibe kerül? = 얼마예요?",
-"vi": "Jó napot kívánok! Mennyibe kerül az alma?"
+"ko": "어서 와요! 490포린트예요.",
+"vi": "Jó napot! Négyszázkilencven forint."
 },
 {
-"ko": "1킬로에 490포린트예요.",
-"vi": "Négyszázkilencven forint kilója."
+"ko": "négyszáz(400) + kilencven(90). 헝가리 돈은 forint 하나뿐이다.",
+"vi": "Jó napot! Négyszázkilencven forint."
 },
 {
-"ko": "헝가리 돈 = 포린트(Ft). négyszáz 400 + kilencven 90. 잔돈은 5포린트 단위로 반올림한다.",
-"vi": "Négyszázkilencven forint kilója."
+"ko": "포가처는요?",
+"vi": "És a pogácsa?"
 },
 {
-"ko": "파프리카는요?",
-"vi": "És a paprika?"
+"ko": "pogácsa = 짭짤한 한입 빵.",
+"vi": "És a pogácsa?"
 },
 {
-"ko": "파프리카는 한 개에 150이에요.",
-"vi": "A paprika darabja százötven."
+"ko": "한 개에 290이에요.",
+"vi": "Darabja kétszázkilencven."
 },
 {
-"ko": "darab = 개. száz 100 + ötven 50.",
-"vi": "A paprika darabja százötven."
+"ko": "darabja = 한 개에. 값을 말할 때 forint 는 자주 뺀다.",
+"vi": "Darabja kétszázkilencven."
 },
 {
-"ko": "사과 1킬로하고 파프리카 두 개 주세요.",
-"vi": "Kérek egy kiló almát és két paprikát."
+"ko": "그럼 코코아 달팽이빵 하나하고 포가처 하나 주세요. 얼마죠?",
+"vi": "Akkor kérek egy kakaós csigát és egy pogácsát. Mennyi lesz?"
 },
 {
-"ko": "명사 앞에서는 kettő 가 아니라 két. 숫자 뒤 명사는 단수(két paprika).",
-"vi": "Kérek egy kiló almát és két paprikát."
+"ko": "Mennyi lesz? = 다 해서 얼마가 되죠?",
+"vi": "Akkor kérek egy kakaós csigát és egy pogácsát. Mennyi lesz?"
 },
 {
-"ko": "여기요. 다 해서 790포린트예요.",
-"vi": "Tessék. Összesen hétszázkilencven forint."
+"ko": "780포린트예요. 카드예요, 현금이에요?",
+"vi": "Hétszáznyolcvan forint. Kártya vagy készpénz?"
 },
 {
-"ko": "összesen = 다 해서.",
-"vi": "Tessék. Összesen hétszázkilencven forint."
+"ko": "계산대에서 꼭 듣는 말.",
+"vi": "Hétszáznyolcvan forint. Kártya vagy készpénz?"
 },
 {
-"ko": "여기 천 포린트요.",
-"vi": "Itt van ezer forint."
+"ko": "현금요. 여기요.",
+"vi": "Készpénz. Tessék."
 },
 {
-"ko": "210 거스름돈이요.",
-"vi": "Kétszáztíz vissza."
+"ko": "2만 포린트짜리요? 더 작은 돈 없어요?",
+"vi": "Húszezres? Nincs apróbb?"
 },
 {
-"ko": "vissza = 돌려줌·거스름.",
-"vi": "Kétszáztíz vissza."
+"ko": "húszezres = 2만 포린트 지폐(가장 큰 지폐). Nincs apróbb? = 작은 가게에서 큰돈을 내면 듣는 말.",
+"vi": "Húszezres? Nincs apróbb?"
 },
 {
-"ko": "고맙습니다. 아, 이 치즈는 얼마예요?",
-"vi": "Köszönöm. Ó, és ez a sajt mennyi?"
+"ko": "아쉽지만 없어요. 인출기가 2만짜리만 줬어요.",
+"vi": "Sajnos nincs. Az automata csak húszezrest adott."
 },
 {
-"ko": "mennyi? = 얼마?",
-"vi": "Köszönöm. Ó, és ez a sajt mennyi?"
+"ko": "아이고. 지폐가 없어서 동전으로만 거슬러 줄 수 있어요.",
+"vi": "Jaj. Papírpénzem nincs, csak aprót tudok visszaadni."
 },
 {
-"ko": "이 덩어리는 2,300이에요.",
-"vi": "Ez a darab kétezer-háromszáz."
+"ko": "apró = 잔돈, 동전.",
+"vi": "Jaj. Papírpénzem nincs, csak aprót tudok visszaadni."
 },
 {
-"ko": "2,300이요? 저 210포린트밖에 없는데요.",
-"vi": "Kétezer-háromszáz? Nekem csak kétszáztíz forintom van."
+"ko": "괜찮아요! 거스름돈이 얼마예요?",
+"vi": "Nem baj! Mennyi a visszajáró?"
 },
 {
-"ko": "방금 받은 거스름돈이 전부다.",
-"vi": "Kétezer-háromszáz? Nekem csak kétszáztíz forintom van."
+"ko": "visszajáró = 거스름돈.",
+"vi": "Nem baj! Mennyi a visszajáró?"
 },
 {
-"ko": "200포린트면 한 조각 잘라 줄게요.",
-"vi": "Kétszáz forintért vágok egy szeletet."
+"ko": "19,220포린트요. 이백, 사백, 육백, 팔백, 천…",
+"vi": "Tizenkilencezer-kétszázhúsz forint. Kétszáz, négyszáz, hatszáz, nyolcszáz, ezer…"
 },
 {
-"ko": "-ért = 「…에(값으로)」.",
-"vi": "Kétszáz forintért vágok egy szeletet."
+"ko": "20,000 − 780 = 19,220. 가장 큰 동전은 200포린트.",
+"vi": "Tizenkilencezer-kétszázhúsz forint. Kétszáz, négyszáz, hatszáz, nyolcszáz, ezer…"
 },
 {
-"ko": "고맙습니다, 한 조각 주세요.",
-"vi": "Köszönöm, kérek egy szeletet."
+"ko": "머리커 아주머니, 이거 너무 무거워요! 주머니에 안 들어가요.",
+"vi": "Marika néni, ez nagyon nehéz! Nem fér a zsebembe."
 },
 {
-"ko": "여기요, 한 조각.",
-"vi": "Tessék, egy szelet."
+"ko": "적어도 내일은 잔돈이 있겠네, 얘야.",
+"vi": "Legalább holnap lesz apród, drágám."
 },
 {
-"ko": "머리커 아주머니… 이거 투명해요!",
-"vi": "Marika néni… ez átlátszó!"
-},
-{
-"ko": "átlátszó = 투명한.",
-"vi": "Marika néni… ez átlátszó!"
-},
-{
-"ko": "200포린트면 이만큼이야, 얘야.",
-"vi": "Kétszáz forintért ennyi jár, drágám."
-},
-{
-"ko": "drágám = 얘야·자기야(다정한 부름).",
-"vi": "Kétszáz forintért ennyi jár, drágám."
+"ko": "아주머니는 젊은 손님에게 편하게 말을 놓는다(apród = 네 잔돈).",
+"vi": "Legalább holnap lesz apród, drágám."
 },
 {
 "ko": "그건 박물관 표예요"
