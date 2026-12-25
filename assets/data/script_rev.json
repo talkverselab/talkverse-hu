@@ -210,7 +210,7 @@
 "dialogues/R3/work/r3_work_b3.json": "839de532011c",
 "dialogues/R3/work/r3_work_b4.json": "243918e6c23b",
 "dialogues/R3/work/r3_work_c1.json": "7f6cc37a5fdd",
-"freq/cliff_words_hu.json": "34207bf68e8e",
+"freq/cliff_words_hu.json": "59ef9482fe9c",
 "grammar/lesson1.json": "ad7932fc6fa0",
 "grammar/sense_course.json": "cf5838271607",
 "i18n/de.json": "66ec4f0f35a5",
@@ -237,5 +237,5 @@
 "sentences/hu_l0_bundles.json": "067248d10ab0",
 "sentences/hu_l0_sentences.json": "bec91b1a1a15"
 },
-"rev": 34
+"rev": 35
 }

@@ -2050,9 +2050,9 @@
 "lv": "EXT"
 },
 "ok": {
-"ko": "확인, 이유",
+"ko": "이유, 까닭",
 "rd": "옥",
-"en": "ok",
+"en": "reason, cause",
 "pos": "interj",
 "rank": 357,
 "lv": "EXT"
@@ -2722,7 +2722,7 @@
 "lv": "EXT"
 },
 "kösz": {
-"ko": "고마워, 안녕",
+"ko": "고마워",
 "rd": "쾨쓰",
 "en": "thanks",
 "pos": "interj",
@@ -3050,9 +3050,9 @@
 "lv": "EXT"
 },
 "tölt": {
-"ko": "채우다, 보내다",
+"ko": "채우다, (시간을) 보내다",
 "rd": "퇼트",
-"en": "to spend",
+"en": "to fill, to spend (time)",
 "pos": "verb",
 "rank": 510,
 "lv": "EXT"
@@ -5090,7 +5090,7 @@
 "lv": "EXT"
 },
 "különb": {
-"ko": "더 나은, 별개의 (사전형: különb)",
+"ko": "더 나은",
 "rd": "퀼뢴브",
 "en": "better",
 "pos": "adj",
@@ -6450,9 +6450,9 @@
 "lv": "EXT"
 },
 "elől": {
-"ko": "~의 앞에서",
+"ko": "~의 앞에서부터",
 "rd": "엘뢸",
-"en": "from in front",
+"en": "from in front of",
 "pos": "postp",
 "rank": 1033,
 "lv": "EXT"
@@ -8010,9 +8010,9 @@
 "lv": "EXT"
 },
 "láthat": {
-"ko": "볼 수 있다, 방문하다",
+"ko": "볼 수 있다",
 "rd": "라트허트",
-"en": "to be able to see",
+"en": "can see",
 "pos": "verb",
 "rank": 1263,
 "lv": "EXT"
@@ -8082,9 +8082,9 @@
 "lv": "EXT"
 },
 "telik": {
-"ko": "지나다, 차다",
+"ko": "(시간이) 지나다, 가득 차다",
 "rd": "텔릭",
-"en": "to pass",
+"en": "to pass, to fill up",
 "pos": "verb",
 "rank": 1273,
 "lv": "EXT"

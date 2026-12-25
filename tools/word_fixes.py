@@ -16,7 +16,7 @@ JUNK = {'t', 'i', 'm', 'l', 'h', 'n', 'd',  # 글자
         'jack', 'john', 'sam',  # 이름
         'len', 'ot', 'ch', 'áll.',  # 조각
         'ben', 'es', 'nak', 'nek', 'ban', 're', 'val', 'ra', 'as', 'ba', 'vel',  # 접미사 조각(-ban/-ben 등이 따로 있다)
-        'éle', 'jele', 'belől', 'egésze', 'létez', 'folyt', 'veszik', 'üzenete', 'utolja', 'vize'}  # 바른 꼴이 표에 따로 있다
+        'éle', 'jele', 'belől', 'egésze', 'létez', 'folyt', 'veszik', 'üzenete', 'utolja', 'vize', '-szar'}  # 바른 꼴이 표에 따로 있다
 DROP = ROUGH | JUNK
 # 잘린 꼴 → 바른 꼴(그림은 lib/services/art_service.dart 의 renamed 가 옛 이름으로 잇는다)
 RENAME = {'dolgoz': 'dolgozik', 'csatlakoz': 'csatlakozik', 'számom': 'számomra', 'mindannyi': 'mindannyian', 'állap': 'állapot',
@@ -33,7 +33,12 @@ GLOSS = {'dolgozik': ('일하다', 'to work'), 'csatlakozik': ('합류하다', '
          'él': ('살다, 살아 있다', 'to live'), 'bosszú': ('복수(앙갚음)', 'revenge'), 'lényeg': ('핵심, 본질', 'essence'),
          'beszél': ('말하다, 이야기하다', 'to speak'), 'valószínűleg': ('아마, 십중팔구', 'probably'), 'rendőr': ('경찰관', 'police officer'),
          'zsaru': ('경찰관(속어)', 'cop'), 'bízik': ('믿다, 신뢰하다', 'to trust'), 'megismer': ('(사람을) 알게 되다, 사귀다', 'to get to know'),
-         'szórakozik': ('재미있게 놀다', 'to have fun'), 'mind': ('모두, 전부', 'all'), 'kint': ('바깥에, 밖에서', 'outside')}
+         'szórakozik': ('재미있게 놀다', 'to have fun'), 'mind': ('모두, 전부', 'all'), 'kint': ('바깥에, 밖에서', 'outside'),
+         # 뜻이 틀렸거나, 한국어가 두 가지로 읽혀 화면 언어 여럿에서 잘못 옮겨진 것(12-26) — 차다(가득/발로), 보내다(시간/물건) 등
+         'ok': ('이유, 까닭', 'reason, cause'), 'kösz': ('고마워', 'thanks'), 'elől': ('~의 앞에서부터', 'from in front of'),
+         'tölt': ('채우다, (시간을) 보내다', 'to fill, to spend (time)'), 'telik': ('(시간이) 지나다, 가득 차다', 'to pass, to fill up'),
+         'láthat': ('볼 수 있다', 'can see'), 'különb': ('더 나은', 'better'),
+         '-ról/-ről': ('~위에서부터·~에 대해(위에서 떠나는 격)', 'from, about (delative)')}
 POS = {'őrül': 'verb'}
 # 표기 규칙(rd_hu.py)으로는 어긋나는 것 — 줄임말·감탄사·외래어·겹쳐 나는 소리
 READ = {'dr.': '도크토르', 'oh': '오', 'ah': '아', 'uh': '우', 'film': '필름', 'program': '프로그럼', 'ülj': '위이', 'nyugodj': '뉴고지', 'helyi': '헤이이'}

@@ -341,7 +341,7 @@
 "알다": "weten",
 "동사 어미(활용 묶음)": "werkwoordsuitgang (infinitief)",
 "소유 접사(3인칭 단수)": "bezitsuitgang (3e persoon enkelvoud)",
-"~위로(하격)": "op, naar boven (sublatief)",
+"~위로(하격)": "op (richting), naar (sublatief)",
 "~와 함께·~로(도구격)": "met · door middel van (instrumentalis)",
 "~도(또한)": "ook",
 "그러나": "maar",
@@ -384,7 +384,7 @@
 "~처럼, ~보다": "zoals, dan",
 "~도 아니다": "ook niet",
 "명사·형용사 접미사": "achtervoegsel bij zelfstandige en bijvoeglijke naamwoorden",
-"~위에서부터·~에 대해(탈격)": "van ... af · over (ablatief)",
+"~위에서부터·~에 대해(탈격)": "van ... af · over (delatief)",
 "좋아한다": "houden van",
 "~하는 사람(관계대명사)": "die, wie (betrekkelijk voornaamwoord)",
 "사람": "mens",
@@ -597,6 +597,6 @@
 "상황": "situatie",
 "어려운": "moeilijk",
 "바라다, 희망하다": "hopen",
-"해내다": "klaarmaken, doen",
+"해내다": "klaarspelen, doen",
 "실례, 죄송합니다": "pardon, sorry"
 }

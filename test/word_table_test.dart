@@ -15,7 +15,7 @@ void main() {
 
   test('빼기로 한 낱말이 카드에 없다', () {
     final words = {for (final w in top) w['word']};
-    for (final x in ['rohadék', 'rohadt', 'fene', 'franc', 'pofa', 'kurva', 'jack', 'john', 'sam', 'the', 'you', 't', 'len', 'ot', 'mrs', 'dolgoz']) {
+    for (final x in ['rohadék', 'rohadt', 'fene', 'franc', 'pofa', 'kurva', 'jack', 'john', 'sam', 'the', 'you', 't', 'len', 'ot', 'mrs', 'dolgoz', '-szar']) {
       expect(words.contains(x), isFalse, reason: x);
     }
     expect(words.containsAll(['dolgozik', 'éjszaka', 'bűn']), isTrue);
