@@ -87,7 +87,7 @@
 "dialogues/R1/love/r1_love_c4.json": "f31573c81b1a",
 "dialogues/R1/survival/r1_survival_s1.json": "8953ade68cd6",
 "dialogues/R1/survival/r1_survival_s2.json": "cf93c4867a76",
-"dialogues/R1/survival/r1_survival_s3.json": "dc298f0e11fd",
+"dialogues/R1/survival/r1_survival_s3.json": "0b54d274967a",
 "dialogues/R1/survival/tv_04.json": "f4031727a3a2",
 "dialogues/R1/travel/r1_travel_a1.json": "b942eb580d92",
 "dialogues/R1/travel/r1_travel_a2.json": "81b82b4adabb",
@@ -207,8 +207,8 @@
 "dialogues/R3/travel/r3_travel_c1.json": "e56e771b3f52",
 "dialogues/R3/work/r3_work_b1.json": "8c6f99d730df",
 "dialogues/R3/work/r3_work_b2.json": "7fb427dbb172",
-"dialogues/R3/work/r3_work_b3.json": "37ce550a5485",
-"dialogues/R3/work/r3_work_b4.json": "269ae10d7897",
+"dialogues/R3/work/r3_work_b3.json": "839de532011c",
+"dialogues/R3/work/r3_work_b4.json": "243918e6c23b",
 "dialogues/R3/work/r3_work_c1.json": "7f6cc37a5fdd",
 "freq/cliff_words_hu.json": "1331d7942d44",
 "grammar/lesson1.json": "ad7932fc6fa0",
@@ -237,5 +237,5 @@
 "sentences/hu_l0_bundles.json": "067248d10ab0",
 "sentences/hu_l0_sentences.json": "bec91b1a1a15"
 },
-"rev": 28
+"rev": 29
 }
