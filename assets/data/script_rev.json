@@ -214,7 +214,7 @@
 "grammar/lesson1.json": "ad7932fc6fa0",
 "grammar/sense_course.json": "cf5838271607",
 "i18n/de.json": "66ec4f0f35a5",
-"i18n/en.json": "699a1d6af729",
+"i18n/en.json": "d2faa49229a9",
 "i18n/es.json": "e361039db7df",
 "i18n/fil.json": "ad3a9df7f012",
 "i18n/fr.json": "ed790220c641",
@@ -237,5 +237,5 @@
 "sentences/hu_l0_bundles.json": "067248d10ab0",
 "sentences/hu_l0_sentences.json": "bec91b1a1a15"
 },
-"rev": 35
+"rev": 36
 }

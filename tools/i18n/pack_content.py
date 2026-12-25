@@ -55,6 +55,11 @@ def main():
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
                     s[ko] = tr
+        if d.name == 'en':
+            # 영어 뜻풀이는 다른 화면 언어에서도 밑에 깔리는데, 빌드 64까지의 앱은 먼저 읽은 틀을 쓴다 → 이름 든 문장이 어디서나 영어로 나온다.
+            # 그래서 영어 이름 틀은 영어 화면에서만 읽는 화면 문구 묶음(assets/data/i18n/en.json)에 싣는다(pack_ui.py 가 이 파일을 읽는다).
+            (ROOT / 'data/i18n/en_name_templates.json').write_text(json.dumps(t, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
+            t = []
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

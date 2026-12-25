@@ -139,6 +139,7 @@ class UiLang {
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
+        final ts = <(RegExp, String)>[];
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) s[k] = v;
         });
@@ -156,8 +157,10 @@ class UiLang {
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          t.add((re, out));
+          ts.add((re, out));
         }
+        // 틀은 먼저 맞는 것을 쓰므로 나중에 읽은 묶음을 앞에 — 화면 문구 → 고른 언어 뜻풀이 → 영어 뜻풀이(12-26, 이름 든 문장이 영어로 나오던 것)
+        t.insertAll(0, ts);
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
     if (code != want) return; // 읽는 사이에 다른 언어를 골랐다 — 그쪽이 싣는다

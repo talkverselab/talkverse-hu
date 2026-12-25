@@ -34,6 +34,8 @@ def main():
             if sorted(PH.findall(k)) != sorted(PH.findall(v)) or HAN.search(v):
                 bad += 1; continue
             t.append([k, v])
+        if code == 'en':   # 회화의 이름 틀(pack_content.py 가 씀) — 까닭은 그쪽 설명
+            t += json.loads((ROOT / 'data/i18n/en_name_templates.json').read_text(encoding='utf-8'))
         t.sort(key=lambda x: -len(PH.sub('', x[0])))
         han = sum(1 for k, v in d.get('s', {}).items() if k in S and v and HAN.search(v))
         (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
