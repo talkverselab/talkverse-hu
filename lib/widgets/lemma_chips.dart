@@ -31,7 +31,7 @@ class LemmaChips extends StatelessWidget {
           for (final l in lemmas)
             _Chip(
               label: l.base,
-              gloss: found[l.base]?.ko,
+              gloss: found[l.base] == null ? null : UiLang.trWord(found[l.base]!.ko),
               compact: compact,
               onTap: found[l.base] == null ? null : () => showLexSheet(context, found[l.base]!),
             ),
@@ -42,6 +42,10 @@ class LemmaChips extends StatelessWidget {
     );
   }
 }
+
+/// 칩에 적을 짧은 뜻 — 옮긴 뜻의 첫 토막. 앞에 붙은 묶음표(「(시간이) 지나다」)는 함께 둔다.
+/// 한국어를 먼저 자르면 번역 열쇠가 달라져 다른 뜻이 나오므로, 옮긴 다음에 자른다(12-26).
+String shortGloss(String g) => (RegExp(r'^\s*(?:[(（][^)）]*[)）]\s*)?[^,;·・、，၊/(（]+').stringMatch(g) ?? g).trim();
 
 class _Chip extends StatelessWidget {
   final String label;
@@ -67,7 +71,7 @@ class _Chip extends StatelessWidget {
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
             Flexible(
-              child: Text(gloss!.split(RegExp(r'[,;·/(]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+              child: Text(shortGloss(gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
             ),
           ],
         ]),
@@ -92,7 +96,7 @@ Future<void> showLexSheet(BuildContext context, LexEntry e, {String? suffix, Voi
             ]),
             if (e.rd.isNotEmpty) KoReadingText(e.rd, style: const TextStyle(fontSize: 14, color: AppColors.muted)),
             const SizedBox(height: 10),
-            Text(e.ko, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.4)),
+            Text(UiLang.trWord(e.ko), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.4)),
             const SizedBox(height: 8),
             Text([if (e.pos.isNotEmpty) e.pos, if (e.level.isNotEmpty) trf('절벽 {0} · {1}위', [cliffLabel(e.level), e.rank])].join(' · '),
                 style: const TextStyle(fontSize: 12, color: AppColors.muted)),

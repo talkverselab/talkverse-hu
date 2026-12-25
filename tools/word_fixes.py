@@ -16,11 +16,12 @@ JUNK = {'t', 'i', 'm', 'l', 'h', 'n', 'd',  # 글자
         'jack', 'john', 'sam',  # 이름
         'len', 'ot', 'ch', 'áll.',  # 조각
         'ben', 'es', 'nak', 'nek', 'ban', 're', 'val', 'ra', 'as', 'ba', 'vel',  # 접미사 조각(-ban/-ben 등이 따로 있다)
-        'éle', 'jele', 'belől', 'egésze', 'létez', 'folyt', 'veszik', 'üzenete', 'utolja', 'vize', '-szar'}  # 바른 꼴이 표에 따로 있다
+        'éle', 'jele', 'belől', 'egésze', 'létez', 'folyt', 'veszik', 'üzenete', 'utolja', 'vize', '-szar', 'szükségem'}  # 바른 꼴이 표에 따로 있다
 DROP = ROUGH | JUNK
 # 잘린 꼴 → 바른 꼴(그림은 lib/services/art_service.dart 의 renamed 가 옛 이름으로 잇는다)
 RENAME = {'dolgoz': 'dolgozik', 'csatlakoz': 'csatlakozik', 'számom': 'számomra', 'mindannyi': 'mindannyian', 'állap': 'állapot',
-          'amily': 'amilyen', 'bármily': 'bármilyen', 'semmily': 'semmilyen', 'bű': 'bűn', 'éjszak': 'éjszaka'}
+          'amily': 'amilyen', 'bármily': 'bármilyen', 'semmily': 'semmilyen', 'bű': 'bűn', 'éjszak': 'éjszaka',
+          'egyed': 'egyedül', 'bél': 'bele'}  # 회화의 egyedül·bele 를 잘못 자른 것(개체·창자가 아님)
 # 뜻 (한국어, 영어)
 GLOSS = {'dolgozik': ('일하다', 'to work'), 'csatlakozik': ('합류하다', 'to join'), 'számomra': ('나에게는', 'for me'), 'mindannyian': ('모두, 전부', 'all'),
          'állapot': ('상태', 'state'), 'amilyen': ('~와 같은(관계대명사)', 'such as'), 'bármilyen': ('어떤 ~든', 'whatever'), 'semmilyen': ('아무 ~도 아닌', 'no kind of'),
@@ -35,17 +36,22 @@ GLOSS = {'dolgozik': ('일하다', 'to work'), 'csatlakozik': ('합류하다', '
          'zsaru': ('경찰관(속어)', 'cop'), 'bízik': ('믿다, 신뢰하다', 'to trust'), 'megismer': ('(사람을) 알게 되다, 사귀다', 'to get to know'),
          'szórakozik': ('재미있게 놀다', 'to have fun'), 'mind': ('모두, 전부', 'all'), 'kint': ('바깥에, 밖에서', 'outside'),
          # 뜻이 틀렸거나, 한국어가 두 가지로 읽혀 화면 언어 여럿에서 잘못 옮겨진 것(12-26) — 차다(가득/발로), 보내다(시간/물건) 등
+         'vesz': ('사다', 'to buy'), 'egyedül': ('혼자', 'alone'), 'bele': ('그 안으로', 'into it'),
          'ok': ('이유, 까닭', 'reason, cause'), 'kösz': ('고마워', 'thanks'), 'elől': ('~의 앞에서부터', 'from in front of'),
          'tölt': ('채우다, (시간을) 보내다', 'to fill, to spend (time)'), 'telik': ('(시간이) 지나다, 가득 차다', 'to pass, to fill up'),
          'láthat': ('볼 수 있다', 'can see'), 'különb': ('더 나은', 'better'),
          '-ról/-ről': ('~위에서부터·~에 대해(위에서 떠나는 격)', 'from, about (delative)')}
-POS = {'őrül': 'verb'}
+POS = {'őrül': 'verb', 'egyedül': 'adv', 'bele': 'adv'}
 # 표기 규칙(rd_hu.py)으로는 어긋나는 것 — 줄임말·감탄사·외래어·겹쳐 나는 소리
 READ = {'dr.': '도크토르', 'oh': '오', 'ah': '아', 'uh': '우', 'film': '필름', 'program': '프로그럼', 'ülj': '위이', 'nyugodj': '뉴고지', 'helyi': '헤이이'}
 # 회화 낱말 칩의 잘못 뽑힌 기본형: (표면형 또는 *, 옛 기본형) → 새 기본형(None = 칩을 뺀다)
 CHIP = {('fiam', 'fi'): 'fiú', ('*', 'fi'): None, ('*', 'you'): None, ('*', 'john'): None, ('*', 'ben'): None, ('*', 'es'): None, ('*', 're'): None,
-        ('*', 'len'): 'lent', ('*', 'éle'): 'él', ('*', 'egésze'): 'egész', ('*', 'üzenete'): 'üzenet', ('*', 'vize'): 'víz', ('*', 'veszik'): 'vesz',
+        ('*', 'len'): 'lent', ('*', 'éle'): 'él', ('*', 'egésze'): 'egész', ('*', 'üzenete'): 'üzenet', ('*', 'vize'): 'víz', ('*', 'veszik'): 'vesz', ('*', 'szükségem'): 'szükség',
         **{('*', a): b for a, b in RENAME.items()}}
+
+
+# 회화 칩의 기본형 바로잡기(12-26 전수 점검) — hu 가 있으면 그 문장에서만(글자가 같은 다른 낱말: ki 누구/밖으로, hét 일곱/일주일)
+CHIP.update({(r['s'], r['l'], *([r['hu']] if 'hu' in r else [])): r['new'] for r in json.load(open(os.path.join(ROOT, 'data/chip_fixes.json'), encoding='utf-8'))})
 
 
 def reading(w):
@@ -122,8 +128,10 @@ def main():
                 for k in ('lemmas', 'lemmas_f'):
                     if not isinstance(o.get(k), list): continue
                     new = []
+                    hu = (o.get('hu_f') if k == 'lemmas_f' else None) or o.get('hu') or o.get('es') or ''
                     for l in o[k]:
-                        key = next((x for x in ((l[0], l[1]), ('*', l[1])) if x in CHIP), None)
+                        low = l[0].lower()
+                        key = next((x for x in ((low, l[1], hu), (low, l[1]), (l[0], l[1]), ('*', l[1])) if x in CHIP), None)
                         if key is None: new.append(l); continue
                         hit += 1
                         b = CHIP[key]

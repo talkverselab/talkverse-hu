@@ -32,7 +32,7 @@
    "num": 1,
    "speaker": "B",
    "hu": "Holnap futok a Margitszigeten. Jössz?",
-   "rd": "홀너프 푸톡 어 머르기트씨게텐. 요쓰?",
+   "rd": "홀너프 푸톡 어 머르기찌게텐. 요쓰?",
    "ko": "내일 머르기트섬에서 뛴다. 올래?",
    "note": "jössz? = 너 올래?",
    "tags": [
@@ -71,8 +71,8 @@
     ],
     [
      "megyek",
-     "megye",
-     "메예"
+     "megy",
+     "메지"
     ],
     [
      "futni",
@@ -85,7 +85,7 @@
    "num": 3,
    "speaker": "B",
    "hu": "Szuper! Mennyit futsz általában?",
-   "rd": "쑤페르! 메니트 푸트쓰 알털라번?",
+   "rd": "쑤페르! 메니트 푸츠 알털라번?",
    "ko": "좋다! 보통 얼마나 뛰어?",
    "note": "általában = 보통",
    "tags": [],

@@ -98,7 +98,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "A nyelvtanvizsgáról! Egész éjjel tanultam rá.",
-   "rd": "어 넬브턴비지가롤! 에게쓰 에옐 터눌텀 라.",
+   "rd": "어 녤브턴비지가롤! 에게쓰 에옐 터눌텀 라.",
    "ko": "문법 시험이요! 밤새 공부했어요.",
    "note": "egész éjjel = 밤새",
    "tags": [],
@@ -116,8 +116,8 @@
     ],
     [
      "tanultam",
-     "tanult",
-     ""
+     "tanul",
+     "터눌"
     ]
    ]
   },
@@ -138,8 +138,8 @@
     ],
     [
      "sápadt",
-     "sápad",
-     ""
+     "sápadt",
+     "샤퍼드트"
     ],
     [
      "komolyan",
@@ -165,8 +165,8 @@
     ],
     [
      "aludtam",
-     "aludt",
-     ""
+     "alszik",
+     "얼씩"
     ],
     [
      "csak",
@@ -226,7 +226,7 @@
    "num": 7,
    "speaker": "B",
    "hu": "A nyelvtanvizsga jövő kedden lesz, {name}.",
-   "rd": "어 넬브턴비지거 요뵈 케덴 레쓰, {name}.",
+   "rd": "어 녤브턴비지거 요뵈 케덴 레쓰, {name}.",
    "ko": "문법 시험은 다음 주 화요일입니다, {name} 씨.",
    "note": "jövő kedd = 다음 주 화요일",
    "tags": [],

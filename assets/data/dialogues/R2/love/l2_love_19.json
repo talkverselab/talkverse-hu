@@ -47,8 +47,8 @@
     ],
     [
      "napod",
-     "napod",
-     ""
+     "nap",
+     "너프"
     ],
     [
      "volt",
@@ -70,8 +70,8 @@
    "lemmas": [
     [
      "Borzasztó",
-     "borzaszt",
-     ""
+     "borzasztó",
+     "보르저쓰토"
     ],
     [
      "kérdezd",
@@ -236,7 +236,7 @@
    "num": 9,
    "speaker": "A",
    "hu": "Nyolcig? Az brutális. Nagyon fáradt lehetsz.",
-   "rd": "뇰칙? 어즈 브루탈리시. 너죤 파러드트 레헤트쓰.",
+   "rd": "뇰칙? 어즈 브루탈리시. 너죤 파러드트 레헤츠.",
    "ko": "여덟 시까지? 너무하네. 정말 피곤하겠다.",
    "note": "fáradt lehetsz = 피곤하겠다",
    "tags": [
@@ -283,8 +283,8 @@
     ],
     [
      "ettem",
-     "esz",
-     ""
+     "eszik",
+     "에씩"
     ]
    ]
   },
@@ -345,8 +345,8 @@
     ],
     [
      "hallottam",
-     "hallott",
-     ""
+     "hall",
+     "헐"
     ]
    ]
   }

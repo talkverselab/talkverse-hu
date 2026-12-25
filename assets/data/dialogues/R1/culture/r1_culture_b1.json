@@ -85,7 +85,7 @@
    "num": 3,
    "speaker": "B",
    "hu": "Mondd meg te. Melyik tetszik neked?",
-   "rd": "몬드 멕 테. 메익 테트씩 네케드?",
+   "rd": "몬드 멕 테. 메익 테찍 네케드?",
    "ko": "네가 말해. 어느 게 마음에 들어?",
    "note": "tetszik = 마음에 들다",
    "tags": [],
@@ -99,7 +99,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -182,7 +182,7 @@
    "num": 7,
    "speaker": "B",
    "hu": "Tetszik? Komolyan?",
-   "rd": "테트씩? 코모연?",
+   "rd": "테찍? 코모연?",
    "ko": "마음에 들어? 진심이야?",
    "note": "komolyan = 진심으로",
    "tags": [
@@ -193,7 +193,7 @@
     [
      "Tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -214,8 +214,8 @@
     ],
     [
      "festette",
-     "festet",
-     ""
+     "fest",
+     "페슈트"
     ]
    ]
   }

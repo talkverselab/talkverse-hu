@@ -43,8 +43,8 @@
    "lemmas": [
     [
      "Megyek",
-     "megye",
-     "메예"
+     "megy",
+     "메지"
     ],
     [
      "boltba",
@@ -103,7 +103,7 @@
    "num": 4,
    "speaker": "A",
    "hu": "Mindegy. És kenyér is kell.",
-   "rd": "민데지. 에시 케네르 이시 켈.",
+   "rd": "민데지. 에시 케녜르 이시 켈.",
    "ko": "아무거나. 그리고 빵도 필요해.",
    "note": "is = ~도",
    "tags": [],
@@ -130,7 +130,7 @@
    "num": 5,
    "speaker": "B",
    "hu": "Oké. Fehér kenyér?",
-   "rd": "오케. 페헤르 케네르?",
+   "rd": "오케. 페헤르 케녜르?",
    "ko": "오케이. 흰 빵?",
    "note": "fehér = 흰",
    "tags": [],
@@ -176,7 +176,7 @@
    "num": 7,
    "speaker": "B",
    "hu": "Hagyd, majd te fizetsz holnap.",
-   "rd": "허지드, 머이드 테 피제트쓰 홀너프.",
+   "rd": "허지드, 머이드 테 피제츠 홀너프.",
    "ko": "됐어, 내일 네가 내.",
    "note": "majd = 나중에",
    "tags": [],

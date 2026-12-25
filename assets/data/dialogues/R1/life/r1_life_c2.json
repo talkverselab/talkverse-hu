@@ -33,7 +33,7 @@
    "num": 1,
    "speaker": "A",
    "hu": "Hozol kenyeret a boltból hazafelé? 🍞",
-   "rd": "호졸 케네레트 어 볼트볼 허저펠레? 🍞",
+   "rd": "호졸 케녜레트 어 볼트볼 허저펠레? 🍞",
    "ko": "집에 오는 길에 빵 사 올래? 🍞",
    "note": "hazafelé = 집 오는 길에",
    "tags": [
@@ -50,8 +50,8 @@
     ],
     [
      "kenyeret",
-     "kenyere",
-     ""
+     "kenyér",
+     "케녜르"
     ],
     [
      "boltból",
@@ -204,8 +204,8 @@
     ],
     [
      "magának",
-     "magán",
-     ""
+     "maga",
+     "머거"
     ]
    ]
   },

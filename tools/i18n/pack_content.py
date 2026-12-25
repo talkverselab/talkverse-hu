@@ -36,7 +36,9 @@ def main():
             for v in x.values(): _walk(v)
         elif isinstance(x, list):
             for v in x: _walk(v)
-    _walk(json.loads((ROOT / 'assets/data/vocab/travel_words.json').read_text(encoding='utf-8')))  # 단어 카드
+    for name in ('travel_words.json', 'travel_expressions.json'):  # 단어 카드·주제별 단어와 표현
+        _walk(json.loads((ROOT / 'assets/data/vocab' / name).read_text(encoding='utf-8')))
+    words |= {w.get('ko', '') for w in json.loads((ROOT / 'assets/data/vocab/lexicon_hu.json').read_text(encoding='utf-8'))['words'].values()}  # 회화 낱말 칩·낱말 창
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):

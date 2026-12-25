@@ -47,8 +47,8 @@
     ],
     [
      "kérdezhetek",
-     "kérdezhet",
-     ""
+     "kérdez",
+     "케르데즈"
     ]
    ]
   },
@@ -95,8 +95,8 @@
    "lemmas": [
     [
      "jelent",
-     "jelen",
-     ""
+     "jelent",
+     "옐렌트"
     ],
     [
      "zárva",
@@ -180,7 +180,7 @@
    "num": 6,
    "speaker": "B",
    "hu": "Na, akkor már érted is a lényeget. Zárva van.",
-   "rd": "너, 어꼬르 마르 에르테드 이시 어 레네게트. 자르버 번.",
+   "rd": "너, 어꼬르 마르 에르테드 이시 어 레녜게트. 자르버 번.",
    "ko": "자, 그럼 벌써 핵심은 이해했네! 닫혀 있다는 거야.",
    "note": "érted is a lényeget = 핵심을 이해했네",
    "tags": [],
@@ -208,8 +208,8 @@
     ],
     [
      "lényeget",
-     "lényege",
-     ""
+     "lényeg",
+     "레녝"
     ],
     [
      "van",
@@ -269,8 +269,8 @@
     ],
     [
      "közben",
-     "köz",
-     "쾨즈"
+     "közben",
+     "쾨즈벤"
     ],
     [
      "vásárolsz",

@@ -48,8 +48,8 @@
     ],
     [
      "napod",
-     "napod",
-     ""
+     "nap",
+     "너프"
     ],
     [
      "kasszát",
@@ -119,8 +119,8 @@
     ],
     [
      "adhatok",
-     "adhat",
-     ""
+     "ad",
+     "어드"
     ]
    ]
   },
@@ -136,8 +136,8 @@
    "lemmas": [
     [
      "adhatok",
-     "adhat",
-     ""
+     "ad",
+     "어드"
     ],
     [
      "megvan",
@@ -271,8 +271,8 @@
     ],
     [
      "adhat",
-     "adhat",
-     ""
+     "ad",
+     "어드"
     ]
    ]
   },
@@ -295,13 +295,13 @@
     ],
     [
      "adhatok",
-     "adhat",
-     ""
+     "ad",
+     "어드"
     ],
     [
      "kedvesem",
-     "kedvesem",
-     ""
+     "kedves",
+     "케드베시"
     ]
    ]
   },
@@ -317,8 +317,8 @@
    "lemmas": [
     [
      "adhatok",
-     "adhat",
-     ""
+     "ad",
+     "어드"
     ]
    ]
   },
@@ -351,8 +351,8 @@
     ],
     [
      "adhatok",
-     "adhat",
-     ""
+     "ad",
+     "어드"
     ]
    ]
   },

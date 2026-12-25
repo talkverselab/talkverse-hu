@@ -110,7 +110,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "Szerinted a virág nem jobb? Az biztos tetszik neki.",
-   "rd": "쎄린테드 어 비락 넴 요브? 어즈 비즈토시 테트씩 네키.",
+   "rd": "쎄린테드 어 비락 넴 요브? 어즈 비즈토시 테찍 네키.",
    "ko": "꽃이 낫지 않을까? 그건 분명 좋아할 텐데.",
    "note": "szerinted = 네 생각엔",
    "tags": [
@@ -136,7 +136,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -169,8 +169,8 @@
     ],
     [
      "festékdoboz",
-     "festék",
-     ""
+     "festékdoboz",
+     "페슈텍도보즈"
     ]
    ]
   },

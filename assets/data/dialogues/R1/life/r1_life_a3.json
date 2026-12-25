@@ -98,8 +98,8 @@
    "lemmas": [
     [
      "Rendben",
-     "rend",
-     "렌드"
+     "rendben",
+     "렌드벤"
     ],
     [
      "kér",
@@ -200,7 +200,7 @@
    "num": 7,
    "speaker": "B",
    "hu": "Jó, tíz deka. Kenyeret hány kilót kér?",
-   "rd": "요, 티즈 데커. 케네레트 하니 킬로트 케르?",
+   "rd": "요, 티즈 데커. 케녜레트 하니 킬로트 케르?",
    "ko": "네, 10데카. 빵은 몇 킬로 드릴까요?",
    "note": "hány = 몇",
    "tags": [],

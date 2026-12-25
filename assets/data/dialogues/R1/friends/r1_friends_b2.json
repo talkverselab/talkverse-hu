@@ -159,17 +159,12 @@
    "num": 5,
    "speaker": "B",
    "hu": "Az tök jó! Ez a piros tetszik?",
-   "rd": "어즈 퇵 요! 에즈 어 피로시 테트씩?",
+   "rd": "어즈 퇵 요! 에즈 어 피로시 테찍?",
    "ko": "그거 완전 좋다! 이 빨간 거 마음에 들어?",
    "note": "tetszik = 마음에 든다",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
-    [
-     "tök",
-     "tök",
-     "퇴크"
-    ],
     [
      "jó",
      "jó",
@@ -183,7 +178,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -219,8 +214,8 @@
     ],
     [
      "bele",
-     "bél",
-     "벨"
+     "bele",
+     "벨레"
     ],
     [
      "kis",

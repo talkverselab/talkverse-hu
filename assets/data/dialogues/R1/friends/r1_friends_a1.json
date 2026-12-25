@@ -70,8 +70,8 @@
     ],
     [
      "hetem",
-     "hetem",
-     ""
+     "hét",
+     "헤트"
     ]
    ]
   },
@@ -110,11 +110,6 @@
    "emotion": "neutral",
    "lemmas": [
     [
-     "ból",
-     "ból",
-     ""
-    ],
-    [
      "jöttem",
      "jön",
      "왼"
@@ -125,7 +120,7 @@
    "num": 5,
    "speaker": "B",
    "hu": "Szuper! Hogy tetszik Budapest?",
-   "rd": "쑤페르! 호지 테트씩 부더페슈트?",
+   "rd": "쑤페르! 호지 테찍 부더페슈트?",
    "ko": "좋다! 부다페스트 어때?",
    "note": "Hogy tetszik? = 마음에 들어?",
    "tags": [
@@ -141,7 +136,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -149,7 +144,7 @@
    "num": 6,
    "speaker": "A",
    "hu": "Nagyon. De a nyelv nehéz.",
-   "rd": "너죤. 데 어 넬브 네헤즈.",
+   "rd": "너죤. 데 어 녤브 네헤즈.",
    "ko": "아주 좋아. 근데 말이 어려워.",
    "note": "nehéz = 어려운",
    "tags": [

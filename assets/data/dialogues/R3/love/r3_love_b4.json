@@ -281,8 +281,8 @@
     ],
     [
      "nagymamám",
-     "nagy",
-     "너지"
+     "nagymama",
+     "너지머머"
     ],
     [
      "receptje",
@@ -296,8 +296,8 @@
     ],
     [
      "forró",
-     "forr",
-     ""
+     "forró",
+     "포로"
     ]
    ]
   },
@@ -328,8 +328,8 @@
     ],
     [
      "ettem",
-     "esz",
-     ""
+     "eszik",
+     "에씩"
     ],
     [
      "finomat",
@@ -342,7 +342,7 @@
    "num": 9,
    "speaker": "C",
    "hu": "Örülök neki. Kér még egy tányérral?",
-   "rd": "외륄뢱 네키. 케르 멕 에지 타네럴?",
+   "rd": "외륄뢱 네키. 케르 멕 에지 타녜럴?",
    "ko": "다행이네요. 한 그릇 더 드릴까요?",
    "note": "kér = (존대) 원하세요",
    "tags": [],
@@ -532,7 +532,7 @@
    "num": 15,
    "speaker": "A",
    "hu": "Rendben, Éva! Akkor kérsz, izé, egy kis kenyeret?",
-   "rd": "렌드벤, 에버! 어꼬르 케르쓰, 이제, 에지 키시 케네레트?",
+   "rd": "렌드벤, 에버! 어꼬르 케르쓰, 이제, 에지 키시 케녜레트?",
    "ko": "알겠어요, 에바! 그럼 빵 좀, 어, 먹을래?",
    "note": "kérsz = (반말) 원해",
    "tags": [
@@ -542,8 +542,8 @@
    "lemmas": [
     [
      "Rendben",
-     "rend",
-     "렌드"
+     "rendben",
+     "렌드벤"
     ],
     [
      "kérsz",
@@ -562,8 +562,8 @@
     ],
     [
      "kenyeret",
-     "kenyere",
-     ""
+     "kenyér",
+     "케녜르"
     ]
    ]
   },
@@ -619,8 +619,8 @@
     ],
     [
      "asztalunknál",
-     "asztalunk.",
-     ""
+     "asztal",
+     "어쓰털"
     ]
    ]
   }

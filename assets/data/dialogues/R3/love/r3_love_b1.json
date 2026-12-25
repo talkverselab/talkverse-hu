@@ -53,8 +53,8 @@
     ],
     [
      "helyem",
-     "helyem",
-     ""
+     "hely",
+     "헤이"
     ],
     [
      "elegáns",
@@ -73,8 +73,8 @@
     ],
     [
      "legjobban",
-     "nagyon",
-     "너존"
+     "jól",
+     "욜"
     ],
     [
      "városban",
@@ -87,7 +87,7 @@
    "num": 2,
    "speaker": "A",
    "hu": "Tetszik, tényleg. Olyan, mint egy nagymama konyhája. Mit ajánlasz?",
-   "rd": "테트씩, 테닐렉. 오연, 민트 에지 너지머머 코니하여. 미트 어얀러쓰?",
+   "rd": "테찍, 테닐렉. 오연, 민트 에지 너지머머 코니하여. 미트 어얀러쓰?",
    "ko": "진짜 마음에 들어. 할머니 부엌 같아. 뭐 추천해?",
    "note": "ajánlasz = 네가 추천한다",
    "tags": [],
@@ -96,7 +96,7 @@
     [
      "Tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ],
     [
      "tényleg",
@@ -184,8 +184,8 @@
     ],
     [
      "választottak",
-     "választott",
-     ""
+     "választ",
+     "발러쓰트"
     ]
    ]
   },
@@ -402,8 +402,8 @@
     ],
     [
      "egészségére",
-     "egészsége",
-     ""
+     "egészség",
+     "에게쓰섹"
     ]
    ]
   },
@@ -424,8 +424,8 @@
     ],
     [
      "iszom",
-     "iszom",
-     ""
+     "iszik",
+     "이씩"
     ]
    ]
   },
@@ -456,8 +456,8 @@
     ],
     [
      "mondanak",
-     "monda",
-     "몬더"
+     "mond",
+     "몬드"
     ],
     [
      "akkor",
@@ -490,8 +490,8 @@
    "lemmas": [
     [
      "Szóval",
-     "szó",
-     "쏘"
+     "szóval",
+     "쏘벌"
     ],
     [
      "egészségedre",
@@ -505,8 +505,8 @@
     ],
     [
      "koccintásnál",
-     "koccint",
-     ""
+     "koccintás",
+     "코찐타시"
     ],
     [
      "mondják",

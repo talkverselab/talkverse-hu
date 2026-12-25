@@ -133,8 +133,8 @@
     ],
     [
      "takarítása",
-     "takarít",
-     ""
+     "takarítás",
+     "터커리타시"
     ],
     [
      "villany",
@@ -160,8 +160,8 @@
     ],
     [
      "tizenötezer",
-     "tizenöt",
-     ""
+     "tizenötezer",
+     "티제뇌테제르"
     ],
     [
      "forint",
@@ -240,13 +240,13 @@
    "lemmas": [
     [
      "összeset",
-     "összeset",
-     ""
+     "összes",
+     "외쎄시"
     ],
     [
      "átutalással",
-     "átutal",
-     ""
+     "átutalás",
+     "아투털라시"
     ],
     [
      "itt",
@@ -297,8 +297,8 @@
     ],
     [
      "lakásé",
-     "lakásé",
-     ""
+     "lakás",
+     "러카시"
     ]
    ]
   },
@@ -382,11 +382,6 @@
      ""
     ],
     [
-     "tartozik",
-     "tartozik",
-     "터르토직"
-    ],
-    [
      "százhatvanötezer",
      "százhatvanötezer",
      ""
@@ -408,11 +403,6 @@
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
-    [
-     "Tartozik",
-     "tartozik",
-     "터르토직"
-    ],
     [
      "igen",
      "igen",

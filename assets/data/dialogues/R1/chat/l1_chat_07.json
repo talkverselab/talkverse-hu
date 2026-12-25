@@ -80,8 +80,8 @@
     ],
     [
      "ettem",
-     "esz",
-     ""
+     "eszik",
+     "에씩"
     ],
     [
      "finom",
@@ -109,8 +109,8 @@
    "lemmas": [
     [
      "ettél",
-     "esz",
-     ""
+     "eszik",
+     "에씩"
     ]
    ]
   },
@@ -118,7 +118,7 @@
    "num": 4,
    "speaker": "B",
    "hu": "Egy tál levest meg friss kenyeret.",
-   "rd": "에지 탈 레베슈트 멕 프리시 케네레트.",
+   "rd": "에지 탈 레베슈트 멕 프리시 케녜레트.",
    "ko": "수프 한 그릇이랑 갓 구운 빵.",
    "note": "egy tál levest = 수프 한 그릇을",
    "tags": [],
@@ -141,8 +141,8 @@
     ],
     [
      "kenyeret",
-     "kenyere",
-     ""
+     "kenyér",
+     "케녜르"
     ]
    ]
   },
@@ -200,8 +200,8 @@
     ],
     [
      "süti",
-     "süt",
-     "슈트"
+     "süti",
+     "쉬티"
     ]
    ]
   },

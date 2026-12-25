@@ -1202,7 +1202,7 @@
 "lv": "R3"
 },
 "vesz": {
-"ko": "산다",
+"ko": "사다",
 "rd": "베쓰",
 "en": "to buy",
 "pos": "verb",
@@ -2089,11 +2089,11 @@
 "rank": 361,
 "lv": "EXT"
 },
-"egyed": {
-"ko": "개체, 개인",
-"rd": "에제드",
-"en": "individual",
-"pos": "noun",
+"egyedül": {
+"ko": "혼자",
+"rd": "에제뒬",
+"en": "alone",
+"pos": "adv",
 "rank": 362,
 "lv": "EXT"
 },
@@ -2227,7 +2227,7 @@
 },
 "tetszik": {
 "ko": "마음에 들다",
-"rd": "테트씩",
+"rd": "테찍",
 "en": "to like",
 "pos": "verb",
 "rank": 381,
@@ -2513,11 +2513,11 @@
 "rank": 426,
 "lv": "EXT"
 },
-"bél": {
-"ko": "창자, 내장",
-"rd": "벨",
-"en": "intestine",
-"pos": "noun",
+"bele": {
+"ko": "그 안으로",
+"rd": "벨레",
+"en": "into it",
+"pos": "adv",
 "rank": 427,
 "lv": "EXT"
 },
@@ -2587,7 +2587,7 @@
 },
 "játszik": {
 "ko": "놀다, 연주하다",
-"rd": "야트씩",
+"rd": "야찍",
 "en": "to play",
 "pos": "verb",
 "rank": 439,
@@ -3039,14 +3039,6 @@
 "en": "beside",
 "pos": "postp",
 "rank": 508,
-"lv": "EXT"
-},
-"szükségem": {
-"ko": "나는 필요하다 (사전형: szükség)",
-"rd": "쒹세겜",
-"en": "need",
-"pos": "noun",
-"rank": 509,
 "lv": "EXT"
 },
 "tölt": {
@@ -3619,7 +3611,7 @@
 },
 "nyer": {
 "ko": "이기다",
-"rd": "네르",
+"rd": "녜르",
 "en": "to win",
 "pos": "verb",
 "rank": 597,
@@ -3675,7 +3667,7 @@
 },
 "enyém": {
 "ko": "내 것",
-"rd": "에넴",
+"rd": "에녬",
 "en": "mine",
 "pos": "pron",
 "rank": 604,
@@ -4811,7 +4803,7 @@
 },
 "látszik": {
 "ko": "보인다",
-"rd": "라트씩",
+"rd": "라찍",
 "en": "to seem",
 "pos": "verb",
 "rank": 781,
@@ -4819,7 +4811,7 @@
 },
 "lényeg": {
 "ko": "핵심, 본질",
-"rd": "레넥",
+"rd": "레녝",
 "en": "essence",
 "pos": "noun",
 "rank": 782,
@@ -9067,7 +9059,7 @@
 },
 "kétszer": {
 "ko": "두 번",
-"rd": "케트쎄르",
+"rd": "케쩨르",
 "en": "twice",
 "pos": "adv",
 "rank": 1415,

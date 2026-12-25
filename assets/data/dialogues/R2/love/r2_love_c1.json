@@ -35,7 +35,7 @@
    "num": 1,
    "speaker": "B",
    "hu": "Hali! Szombaton piknikezünk a Margitszigeten? 🧺",
-   "rd": "헐리! 쏨버톤 픽니케쥔크 어 머르기트씨게텐? 🧺",
+   "rd": "헐리! 쏨버톤 픽니케쥔크 어 머르기찌게텐? 🧺",
    "ko": "안녕! 토요일에 머르기트섬에서 피크닉 할래? 🧺",
    "note": "piknik = 피크닉",
    "tags": [],
@@ -50,8 +50,8 @@
     ],
     [
      "piknikezünk",
-     "piknik",
-     ""
+     "piknikezik",
+     "픽니케직"
     ]
    ]
   },
@@ -368,8 +368,8 @@
    "lemmas": [
     [
      "Szóval",
-     "szó",
-     "쏘"
+     "szóval",
+     "쏘벌"
     ],
     [
      "szombaton",

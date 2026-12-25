@@ -92,7 +92,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "Hogy mondják magyarul, hogy valakit nagyon szeretsz?",
-   "rd": "호지 몬드약 머져룰, 호지 벌러키트 너죤 쎄레트쓰?",
+   "rd": "호지 몬드약 머져룰, 호지 벌러키트 너죤 쎄레츠?",
    "ko": "누군가를 아주 사랑한다는 걸 헝가리어로 뭐라고 해?",
    "note": "hogy mondják magyarul = 헝가리어로 뭐라고 해",
    "tags": [
@@ -362,8 +362,8 @@
     ],
     [
      "kértem",
-     "kért",
-     ""
+     "kér",
+     "케르"
     ],
     [
      "még",

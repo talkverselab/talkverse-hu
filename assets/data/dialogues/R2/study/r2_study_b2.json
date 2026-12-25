@@ -106,8 +106,8 @@
     ],
     [
      "fent",
-     "fen",
-     ""
+     "fent",
+     "펜트"
     ],
     [
      "polcon",
@@ -158,8 +158,8 @@
     ],
     [
      "ettem",
-     "esz",
-     ""
+     "eszik",
+     "에씩"
     ],
     [
      "epreset",
@@ -170,11 +170,6 @@
      "tudtam",
      "tud",
      "투드"
-    ],
-    [
-     "kinek",
-     "ki",
-     "키"
     ]
    ]
   },
@@ -221,7 +216,7 @@
    "num": 6,
    "speaker": "A",
    "hu": "Semmi név nem volt. Az enyémnek hittem, tegnap vettem.",
-   "rd": "셈미 네브 넴 볼트. 어즈 에넴넥 히뗌, 텍너프 베뗌.",
+   "rd": "셈미 네브 넴 볼트. 어즈 에녬넥 히뗌, 텍너프 베뗌.",
    "ko": "아무 이름도 없었어. 내 거라고 생각했지, 어제 샀거든.",
    "note": "az enyém = 내 것",
    "tags": [],
@@ -239,8 +234,8 @@
     ],
     [
      "hittem",
-     "hitt",
-     ""
+     "hisz",
+     "히쓰"
     ],
     [
      "tegnap",
@@ -258,7 +253,7 @@
    "num": 7,
    "speaker": "B",
    "hu": "Biztos vagy benne? Akkor hol a francban van az enyém?",
-   "rd": "비즈토시 버지 벤네? 어꼬르 홀 어 프런츠번 번 어즈 에넴?",
+   "rd": "비즈토시 버지 벤네? 어꼬르 홀 어 프런츠번 번 어즈 에녬?",
    "ko": "확실해? 그럼 내 건 대체 어디 있어?",
    "note": "biztos = 확실한",
    "tags": [],
@@ -310,8 +305,8 @@
     ],
     [
      "bele",
-     "bél",
-     "벨"
+     "bele",
+     "벨레"
     ],
     [
      "együtt",
@@ -352,8 +347,8 @@
     ],
     [
      "egyiken",
-     "egyike",
-     ""
+     "egyik",
+     "에직"
     ],
     [
      "nevem",
@@ -383,19 +378,14 @@
      "렉겔"
     ],
     [
-     "kinek",
-     "ki",
-     "키"
-    ],
-    [
      "joghurtját",
      "joghurt",
      ""
     ],
     [
      "ettem",
-     "esz",
-     ""
+     "eszik",
+     "에씩"
     ]
    ]
   },

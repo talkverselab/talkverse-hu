@@ -134,8 +134,8 @@
     ],
     [
      "jegyet",
-     "jegye",
-     ""
+     "jegy",
+     "예지"
     ],
     [
      "kérek",
@@ -148,7 +148,7 @@
    "num": 5,
    "speaker": "C",
    "hu": "Ezerkétszáz forint, de csak pontos összeggel.",
-   "rd": "에제르케트싸즈 포린트, 데 척 폰토시 외쎅겔.",
+   "rd": "에제르케짜즈 포린트, 데 척 폰토시 외쎅겔.",
    "ko": "1200포린트인데, 딱 맞는 금액으로만요.",
    "note": "pontos összeg = 정확한 금액",
    "tags": [],

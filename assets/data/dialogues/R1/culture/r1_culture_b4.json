@@ -49,13 +49,13 @@
     ],
     [
      "ételed",
-     "ételed",
-     ""
+     "étel",
+     "에텔"
     ],
     [
      "kedvesem",
-     "kedvesem",
-     ""
+     "kedves",
+     "케드베시"
     ]
    ]
   },
@@ -154,7 +154,7 @@
    "num": 5,
    "speaker": "A",
    "hu": "Kenyeret hozok. Vagy inkább rizst?",
-   "rd": "케네레트 호족. 버지 인카브 리지트?",
+   "rd": "케녜레트 호족. 버지 인카브 리지트?",
    "ko": "빵 가져갈게요. 아니면 밥이 나을까?",
    "note": "inkább = 차라리",
    "tags": [],
@@ -162,8 +162,8 @@
    "lemmas": [
     [
      "Kenyeret",
-     "kenyere",
-     ""
+     "kenyér",
+     "케녜르"
     ],
     [
      "hozok",
@@ -252,13 +252,13 @@
    "lemmas": [
     [
      "pörkölt",
-     "pörköl",
-     ""
+     "pörkölt",
+     "푀르쾰트"
     ],
     [
      "kedvesem",
-     "kedvesem",
-     ""
+     "kedves",
+     "케드베시"
     ],
     [
      "gulyás",
@@ -272,8 +272,8 @@
     ],
     [
      "kanállal",
-     "kanáll",
-     ""
+     "kanál",
+     "커날"
     ],
     [
      "esszük",

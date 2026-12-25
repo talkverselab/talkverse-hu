@@ -52,8 +52,8 @@
     ],
     [
      "hozhatok",
-     "hozhat",
-     ""
+     "hoz",
+     "호즈"
     ]
    ]
   },
@@ -85,7 +85,7 @@
    "num": 3,
    "speaker": "B",
    "hu": "Nagy adag vagy kicsi? Kenyeret is kér hozzá?",
-   "rd": "너지 어덕 버지 키치? 케네레트 이시 케르 호자?",
+   "rd": "너지 어덕 버지 키치? 케녜레트 이시 케르 호자?",
    "ko": "큰 거요, 작은 거요? 빵도 드릴까요?",
    "note": "adag = 1인분",
    "tags": [],
@@ -134,7 +134,7 @@
    "num": 5,
    "speaker": "B",
    "hu": "Nagy adag kenyérrel. Inni is kér valamit?",
-   "rd": "너지 어덕 케네렐. 인니 이시 케르 벌러미트?",
+   "rd": "너지 어덕 케녜렐. 인니 이시 케르 벌러미트?",
    "ko": "큰 걸로 빵이랑요. 마실 것도 드릴까요?",
    "note": "inni = 마시다",
    "tags": [],

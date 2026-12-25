@@ -48,8 +48,8 @@
     ],
     [
      "vegyek",
-     "vesz",
-     "베쓰"
+     "felvesz",
+     "펠베쓰"
     ],
     [
      "fel",
@@ -217,7 +217,7 @@
    "num": 7,
    "speaker": "B",
    "hu": "Amúgy a kék pulóver jó. Múlt héten is tetszett. 🙈",
-   "rd": "어무지 어 켁 풀로베르 요. 물트 헤텐 이시 테트쎄트. 🙈",
+   "rd": "어무지 어 켁 풀로베르 요. 물트 헤텐 이시 테쩨트. 🙈",
    "ko": "그나저나 파란 스웨터 좋아. 지난주에도 마음에 들었어. 🙈",
    "note": "tetszett = 마음에 들었다",
    "tags": [],
@@ -254,7 +254,7 @@
     [
      "tetszett",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   }

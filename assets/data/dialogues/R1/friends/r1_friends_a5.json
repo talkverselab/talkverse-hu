@@ -32,7 +32,7 @@
    "num": 1,
    "speaker": "B",
    "hu": "Na? Nem látsz rajtam valamit?",
-   "rd": "너? 넴 라트쓰 러이텀 벌러미트?",
+   "rd": "너? 넴 라츠 러이텀 벌러미트?",
    "ko": "어때? 나한테 뭐 안 보여?",
    "note": "látsz = 보인다",
    "tags": [
@@ -132,8 +132,8 @@
    "lemmas": [
     [
      "hajam",
-     "hajam",
-     ""
+     "haj",
+     "허이"
     ],
     [
      "levágattam",
@@ -170,11 +170,6 @@
      "jól",
      "jól",
      "욜"
-    ],
-    [
-     "áll",
-     "áll",
-     "알"
     ]
    ]
   },

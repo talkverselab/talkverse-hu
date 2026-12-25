@@ -145,8 +145,8 @@
    "lemmas": [
     [
      "Felírtam",
-     "felírt",
-     ""
+     "felír",
+     "펠리르"
     ],
     [
      "magamnak",
@@ -155,8 +155,8 @@
     ],
     [
      "akartam",
-     "akart",
-     ""
+     "akar",
+     "어커르"
     ],
     [
      "elfelejteni",
@@ -251,7 +251,7 @@
    "num": 9,
    "speaker": "A",
    "hu": "Bontsd ki! Remélem, tetszik.",
-   "rd": "본트슈드 키! 레멜렘, 테트씩.",
+   "rd": "본트슈드 키! 레멜렘, 테찍.",
    "ko": "풀어 봐! 마음에 들면 좋겠어.",
    "note": "remélem, tetszik = 마음에 들면 좋겠어",
    "tags": [
@@ -271,7 +271,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },

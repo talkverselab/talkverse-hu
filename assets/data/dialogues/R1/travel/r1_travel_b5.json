@@ -63,8 +63,8 @@
     ],
     [
      "jegyet",
-     "jegye",
-     ""
+     "jegy",
+     "예지"
     ],
     [
      "gyakorolj",
@@ -111,7 +111,7 @@
    "num": 3,
    "speaker": "C",
    "hu": "Szekrénnyel vagy kabinnal?",
-   "rd": "쎅레넬 버지 커빈널?",
+   "rd": "쎅레녤 버지 커빈널?",
    "ko": "사물함으로요, 개인 탈의실로요?",
    "note": "kabin = 개인 탈의실",
    "tags": [
@@ -194,7 +194,7 @@
    "num": 6,
    "speaker": "A",
    "hu": "Két szekrényes jegyet, legyen szíves. Kártyával lehet?",
-   "rd": "케트 쎅레네시 예제트, 레젠 씨베시. 카르탸벌 레헤트?",
+   "rd": "케트 쎅레녜시 예제트, 레젠 씨베시. 카르탸벌 레헤트?",
    "ko": "사물함 표 두 장 주세요. 카드 돼요?",
    "note": "lehet = 가능하다",
    "tags": [
@@ -204,13 +204,13 @@
    "lemmas": [
     [
      "szekrényes",
-     "szekrény",
-     ""
+     "szekrényes",
+     "쎅레녜시"
     ],
     [
      "jegyet",
-     "jegye",
-     ""
+     "jegy",
+     "예지"
     ],
     [
      "legyen",
@@ -280,8 +280,8 @@
     ],
     [
      "fürdőruhám",
-     "fürdő",
-     ""
+     "fürdőruha",
+     "퓌르되루허"
     ],
     [
      "otthon",

@@ -31,7 +31,7 @@
    "num": 1,
    "speaker": "B",
    "hu": "Jó reggelt! Üdvözlünk a csapatban. Könnyen megtaláltad?",
-   "rd": "요 렉겔트! 위드뵈즐륀크 어 처퍼트번. 쾨넨 멕털랄터드?",
+   "rd": "요 렉겔트! 위드뵈즐륀크 어 처퍼트번. 쾨녠 멕털랄터드?",
    "ko": "좋은 아침! 팀에 오신 걸 환영해요. 잘 찾아오셨어요?",
    "note": "megtalál = 찾아오다",
    "tags": [],
@@ -128,8 +128,8 @@
     ],
     [
      "asztalod",
-     "asztalod",
-     ""
+     "asztal",
+     "어쓰털"
     ],
     [
      "ablak",
@@ -167,11 +167,6 @@
      "jelszót",
      "jelszó",
      ""
-    ],
-    [
-     "kitől",
-     "ki",
-     "키"
     ],
     [
      "kapom",
@@ -239,8 +234,8 @@
     ],
     [
      "szoktak",
-     "szokik",
-     "서키크"
+     "szokott",
+     "쏘코트"
     ],
     [
      "itt",
@@ -379,8 +374,8 @@
    "lemmas": [
     [
      "Rendben",
-     "rend",
-     "렌드"
+     "rendben",
+     "렌드벤"
     ],
     [
      "örülök",
@@ -536,8 +531,8 @@
     ],
     [
      "szívesen",
-     "szíves",
-     "시베시"
+     "szívesen",
+     "씨베센"
     ],
     [
      "kösz",

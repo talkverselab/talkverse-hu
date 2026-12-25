@@ -192,7 +192,7 @@
    "num": 5,
    "speaker": "B",
    "hu": "A nagyba. Kártyával fizetsz, kapsz egy cetlit a kóddal.",
-   "rd": "어 너지버. 카르탸벌 피제트쓰, 커프쓰 에지 체틀리트 어 코덜.",
+   "rd": "어 너지버. 카르탸벌 피제츠, 커프쓰 에지 체틀리트 어 코덜.",
    "ko": "큰 데에. 카드로 내면 코드 적힌 쪽지 받아.",
    "note": "cetli = 쪽지",
    "tags": [],
@@ -491,8 +491,8 @@
    "lemmas": [
     [
      "Rendben",
-     "rend",
-     "렌드"
+     "rendben",
+     "렌드벤"
     ],
     [
      "fizetés",

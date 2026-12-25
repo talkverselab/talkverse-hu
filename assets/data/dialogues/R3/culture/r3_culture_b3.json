@@ -285,8 +285,8 @@
    "lemmas": [
     [
      "Szívesen",
-     "szíves",
-     "시베시"
+     "szívesen",
+     "씨베센"
     ],
     [
      "éltessen",
@@ -353,8 +353,8 @@
     ],
     [
      "akartam",
-     "akart",
-     ""
+     "akar",
+     "어커르"
     ],
     [
      "mondani",
@@ -380,8 +380,8 @@
     ],
     [
      "késő",
-     "késik",
-     "케시크"
+     "késő",
+     "케쇠"
     ],
     [
      "már",
@@ -494,7 +494,7 @@
    "num": 16,
    "speaker": "B",
    "hu": "Ma már kétszer. Holnapra megtanulja, apa.",
-   "rd": "머 마르 케트쎄르. 홀너프러 멕터눌여, 어퍼.",
+   "rd": "머 마르 케쩨르. 홀너프러 멕터눌여, 어퍼.",
    "ko": "오늘만 벌써 두 번. 내일이면 배울 거야, 아빠.",
    "note": "holnapra = 내일까지",
    "tags": [],
@@ -513,7 +513,7 @@
     [
      "kétszer",
      "kétszer",
-     "케트쎄르"
+     "케쩨르"
     ],
     [
      "megtanulja",

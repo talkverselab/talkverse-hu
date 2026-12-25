@@ -71,8 +71,8 @@
     ],
     [
      "érnek",
-     "érik",
-     "에릭"
+     "ráér",
+     "라에르"
     ]
    ]
   },
@@ -107,7 +107,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "Hétfő délelőtt nyelvórám van. Mit szól a keddhez?",
-   "rd": "헤트푀 델렐뢰트 넬보람 번. 미트 쏠 어 케드헤즈?",
+   "rd": "헤트푀 델렐뢰트 녤보람 번. 미트 쏠 어 케드헤즈?",
    "ko": "월요일 오전은 어학 수업 있어요. 화요일은 어때요?",
    "note": "Mit szól hozzá? = 어떻게 생각하세요?",
    "tags": [],
@@ -125,8 +125,8 @@
     ],
     [
      "nyelvórám",
-     "nyelv",
-     ""
+     "nyelvóra",
+     "녤보러"
     ],
     [
      "van",
@@ -206,8 +206,8 @@
     ],
     [
      "háromkor",
-     "háromkor",
-     ""
+     "három",
+     "하롬"
     ],
     [
      "kevesebb",
@@ -238,8 +238,8 @@
     ],
     [
      "háromkor",
-     "háromkor",
-     ""
+     "három",
+     "하롬"
     ],
     [
      "fogorvoshoz",
@@ -248,8 +248,8 @@
     ],
     [
      "megyek",
-     "megye",
-     "메예"
+     "megy",
+     "메지"
     ]
    ]
   },
@@ -287,8 +287,8 @@
     ],
     [
      "érsz",
-     "ér",
-     "에르"
+     "ráér",
+     "라에르"
     ],
     [
      "egyáltalán",
@@ -436,7 +436,7 @@
    "num": 13,
    "speaker": "A",
    "hu": "Várjatok, csütörtök négykor van a nyelvvizsgám! Teljesen elfelejtettem.",
-   "rd": "바르여톡, 취퇴르퇵 네지코르 번 어 넬비지감! 텔예센 엘펠레이테뗌.",
+   "rd": "바르여톡, 취퇴르퇵 네지코르 번 어 녤비지감! 텔예센 엘펠레이테뗌.",
    "ko": "잠깐요, 목요일 네 시에 어학 시험 있어요! 완전 까먹었어요.",
    "note": "elfelejtettem = 잊어버렸다",
    "tags": [],
@@ -454,8 +454,8 @@
     ],
     [
      "négykor",
-     "négykor",
-     ""
+     "négy",
+     "네지"
     ],
     [
      "van",
@@ -469,8 +469,8 @@
     ],
     [
      "elfelejtettem",
-     "elfelejtett",
-     ""
+     "elfelejt",
+     "엘펠레이트"
     ]
    ]
   },

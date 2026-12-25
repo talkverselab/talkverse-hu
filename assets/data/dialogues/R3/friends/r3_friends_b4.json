@@ -126,16 +126,6 @@
      "Hello",
      "hello",
      "헬로"
-    ],
-    [
-     "can",
-     "can",
-     ""
-    ],
-    [
-     "get",
-     "get",
-     ""
     ]
    ]
   },
@@ -163,8 +153,8 @@
     ],
     [
      "tejeskávét",
-     "tejes",
-     ""
+     "tejeskávé",
+     "테예슈카베"
     ],
     [
      "kérek",
@@ -173,8 +163,8 @@
     ],
     [
      "zabtejjel",
-     "zab",
-     ""
+     "zabtej",
+     "저브테이"
     ]
    ]
   },
@@ -194,23 +184,8 @@
      ""
     ],
     [
-     "large",
-     "large",
-     ""
-    ],
-    [
-     "oat",
-     "oat",
-     ""
-    ],
-    [
      "latte",
      "latte",
-     ""
-    ],
-    [
-     "else",
-     "else",
      ""
     ]
    ]
@@ -337,8 +312,8 @@
    "lemmas": [
     [
      "Kártyával",
-     "kár",
-     "카르"
+     "kártya",
+     "카르텨"
     ],
     [
      "tessék",
@@ -452,8 +427,8 @@
    "lemmas": [
     [
      "Szóval",
-     "szó",
-     "쏘"
+     "szóval",
+     "쏘벌"
     ],
     [
      "gyakoroltál",
@@ -506,8 +481,8 @@
    "lemmas": [
     [
      "Rendben",
-     "rend",
-     "렌드"
+     "rendben",
+     "렌드벤"
     ],
     [
      "akkor",

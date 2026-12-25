@@ -75,8 +75,8 @@
     ],
     [
      "fent",
-     "fen",
-     ""
+     "fent",
+     "펜트"
     ],
     [
      "alszol",
@@ -103,8 +103,8 @@
     ],
     [
      "nélküled",
-     "nélküle",
-     ""
+     "nélkül",
+     "넬퀼"
     ],
     [
      "csendes",
@@ -177,13 +177,13 @@
     ],
     [
      "egyedül",
-     "egyed",
-     "에제드"
+     "egyedül",
+     "에제뒬"
     ],
     [
      "lenni",
-     "lesz",
-     "레쓰"
+     "van",
+     "번"
     ]
    ]
   },
@@ -218,8 +218,8 @@
     ],
     [
      "csend",
-     "csen",
-     "첸"
+     "csend",
+     "첸드"
     ]
    ]
   },
@@ -302,7 +302,7 @@
    "num": 10,
    "speaker": "B",
    "hu": "Az enyém is. Látod, mennyire hasonlítunk.",
-   "rd": "어즈 에넴 이시. 라토드, 메니레 허숀리툰크.",
+   "rd": "어즈 에녬 이시. 라토드, 메니레 허숀리툰크.",
    "ko": "내 것도. 봐, 우리 얼마나 닮았는지.",
    "note": "mennyire hasonlítunk = 우리가 얼마나 닮았는지",
    "tags": [],

@@ -198,11 +198,6 @@
      "바르"
     ],
     [
-     "ki",
-     "ki",
-     "키"
-    ],
-    [
      "csávó",
      "csávó",
      ""
@@ -226,8 +221,8 @@
    "lemmas": [
     [
      "nagybátyja",
-     "nagybáty",
-     ""
+     "nagybátya",
+     "너지바텨"
     ],
     [
      "hazudik",
@@ -307,8 +302,8 @@
     ],
     [
      "szóval",
-     "szó",
-     "쏘"
+     "szóval",
+     "쏘벌"
     ],
     [
      "tudja",
@@ -370,7 +365,7 @@
    "num": 12,
    "speaker": "A",
    "hu": "Nem az egészet. Csak a lényeget. 😄",
-   "rd": "넴 어즈 에게쎄트. 척 어 레네게트. 😄",
+   "rd": "넴 어즈 에게쎄트. 척 어 레녜게트. 😄",
    "ko": "다는 아니고. 핵심만. 😄",
    "note": "lényeg = 핵심",
    "tags": [],
@@ -383,8 +378,8 @@
     ],
     [
      "lényeget",
-     "lényege",
-     ""
+     "lényeg",
+     "레녝"
     ]
    ]
   },

@@ -121,7 +121,7 @@
    "num": 6,
    "speaker": "B",
    "hu": "Engem tegezhetsz, a barátod vagyok. De az idősebbeket magázzuk.",
-   "rd": "엔겜 테게즈헤트쓰, 어 버라토드 버죡. 데 어즈 이되세베케트 머가죽.",
+   "rd": "엔겜 테게즈헤츠, 어 버라토드 버죡. 데 어즈 이되세베케트 머가죽.",
    "ko": "나한테는 말 놓아도 돼, 친구니까. 하지만 나이 많은 분들께는 높여서 말해.",
    "note": "tegez = 말을 놓다(te), magáz = 높여 말하다(maga·ön).",
    "tags": [],
@@ -154,7 +154,7 @@
    "num": 8,
    "speaker": "B",
    "hu": "„Csókolom! Hogy tetszik lenni?”",
-   "rd": "„초콜롬! 호지 테트씩 렌니?”",
+   "rd": "„초콜롬! 호지 테찍 렌니?”",
    "ko": "「Csókolom! Hogy tetszik lenni?」",
    "note": "tetszik + 동사 원형 = 어르신께 쓰는 다정한 높임. Hogy tetszik lenni? = 어떻게 지내세요?",
    "tags": [],
@@ -163,7 +163,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -171,7 +171,7 @@
    "num": 9,
    "speaker": "A",
    "hu": "Csókolom, Marika néni! Hogy tetszik lenni?",
-   "rd": "초콜롬, 머리커 네니! 호지 테트씩 렌니?",
+   "rd": "초콜롬, 머리커 네니! 호지 테찍 렌니?",
    "ko": "안녕하세요, 머리커 할머니! 어떻게 지내세요?",
    "tags": [],
    "emotion": "neutral",
@@ -179,7 +179,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -242,7 +242,7 @@
    "num": 13,
    "speaker": "A",
    "hu": "Dávid, tetszik kérni pogácsát?",
-   "rd": "다비드, 테트씩 케르니 포가차트?",
+   "rd": "다비드, 테찍 케르니 포가차트?",
    "ko": "다비드, 포가처 드시겠어요?",
    "note": "Tetszik kérni …? = 어르신께 「…드시겠어요?」. 친구에게는 Kérsz pogácsát? 이라고 한다.",
    "tags": [],
@@ -251,7 +251,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -259,7 +259,7 @@
    "num": 14,
    "speaker": "B",
    "hu": "Nekem ne mondd, hogy „tetszik”! Huszonöt éves vagyok, nem nyolcvan!",
-   "rd": "네켐 네 몬드, 호지 „테트씩”! 후쏘뇌트 에베시 버죡, 넴 뇰츠번!",
+   "rd": "네켐 네 몬드, 호지 „테찍”! 후쏘뇌트 에베시 버죡, 넴 뇰츠번!",
    "ko": "나한테 「tetszik」 쓰지 마! 나 스물다섯 살이야, 여든이 아니라!",
    "note": "…éves vagyok = 나는 …살이다.",
    "tags": [],
@@ -268,7 +268,7 @@
     [
      "tetszik",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ],
     [
      "éves",

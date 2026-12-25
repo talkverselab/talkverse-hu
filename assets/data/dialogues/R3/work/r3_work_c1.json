@@ -52,8 +52,8 @@
     ],
     [
      "nyolckor",
-     "nyolckor",
-     ""
+     "nyolc",
+     "뇰츠"
     ],
     [
      "lesz",
@@ -146,8 +146,8 @@
     ],
     [
      "nyolckor",
-     "nyolckor",
-     ""
+     "nyolc",
+     "뇰츠"
     ],
     [
      "még",
@@ -180,8 +180,8 @@
     ],
     [
      "írtad",
-     "írt",
-     ""
+     "ír",
+     "이르"
     ],
     [
      "csoportba",
@@ -243,8 +243,8 @@
     ],
     [
      "igazgató",
-     "igazgat",
-     "이거즈거트"
+     "igazgató",
+     "이거즈거토"
     ]
    ]
   },
@@ -293,8 +293,8 @@
     ],
     [
      "késő",
-     "késik",
-     "케시크"
+     "késő",
+     "케쇠"
     ],
     [
      "gyorsan",
@@ -337,8 +337,8 @@
     ],
     [
      "írtam",
-     "írt",
-     ""
+     "ír",
+     "이르"
     ],
     [
      "leszek",
@@ -388,8 +388,8 @@
     ],
     [
      "nyolckor",
-     "nyolckor",
-     ""
+     "nyolc",
+     "뇰츠"
     ],
     [
      "őszintén",
@@ -410,11 +410,6 @@
    "emotion": "cheerful",
    "ui": "bubble",
    "lemmas": [
-    [
-     "Ki",
-     "ki",
-     "키"
-    ],
     [
      "akar",
      "akar",
@@ -451,8 +446,8 @@
     ],
     [
      "hatan",
-     "hatan",
-     ""
+     "hat",
+     "허트"
     ]
    ]
   },
@@ -505,8 +500,8 @@
    "lemmas": [
     [
      "hősünk",
-     "hősünk",
-     ""
+     "hős",
+     "회시"
     ],
     [
      "ide",
@@ -515,8 +510,8 @@
     ],
     [
      "panaszkodj",
-     "panasz",
-     ""
+     "panaszkodik",
+     "퍼너쓰코딕"
     ]
    ]
   }

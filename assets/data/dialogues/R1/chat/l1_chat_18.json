@@ -84,7 +84,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "Sikerült magyarul megvennem a kenyeret a pékségben.",
-   "rd": "시케륄트 머져룰 멕벤넴 어 케네레트 어 펙섹벤.",
+   "rd": "시케륄트 머져룰 멕벤넴 어 케녜레트 어 펙섹벤.",
    "ko": "빵집에서 헝가리어로 빵 사는 데 성공했어.",
    "note": "sikerült magyarul = 헝가리어로 해냈어",
    "tags": [],
@@ -107,8 +107,8 @@
     ],
     [
      "kenyeret",
-     "kenyere",
-     ""
+     "kenyér",
+     "케녜르"
     ],
     [
      "pékségben",
@@ -216,8 +216,8 @@
     ],
     [
      "nélküled",
-     "nélküle",
-     ""
+     "nélkül",
+     "넬퀼"
     ],
     [
      "ment",

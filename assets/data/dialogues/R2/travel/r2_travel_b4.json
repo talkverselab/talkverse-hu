@@ -33,7 +33,7 @@
    "num": 1,
    "speaker": "B",
    "hu": "Elnézést, azt hiszem, ez a negyvenkettes az enyém.",
-   "rd": "엘네제슈트, 어즈트 히쎔, 에즈 어 네지벤케떼시 어즈 에넴.",
+   "rd": "엘네제슈트, 어즈트 히쎔, 에즈 어 네지벤케떼시 어즈 에녬.",
    "ko": "실례합니다, 제 생각엔 이 42번이 제 자리인데요.",
    "note": "enyém = 내 것",
    "tags": [
@@ -54,8 +54,8 @@
     ],
     [
      "negyvenkettes",
-     "negyven",
-     ""
+     "negyvenkettes",
+     "네지벤케떼시"
     ]
    ]
   },
@@ -86,8 +86,8 @@
     ],
     [
      "szám",
-     "száj",
-     "사이"
+     "szám",
+     "쌈"
     ],
     [
      "van",
@@ -123,8 +123,8 @@
     ],
     [
      "utazom",
-     "utazom",
-     ""
+     "utazik",
+     "우터직"
     ]
    ]
   },
@@ -155,8 +155,8 @@
     ],
     [
      "negyvenkettes",
-     "negyven",
-     ""
+     "negyvenkettes",
+     "네지벤케떼시"
     ],
     [
      "hely",
@@ -234,11 +234,6 @@
    "tags": [],
    "emotion": "polite",
    "lemmas": [
-    [
-     "tart",
-     "tart",
-     "터르트"
-    ],
     [
      "vonata",
      "vonata",
@@ -376,8 +371,8 @@
    "lemmas": [
     [
      "Szívesen",
-     "szíves",
-     "시베시"
+     "szívesen",
+     "씨베센"
     ],
     [
      "kalauz",

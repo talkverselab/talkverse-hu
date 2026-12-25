@@ -33,7 +33,7 @@
    "num": 1,
    "speaker": "A",
    "hu": "Te milyen zenét szeretsz?",
-   "rd": "테 미옌 제네트 쎄레트쓰?",
+   "rd": "테 미옌 제네트 쎄레츠?",
    "ko": "넌 어떤 음악 좋아해?",
    "note": "milyen zenét szeretsz = 어떤 음악 좋아해",
    "tags": [
@@ -165,8 +165,8 @@
     ],
     [
      "gondoltam",
-     "gondolt",
-     ""
+     "gondol",
+     "곤돌"
     ],
     [
      "volna",
@@ -179,7 +179,7 @@
    "num": 6,
    "speaker": "B",
    "hu": "És te? Szerintem valami hangosat szeretsz.",
-   "rd": "에시 테? 쎄린템 벌러미 헌고셔트 쎄레트쓰.",
+   "rd": "에시 테? 쎄린템 벌러미 헌고셔트 쎄레츠.",
    "ko": "너는? 내 생각엔 뭔가 시끄러운 걸 좋아할 것 같아.",
    "note": "szerintem = 내 생각엔",
    "tags": [],
@@ -209,8 +209,8 @@
    "lemmas": [
     [
      "Eltaláltad",
-     "eltalált",
-     ""
+     "eltalál",
+     "엘털랄"
     ],
     [
      "hangosabb",
@@ -322,8 +322,8 @@
    "lemmas": [
     [
      "közben",
-     "köz",
-     "쾨즈"
+     "közben",
+     "쾨즈벤"
     ],
     [
      "kicsit",

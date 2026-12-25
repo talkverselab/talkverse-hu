@@ -188,11 +188,6 @@
      "투드"
     ],
     [
-     "kinek",
-     "ki",
-     "키"
-    ],
-    [
      "van",
      "van",
      "번"
@@ -277,8 +272,8 @@
     ],
     [
      "megismerhetem",
-     "megismerhet",
-     ""
+     "megismer",
+     "메기슈메르"
     ]
    ]
   },
@@ -382,8 +377,8 @@
     ],
     [
      "megismerhetem",
-     "megismerhet",
-     ""
+     "megismer",
+     "메기슈메르"
     ]
    ]
   },
@@ -460,11 +455,6 @@
      "이되시"
     ],
     [
-     "jár",
-     "jár",
-     "야르"
-    ],
-    [
      "elég",
      "elég",
      "엘렉"
@@ -514,7 +504,7 @@
    "num": 16,
    "speaker": "D",
    "hu": "Az enyém csak júniusban lesz. De köszi!",
-   "rd": "어즈 에넴 척 유니우슈번 레쓰. 데 쾨씨!",
+   "rd": "어즈 에녬 척 유니우슈번 레쓰. 데 쾨씨!",
    "ko": "내 건 6월에야. 그래도 고마워!",
    "note": "júniusban = 6월에",
    "tags": [],

@@ -73,7 +73,7 @@
    "num": 2,
    "speaker": "A",
    "hu": "Tényleg szép. Anyukámnak tetszene.",
-   "rd": "테닐렉 쎄프. 어뉴캄넉 테트쎄네.",
+   "rd": "테닐렉 쎄프. 어뉴캄넉 테쩨네.",
    "ko": "진짜 예쁘다. 엄마가 좋아할 거야.",
    "note": "tetszene = 좋아할 것 같다",
    "tags": [],
@@ -92,7 +92,7 @@
     [
      "tetszene",
      "tetszik",
-     "테트씨크"
+     "테찍"
     ]
    ]
   },
@@ -188,7 +188,7 @@
    "num": 6,
    "speaker": "A",
    "hu": "Hétszáz? Az olcsó, tessék!",
-   "rd": "헤트싸즈? 어즈 올초, 테쎅!",
+   "rd": "헤짜즈? 어즈 올초, 테쎅!",
    "ko": "700요? 싸네요, 여기요!",
    "note": "hétszáz = 700",
    "tags": [],
@@ -225,7 +225,7 @@
    "num": 7,
    "speaker": "C",
    "hu": "Nem hétszáz, kedves. Hétezer.",
-   "rd": "넴 헤트싸즈, 케드베시. 헤테제르.",
+   "rd": "넴 헤짜즈, 케드베시. 헤테제르.",
    "ko": "700 아니에요, 손님. 7천이요.",
    "note": "hétezer = 7000",
    "tags": [],

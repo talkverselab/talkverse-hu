@@ -73,8 +73,8 @@
     ],
     [
      "percet",
-     "perce",
-     ""
+     "perc",
+     "페르츠"
     ],
     [
      "számoltam",
@@ -101,8 +101,8 @@
     ],
     [
      "borzasztó",
-     "borzaszt",
-     ""
+     "borzasztó",
+     "보르저쓰토"
     ],
     [
      "vagyok",
@@ -144,8 +144,8 @@
     ],
     [
      "percet",
-     "perce",
-     ""
+     "perc",
+     "페르츠"
     ]
    ]
   },
@@ -182,8 +182,8 @@
     ],
     [
      "idáig",
-     "ida",
-     ""
+     "idáig",
+     "이다익"
     ]
    ]
   },
@@ -191,7 +191,7 @@
    "num": 6,
    "speaker": "B",
    "hu": "Látszik. Egész vörös az arcod.",
-   "rd": "라트씩. 에게쓰 뵈뢰시 어즈 어르초드.",
+   "rd": "라찍. 에게쓰 뵈뢰시 어즈 어르초드.",
    "ko": "그래 보여. 얼굴이 온통 빨개.",
    "note": "vörös az arcod = 얼굴이 빨개",
    "tags": [],
@@ -199,7 +199,7 @@
     [
      "Látszik",
      "látszik",
-     "랏직"
+     "라찍"
     ],
     [
      "vörös",
@@ -273,8 +273,8 @@
    "lemmas": [
     [
      "közben",
-     "köz",
-     "쾨즈"
+     "közben",
+     "쾨즈벤"
     ],
     [
      "mosolyogsz",

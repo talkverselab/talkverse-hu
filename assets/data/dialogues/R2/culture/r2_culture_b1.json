@@ -33,7 +33,7 @@
    "num": 1,
    "speaker": "B",
    "hu": "Ez a nyelvcsere-est. Itt mindenki gyakorol.",
-   "rd": "에즈 어 넬브체레-에슈트. 이트 민덴키 져코롤.",
+   "rd": "에즈 어 녤브체레-에슈트. 이트 민덴키 져코롤.",
    "ko": "여기가 언어교환 모임이야. 여기선 다들 연습해.",
    "note": "nyelvcsere = 언어교환",
    "tags": [],
@@ -41,13 +41,13 @@
    "lemmas": [
     [
      "nyelvcsere",
-     "nyelv",
-     ""
+     "nyelvcsere",
+     "녤브체레"
     ],
     [
      "est",
-     "1-es",
-     ""
+     "est",
+     "에슈트"
     ],
     [
      "gyakorol",
@@ -163,8 +163,8 @@
     ],
     [
      "megismerhetem",
-     "megismerhet",
-     ""
+     "megismer",
+     "메기슈메르"
     ]
    ]
   },
@@ -326,8 +326,8 @@
     ],
     [
      "kutyáját",
-     "kutyája",
-     ""
+     "kutya",
+     "쿠텨"
     ],
     [
      "magáztam",
