@@ -32,19 +32,14 @@
   {
    "num": 1,
    "speaker": "A",
-   "hu": "Réka, menjünk el valahova nyáron!",
-   "rd": "레커, 멘윈크 엘 벌러호버 냐론!",
-   "ko": "레카, 여름에 어디 가자!",
+   "hu": "Anna, menjünk el valahova nyáron!",
+   "rd": "언너, 멘윈크 엘 벌러호버 냐론!",
+   "ko": "안나, 여름에 어디 가자!",
    "note": "menjünk el valahova = 어디 가자",
    "tags": [
     "expr:menjünk el valahova"
    ],
    "lemmas": [
-    [
-     "Réka",
-     "réka",
-     ""
-    ],
     [
      "menjünk",
      "megy",

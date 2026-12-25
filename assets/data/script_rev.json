@@ -126,7 +126,7 @@
 "dialogues/R2/love/l2_love_03.json": "0b9a516c6238",
 "dialogues/R2/love/l2_love_04.json": "5d620da839d7",
 "dialogues/R2/love/l2_love_05.json": "bd22c93a73a4",
-"dialogues/R2/love/l2_love_06.json": "e36382a570eb",
+"dialogues/R2/love/l2_love_06.json": "f50cf4aefce2",
 "dialogues/R2/love/l2_love_07.json": "110fc63546f2",
 "dialogues/R2/love/l2_love_08.json": "770f2de4fbe3",
 "dialogues/R2/love/l2_love_09.json": "f97f906c48df",
@@ -149,7 +149,7 @@
 "dialogues/R2/love/l2_love_26.json": "1581c46cd277",
 "dialogues/R2/love/l2_love_27.json": "e62193026281",
 "dialogues/R2/love/l2_love_28.json": "b8752eae2767",
-"dialogues/R2/love/l2_love_29.json": "6b8e427a7f77",
+"dialogues/R2/love/l2_love_29.json": "7974aa1277b1",
 "dialogues/R2/love/l2_love_30.json": "92d8b2cca2fb",
 "dialogues/R2/love/r2_love_b1.json": "1cd9ca60bd61",
 "dialogues/R2/love/r2_love_b2.json": "78018c82b6b4",
@@ -237,5 +237,5 @@
 "sentences/hu_l0_bundles.json": "067248d10ab0",
 "sentences/hu_l0_sentences.json": "bec91b1a1a15"
 },
-"rev": 29
+"rev": 30
 }

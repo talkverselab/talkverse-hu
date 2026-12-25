@@ -152,49 +152,28 @@
   {
    "num": 5,
    "speaker": "A",
-   "hu": "Nagyon szeretlek téged enni.",
-   "rd": "너죤 쎄레틀렉 테게드 엔니.",
-   "ko": "나는 너를 먹는 걸 아주 좋아해.",
-   "note": "— = (틀린 문장: enni = 먹다)",
+   "hu": "Zsófi, én nagyon szemetelek.",
+   "rd": "죠피, 엔 너죤 쎄메텔렉.",
+   "ko": "조피, 나는 쓰레기를 엄청 막 버려.",
+   "note": "(틀린 문장: szemetelek = 쓰레기를 함부로 버려)",
    "tags": [],
    "lemmas": [
     [
-     "Nagyon",
+     "nagyon",
      "nagyon",
      "너존"
-    ],
-    [
-     "szeretlek",
-     "szeret",
-     "쎄레트"
-    ],
-    [
-     "enni",
-     "eszik",
-     "에식"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "B",
-   "hu": "Hogy mit szeretsz? Engem enni?",
-   "rd": "호지 미트 쎄레트쓰? 엔겜 엔니?",
-   "ko": "뭘 좋아한다고? 나를 먹는 거?",
-   "note": "mit szeretsz = 뭘 좋아한다고",
+   "hu": "Hogy mit csinálsz? Szemetelsz?",
+   "rd": "호지 미트 치날쓰? 쎄메텔쓰?",
+   "ko": "뭘 한다고? 쓰레기를 막 버린다고?",
+   "note": "mit csinálsz = 뭐 해, 뭘 한다고",
    "tags": [],
-   "lemmas": [
-    [
-     "szeretsz",
-     "szeret",
-     "쎄레트"
-    ],
-    [
-     "enni",
-     "eszik",
-     "에식"
-    ]
-   ]
+   "lemmas": []
   },
   {
    "num": 7,
@@ -335,20 +314,14 @@
   {
    "num": 12,
    "speaker": "B",
-   "hu": "Azt, hogy én is. De azért ne egyél meg!",
-   "rd": "어즈트, 호지 엔 이시. 데 어제르트 네 에젤 멕!",
-   "ko": "나도라고. 근데 나는 먹지 마!",
-   "note": "én is = 나도",
+   "hu": "Azt, hogy én is. De azért ne szemetelj!",
+   "rd": "어즈트, 호지 엔 이시. 데 어제르트 네 쎄메텔이!",
+   "ko": "나도라고. 그래도 쓰레기는 막 버리지 마!",
+   "note": "ne szemetelj = 쓰레기 버리지 마",
    "tags": [
     "expr:én is"
    ],
-   "lemmas": [
-    [
-     "egyél",
-     "eszik",
-     "에식"
-    ]
-   ]
+   "lemmas": []
   }
  ],
  "genders": {
