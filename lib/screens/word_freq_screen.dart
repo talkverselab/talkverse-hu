@@ -256,7 +256,7 @@ class _WordTile extends StatelessWidget {
             if (suffix)
               SizedBox(height: art, child: const Center(child: Icon(Icons.link, size: 20, color: AppColors.beni)))
             else
-              WordArtThumb(word: w.word, rank: conv ? null : w.rank, size: art),
+              WordArtThumb(word: w.word, size: art),
             const SizedBox(height: 4),
             FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: suffix ? AppColors.beni : AppColors.sumi))),
             if (w.ko.isNotEmpty) Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
