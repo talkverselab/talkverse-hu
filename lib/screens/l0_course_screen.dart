@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../core/tr_text.dart';
 
 import '../core/l10n.dart';
@@ -260,7 +261,10 @@ class L0CourseScreen extends StatefulWidget {
   State<L0CourseScreen> createState() => _L0CourseScreenState();
 }
 
-class _L0CourseScreenState extends State<L0CourseScreen> {
+class _L0CourseScreenState extends State<L0CourseScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<L0Item>? _all;
   Set<String> _known = {}, _days = {}, _rev = {};
 

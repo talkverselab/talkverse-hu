@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../core/cliff.dart';
 import '../core/tr_text.dart';
 import '../services/usage.dart';
@@ -29,7 +30,10 @@ class DialogueHomeScreen extends StatefulWidget {
   State<DialogueHomeScreen> createState() => _DialogueHomeScreenState();
 }
 
-class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
+class _DialogueHomeScreenState extends State<DialogueHomeScreen> with ScriptReload {
+  @override
+  void onScript() => setState(() {});
+
   bool _loading = true;
 
   @override
@@ -53,7 +57,7 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
           : ListView(
               padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
               children: [
-                const _TodayCut(),
+                _TodayCut(key: ValueKey(svc.revision.value)),
                 const SizedBox(height: 10),
                 for (final lv in svc.regions)
                   if (svc.count(lv) > 0) ...[
@@ -75,7 +79,7 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
 
 /// 「오늘의 컷」 — 마지막으로 열었던 편(없으면 현재 레벨 첫 편)의 장면 컷 + 읽기 시작(시안 02 홈).
 class _TodayCut extends StatelessWidget {
-  const _TodayCut();
+  const _TodayCut({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -184,8 +188,12 @@ class DialogueListScreen extends StatelessWidget {
   final String topic;
   const DialogueListScreen({super.key, required this.region, required this.topic});
 
+  /// 서버 원고가 늦게 와도 열려 있는 목록이 새것으로 바뀐다.
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _list(context));
+
+  Widget _list(BuildContext context) {
     final list = DialogueService.instance.list(region: region, topic: topic);
     return Scaffold(
       backgroundColor: AppColors.washi,

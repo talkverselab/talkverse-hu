@@ -11,6 +11,7 @@ import 'data/db/app_database.dart';
 import 'data/db/seed_loader.dart';
 import 'data/purchase.dart';
 import 'screens/l0_course_screen.dart' show L0Data;
+import 'screens/l0_map.dart' show L0Place;
 import 'screens/main_screen.dart';
 import 'screens/ui_lang_select_screen.dart';
 import 'screens/sense_course_screen.dart' show SenseCourse;
@@ -82,16 +83,16 @@ Future<bool> _startupWork(AppDatabase db) async {
 
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(일본어앱 빌드 114, 2026-11-18 전달).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
-  // 원고가 뒤늦게 들어와도 읽어 둔 언어감각·L0 문장을 버리고, 화면 문구 묶음도 다시 읽는다(12-03, vi 와 같게).
+  // 원고가 뒤늦게 들어와도 읽어 둔 언어감각·L0·지도를 버리고 번역 묶음을 다시 읽은 뒤, 열려 있는 목록에 알린다(uk 12-25 ⑤).
+  ScriptSync.onChanged = () {
+    SenseCourse.clear();
+    L0Data.clear();
+    L0Place.clear();
+    return UiLang.reload();
+  };
   Future<void> script() async {
-    final work = ScriptSync.instance.refresh().then((changed) async {
-      if (!changed) return;
-      SenseCourse.clear();
-      L0Data.clear();
-      await UiLang.reload();
-    });
     try {
-      await work.timeout(ScriptSync.startupWait);
+      await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
     } catch (_) {}
   }
 

@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../core/tr_text.dart';
 
 import '../core/cliff.dart';
@@ -22,7 +23,10 @@ class WordFreqScreen extends StatefulWidget {
   State<WordFreqScreen> createState() => _WordFreqScreenState();
 }
 
-class _WordFreqScreenState extends State<WordFreqScreen> {
+class _WordFreqScreenState extends State<WordFreqScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<WordEntry> _words = [];
   List<WordEntry> _conv = [];
   bool _loading = true;

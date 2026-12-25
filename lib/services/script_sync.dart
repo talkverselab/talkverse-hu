@@ -110,7 +110,7 @@ class ScriptSync {
   /// 서버 판을 확인하고 바뀐 파일을 받는다. 무엇이든 바뀌었으면 true(읽어 둔 원고를 다시 읽을 것).
   /// 동시에 두 번 불러도 한 번만 돈다(앱 시작 때 기다리는 호출 + 회화를 읽은 뒤의 호출).
   /// 이번 실행에서 서버 목록을 한 번 확인했으면 다시 묻지 않는다.
-  Future<bool> refresh() => _checked ? Future.value(false) : (_running ??= _refresh().whenComplete(() {
+  Future<bool> refresh() => _checked ? Future.value(false) : (_running ??= _refreshAndTell().whenComplete(() {
         _running = null;
         _client?.close(force: true);
         _client = null;
@@ -118,6 +118,23 @@ class ScriptSync {
   bool _checked = false;
   Future<bool>? _running;
   HttpClient? _client;
+
+  /// 새 원고가 들어온 뒤 화면에 알리기 전에 할 일(읽어 둔 것 버리기·번역 묶음 다시 읽기) — embed.dart 가 정한다.
+  static Future<void> Function()? onChanged;
+
+  /// 새 원고가 들어올 때마다 오른다 — 열려 있는 목록 화면이 듣는다(`core/script_reload.dart`).
+  static final ValueNotifier<int> arrived = ValueNotifier(0);
+
+  Future<bool> _refreshAndTell() async {
+    if (!await _refresh()) return false;
+    try {
+      await onChanged?.call();
+    } catch (e) {
+      debugPrint('ScriptSync: 새 원고 알리기 전 일 실패 $e');
+    }
+    arrived.value++;
+    return true;
+  }
 
   Future<bool> _refresh() async {
     await init();

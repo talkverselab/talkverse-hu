@@ -1,3 +1,4 @@
+import '../core/script_reload.dart';
 import '../widgets/leave_guard.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
@@ -23,7 +24,10 @@ class CurriculumScreen extends StatefulWidget {
   State<CurriculumScreen> createState() => _CurriculumScreenState();
 }
 
-class _CurriculumScreenState extends State<CurriculumScreen> {
+class _CurriculumScreenState extends State<CurriculumScreen> with ScriptReload {
+  @override
+  void onScript() => setState(() => _picked.removeWhere((id) => DialogueService.instance.byId(id) == null)); // 고르던 편 가운데 없어진 것은 뺀다
+
   final _svc = CurriculumService.instance;
   bool _loading = true;
   bool _picking = false; // 다이얼로그 고르는 중
@@ -698,7 +702,10 @@ class CurriculumHomeCard extends StatefulWidget {
   State<CurriculumHomeCard> createState() => _CurriculumHomeCardState();
 }
 
-class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
+class _CurriculumHomeCardState extends State<CurriculumHomeCard> with ScriptReload {
+  @override
+  void onScript() => setState(() {});
+
   final _svc = CurriculumService.instance;
   bool _ready = false;
 

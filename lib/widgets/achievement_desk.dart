@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../core/tr_text.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
 
@@ -16,7 +17,10 @@ class AchievementDesk extends StatefulWidget {
   State<AchievementDesk> createState() => _AchievementDeskState();
 }
 
-class _AchievementDeskState extends State<AchievementDesk> {
+class _AchievementDeskState extends State<AchievementDesk> with ScriptReload {
+  @override
+  void onScript() => _reload();
+
   final _a = AchievementService.instance;
 
   @override

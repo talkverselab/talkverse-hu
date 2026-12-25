@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../core/tr_text.dart';
 
 import '../core/l10n.dart';
@@ -17,12 +18,19 @@ class SuffixMapScreen extends StatefulWidget {
   State<SuffixMapScreen> createState() => _SuffixMapScreenState();
 }
 
-class _SuffixMapScreenState extends State<SuffixMapScreen> {
+class _SuffixMapScreenState extends State<SuffixMapScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<String> _sentences = const [];
 
   @override
   void initState() {
     super.initState();
+    _load();
+  }
+
+  void _load() {
     DialogueService.instance.ensureLoaded().then((_) {
       if (!mounted) return;
       setState(() => _sentences = [for (final d in DialogueService.instance.all) for (final t in d.turns) LearnerPrefs.fill(t.tl)]);

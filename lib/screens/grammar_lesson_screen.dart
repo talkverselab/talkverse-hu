@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../core/tr_text.dart';
 import '../services/usage.dart';
 
@@ -69,7 +70,10 @@ class GrammarHubScreen extends StatefulWidget {
   State<GrammarHubScreen> createState() => _GrammarHubScreenState();
 }
 
-class _GrammarHubScreenState extends State<GrammarHubScreen> {
+class _GrammarHubScreenState extends State<GrammarHubScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<GrammarLesson>? _lessons;
 
   bool _locked(int i) => CurriculumService.locked(i < CurriculumService.instance.freeSteps);
@@ -77,6 +81,10 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
   @override
   void initState() {
     super.initState();
+    _load();
+  }
+
+  void _load() {
     CurriculumService.instance.ensureLoaded().then((_) => GrammarLesson.loadAll()).then((l) {
       if (mounted) setState(() => _lessons = l);
     });

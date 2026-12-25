@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../core/tr_text.dart';
 import '../services/usage.dart';
 import '../services/script_sync.dart';
@@ -29,9 +30,15 @@ class SenseCourse {
 
   /// 서버 원고가 새로 들어오면 읽어 둔 것을 버린다 — 새로 올라온 회차가 앱을 다시 켜지 않아도 보이게(12-03, vi 와 같게).
   static void clear() => _cache = null;
-  static Future<Map<String, dynamic>> load() async =>
-      // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
-      _cache ??= prune(json.decode(await ScriptSync.instance.load(_kAsset.substring('assets/data/'.length))) as Map<String, dynamic>);
+  static Future<Map<String, dynamic>> load() async {
+    final c = _cache;
+    if (c != null) return c;
+    final rev = ScriptSync.instance.rev;
+    // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
+    final d = prune(json.decode(await ScriptSync.instance.load(_kAsset.substring('assets/data/'.length))) as Map<String, dynamic>);
+    if (rev == ScriptSync.instance.rev) _cache = d; // 읽는 사이에 새 원고가 왔으면 옛것을 기억하지 않는다
+    return d;
+  }
 
   /// 빈 스텝은 숨긴다(사용자 지시 2026-11-23 — 스텝 10 까지 틀은 두고 내용은 서버 원고로 채움, 「준비 중」으로 보이지 않게).
   /// 회차 = 외울 대화(lines)·설명(points)·영상(video)·다른 메뉴 버튼(open) 중 하나라도 있으면 내용 있음. 회차가 다 빈 급은 급째 숨긴다.
@@ -81,7 +88,10 @@ class SenseCourseScreen extends StatefulWidget {
   State<SenseCourseScreen> createState() => _SenseCourseScreenState();
 }
 
-class _SenseCourseScreenState extends State<SenseCourseScreen> {
+class _SenseCourseScreenState extends State<SenseCourseScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   Map<String, dynamic>? _data;
   Set<String> _done = {};
 

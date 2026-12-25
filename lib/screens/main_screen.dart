@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../core/script_reload.dart';
 import '../services/curriculum_service.dart';
 import '../core/tr_text.dart';
 
@@ -283,7 +284,10 @@ class _TodayMission extends StatefulWidget {
   State<_TodayMission> createState() => _TodayMissionState();
 }
 
-class _TodayMissionState extends State<_TodayMission> {
+class _TodayMissionState extends State<_TodayMission> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   Dialogue? _d;
   bool _resume = false;
 
