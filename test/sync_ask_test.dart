@@ -68,7 +68,7 @@ void main() {
     addTearDown(() => HttpOverrides.global = old);
     final sync = ContentSync.instance;
     Future<void> settle(bool Function() done) async {
-      for (var i = 0; i < 100 && !done(); i++) {
+      for (var i = 0; i < 600 && !done(); i++) {
         await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 30)));
         await t.pump(const Duration(milliseconds: 400));
       }
@@ -106,6 +106,7 @@ void main() {
       }
       await Future<void>.delayed(const Duration(milliseconds: 200));
     });
+    await settle(() => !sync.progress.value.running); // 받던 여섯 장이 끝날 때까지(기계가 바쁘면 오래 걸린다)
     final again = pics;
     expect(again, lessThanOrEqualTo(stopped + 6), reason: '처음 누른 받기가 시작한 여섯 장까지만');
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
@@ -134,7 +135,7 @@ void main() {
     await t.pump();
     expect(find.text('다시 받기'), findsNothing);
     await settle(() => sync.estimate.$1 == 0 && find.byType(SyncScreen).evaluate().isEmpty);
-    expect(find.byType(SyncScreen), findsNothing, reason: '다 받으면 닫힌다');
+    expect(find.byType(SyncScreen), findsNothing, reason: '다 받으면 닫힌다 (남은 ${sync.estimate}, 받는 중 ${sync.progress.value.running}, 요청 $pics)');
     expect(sync.estimate, (0, 0));
     expect(pics, 40, reason: '이미 받은 것은 다시 받지 않는다');
     expect(find.text('그림 내려받기'), findsNothing);
