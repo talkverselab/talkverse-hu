@@ -2,6 +2,7 @@
 // python3 tools/pane_shots.py <UDID> <폴더> integration_test/store_shots_test.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hungarian_universe/screens/starting_screen.dart';
 import 'package:hungarian_universe/embed.dart';
 import 'package:integration_test/integration_test.dart';
 
@@ -27,6 +28,9 @@ void main() {
   testWidgets('store shots', timeout: const Timeout(Duration(minutes: 10)), (t) async {
     await embedInit(standalone: true);
     await t.pumpWidget(embedApp());
+    for (var i = 0; i < 40 && find.byType(StartingScreen).evaluate().isNotEmpty; i++) {
+      await wait(t, 500); // 시작 화면이 지나갈 때까지
+    }
     await wait(t, 3000);
     if (find.text('나중에').evaluate().isNotEmpty) await t.tap(find.text('나중에').first); // 그림 내려받기 화면이면 건너뛰기
     await wait(t, 2000);

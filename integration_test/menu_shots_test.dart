@@ -2,6 +2,7 @@
 // 한국어 화면으로 메뉴마다 한 장씩, 이어서 영어 화면으로 몇 장. 화면은 앱이 쓰는 화면 그대로 연다.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hungarian_universe/screens/starting_screen.dart';
 import 'package:hungarian_universe/core/l10n.dart';
 import 'package:hungarian_universe/embed.dart';
 import 'package:hungarian_universe/screens/alphabet_screen.dart';
@@ -119,6 +120,9 @@ void main() {
     UiLang.code = 'ko';
     UiLang.chosen = false;
     await t.pumpWidget(embedApp());
+    for (var i = 0; i < 40 && find.byType(StartingScreen).evaluate().isNotEmpty; i++) {
+      await wait(t, 500); // 시작 화면이 지나갈 때까지
+    }
     await wait(t, 1500);
     if (find.byType(MainScreen).evaluate().isEmpty && find.byType(UiLangSelectScreen).evaluate().isEmpty) await shot(t, '00a_first_run_download');
     var langShot = false;

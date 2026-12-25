@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'services/usage.dart';
 
@@ -13,6 +14,7 @@ import 'screens/l0_course_screen.dart' show L0Data;
 import 'screens/main_screen.dart';
 import 'screens/ui_lang_select_screen.dart';
 import 'screens/sense_course_screen.dart' show SenseCourse;
+import 'screens/starting_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
 import 'services/content_sync.dart';
@@ -30,19 +32,21 @@ export 'services/usage.dart' show appVersionLabel;
 
 late final AppDatabase appDb;
 bool _inited = false;
-bool _syncFirst = false;
+
+/// 켤 때 할 일의 결과 — null 이면 아직 하는 중(시작 화면), 끝나면 내려받기 화면을 띄울지.
+ValueNotifier<bool?> _startup = ValueNotifier(null);
 
 /// 「다른 언어 배우기」 — 통합 앱이 넘긴 콜백(없으면 메뉴를 안 보인다).
 VoidCallback? switchLanguage;
 
-/// 초기화 전부(화면 방향·runApp 제외). 여러 번 불러도 한 번만 한다.
+/// 초기화(화면 방향·runApp 제외). 여러 번 불러도 한 번만 한다.
+/// 기기에서 읽는 것만 기다리고, 오래 걸리는 일은 [_startupWork] 로 뒤에서 한다 — 그동안 embedApp 은 시작 화면을 보인다.
 Future<void> embedInit({bool standalone = false}) async {
   if (_inited) return;
   _inited = true;
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
   await UiLang.init(); // 화면 언어(설명 언어) 22개 — 번역 묶음은 서버 원고로도 받는다
   await LearnerPrefs.load();
@@ -61,41 +65,64 @@ Future<void> embedInit({bool standalone = false}) async {
     Plan('all_1y', 12, bundle: true),
     Plan('all_life', 0, bundle: true),
   ]);
+  final startup = _startup = ValueNotifier<bool?>(null);
+  _startupWork(appDb).then((v) => startup.value = v); // 기다리지 않는다 — 첫 화면을 먼저 그린다(uk 12-25 20:45)
+}
+
+/// 시간이 걸리는 시작 일(낱말 채우기·서버 원고·그림 목록) — 시작 화면을 띄운 채 셋을 함께 한다.
+/// 하나가 실패해도 앱은 열린다. 돌려주는 값 = 내려받기 화면을 띄울지.
+Future<bool> _startupWork(AppDatabase db) async {
+  Future<void> seed() async {
+    try {
+      await SeedLoader(db).seedIfNeeded(); // 끝나야 번호를 적으므로 실패하면 다음에 켤 때 다시 한다
+    } catch (e) {
+      debugPrint('SeedLoader: $e');
+    }
+  }
+
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(일본어앱 빌드 114, 2026-11-18 전달).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
-  // 원고가 뒤늦게 들어와도 읽어 둔 언어감각·L0 문장을 버리고 다시 읽는다(12-03, vi 와 같게).
-  final script = ScriptSync.instance.refresh().then((changed) {
-    if (changed) {
+  // 원고가 뒤늦게 들어와도 읽어 둔 언어감각·L0 문장을 버리고, 화면 문구 묶음도 다시 읽는다(12-03, vi 와 같게).
+  Future<void> script() async {
+    final work = ScriptSync.instance.refresh().then((changed) async {
+      if (!changed) return;
       SenseCourse.clear();
       L0Data.clear();
-    }
-    return changed;
-  });
-  try {
-    await script.timeout(ScriptSync.startupWait);
-  } catch (_) {}
-  // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
-  final v = WidgetsBinding.instance.platformDispatcher.views.first;
-  final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  // 그림 목록 확인도 시간 제한·예외 잡기 — 넘거나 실패하면 바로 앱을 열고 뒤에서 마저(외부 리뷰 12-13)
-  try {
-    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 8), onTimeout: () => false);
-  } catch (_) {
-    _syncFirst = false;
+      await UiLang.reload();
+    });
+    try {
+      await work.timeout(ScriptSync.startupWait);
+    } catch (_) {}
   }
+
+  // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
+  // 그림 목록 확인도 시간 제한·예외 잡기 — 넘거나 실패하면 바로 앱을 열고 뒤에서 마저(외부 리뷰 12-13)
+  Future<bool> art() async {
+    try {
+      final v = WidgetsBinding.instance.platformDispatcher.views.first;
+      final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
+      return await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 8), onTimeout: () => false);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  final (_, _, syncFirst) = await (seed(), script(), art()).wait;
+  return syncFirst;
 }
 
 /// runApp 에 넘기는 위젯. [onSwitchLanguage] 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
 /// [onOrientation] = 단독 앱이 화면 방향을 다시 계산할 때(통합 앱은 넘기지 않는다).
 Widget embedApp({VoidCallback? onSwitchLanguage, void Function(double shortest)? onOrientation}) {
   switchLanguage = onSwitchLanguage;
-  return HungarianUniverseApp(syncFirst: _syncFirst, onOrientation: onOrientation);
+  return HungarianUniverseApp(startup: _startup, onOrientation: onOrientation);
 }
 
 class HungarianUniverseApp extends StatelessWidget {
-  final bool syncFirst;
+  /// 켤 때 할 일의 결과(null = 하는 중 → 시작 화면, true = 내려받기 화면부터).
+  final ValueListenable<bool?> startup;
   final void Function(double shortest)? onOrientation;
-  const HungarianUniverseApp({super.key, this.syncFirst = false, this.onOrientation});
+  const HungarianUniverseApp({super.key, required this.startup, this.onOrientation});
 
   @override
   Widget build(BuildContext context) {
@@ -119,7 +146,14 @@ class HungarianUniverseApp extends StatelessWidget {
           );
         },
         // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03) → 홈
-        home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
+        home: ValueListenableBuilder<bool?>(
+          valueListenable: startup,
+          builder: (_, sync, _) => switch (sync) {
+            null => const StartingScreen(),
+            true when !SyncScreen.passed => const SyncScreen(next: _FirstLang()),
+            _ => const _FirstLang(),
+          },
+        ),
       ),
     );
   }

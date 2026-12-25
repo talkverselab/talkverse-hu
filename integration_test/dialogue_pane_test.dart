@@ -2,6 +2,7 @@
 // 실행: python3 tools/pane_shots.py <아이패드 UDID> <출력폴더> integration_test/dialogue_pane_test.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hungarian_universe/screens/starting_screen.dart';
 import 'package:hungarian_universe/core/l10n.dart';
 import 'package:hungarian_universe/data/db/app_database.dart';
 import 'package:hungarian_universe/data/db/seed_loader.dart';
@@ -35,6 +36,9 @@ void main() {
   testWidgets('dialogue pane', timeout: const Timeout(Duration(minutes: 10)), (t) async {
     await embedInit(standalone: true);
     await t.pumpWidget(embedApp());
+    for (var i = 0; i < 40 && find.byType(StartingScreen).evaluate().isNotEmpty; i++) {
+      await wait(t, 500); // 시작 화면이 지나갈 때까지
+    }
     await wait(t, 1500);
     await shot(t, '01_home_wide');
 
