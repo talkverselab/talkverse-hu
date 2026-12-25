@@ -8,6 +8,7 @@ import 'package:hungarian_universe/core/ui_lang.dart';
 import 'package:hungarian_universe/screens/profile_screen.dart';
 import 'package:hungarian_universe/screens/sync_screen.dart';
 import 'package:hungarian_universe/services/content_sync.dart';
+import 'package:hungarian_universe/services/learner_prefs.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// 그림 40장짜리 가짜 서버(진짜 소켓) — 그림을 몇 번 달라고 했는지 센다.
@@ -41,6 +42,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     UiLang.code = 'ko';
     var pics = 0;
+    var withAudio = false;
     final old = HttpOverrides.current;
     late HttpServer server;
     await t.runAsync(() async {
@@ -50,7 +52,10 @@ void main() {
         final path = r.uri.path;
         if (path.endsWith('manifest')) {
           final words = path == '/art/hu/manifest';
-          r.response.write(json.encode({'items': [if (words) for (var i = 0; i < 40; i++) {'key_512': 'w/$i.webp?v=1'}]}));
+          final audio = withAudio && path.contains('/audio/');
+          r.response.write(json.encode({'items': [
+            if (audio) for (final g in ['m', 'f']) {'episode': 'e', 'turn': 1, 'voice': g, 'text': 'Szia', 'key': 'audio/$g.mp3?v=1'},
+            if (words) for (var i = 0; i < 40; i++) {'key_512': 'w/$i.webp?v=1'}]}));
         } else {
           pics++;
           await Future<void>.delayed(const Duration(milliseconds: 20));
@@ -74,7 +79,7 @@ void main() {
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump();
     expect(find.text('지금 받기'), findsOneWidget);
-    expect(find.text('그림 40장 · 약 2MB'), findsOneWidget);
+    expect(find.text('그림 40장 · 약 1MB'), findsOneWidget);
     expect(pics, 0, reason: '누르기 전에는 받지 않는다');
 
     // 받다가 그만두면 남은 것은 받지 않는다
@@ -93,6 +98,20 @@ void main() {
 
     expect(await t.runAsync(sync.init), isFalse, reason: '다음에 켤 때 다시 묻지 않는다');
 
+    // 받기·멈춤을 빨리 번갈아 눌러도 마지막이 멈춤이면 받지 않는다
+    await t.runAsync(() async {
+      for (var i = 0; i < 3; i++) {
+        sync.download().ignore();
+        sync.cancel();
+      }
+      await Future<void>.delayed(const Duration(milliseconds: 200));
+    });
+    final again = pics;
+    expect(again, lessThanOrEqualTo(stopped + 6), reason: '처음 누른 받기가 시작한 여섯 장까지만');
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
+    expect(pics, again);
+    expect(sync.progress.value.running, isFalse);
+
     // 프로필 · 설정에서 이어 받기
     t.view.physicalSize = const Size(1200, 6000);
     addTearDown(t.view.reset);
@@ -100,14 +119,38 @@ void main() {
     await t.pump();
     await t.tap(find.text('그림 내려받기'));
     await t.pumpAndSettle();
-    expect(pics, stopped);
+    expect(pics, again);
+    // 받다가 뒤로 나갔다 바로 다시 열어 받아도 「받지 못했어요」가 나오지 않고 끝까지 받는다
     await t.tap(find.text('지금 받기'));
     await t.pump();
+    await t.tap(find.byType(BackButton));
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 50));
+    await t.pumpAndSettle();
+    expect(find.byType(SyncScreen), findsNothing);
+    await t.tap(find.text('그림 내려받기'));
+    await t.pumpAndSettle();
+    await t.tap(find.text('지금 받기'));
+    await t.pump();
+    expect(find.text('다시 받기'), findsNothing);
     await settle(() => sync.estimate.$1 == 0 && find.byType(SyncScreen).evaluate().isEmpty);
     expect(find.byType(SyncScreen), findsNothing, reason: '다 받으면 닫힌다');
     expect(sync.estimate, (0, 0));
     expect(pics, 40, reason: '이미 받은 것은 다시 받지 않는다');
     expect(find.text('그림 내려받기'), findsNothing);
+
+    // 음성이 생겨 다 받은 뒤 성별을 바꿔도 다시 묻지 않는다
+    withAudio = true;
+    LearnerPrefs.gender.value = 'male';
+    await t.runAsync(() async {
+      await sync.init(); // 새 음성 목록은 뒤에서 받아 다음 실행부터 받을 것에 든다
+      await Future<void>.delayed(const Duration(milliseconds: 200));
+    });
+    expect(await t.runAsync(sync.init), isTrue, reason: '새 음성이 생겼으니 묻는다');
+    await t.runAsync(sync.download);
+    expect(await t.runAsync(sync.init), isFalse);
+    LearnerPrefs.gender.value = 'female';
+    expect(await t.runAsync(sync.init), isFalse, reason: '성별만 바뀐 것은 새 판이 아니다');
     await t.runAsync(() => server.close(force: true));
   });
 }

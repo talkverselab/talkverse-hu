@@ -121,7 +121,13 @@ class ContentSync {
       // _wanted 를 비웠으니 받아 둔 음성 목록으로 다시 채운다(새 목록은 _refreshAudio 가 뒤에서)
       final a = prefs.getString(_prefAudio);
       if (a != null) _applyAudio(a);
-      final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
+      // 판 번호는 두 성별 음성을 다 넣어 센다 — 학습자 성별을 바꿔도 새 판이 아니다(다시 묻지 않는다, uk 12-25 23:50)
+      final keys = {
+        for (final e in _wanted.entries) '${e.key}@${e.value}',
+        for (final ep in audioIndex.values)
+          for (final t in ep.values)
+            for (final l in t.values) l.key.replaceFirst('?v=', '@'),
+      }.toList()..sort();
       _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
       return true;
     } catch (e) {
@@ -206,8 +212,10 @@ class ContentSync {
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
   Future<void> download() async {
-    // 멈추는 중(받던 파일을 마저 끝내는 중)이면 그것이 끝난 뒤 새로 시작한다
+    // 멈추는 중(받던 파일을 마저 끝내는 중)이면 그것이 끝난 뒤 새로 시작한다 — 기다리는 사이 또 멈췄으면 시작하지 않는다
+    final stops = _stops;
     if (_running != null && _cancel) await _running;
+    if (stops != _stops) return;
     await (_running ??= _download().whenComplete(() => _running = null));
   }
 
@@ -244,7 +252,11 @@ class ContentSync {
     progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
   }
 
-  void cancel() => _cancel = true;
+  int _stops = 0; // 멈춘 횟수
+  void cancel() {
+    _stops++;
+    _cancel = true;
+  }
 
   Future<bool> _fetchFile(String key, String v) async {
     try {
@@ -314,7 +326,7 @@ class ContentSync {
     final n = keys.length;
     final cuts = keys.where((k) => k.startsWith('scene/')).length;
     final aud = keys.where((k) => k.startsWith('audio/')).length;
-    final kb = cuts * (_large ? 120 : 44) + aud * 42 + (n - cuts - aud) * 27;
+    final kb = cuts * (_large ? 95 : 37) + aud * 42 + (n - cuts - aud) * 18; // 그림은 서버 파일 전부 재어 본 평균(12-25), 음성은 아직 없어 어림값
     final mb = n == 0 ? 0 : (kb / 1024).ceil();
     return (n, mb);
   }

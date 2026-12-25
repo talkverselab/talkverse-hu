@@ -65,9 +65,15 @@ class _SyncScreenState extends State<SyncScreen> {
     ));
   }
 
+  /// 뒤로 가기로 나가도 멈춘다. 닫히는 움직임이 끝나는 dispose 까지 미루면 그새 다시 연 화면의 받기를 멈출 수 있어 나갈 때 바로 한다.
+  void _stopOnLeave() {
+    if (_started && !_left) _sync.cancel();
+    _left = true;
+  }
+
   @override
   void dispose() {
-    if (_started && !_left) _sync.cancel(); // 뒤로 가기로 나가도 멈춘다
+    _stopOnLeave(); // 통합 앱에서 언어를 바꿔 통째로 사라질 때
     super.dispose();
   }
 
@@ -87,7 +93,11 @@ class _SyncScreenState extends State<SyncScreen> {
   Widget build(BuildContext context) {
     final (n, mb) = _size;
     const small = TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.5);
-    return Scaffold(
+    return PopScope(
+      onPopInvokedWithResult: (didPop, _) {
+        if (didPop) _stopOnLeave();
+      },
+      child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: _atStart ? null : AppBar(title: Text(tr('그림 내려받기'))),
       body: SafeArea(
@@ -140,6 +150,7 @@ class _SyncScreenState extends State<SyncScreen> {
             ),
           ),
         ),
+      ),
       ),
     );
   }
