@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = lambda p: os.path.join(ROOT, 'assets/data', p)
 
 # 카드·퀴즈에서 뺀다(순위 번호는 다시 매기지 않는다)
-ROUGH = {'rohadék', 'rohadt', 'fene', 'franc', 'pofa'}  # 거친 말 — 회화에 나올 수 있어 단어장(칩)에는 남긴다
+ROUGH = {'rohadék', 'rohadt', 'fene', 'franc', 'pofa', 'szex'}  # 거친 말·성 낱말 — 회화에 나올 수 있어 단어장(칩)에는 남긴다
 JUNK = {'t', 'i', 'm', 'l', 'h', 'n', 'd',  # 글자
         'fi', 'the', 'you', 'on', 'et', 'san', 'mr', 'mrs',  # 다른 언어
         'jack', 'john', 'sam',  # 이름
@@ -40,11 +40,12 @@ GLOSS = {'dolgozik': ('일하다', 'to work'), 'csatlakozik': ('합류하다', '
          'ok': ('이유, 까닭', 'reason, cause'), 'kösz': ('고마워', 'thanks'), 'elől': ('~의 앞에서부터', 'from in front of'),
          'tölt': ('채우다, (시간을) 보내다', 'to fill, to spend (time)'), 'telik': ('(시간이) 지나다, 가득 차다', 'to pass, to fill up'),
          'láthat': ('볼 수 있다', 'can see'), 'különb': ('더 나은', 'better'),
+         'eb': ('개(옛말)', 'dog (archaic)'),
          'amennyi': ('~만큼', 'as much as'),  # 자기 자신을 사전형으로 적은 꼬리표를 뗌
          '-ról/-ről': ('~위에서부터·~에 대해(위에서 떠나는 격)', 'from, about (delative)')}
 POS = {'őrül': 'verb', 'egyedül': 'adv', 'bele': 'adv'}
 # 표기 규칙(rd_hu.py)으로는 어긋나는 것 — 줄임말·감탄사·외래어·겹쳐 나는 소리
-READ = {'dr.': '도크토르', 'oh': '오', 'ah': '아', 'uh': '우', 'film': '필름', 'program': '프로그럼', 'ülj': '위이', 'nyugodj': '뉴고지', 'helyi': '헤이이'}
+READ = {'dr.': '도크토르', 'oh': '오', 'ah': '아', 'uh': '우', 'film': '필름', 'program': '프로그럼', 'ülj': '위이', 'nyugodj': '뉴고지', 'helyi': '헤이이', 'miss': '미스'}
 # 회화 낱말 칩의 잘못 뽑힌 기본형: (표면형 또는 *, 옛 기본형) → 새 기본형(None = 칩을 뺀다)
 CHIP = {('fiam', 'fi'): 'fiú', ('*', 'fi'): None, ('*', 'you'): None, ('*', 'john'): None, ('*', 'ben'): None, ('*', 'es'): None, ('*', 're'): None,
         ('*', 'len'): 'lent', ('*', 'éle'): 'él', ('*', 'egésze'): 'egész', ('*', 'üzenete'): 'üzenet', ('*', 'vize'): 'víz', ('*', 'veszik'): 'vesz', ('*', 'szükségem'): 'szükség',

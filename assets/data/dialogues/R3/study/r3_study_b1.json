@@ -483,7 +483,7 @@
    "num": 16,
    "speaker": "C",
    "hu": "Kedves {name}, megkapja a haladékot. És ne felejtse el a tojást!",
-   "rd": "케드베시 {name}, 멕커프여 어 헐러데코트. 에시 네 펠레이트셰 엘 어 토야슈트!",
+   "rd": "케드베시 {name}, 멕커프여 어 헐러데코트. 에시 네 펠레이체 엘 어 토야슈트!",
    "ko": "{name} 씨, 연장해 드리겠습니다. 그리고 달걀 잊지 마세요!",
    "note": "ne felejtse el = 잊지 마세요(격식)",
    "tags": [],

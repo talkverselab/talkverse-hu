@@ -29,6 +29,7 @@
 | gy | ㅈ(져·죠) | gyalog → 죨록, egy → 에지 |
 | ny / ty | ㄴ(니) / 티 | nyitva → 니트버, nyelv → 녤브 |
 | tsz | ㅉ(모음 앞)·츠 | játszik → 야찍, tetszik → 테찍 |
+| ts | ㅊ(cs 와 같게) | segítség → 셰기첵, tartsd → 터르치드 |
 | j, ly | 이(ㅣ계 반모음) | jó → 요, éjszaka → 에이써커 |
 | 겹자음 (tt·kk·ss…) | 받침+된소리로 길게 | itt → 이트, akkor → 어꼬르 |
 

@@ -16,7 +16,7 @@ TENSE = {'k': 'ㄲ', 't': 'ㄸ', 'p': 'ㅃ', 'cs': 'ㅉ', 'c': 'ㅉ'}
 CODA = {'k': 'ㄱ', 'g': 'ㄱ', 'n': 'ㄴ', 'm': 'ㅁ', 'l': 'ㄹ'}  # 받침으로 쓰는 것 — 나머지는 으/이 음절로 푼다
 TAIL = {'b': '브', 'c': '츠', 'cs': '치', 'd': '드', 'dz': '즈', 'dzs': '지', 'f': '프', 'gy': '지', 'h': '흐', 'j': '이', 'ly': '이', 'ny': '니', 'p': '프', 'r': '르', 's': '시',
         'sz': '쓰', 'tsz': '츠', 't': '트', 'ty': '티', 'v': '브', 'w': '브', 'z': '즈', 'zs': '지', 'q': '크'}
-UNIT = re.compile(r'dzs|tsz|ccs|ddz|ggy|lly|nny|ssz|tty|zzs|cs|dz|gy|ly|ny|sz|ty|zs|x|.', re.S)
+UNIT = re.compile(r'dzs|tsz|ts|ccs|ddz|ggy|lly|nny|ssz|tty|zzs|cs|dz|gy|ly|ny|sz|ty|zs|x|.', re.S)
 DOUBLE = {'ccs': 'cs', 'ddz': 'dz', 'ggy': 'gy', 'lly': 'ly', 'nny': 'ny', 'ssz': 'sz', 'tty': 'ty', 'zzs': 'zs'}
 
 
@@ -42,6 +42,8 @@ def word(w):
     for u in UNIT.findall(w.lower()):
         if u == 'x':
             us += ['k', 'sz']
+        elif u == 'ts':
+            us.append('cs')  # t+s 는 한 소리 ㅊ(segítség 셰기첵, tartsd 터르치드)
         elif u == 'y':
             us.append('i')
         elif u in DOUBLE:
