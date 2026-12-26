@@ -21,8 +21,8 @@ DOUBLE = {'ccs': 'cs', 'ddz': 'dz', 'ggy': 'gy', 'lly': 'ly', 'nny': 'ny', 'ssz'
 
 
 def syl(c, v, t=' '):
-    if v in ('ㅖ',) and c not in 'ㅇㄴ':
-        v = 'ㅔ'  # 졔 → 제 (nye 는 녜 — 네로 적으면 ne 와 같아진다, 12-26)
+    if v in ('ㅖ',) and c not in 'ㅇㄴㅅ':
+        v = 'ㅔ'  # 졔 → 제 (nye 는 녜, se 는 셰 — 네·세로 적으면 ne·sze 와 헷갈린다, 12-26)
     if c in 'ㅈㅊㅉ' and v in ('ㅑ',):
         v = 'ㅏ'
     return chr(0xAC00 + (CHO.index(c) * 21 + JUNG.index(v)) * 28 + JONG.index(t))
@@ -64,7 +64,7 @@ def word(w):
                 c, g = ONSET.get(u, ('ㅇ', 0))
                 if u in CODA and out:
                     add_coda(out, CODA[u])
-                elif u in ('s', 'sz') and out:
+                elif u == 'sz' and out:  # ss 는 긴 sh 라 ㅅ 그대로(lassan 러션)
                     c = 'ㅆ'
                 out.append(syl(c, GLIDE[v] if g else v))
             i += 3

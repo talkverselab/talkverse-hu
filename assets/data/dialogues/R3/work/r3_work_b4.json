@@ -139,7 +139,7 @@
    "num": 4,
    "speaker": "A",
    "hu": "Hátul van, mindjárt jön. Segíthetek addig?",
-   "rd": "하툴 번, 민드야르트 욘. 세기트헤텍 어딕?",
+   "rd": "하툴 번, 민드야르트 욘. 셰기트헤텍 어딕?",
    "ko": "뒤에 있어요, 금방 와요. 그동안 제가 도와드릴까요?",
    "note": "mindjárt = 금방",
    "tags": [
@@ -321,7 +321,7 @@
    "num": 10,
    "speaker": "A",
    "hu": "Rendben. Tessék, zabtejes hosszú kávé mézzel és fahéjjal.",
-   "rd": "렌드벤. 테쎅, 저브테예시 호쑤 카베 메젤 에시 퍼헤열.",
+   "rd": "렌드벤. 테셱, 저브테예시 호쑤 카베 메젤 에시 퍼헤열.",
    "ko": "알겠습니다. 여기요, 꿀이랑 시나몬 올린 귀리 우유 롱 커피예요.",
    "note": "Tessék = 여기요",
    "tags": [
@@ -452,7 +452,7 @@
    "num": 14,
    "speaker": "C",
    "hu": "Tudom, kedvesem. Csak kíváncsi voltam az újra.",
-   "rd": "투돔, 케드베셈. 척 키반치 볼텀 어즈 우이러.",
+   "rd": "투돔, 케드베솀. 척 키반치 볼텀 어즈 우이러.",
    "ko": "알아요, 얘야. 새 직원이 궁금했을 뿐이에요.",
    "note": "kíváncsi = 궁금한",
    "tags": [],

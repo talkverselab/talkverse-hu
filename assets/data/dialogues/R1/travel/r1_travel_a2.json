@@ -32,7 +32,7 @@
    "num": 1,
    "speaker": "A",
    "hu": "Elnézést, segítene? A Nyugati pályaudvart keresem.",
-   "rd": "엘네제슈트, 세기테네? 어 뉴거티 파여우드버르트 케레셈.",
+   "rd": "엘네제슈트, 셰기테네? 어 뉴거티 파여우드버르트 케레솀.",
    "ko": "실례합니다, 좀 도와주시겠어요? 서역(뉘거티) 찾고 있어요.",
    "note": "segítene = 도와주시겠어요(Ön)",
    "tags": [
@@ -173,7 +173,7 @@
    "num": 6,
    "speaker": "B",
    "hu": "Egyenesen előre, aztán balra.",
-   "rd": "에제네센 엘뢰레, 어즈탄 벌러.",
+   "rd": "에제네셴 엘뢰레, 어즈탄 벌러.",
    "ko": "똑바로 가다가 왼쪽으로요.",
    "note": "balra = 왼쪽으로",
    "tags": [],

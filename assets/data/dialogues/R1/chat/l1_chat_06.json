@@ -60,7 +60,7 @@
    "num": 2,
    "speaker": "B",
    "hu": "Szia! Nem történt semmi különös.",
-   "rd": "씨어! 넴 퇴르텐트 셈미 퀼뢰뇌시.",
+   "rd": "씨어! 넴 퇴르텐트 솀미 퀼뢰뇌시.",
    "ko": "안녕! 별일 없었어.",
    "note": "semmi különös = 별일 없어",
    "tags": [
@@ -89,7 +89,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "Tényleg? Semmi sem történt?",
-   "rd": "테닐렉? 셈미 셈 퇴르텐트?",
+   "rd": "테닐렉? 솀미 솀 퇴르텐트?",
    "ko": "정말? 아무 일도 없었어?",
    "note": "semmi sem történt = 아무 일도 없었어",
    "tags": [],
@@ -140,7 +140,7 @@
    "num": 5,
    "speaker": "A",
    "hu": "Micsoda? És ez szerinted semmi különös?",
-   "rd": "미초더? 에시 에즈 쎄린테드 셈미 퀼뢰뇌시?",
+   "rd": "미초더? 에시 에즈 쎄린테드 솀미 퀼뢰뇌시?",
    "ko": "뭐라고? 넌 그게 별일 없는 거야?",
    "note": "micsoda = 뭐라고",
    "tags": [

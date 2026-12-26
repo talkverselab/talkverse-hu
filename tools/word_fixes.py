@@ -40,6 +40,7 @@ GLOSS = {'dolgozik': ('일하다', 'to work'), 'csatlakozik': ('합류하다', '
          'ok': ('이유, 까닭', 'reason, cause'), 'kösz': ('고마워', 'thanks'), 'elől': ('~의 앞에서부터', 'from in front of'),
          'tölt': ('채우다, (시간을) 보내다', 'to fill, to spend (time)'), 'telik': ('(시간이) 지나다, 가득 차다', 'to pass, to fill up'),
          'láthat': ('볼 수 있다', 'can see'), 'különb': ('더 나은', 'better'),
+         'amennyi': ('~만큼', 'as much as'),  # 자기 자신을 사전형으로 적은 꼬리표를 뗌
          '-ról/-ről': ('~위에서부터·~에 대해(위에서 떠나는 격)', 'from, about (delative)')}
 POS = {'őrül': 'verb', 'egyedül': 'adv', 'bele': 'adv'}
 # 표기 규칙(rd_hu.py)으로는 어긋나는 것 — 줄임말·감탄사·외래어·겹쳐 나는 소리

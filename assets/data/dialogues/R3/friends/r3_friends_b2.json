@@ -235,7 +235,7 @@
    "num": 7,
    "speaker": "C",
    "hu": "Szervusz! Te vagy {name}? Réka sokat mesélt rólad.",
-   "rd": "쎄르부쓰! 테 버지 {name}? 레커 쇼커트 메셀트 롤러드.",
+   "rd": "쎄르부쓰! 테 버지 {name}? 레커 쇼커트 메셸트 롤러드.",
    "ko": "안녕! 네가 {name}구나? 레카가 네 얘기 많이 했어.",
    "note": "szervusz = 안녕",
    "tags": [],
@@ -420,7 +420,7 @@
    "num": 14,
    "speaker": "B",
    "hu": "Te jó ég! A csókolom csak az idősebbeknek jár, neki elég egy szia.",
-   "rd": "테 요 엑! 어 초콜롬 척 어즈 이되세벡넥 야르, 네키 엘렉 에지 씨어.",
+   "rd": "테 요 엑! 어 초콜롬 척 어즈 이되셰벡넥 야르, 네키 엘렉 에지 씨어.",
    "ko": "세상에! Csókolom은 어른한테만 해, 얘한텐 안녕이면 돼.",
    "note": "idősebb = 더 나이 많은",
    "tags": [

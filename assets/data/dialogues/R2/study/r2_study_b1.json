@@ -98,7 +98,7 @@
    "num": 3,
    "speaker": "B",
    "hu": "Én is. Igazából el se kezdtem.",
-   "rd": "엔 이시. 이거자볼 엘 세 케즈드템.",
+   "rd": "엔 이시. 이거자볼 엘 셰 케즈드템.",
    "ko": "나도. 사실은 시작도 안 했어.",
    "note": "el sem kezdtem = 시작도 안 했다",
    "tags": [],
@@ -120,7 +120,7 @@
    "num": 4,
    "speaker": "C",
    "hu": "Na jó, akkor meséljünk. Réka, mit csinált a hétvégén?",
-   "rd": "너 요, 어꼬르 메셀윈크. 레커, 미트 치날트 어 헤트베겐?",
+   "rd": "너 요, 어꼬르 메셸윈크. 레커, 미트 치날트 어 헤트베겐?",
    "ko": "좋아요, 그럼 이야기해 봐요. 레카, 주말에 뭐 했어요?",
    "note": "hétvégén = 주말에",
    "tags": [
@@ -343,7 +343,7 @@
    "num": 11,
    "speaker": "C",
    "hu": "Semmi baj. Házi feladat: fürdő és fürdőszoba, öt mondat.",
-   "rd": "셈미 버이. 하지 펠러더트: 퓌르되 에시 퓌르되쏘버, 외트 몬더트.",
+   "rd": "솀미 버이. 하지 펠러더트: 퓌르되 에시 퓌르되쏘버, 외트 몬더트.",
    "ko": "괜찮아요. 숙제: 「온천」이랑 「욕실」로 다섯 문장.",
    "note": "mondat = 문장",
    "tags": [

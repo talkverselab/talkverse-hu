@@ -151,7 +151,7 @@
    "num": 5,
    "speaker": "B",
    "hu": "Nem, edzésen vagyok. Mi van?",
-   "rd": "넴, 에제센 버죡. 미 번?",
+   "rd": "넴, 에제셴 버죡. 미 번?",
    "ko": "아니, 운동 중이야. 왜?",
    "note": "edzés = 운동",
    "tags": [
@@ -280,7 +280,7 @@
    "num": 8,
    "speaker": "A",
    "hu": "Tegnap? Semmit se láttam.",
-   "rd": "텍너프? 셈미트 세 라떰.",
+   "rd": "텍너프? 솀미트 셰 라떰.",
    "ko": "어제? 아무것도 못 봤는데.",
    "note": "semmit = 아무것도",
    "tags": [],

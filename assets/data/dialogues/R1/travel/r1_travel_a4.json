@@ -32,7 +32,7 @@
    "num": 1,
    "speaker": "B",
    "hu": "Jó estét! Miben segíthetek?",
-   "rd": "요 에슈테트! 미벤 세기트헤텍?",
+   "rd": "요 에슈테트! 미벤 셰기트헤텍?",
    "ko": "안녕하세요! 무엇을 도와드릴까요?",
    "note": "segíthetek = 도와드릴까요",
    "tags": [
@@ -117,7 +117,7 @@
    "num": 4,
    "speaker": "A",
    "hu": "{name} néven. Tessék, itt a papír.",
-   "rd": "{name} 네벤. 테쎅, 이트 어 퍼피르.",
+   "rd": "{name} 네벤. 테셱, 이트 어 퍼피르.",
    "ko": "{name}(으)로요. 여기 있어요.",
    "note": "néven = ~라는 이름으로",
    "tags": [],

@@ -82,7 +82,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "Egész nap nem válaszoltál semmire.",
-   "rd": "에게쓰 너프 넴 발러쏠탈 셈미레.",
+   "rd": "에게쓰 너프 넴 발러쏠탈 솀미레.",
    "ko": "하루 종일 아무 답도 없었잖아.",
    "note": "egész nap nem válaszoltál = 하루 종일 답이 없었어",
    "tags": [
@@ -305,7 +305,7 @@
    "num": 11,
    "speaker": "A",
    "hu": "Semmi baj, csak legközelebb szólj előre!",
-   "rd": "셈미 버이, 척 렉쾨젤레브 쏠이 엘뢰레!",
+   "rd": "솀미 버이, 척 렉쾨젤레브 쏠이 엘뢰레!",
    "ko": "괜찮아. 다음엔 미리 말만 해 줘!",
    "note": "szólj előre = 미리 말해 줘",
    "tags": [

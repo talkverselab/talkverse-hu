@@ -355,7 +355,7 @@
 },
 "sem": {
 "ko": "~도 아니다",
-"rd": "셈",
+"rd": "솀",
 "en": "neither",
 "pos": "particle",
 "rank": 76,
@@ -435,7 +435,7 @@
 },
 "semmi": {
 "ko": "아무것도",
-"rd": "셈미",
+"rd": "솀미",
 "en": "nothing",
 "pos": "pron",
 "rank": 90,
@@ -835,7 +835,7 @@
 },
 "segít": {
 "ko": "돕는다",
-"rd": "세기트",
+"rd": "셰기트",
 "en": "to help",
 "pos": "verb",
 "rank": 164,
@@ -1115,7 +1115,7 @@
 },
 "senki": {
 "ko": "아무도",
-"rd": "센키",
+"rd": "셴키",
 "en": "nobody",
 "pos": "pron",
 "rank": 210,
@@ -1251,7 +1251,7 @@
 },
 "sohasem": {
 "ko": "결코 ~않다",
-"rd": "쇼허셈",
+"rd": "쇼허솀",
 "en": "never",
 "pos": "adv",
 "rank": 227,
@@ -1507,7 +1507,7 @@
 },
 "szükség": {
 "ko": "필요",
-"rd": "쒹섹",
+"rd": "쒹셱",
 "en": "need",
 "pos": "noun",
 "rank": 271,
@@ -1915,7 +1915,7 @@
 },
 "tessék": {
 "ko": "자, 여기 있습니다",
-"rd": "테쎅",
+"rd": "테셱",
 "en": "here you are",
 "pos": "interj",
 "rank": 330,
@@ -2107,7 +2107,7 @@
 },
 "feleség": {
 "ko": "아내",
-"rd": "펠레섹",
+"rd": "펠레셱",
 "en": "wife",
 "pos": "noun",
 "rank": 364,
@@ -2139,7 +2139,7 @@
 },
 "segítség": {
 "ko": "도움",
-"rd": "세기트섹",
+"rd": "셰기트셱",
 "en": "help",
 "pos": "noun",
 "rank": 368,
@@ -2755,7 +2755,7 @@
 },
 "eset": {
 "ko": "경우, 사건",
-"rd": "에세트",
+"rd": "에셰트",
 "en": "case",
 "pos": "noun",
 "rank": 466,
@@ -3155,7 +3155,7 @@
 },
 "rendőrség": {
 "ko": "경찰",
-"rd": "렌되르섹",
+"rd": "렌되르셱",
 "en": "police",
 "pos": "noun",
 "rank": 525,
@@ -3459,7 +3459,7 @@
 },
 "lehetőség": {
 "ko": "가능성",
-"rd": "레헤퇴섹",
+"rd": "레헤퇴셱",
 "en": "possibility",
 "pos": "noun",
 "rank": 575,
@@ -3995,7 +3995,7 @@
 },
 "esély": {
 "ko": "기회",
-"rd": "에세이",
+"rd": "에셰이",
 "en": "chance",
 "pos": "noun",
 "rank": 655,
@@ -4699,7 +4699,7 @@
 },
 "gyilkosság": {
 "ko": "살인",
-"rd": "질코쌱",
+"rd": "질코샥",
 "en": "murder",
 "pos": "noun",
 "rank": 767,
@@ -4835,7 +4835,7 @@
 },
 "mesél": {
 "ko": "이야기하다",
-"rd": "메셀",
+"rd": "메셸",
 "en": "to tell a story",
 "pos": "verb",
 "rank": 786,
@@ -5099,7 +5099,7 @@
 },
 "ellenség": {
 "ko": "적",
-"rd": "엘렌섹",
+"rd": "엘렌셱",
 "en": "enemy",
 "pos": "noun",
 "rank": 828,
@@ -5187,7 +5187,7 @@
 },
 "lehetséges": {
 "ko": "가능한",
-"rd": "레헤트세게시",
+"rd": "레헤트셰게시",
 "en": "possible",
 "pos": "adj",
 "rank": 842,
@@ -5235,7 +5235,7 @@
 },
 "viselkedik": {
 "ko": "처신하다",
-"rd": "비셀케딕",
+"rd": "비셸케딕",
 "en": "to behave",
 "pos": "verb",
 "rank": 848,
@@ -5355,7 +5355,7 @@
 },
 "visel": {
 "ko": "입다, 착용하다",
-"rd": "비셀",
+"rd": "비셸",
 "en": "to wear",
 "pos": "verb",
 "rank": 865,
@@ -5555,7 +5555,7 @@
 },
 "esetleg": {
 "ko": "혹시, 아마",
-"rd": "에세틀렉",
+"rd": "에셰틀렉",
 "en": "perhaps",
 "pos": "adv",
 "rank": 893,
@@ -5739,7 +5739,7 @@
 },
 "baleset": {
 "ko": "사고",
-"rd": "벌레세트",
+"rd": "벌레셰트",
 "en": "accident",
 "pos": "noun",
 "rank": 919,
@@ -6250,7 +6250,7 @@
 "lv": "EXT"
 },
 "amennyi": {
-"ko": "~만큼 (사전형: amennyi)",
+"ko": "~만큼",
 "rd": "어메니",
 "en": "as much as",
 "pos": "pron",
@@ -6387,7 +6387,7 @@
 },
 "édesem": {
 "ko": "내 사랑, 자기야",
-"rd": "에데셈",
+"rd": "에데솀",
 "en": "sweetheart",
 "pos": "noun",
 "rank": 1024,
@@ -6403,7 +6403,7 @@
 },
 "lassan": {
 "ko": "천천히",
-"rd": "러쎤",
+"rd": "러션",
 "en": "slowly",
 "pos": "adv",
 "rank": 1026,
@@ -6803,7 +6803,7 @@
 },
 "házasság": {
 "ko": "결혼",
-"rd": "하저쌱",
+"rd": "하저샥",
 "en": "marriage",
 "pos": "noun",
 "rank": 1088,
@@ -7123,7 +7123,7 @@
 },
 "sétál": {
 "ko": "걷다, 산책하다",
-"rd": "세탈",
+"rd": "셰탈",
 "en": "to walk",
 "pos": "verb",
 "rank": 1135,
@@ -7179,7 +7179,7 @@
 },
 "egység": {
 "ko": "단위",
-"rd": "에지섹",
+"rd": "에지셱",
 "en": "unit",
 "pos": "noun",
 "rank": 1142,
@@ -7219,7 +7219,7 @@
 },
 "képesség": {
 "ko": "능력",
-"rd": "케페쎅",
+"rd": "케페셱",
 "en": "ability",
 "pos": "noun",
 "rank": 1149,
@@ -7771,7 +7771,7 @@
 },
 "hülyeség": {
 "ko": "바보 같은 짓",
-"rd": "휘예섹",
+"rd": "휘예셱",
 "en": "nonsense",
 "pos": "noun",
 "rank": 1229,
@@ -7947,7 +7947,7 @@
 },
 "mégsem": {
 "ko": "그래도 ~않다",
-"rd": "멕셈",
+"rd": "멕솀",
 "en": "nevertheless",
 "pos": "adv",
 "rank": 1252,
@@ -8035,7 +8035,7 @@
 },
 "szükséges": {
 "ko": "필요한",
-"rd": "쒹세게시",
+"rd": "쒹셰게시",
 "en": "necessary",
 "pos": "adj",
 "rank": 1267,
@@ -8203,7 +8203,7 @@
 },
 "verseny": {
 "ko": "경주, 대회",
-"rd": "베르세니",
+"rd": "베르셰니",
 "en": "race",
 "pos": "noun",
 "rank": 1289,
@@ -8363,7 +8363,7 @@
 },
 "nevetséges": {
 "ko": "우스꽝스러운",
-"rd": "네베트세게시",
+"rd": "네베트셰게시",
 "en": "ridiculous",
 "pos": "adj",
 "rank": 1316,
@@ -8595,7 +8595,7 @@
 },
 "szívesség": {
 "ko": "호의, 부탁",
-"rd": "씨베쎅",
+"rd": "씨베셱",
 "en": "favor",
 "pos": "noun",
 "rank": 1347,
@@ -8723,7 +8723,7 @@
 },
 "felség": {
 "ko": "폐하",
-"rd": "펠섹",
+"rd": "펠셱",
 "en": "majesty",
 "pos": "noun",
 "rank": 1367,
@@ -8899,7 +8899,7 @@
 },
 "sehova": {
 "ko": "아무 데도",
-"rd": "세호버",
+"rd": "셰호버",
 "en": "nowhere",
 "pos": "adv",
 "rank": 1391,
@@ -9339,7 +9339,7 @@
 },
 "megsérül": {
 "ko": "다치다",
-"rd": "멕세륄",
+"rd": "멕셰륄",
 "en": "to get hurt",
 "pos": "verb",
 "rank": 1454,
@@ -9571,7 +9571,7 @@
 },
 "semmilyen": {
 "ko": "아무 ~도 아닌",
-"rd": "셈미옌",
+"rd": "솀미옌",
 "en": "no kind of",
 "pos": "det",
 "rank": 1487,

@@ -105,7 +105,7 @@
    "num": 3,
    "speaker": "A",
    "hu": "Bocsi a késésért. A villamos nagyon lassú volt.",
-   "rd": "보치 어 케세세르트. 어 빌러모시 너죤 러쓔 볼트.",
+   "rd": "보치 어 케셰셰르트. 어 빌러모시 너죤 러슈 볼트.",
    "ko": "늦어서 미안. 트램이 엄청 느렸어.",
    "note": "késés = 늦음",
    "tags": [],
@@ -147,7 +147,7 @@
    "num": 4,
    "speaker": "C",
    "hu": "Semmi baj. A jegyek nálad vannak, ugye?",
-   "rd": "셈미 버이. 어 예젝 날러드 번넉, 우제?",
+   "rd": "솀미 버이. 어 예젝 날러드 번넉, 우제?",
    "ko": "괜찮아. 표는 너한테 있지, 맞지?",
    "note": "nálad = 너한테",
    "tags": [

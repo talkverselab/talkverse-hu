@@ -124,7 +124,7 @@
    "num": 5,
    "speaker": "A",
    "hu": "Semmi gond. Ráérsz most egy kicsit?",
-   "rd": "셈미 곤드. 라에르쓰 모슈트 에지 키치트?",
+   "rd": "솀미 곤드. 라에르쓰 모슈트 에지 키치트?",
    "ko": "괜찮아. 지금 잠깐 시간 돼?",
    "note": "ráérsz most = 지금 시간 돼",
    "tags": [
@@ -216,7 +216,7 @@
    "num": 8,
    "speaker": "B",
    "hu": "Na jó, öt percem azért lenne. Mesélj!",
-   "rd": "너 요, 외트 페르쳄 어제르트 렌네. 메셀이!",
+   "rd": "너 요, 외트 페르쳄 어제르트 렌네. 메셸이!",
    "ko": "그래, 그래도 5분은 낼 수 있어. 얘기해 봐!",
    "note": "mesélj = 얘기해 봐",
    "tags": [],

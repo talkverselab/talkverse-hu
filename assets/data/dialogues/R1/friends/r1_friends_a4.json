@@ -101,7 +101,7 @@
    "num": 4,
    "speaker": "A",
    "hu": "Jaj, elfelejtettem! Teljesen.",
-   "rd": "여이, 엘펠레이테뗌! 텔예센.",
+   "rd": "여이, 엘펠레이테뗌! 텔예셴.",
    "ko": "아, 깜빡했어! 완전히.",
    "note": "elfelejtettem = 잊어버렸다",
    "tags": [
@@ -157,7 +157,7 @@
    "num": 6,
    "speaker": "A",
    "hu": "Nem megy, nehéz. Segítesz?",
-   "rd": "넴 메지, 네헤즈. 세기테쓰?",
+   "rd": "넴 메지, 네헤즈. 셰기테쓰?",
    "ko": "안 돼, 어려워. 도와줄래?",
    "note": "nem megy = 안 돼",
    "tags": [],

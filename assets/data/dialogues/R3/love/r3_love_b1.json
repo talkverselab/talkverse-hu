@@ -340,7 +340,7 @@
    "num": 10,
    "speaker": "C",
    "hu": "Tessék, a töltött káposzta meg a paprikás csirke. Jó étvágyat!",
-   "rd": "테쎅, 어 퇼퇴트 카포쓰터 멕 어 퍼프리카시 치르케. 요 에트바져트!",
+   "rd": "테셱, 어 퇼퇴트 카포쓰터 멕 어 퍼프리카시 치르케. 요 에트바져트!",
    "ko": "여기요, 양배추 롤이랑 파프리카 치킨요. 맛있게 드세요!",
    "note": "jó étvágyat = 맛있게 드세요",
    "tags": [
@@ -384,7 +384,7 @@
    "num": 11,
    "speaker": "A",
    "hu": "Köszönöm szépen, egészségére!",
-   "rd": "쾨쐬뇜 쎄펜, 에게쓰세게레!",
+   "rd": "쾨쐬뇜 쎄펜, 에게쓰셰게레!",
    "ko": "감사합니다, 건강을 위하여!",
    "note": "egészségére = 건강을 위하여",
    "tags": [],
@@ -480,7 +480,7 @@
    "num": 14,
    "speaker": "A",
    "hu": "Szóval az egészségedre csak koccintásnál mondják?",
-   "rd": "쏘벌 어즈 에게쓰세게드레 척 코찐타슈날 몬드약?",
+   "rd": "쏘벌 어즈 에게쓰셰게드레 척 코찐타슈날 몬드약?",
    "ko": "그러니까 \"건강을 위하여\"는 건배할 때만 하는 거야?",
    "note": "koccintás = 건배",
    "tags": [

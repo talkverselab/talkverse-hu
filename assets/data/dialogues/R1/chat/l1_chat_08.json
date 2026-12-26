@@ -174,7 +174,7 @@
    "num": 6,
    "speaker": "B",
    "hu": "Semmi baj, egyszerűen lemerült a telefonom.",
-   "rd": "셈미 버이, 에지쎄뤼엔 레메륄트 어 텔레포놈.",
+   "rd": "솀미 버이, 에지쎄뤼엔 레메륄트 어 텔레포놈.",
    "ko": "아무 일 없어, 그냥 휴대폰 배터리가 나갔어.",
    "note": "lemerült a telefonom = 휴대폰 배터리가 나갔어",
    "tags": [
@@ -230,7 +230,7 @@
    "num": 8,
    "speaker": "B",
    "hu": "Ennyi. És a töltőt se találtam.",
-   "rd": "에니. 에시 어 퇼퇴트 세 털랄텀.",
+   "rd": "에니. 에시 어 퇼퇴트 셰 털랄텀.",
    "ko": "그게 다야. 충전기도 못 찾았고.",
    "note": "se találtam = ~도 못 찾았어",
    "tags": [],

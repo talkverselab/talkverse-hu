@@ -184,7 +184,7 @@
    "num": 5,
    "speaker": "B",
    "hu": "Semmi baj. Kérdezzük meg a pénztárnál.",
-   "rd": "셈미 버이. 케르데쥑 멕 어 펜즈타르날.",
+   "rd": "솀미 버이. 케르데쥑 멕 어 펜즈타르날.",
    "ko": "괜찮아. 매표소에 물어보자.",
    "note": "semmi baj = 괜찮아",
    "tags": [
@@ -282,7 +282,7 @@
    "num": 8,
    "speaker": "A",
    "hu": "Köszönöm. Anna, segítesz választani?",
-   "rd": "쾨쐬뇜. 언너, 세기테쓰 발러쓰터니?",
+   "rd": "쾨쐬뇜. 언너, 셰기테쓰 발러쓰터니?",
    "ko": "감사합니다. 안나, 고르는 거 도와줄래?",
    "note": "választani = 고르다",
    "tags": [],
