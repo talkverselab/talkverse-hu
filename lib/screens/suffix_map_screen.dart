@@ -5,6 +5,7 @@ import '../core/tr_text.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/curriculum_service.dart';
 import '../services/dialogue_service.dart';
 import '../services/hu_suffix.dart';
 import '../services/learner_prefs.dart';
@@ -33,7 +34,12 @@ class _SuffixMapScreenState extends State<SuffixMapScreen> with ScriptReload {
   void _load() {
     DialogueService.instance.ensureLoaded().then((_) {
       if (!mounted) return;
-      setState(() => _sentences = [for (final d in DialogueService.instance.all) for (final t in d.turns) LearnerPrefs.fill(t.tl)]);
+      // 잠긴 편의 문장은 이용권이 있을 때만 — 회화 목록과 같은 판정(12-29)
+      setState(() => _sentences = [
+            for (final d in DialogueService.instance.all)
+              if (!CurriculumService.locked(CurriculumService.dialogueFree(d)))
+                for (final t in d.turns) LearnerPrefs.fill(t.tl),
+          ]);
     });
   }
 
