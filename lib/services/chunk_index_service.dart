@@ -1,6 +1,9 @@
 import '../embed.dart';
 import '../screens/episode_screen.dart';
 import '../screens/grammar_lesson_screen.dart';
+import '../data/entitlement.dart';
+import 'curriculum_service.dart';
+import 'script_sync.dart';
 import 'speak_match.dart';
 import '../core/l10n.dart';
 
@@ -32,17 +35,29 @@ class ChunkIndexService {
   final List<IndexedSentence> _all = [];
   final Map<String, Set<int>> _index = {}; // 정규화 청크 → 문장 번호
   final Map<String, Map<String, int>> _surface = {}; // 정규화 청크 → 원형 빈도
-  bool _loaded = false;
+  (bool, int, int)? _loadedFor; // 색인을 만든 때의 (이용권, 무료 문법 스텝 수, 원고 판) — 달라지면 다시 만든다
 
   List<IndexedSentence> get all => _all;
 
+  /// 이용권 없이 열 수 있는 문법 스텝만 — 문법 목록과 같은 판정(앞 [CurriculumService.freeSteps] 스텝, 12-29).
+  static List<GrammarLesson> openLessons(List<GrammarLesson> all) => [
+        for (final (i, l) in all.indexed)
+          if (!CurriculumService.locked(i < CurriculumService.instance.freeSteps)) l,
+      ];
+
   Future<void> ensureLoaded() async {
-    if (_loaded) return;
+    await CurriculumService.instance.ensureLoaded();
+    final now = (Entitlement.premium, CurriculumService.instance.freeSteps, ScriptSync.instance.rev);
+    if (_loadedFor == now) return;
     await EpisodeCatalog.instance.ensureLoaded();
     final titles = {
       for (final m in EpisodeCatalog.instance.all) '${m.level}/${m.id}': m.title,
     };
     final turns = await appDb.select(appDb.turns).get();
+    final lessons = openLessons(await GrammarLesson.loadAll());
+    _all.clear();
+    _index.clear();
+    _surface.clear();
     for (final t in turns) {
       _add(IndexedSentence(
         t.es,
@@ -53,7 +68,7 @@ class ChunkIndexService {
         title: titles['${t.level}/${t.episodeId}'] ?? t.level,
       ));
     }
-    for (final l in await GrammarLesson.loadAll()) {
+    for (final l in lessons) {
       for (final p in l.patterns) {
         for (final ex in (p['examples'] as List? ?? const []).whereType<Map>()) {
           final tl = '${ex['tl'] ?? ''}';
@@ -63,7 +78,7 @@ class ChunkIndexService {
         }
       }
     }
-    _loaded = true;
+    _loadedFor = now;
   }
 
   static final _wordRe = RegExp(r"[\p{L}\p{M}\p{N}'’-]+", unicode: true);

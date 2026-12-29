@@ -438,6 +438,12 @@ class CurriculumService {
   /// 회화 편이 무료인가 — 편 파일에 `free` 가 붙은 편만(L1 절반 · L2·L3 다섯 편씩, 12-03 전 언어 통일). 옛 L1 이야기(앱 안 5편)는 그대로 무료.
   static bool dialogueFree(Dialogue d) => d.free || d.region == 'R0' || d.region == 'L1';
 
+  /// 홈·회화 첫 화면 카드(첫 대사와 그림이 보인다)에 올릴 편 — 마지막으로 연 편, 그 편이 잠겼으면(이용권이 끝난 뒤 등) 열려 있는 첫 편(12-29).
+  static Dialogue? cardDialogue(List<Dialogue> all, String? lastId) {
+    final open = all.where((d) => !locked(dialogueFree(d)));
+    return open.where((d) => d.id == lastId).firstOrNull ?? open.firstOrNull;
+  }
+
   /// 잠겼나 = 무료가 아니고 이용권도 없음. [premium] 은 시험용.
   static bool locked(bool free, {bool? premium}) => !free && !(premium ?? Entitlement.premium);
 

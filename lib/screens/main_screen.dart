@@ -312,12 +312,11 @@ class _TodayMissionState extends State<_TodayMission> with ScriptReload {
   Future<void> _load() async {
     final svc = DialogueService.instance;
     await svc.ensureLoaded();
-    final last = svc.lastOpenedId != null ? svc.byId(svc.lastOpenedId!) : null;
-    final d = last ?? (svc.all.isNotEmpty ? svc.all.first : null);
+    final d = CurriculumService.cardDialogue(svc.all, svc.lastOpenedId);
     if (mounted) {
       setState(() {
         _d = d;
-        _resume = last != null;
+        _resume = d != null && d.id == svc.lastOpenedId;
       });
     }
   }

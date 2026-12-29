@@ -5,7 +5,9 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hungarian_universe/data/purchase.dart';
+import 'package:hungarian_universe/screens/grammar_lesson_screen.dart';
 import 'package:hungarian_universe/screens/suffix_map_screen.dart';
+import 'package:hungarian_universe/services/chunk_index_service.dart';
 import 'package:hungarian_universe/services/curriculum_service.dart';
 import 'package:hungarian_universe/services/dialogue_service.dart';
 import 'package:hungarian_universe/services/hu_suffix.dart';
@@ -54,5 +56,25 @@ void main() {
     }
     final eps = (json.decode(File('assets/data/dialogues/L1.json').readAsStringSync()) as Map)['episodes'] as List;
     expect([for (final e in eps) (e as Map)['id']], ['ep1', 'ep2', 'ep3', 'ep4', 'ep5']);
+  });
+
+  test('청크 검색의 문법 예문 — 무료 스텝까지만, 이용권이 있으면 모두', () {
+    final all = [for (var i = 1; i <= 4; i++) GrammarLesson(i, '$i', '', const [], const [])];
+    final free = CurriculumService.instance.freeSteps;
+    expect(free, lessThan(all.length));
+    expect([for (final l in ChunkIndexService.openLessons(all)) l.number], [for (var i = 1; i <= free; i++) i]);
+    Purchase.owned.value = {'lang_hu_life': 0};
+    expect(ChunkIndexService.openLessons(all).length, all.length);
+  });
+
+  test('홈·회화 카드 — 마지막으로 연 편이 잠겨 있으면 열린 편을 보인다', () {
+    final all = DialogueService.instance.all;
+    final paid = all.firstWhere((d) => !CurriculumService.dialogueFree(d));
+    final free = all.lastWhere(CurriculumService.dialogueFree);
+    expect(CurriculumService.cardDialogue(all, free.id), free);
+    expect(CurriculumService.dialogueFree(CurriculumService.cardDialogue(all, paid.id)!), isTrue);
+    expect(CurriculumService.dialogueFree(CurriculumService.cardDialogue(all, null)!), isTrue);
+    Purchase.owned.value = {'lang_hu_life': 0};
+    expect(CurriculumService.cardDialogue(all, paid.id), paid);
   });
 }
